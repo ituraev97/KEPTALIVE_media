@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-29
+# Ideas for today — 2026-11-30
 
 Written automatically by the analytics dashboard. Verdict: Медиана Shorts — 38, хит Gza6ZUo-wTg — 979 (score 25,76); long по 40–50 мин набирают 1–2 просмотра (long-часы за год — 2,6).
 
