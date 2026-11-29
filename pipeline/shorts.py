@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """KEPT ALIVE vertical Shorts (1080x1920), one rescue each, own narration.
 usage: shorts.py <episode_dir> <clips_dir> [id ...]   reads <ep>/shorts_spec.py (SHORTS, DISPLAY, CTA)
-Footage: static 9:16 crop of the active picture (no zoom/drift), 24p sources motion-interpolated to 30p.
-Audio: directed Kokoro narration + light score + SFX, -14 LUFS. Captions: 2-3 words, centre-low, inside safe zones."""
+LAYOUT (owner 2026-11-29 "fix the Shorts", qa_gate picture >= 55 %): tools/cinema/vertical.py — hook/HUD band y 0-380,
+PICTURE WINDOW 1080x1180 at y=380 (16:9 footage centre-cropped to fill it, slow push-in), captions in the band below (y~1700).
+Vertical sources (clips.json "vert": 1 or portrait) fill the whole frame. 24p sources motion-interpolated to 30p.
+Cards/pages/bars (ids card_/pg_/bars_/map_ or clips.json "card": 1) are INSERTS: <= CARD_MAX s at the start of their line, the rest
+of the line runs real footage from shorts_spec BROLL = [(clip_id, start_s, cx), ...] (required when a Short uses cards).
+Audio: narration + light score + SFX, -14 LUFS. Music bed 26 dB under the voice while it speaks / 20 dB in gaps, nat sound
+30 dB under (no dynaudnorm boost) -> mixcheck >= 12 dB."""
 import os, re, sys, json, subprocess, importlib.util, numpy as np, soundfile as sf, librosa
 from scipy.signal import butter, sosfilt, fftconvolve
 EP, CLIPS = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]); ONLY = set(sys.argv[3:])
@@ -12,6 +17,9 @@ W, H, FPS, SR = 1080, 1920, 30, 48000
 from kokoro_onnx import Kokoro
 K = Kokoro("/home/claude/tts/kokoro-v1.0.onnx", "/home/claude/tts/voices-v1.0.bin")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import vfx
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools", "cinema")); import vertical
+CARD_MAX = 2.0  # s on screen per card/page insert; the rest of the line is footage (BROLL)
+def is_card(cid): return bool(META.get(str(cid), {}).get("card")) or str(cid).startswith(("card_", "pg_", "bars_", "map_"))
 VOICE = os.environ.get("VOICE", vfx.VOICE); BASE = float(os.environ.get("TTS_SPEED", "1.0"))  # Shorts run a touch faster than long-form
 SPEED = {"calm": 1.0, "punch": 0.93, "tense": 1.04, "slow": 0.92, "drive": 1.08, "question": 0.96}
 PAUSE = {"calm": .22, "punch": .38, "tense": .18, "slow": .4, "drive": .15, "question": .35}
@@ -35,7 +43,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Hook,Saira Condensed ExtraBold,112,&H00EFF2EE,&H00FFFFFF,&H0014120A,&H00000000,0,0,0,0,100,100,1,0,1,7,0,8,70,70,250,1
+Style: Hook,Saira Condensed ExtraBold,92,&H00EFF2EE,&H00FFFFFF,&H0014120A,&H00000000,0,0,0,0,100,100,1,0,1,6,0,8,60,60,128,1
 Style: Cap,Saira Condensed ExtraBold,96,&H00EFF2EE,&H00FFFFFF,&H0014120A,&H00000000,0,0,0,0,100,100,1,0,1,7,0,5,70,70,0,1
 Style: Hud,Martian Mono,34,&H00EFF2EE,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,2,0,1,2,0,7,0,0,0,1
 Style: Small,Martian Mono,24,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1.5,0,2,60,60,150,1
@@ -67,12 +75,22 @@ for sh in SS.SHORTS:
         a = librosa.resample(vfx.process(np.concatenate(parts), 24000), orig_sr=24000, target_sr=SR)
         starts.append(t); durs.append(len(a) / SR); vo.append(a); t += len(a) / SR + (0.45 if kind in ("punch", "slow") else 0.28)
     TOTAL = t + 1.6
-    # ---- picture: static 9:16 crops, cut points spread evenly over each line
-    segs, acc = [], 0.0
+    # ---- picture: footage fills the 1080x1180 window (vertical.py); cards are short inserts followed by BROLL footage
+    broll = list(getattr(SS, "BROLL", [])); bi = 0
+    plan = []  # (cid, ss, cx, end_time)
     for li, (txt, shots, kind) in enumerate(sh["lines"]):
         a0 = 0.0 if li == 0 else starts[li]; b0 = starts[li + 1] if li + 1 < len(starts) else TOTAL
         for j, (cid, ss, cx) in enumerate(shots):
-            d = round((a0 + (b0 - a0) * (j + 1) / len(shots) - acc) * FPS) / FPS
+            e = a0 + (b0 - a0) * (j + 1) / len(shots); s0 = plan[-1][3] if plan else 0.0
+            if is_card(cid) and e - s0 > CARD_MAX + 1.2:
+                if not broll: sys.exit(f"{sh['id']}: card '{cid}' would hold {e - s0:.1f} s - add BROLL footage to shorts_spec.py (graphics-only Shorts fail qa_gate picture)")
+                plan.append((cid, ss, cx, s0 + CARD_MAX)); b = broll[bi % len(broll)]; bi += 1
+                plan.append((b[0], b[1], b[2] if len(b) > 2 else .5, e))
+            else:
+                plan.append((cid, ss, cx, e))
+    segs, acc = [], 0.0
+    for cid, ss, cx, e in plan:
+            d = round((e - acc) * FPS) / FPS
             clip = f"{CLIPS}/{cid}.mp4"; box = META.get(str(cid), {}).get("box", "iw:ih:0:0")
             cuts = META.get(str(cid), {}).get("cuts", []); cdur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", clip]))
             def ok(a):  # never include a <1.2 s fragment of a source shot (reads as a glitch)
@@ -84,9 +102,14 @@ for sh in SS.SHORTS:
             rate = f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if fps_of(clip) < 28 else (f"fps={META.get(str(cid), {})['src_fps']},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if META.get(str(cid), {}).get("src_fps") else f"fps={FPS}")
             if META.get(str(cid), {}).get("decimate"):  # 24p film with repeated frames in a 30p file
                 rate = f"decimate=cycle={META[str(cid)]['decimate']},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
-            vf = (f"crop={box},crop=min(iw\\,ih*9/16):ih:(iw-min(iw\\,ih*9/16))*{cx}:0,{rate},scale={W}:{H}:flags=lanczos,setsar=1,{GRADE}")
+            vert = META.get(str(cid), {}).get("vert") or META.get(str(cid), {}).get("portrait")
+            g = GRADE.replace(",format=yuv420p", "")
+            if vert:  # portrait source: whole frame (cx = horizontal crop position)
+                vf = f"[0:v]crop={box},crop=min(iw\\,ih*9/16):ih:(iw-min(iw\\,ih*9/16))*{cx}:0,{rate},{g}[pre];" + vertical.full("[pre]", "[v]")
+            else:     # 16:9 source: cover-crop into the 1080x1180 window, slow push-in
+                vf = f"[0:v]crop={box},{rate},{g}[pre];" + vertical.window("[pre]", "[v]", d, push=0.06)
             out = f"{wd}/v{len(segs):02d}.mp4"; n = int(round(d * FPS))
-            run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", str(ss), "-i", clip, "-t", f"{d + 0.3:.3f}", "-vf", vf, "-frames:v", str(n), "-an",
+            run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", str(ss), "-i", clip, "-t", f"{d + 0.3:.3f}", "-filter_complex", vf, "-map", "[v]", "-frames:v", str(n), "-an",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-r", str(FPS), out])
             segs.append(dict(f=out, t=acc, d=n / FPS, src=str(cid), ss=ss)); acc += n / FPS
     open(f"{wd}/list.txt", "w").write("".join(f"file '{os.path.basename(s['f'])}'\n" for s in segs))
@@ -95,16 +118,16 @@ for sh in SS.SHORTS:
     ev = []
     hook = re.sub(r"\[(.+?)\]", r"{\\c&HA3B32B&}\1{\\c&HEFF2EE&}", sh["hook"].replace("<br>", r"\N"))
     ev.append(f"Dialogue: 4,{ts(0)},{ts(TOTAL)},Hook,,0,0,0,,{{\\fad(120,0)\\t(0,180,\\fscx100\\fscy100)\\fscx112\\fscy112}}{hook}")
-    ev.append(f"Dialogue: 4,{ts(0)},{ts(TOTAL)},Hud,,0,0,0,,{{\\an7\\pos(70,120)}}{{\\c&HA3B32B&}}●{{\\c&HEFF2EE&}} KEPT ALIVE · REAL MEDICINE")
+    ev.append(f"Dialogue: 4,{ts(0)},{ts(TOTAL)},Hud,,0,0,0,,{{\\an7\\pos(60,30)}}{{\\c&HA3B32B&}}●{{\\c&HEFF2EE&}} KEPT ALIVE · REAL MEDICINE")
     for li, (txt, _, _) in enumerate(sh["lines"]):
         cs = chunks(disp(txt)); tot = sum(len(c) for c in cs); s = starts[li]
         for c in cs:
             e = s + durs[li] * len(c) / tot
-            ev.append(f"Dialogue: 3,{ts(s)},{ts(e - 0.01)},Cap,,0,0,0,,{{\\an5\\pos(540,1240)\\fscx90\\fscy90\\t(0,80,\\fscx100\\fscy100)}}{c.upper()}")
+            ev.append(f"Dialogue: 3,{ts(s)},{ts(e - 0.01)},Cap,,0,0,0,,{{\\an5\\pos(540,{vertical.CAP_Y - 40})\\fscx90\\fscy90\\t(0,80,\\fscx100\\fscy100)}}{c.upper()}")
             s = e
-    if sh.get("label"): ev.append(f"Dialogue: 4,{ts(0)},{ts(TOTAL)},Small,,0,0,0,,{{\\an7\\pos(70,178)\\fs26}}{sh['label']}")
-    ev.append(f"Dialogue: 5,{ts(TOTAL - 2.2)},{ts(TOTAL)},CTA,,0,0,0,,{{\\an5\\pos(540,1480)\\fad(200,0)}}{SS.CTA}")
-    ev.append(f"Dialogue: 5,{ts(0.4)},{ts(5.5)},Small,,0,0,0,,{{\\fad(300,300)}}{sh.get('credit', 'Footage: U.S. government via DVIDS · not affiliated with the DoD')}")
+    if sh.get("label"): ev.append(f"Dialogue: 4,{ts(0)},{ts(TOTAL)},Small,,0,0,0,,{{\\an7\\pos(60,76)\\fs22}}{sh['label']}")
+    ev.append(f"Dialogue: 5,{ts(TOTAL - 2.2)},{ts(TOTAL)},CTA,,0,0,0,,{{\\an5\\pos(540,1850)\\fad(200,0)}}{SS.CTA}")
+    ev.append(f"Dialogue: 5,{ts(0.4)},{ts(5.5)},Small,,0,0,0,,{{\\an8\\pos(540,1572)\\fad(300,300)}}{sh.get('credit', 'Footage: U.S. government via DVIDS · not affiliated with the DoD')}")
     open(f"{wd}/subs.ass", "w", encoding="utf-8").write(HEAD + "\n".join(ev) + "\n")
     # ---- audio: voice + light score + sfx + nat
     N = int(TOTAL * SR) + SR; tt = np.arange(N) / SR; rng = np.random.default_rng(int(sh["id"][1:]))
@@ -126,14 +149,24 @@ for sh in SS.SHORTS:
     music = music + fftconvolve(music, ir)[:N] * .3
     env = np.ones(N); env[:int(.4 * SR)] = np.linspace(0, 1, int(.4 * SR)); env[int((TOTAL - 1.5) * SR):] *= np.linspace(1, 0, N - int((TOTAL - 1.5) * SR))
     venv = np.convolve(np.abs(voice), np.ones(int(.3 * SR)) / int(.3 * SR), mode="same")
-    music *= env * (1 - .55 * np.clip(venv / (venv.max() * .12 + 1e-9), 0, 1))
+    # duck envelope: 1 while the voice speaks (held 0.8 s through short pauses), 0 in real gaps
+    spk = (venv > venv.max() * .06).astype(float); hold = int(.8 * SR)
+    spk = np.convolve(spk, np.ones(hold), mode="same") > 0
+    spk = np.convolve(spk.astype(float), np.ones(int(.25 * SR)) / int(.25 * SR), mode="same")
+    vrms = np.sqrt(np.mean(voice[venv > venv.max() * .06] ** 2)) + 1e-9
+    def at_db(x, db):  # scale x so its RMS sits `db` below the voice RMS
+        r = np.sqrt(np.mean(x[np.abs(x) > 1e-6] ** 2)) + 1e-9 if np.any(np.abs(x) > 1e-6) else 1.0
+        return x * vrms * 10 ** (-db / 20) / r
+    music = at_db(music, 20) * env * (1 - (1 - 10 ** (-6 / 20)) * spk)   # -20 dB in gaps, -26 dB under the voice
     fx = np.zeros(N)
     Lw = int(.6 * SR); x = np.arange(Lw) / SR; wh = bp(rng.standard_normal(Lw), 300, 3500) * np.sin(np.pi * x / x[-1]) ** 2
     for s in segs[1:]: i0 = int(max(0, s["t"] - .3) * SR); fx[i0:i0 + Lw] += wh[:N - i0] * .12
     Lb = int(2 * SR); x = np.arange(Lb) / SR; boom = np.sin(2 * np.pi * np.cumsum(34 * (1 + 2 * np.exp(-x * 10))) / SR) * np.exp(-x * 2)
     fx[:Lb] += boom * .6
-    sf.write(f"{wd}/voice.wav", voice.astype(np.float32), SR); sf.write(f"{wd}/music.wav", (music / (np.abs(music).max() + 1e-9) * .5).astype(np.float32), SR)
-    sf.write(f"{wd}/fx.wav", (fx / (np.abs(fx).max() + 1e-9) * .6).astype(np.float32), SR)
+    fx = fx / (np.abs(fx).max() + 1e-9) * np.abs(voice).max() * .1   # whooshes/boom peak 20 dB under the voice peak (mixcheck)
+    pk = max(np.abs(voice).max(), 1e-9); g0 = .5 / pk                  # common gain keeps the stems' relative levels
+    sf.write(f"{wd}/voice.wav", (voice * g0).astype(np.float32), SR); sf.write(f"{wd}/music.wav", (music * g0).astype(np.float32), SR)
+    sf.write(f"{wd}/fx.wav", (fx * g0).astype(np.float32), SR)
     nat = []
     for k, s in enumerate(segs):
         o = f"{wd}/n{k:02d}.wav"
@@ -143,10 +176,10 @@ for sh in SS.SHORTS:
              "-af", f"aresample={SR},pan=mono|c0=0.5*c0+0.5*c1,apad,afade=t=in:d=0.06,afade=t=out:st={max(0, s['d'] - .06):.3f}:d=0.06", "-ac", "1", "-t", f"{s['d']:.3f}", o])
         nat.append(o)
     open(f"{wd}/nat.txt", "w").write("".join(f"file '{os.path.basename(o)}'\n" for o in nat))
-    run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{wd}/nat.txt", "-af", "highpass=f=90,dynaudnorm=f=250:g=15,volume=0.45", f"{wd}/nat.wav"])
+    run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{wd}/nat.txt", "-af", "highpass=f=90,volume=0.03", f"{wd}/nat.wav"])  # nat sound ~ -30 dB under the voice, never dynaudnorm-boosted
     run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{wd}/voice.wav", "-i", f"{wd}/music.wav", "-i", f"{wd}/fx.wav", "-i", f"{wd}/nat.wav", "-filter_complex",
          "[0:a]highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=4:release=90,aformat=channel_layouts=stereo,asplit[v1][v2];"
-         "[1:a]aformat=channel_layouts=stereo,volume=0.42[m];[2:a]aformat=channel_layouts=stereo,volume=0.6[f];[3:a]aformat=channel_layouts=stereo,volume=0.4[n];"
+         "[1:a]aformat=channel_layouts=stereo[m];[2:a]aformat=channel_layouts=stereo[f];[3:a]aformat=channel_layouts=stereo[n];"
          "[n][v2]sidechaincompress=threshold=0.02:ratio=10:attack=20:release=400[nd];[v1][m][f][nd]amix=inputs=4:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11",
          "-t", f"{TOTAL:.3f}", "-ar", str(SR), f"{wd}/mix.wav"])
     out = f"{EP}/shorts/{sh['id']}.mp4"
