@@ -69,9 +69,10 @@ The latest long video of 8 channels was downloaded from YouTube and measured wit
 - A remake of an old episode gets a new title, thumbnail and opening, and the old video must be hidden before the remake is scheduled.
 
 ## Voice (all channels) — owner 2026-11-28: work HARD on intonation, pace and pronunciation; every channel has its OWN voice
-Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5× faster than the old Chatterbox, same quality). Never ElevenLabs for the English channels.
+Engine: Chatterbox **Turbo** for EVERY voice of EVERY English channel — long videos, Shorts, TikToks, quizzes, sleep readings (owner 2026-11-29: "Chatterbox everywhere, with Turbo everything makes it in time"). **Kokoro is retired:** any Kokoro instruction in this repo's runbook or tools is overridden by this line. Never ElevenLabs for the English channels.
+How: `python3 tools/cinema/tts_client.py request-spec <RUN> spec.json --creds /tmp/drive_creds.json --voice <this channel's voice> --hint "<names>"` (spec = {"<out_key>": {"lines": [...], "names": ["l_00.wav", ...], "tones": ["calm|normal|hype", ...], "tempo": 1.0}}; Shorts tempo ≤ 1.10, long ≤ 1.0), keep working, then `python3 tools/cinema/tts_client.py wait <RUN> <workdir> --creds /tmp/drive_creds.json --timeout 5400` (48 kHz wav per line). Turbo on the office PC returns a Short in ~5–15 min and a long in ~1–2 h: order the voice the moment the script is final. Drive creds: Projects doc `claude/google-drive-oauth.md` → /tmp/drive_creds.json (never into git). If the relay reports failed or is still pending after the timeout: move the post to the next slot and say so in the report — do NOT fall back to Kokoro.
 
-**Own voice per channel (never borrow another channel's voice):** use exactly the voice listed under "This channel's voice" below. Chatterbox voices are named reference clips (relay spec `"voice": "<name>"`); Kokoro fallbacks are channel-specific blends — the first (largest) voice of a blend is reserved for that channel. A new channel gets a new voice that is checked against all existing ones.
+**Own voice per channel (never borrow another channel's voice):** use exactly the voice listed under "This channel's voice" below. Every voice is a named Chatterbox Turbo reference clip (relay `--voice <name>`), one per channel. A new channel gets a new voice that is checked against all existing ones.
 
 **Intonation (read the script aloud in your head before voicing):**
 - Tag every paragraph with a tone: ~25% "hype" (reveals, numbers, verdicts, twists), ~15% "calm" (context, aftermath, sad facts), rest "normal". Never a whole video in one tone.
@@ -104,5 +105,4 @@ Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5×
 - IN-SCENE HANDLE: this channel's YouTube handle is @keptalivefiles — use exactly this text for in-scene signage (see Variety & promise).
 
 ## Voice
-- This channel's voice: Kokoro blend am_fenrir:0.6+bm_daniel:0.4 (livelier Kokoro method) + vfx.py. Do not use any other channel's voice.
-- Voice audit 2026-11-28: Kokoro am_fenrir is medium-flat (pitch 4.2–4.7). Switch to the 'livelier Kokoro' method from coldwarrant-media pipeline/tts_ep.py (commit 54a45a8, owner choice 2026-11-27): blend of voices, per-sentence synthesis, short sentences slower + longer pause, long ones quicker, ±2% jitter — measured on COLD WARRANT as lively as Chatterbox with blend am_fenrir:0.6+bm_daniel:0.4. Longs 150–160 wpm.
+- This channel's voice: Chatterbox Turbo, relay voice "keptalive" (keptalive (LibriVox PD reader, male ~116 Hz, grave)). Send --voice keptalive with every tts_client request. Kokoro is retired. Do not use any other channel's voice.
