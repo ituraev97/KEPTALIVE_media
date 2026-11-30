@@ -1,45 +1,45 @@
 # Ideas for today — 2026-11-30
 
-Written automatically by the analytics dashboard. Verdict: Медиана Shorts — 38, хит Gza6ZUo-wTg — 979 (score 25,76); long по 40–50 мин набирают 1–2 просмотра (long-часы за год — 2,6).
+Written automatically by the analytics dashboard. Verdict: 15 Shorts за 7 дней набрали 1 649 просмотров, хотя Gza6ZUo-wTg ранее набрал 979 (score 26,46); long — 1–2 просмотра, нового long нет с 25.11.
 
 ## 20261129-keptalive-1 · P1 · short
 **1976: How a Handful of Doctors Stopped the First Ebola Outbreak #shorts**
 
-Why: Новость ≤72 ч: NPR, Reuters и DW 26–28.11 — эпидемия Эболы в Конго превысила 12 000 случаев («growing exponentially», UN). История первой вспышки 1976 года — это эпидемия, где на кону жизни.
+Why: Свежие новости: Al Jazeera (10,6 ч) — «Ebola deaths surpass 6,000 in DR Congo’s worst outbreak», ABC (10 ч); тема эпидемии и жизней на кону.
 Evidence: —
 
 ## 20261128-keptalive-1 · P1 · long
 **Horrors of Civil War Medicine: What Surgeons Actually Knew in 1863**
 
-Why: У Paul McAllister XwCvd62JAmU «Horrors of Being an American Civil War Soldier» 501 тыс., 1MOspHEU8OI (embalmer) — 165 тыс.; наш Short Gza6ZUo-wTg по Гражданской войне — 979 (hot 25,76).
-Evidence: https://youtu.be/XwCvd62JAmU, https://youtu.be/1MOspHEU8OI, https://youtu.be/Gza6ZUo-wTg
+Why: У Paul McAllister XwCvd62JAmU — 507 тыс., xM_zcyfd4Ac — 104 тыс.; наш Short Gza6ZUo-wTg о ранах Гражданской войны — 979 (score 26,46); по указанию владельца следующий прогон — LONG.
+Evidence: https://youtu.be/XwCvd62JAmU, https://youtu.be/xM_zcyfd4Ac, https://youtu.be/Gza6ZUo-wTg
 
 ## 20261129-keptalive-3 · P2 · short
 **Measles in the Civil War: Why It Killed Thousands of Soldiers #shorts**
 
-Why: Новости ≤72 ч: WKRC 28.11 — «Measles outbreak accelerates in Ohio», WSJ 28.11 — вспышка в Пенсильвании, Minnesota — 228 случаев. История кори в армии — без советов, позиция CDC.
-Evidence: https://youtu.be/Gza6ZUo-wTg
+Why: Свежая новость WKRC (42,4 ч): «Measles outbreak accelerates in Ohio; 1 week total nearly matches all of last year».
+Evidence: —
 
 ## 20261128-keptalive-3 · P2 · short
 **Vietnam: How Dustoff Helicopters Got the Wounded to Surgery Fast #shorts**
 
-Why: Наш Short про эвакуацию вертолётом l3i7edbKDyo (Korea) — 459, score 12,08; в поисковых запросах канала есть «dust off».
+Why: Продолжение лучшего «образного» Short l3i7edbKDyo (раненые снаружи вертолёта в Корее) — 459, score 12,41.
 Evidence: https://youtu.be/l3i7edbKDyo
 
-## 20261128-keptalive-2 · P3 · short
-**1918: The Flu Killed Almost as Many U.S. Soldiers as the Enemy Did #shorts**
+## 20261130-keptalive-5 · P3 · short
+**Polio Patients Lived Inside This Machine. Some for Decades #shorts**
 
-Why: «nhs flu cases» в трендах Google Великобритании (2000+, «surge in severe flu cases»); Великобритания — вторая страна аудитории (2 194). Похожие Shorts-таблицы провалились (tBf_4Z0DXqk — 11), поэтому нужен заголовок с контрастом.
-Evidence: https://youtu.be/tBf_4Z0DXqk
+Why: Поисковые запросы канала: «iron lung» (7), «polio» (5); прорыв History of Infections SqrUsSLlW_4 «The 10 Diseases Your Grandparents Feared Most» (outlier 11,62, 9 ч).
+Evidence: https://youtu.be/SqrUsSLlW_4
 
 ## What works on this channel now
-- Gza6ZUo-wTg «Sabres and Bayonets: 922 Recorded Wounds. Gunshot: 245,790» — 979, hot 25,76.
-- l3i7edbKDyo «Korea: Wounded Soldiers Rode Outside the Helicopter» — 459 (12,08); fRsCTyIbp0Q «Desmond Doss Refused a Rifle. He Saved About 75 Men» — 295 (7,76).
-- Паттерн: резкий контраст двух цифр или вещественная деталь (снаружи вертолёта, отказ от винтовки) плюс конкретная война.
+- Gza6ZUo-wTg «Sabres and Bayonets: 922 Recorded Wounds. Gunshot: 245,790» — 979, score 26,46: резкий контраст двух чисел.
+- l3i7edbKDyo «Korea: Wounded Soldiers Rode Outside the Helicopter» — 459 (12,41); InrMRHvksYM (спасатели Coast Guard) — 309 (8,35); fRsCTyIbp0Q (Desmond Doss) — 296 (8,0). Яркий образ или конкретный человек.
+- Ранние Shorts о гриппе 1918 года (Metricool, 07.11) — 1 108–1 230 просмотров.
 
 ## What does not work
-- Long 40–50 мин: MPX0ZAizBjo — 2, pEBuGcRKNtg — 1, v4yQRPMRe9M — 1.
-- Заголовки-таблицы статистики: tBf_4Z0DXqk — 11, DTPX2pDCnMI — 11, 0SIHUpV8Y48 — 6, 5-wT-oUZYZg — 12.
+- Shorts-«таблицы» с долями: 92Z14fmPsXI «43 in 100…» — 6, TJJ1Fbn7mwg «80-85%…» — 8, 0SIHUpV8Y48 — 6, jKWp0Kobeow — 0.
+- Long 40+ мин: MPX0ZAizBjo (2 556 с) — 2, pEBuGcRKNtg — 1; в последнем замеренном long 45% хронометража — застывшая картинка.
 
 ## Fix
-Остановить Shorts-таблицы статистики (tBf_4Z0DXqk — 11, 0SIHUpV8Y48 — 6) и заменить их на формат «контраст + деталь», как у Gza6ZUo-wTg.
+Прекратить Shorts-«таблицы» долей (92Z14fmPsXI — 6, TJJ1Fbn7mwg — 8, 0SIHUpV8Y48 — 6).
