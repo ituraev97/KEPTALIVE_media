@@ -14,8 +14,7 @@ EP, CLIPS = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]); ONLY = s
 sp = importlib.util.spec_from_file_location("ss", f"{EP}/shorts_spec.py"); SS = importlib.util.module_from_spec(sp); sp.loader.exec_module(SS)
 META = json.load(open(f"{CLIPS}/clips.json"))
 W, H, FPS, SR = 1080, 1920, 30, 48000
-from kokoro_onnx import Kokoro
-K = Kokoro("/home/claude/tts/kokoro-v1.0.onnx", "/home/claude/tts/voices-v1.0.bin")
+K = None  # Kokoro is retired (owner 2026-11-29): narration = Chatterbox Turbo relay wavs in <ep>/vo/<short id>/l_NN.wav (tools/cinema/tts_client.py)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import vfx
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools", "cinema")); import vertical
 CARD_MAX = 2.0  # s on screen per card/page insert; the rest of the line is footage (BROLL)
@@ -67,6 +66,12 @@ for sh in SS.SHORTS:
     vo, starts, durs, t = [], [], [], 0.35
     for li, (txt, shots, kind) in enumerate(sh["lines"]):
         parts = []
+        rf = f"{EP}/vo/{sh['id']}/l_{li:02d}.wav"
+        if os.path.exists(rf):  # relay voice (48 kHz mono): trim edges only, no pitch processing
+            a, _ = sf.read(rf, dtype="float32"); a = a if a.ndim == 1 else a.mean(1)
+            a, _ = librosa.effects.trim(a, top_db=38)
+            starts.append(t); durs.append(len(a) / SR); vo.append(a); t += len(a) / SR + (0.45 if kind in ("punch", "slow") else float(os.environ.get("GAP", "0.28"))); continue
+        if K is None: sys.exit(f"missing relay voice {rf} - order it with tools/cinema/tts_client.py (never Kokoro)")
         sents = [s for s in re.split(r"(?<=[.!?])\s+", txt) if s]
         for j, s in enumerate(sents):
             a, _ = K.create(s, voice=VOICE, speed=BASE * SPEED[kind] * (0.94 if len(s.split()) <= 4 else 1), lang="en-us")
@@ -76,7 +81,7 @@ for sh in SS.SHORTS:
         starts.append(t); durs.append(len(a) / SR); vo.append(a); t += len(a) / SR + (0.45 if kind in ("punch", "slow") else 0.28)
     TOTAL = t + 1.6
     # ---- picture: footage fills the 1080x1180 window (vertical.py); cards are short inserts followed by BROLL footage
-    broll = list(getattr(SS, "BROLL", [])); bi = 0
+    broll = list(sh.get("broll") or getattr(SS, "BROLL", [])); bi = 0
     plan = []  # (cid, ss, cx, end_time)
     for li, (txt, shots, kind) in enumerate(sh["lines"]):
         a0 = 0.0 if li == 0 else starts[li]; b0 = starts[li + 1] if li + 1 < len(starts) else TOTAL
@@ -157,13 +162,13 @@ for sh in SS.SHORTS:
     def at_db(x, db):  # scale x so its RMS sits `db` below the voice RMS
         r = np.sqrt(np.mean(x[np.abs(x) > 1e-6] ** 2)) + 1e-9 if np.any(np.abs(x) > 1e-6) else 1.0
         return x * vrms * 10 ** (-db / 20) / r
-    music = at_db(music, 20) * env * (1 - (1 - 10 ** (-6 / 20)) * spk)   # -20 dB in gaps, -26 dB under the voice
+    music = at_db(music, float(os.environ.get("MUSIC_DB", "25"))) * env * (1 - (1 - 10 ** (-6 / 20)) * spk)   # -20 dB in gaps, -26 dB under the voice
     fx = np.zeros(N)
     Lw = int(.6 * SR); x = np.arange(Lw) / SR; wh = bp(rng.standard_normal(Lw), 300, 3500) * np.sin(np.pi * x / x[-1]) ** 2
     for s in segs[1:]: i0 = int(max(0, s["t"] - .3) * SR); fx[i0:i0 + Lw] += wh[:N - i0] * .12
     Lb = int(2 * SR); x = np.arange(Lb) / SR; boom = np.sin(2 * np.pi * np.cumsum(34 * (1 + 2 * np.exp(-x * 10))) / SR) * np.exp(-x * 2)
     fx[:Lb] += boom * .6
-    fx = fx / (np.abs(fx).max() + 1e-9) * np.abs(voice).max() * .1   # whooshes/boom peak 20 dB under the voice peak (mixcheck)
+    fx = fx / (np.abs(fx).max() + 1e-9) * np.abs(voice).max() * float(os.environ.get("FXG", ".07"))   # whooshes/boom peak 20 dB under the voice peak (mixcheck)
     pk = max(np.abs(voice).max(), 1e-9); g0 = .5 / pk                  # common gain keeps the stems' relative levels
     sf.write(f"{wd}/voice.wav", (voice * g0).astype(np.float32), SR); sf.write(f"{wd}/music.wav", (music * g0).astype(np.float32), SR)
     sf.write(f"{wd}/fx.wav", (fx * g0).astype(np.float32), SR)

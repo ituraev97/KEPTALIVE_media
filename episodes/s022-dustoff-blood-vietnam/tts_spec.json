@@ -1,0 +1,50 @@
+{
+ "s1/vo": {
+  "lines": [
+   "Peak of combat operations, nineteen sixty-eight: a hundred sixteen air ambulances. Flights averaged about thirty-five minutes.",
+   "Of the wounded who reached medical facilities, about ninety-seven point five percent survived, it says.",
+   "Several scores of these early flying medics flew unarmed helicopters into hostile areas, it says. In a two-year period, thirty-nine crew members were killed, two hundred ten wounded.",
+   "Among the most famous early pilots: Major Charles Kelly, killed in action July first, nineteen sixty-four.",
+   "Flights of about thirty-five minutes often meant the difference between life and death for hundreds of patients, it says."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "calm",
+   "calm"
+  ],
+  "tempo": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "On average, about twenty-nine percent of the whole blood in Vietnam outdated unused. Extremes: nine and fifty percent.",
+   "Whole blood lasted twenty-one days. It was usually four to seven days old on reaching Vietnam.",
+   "Monthly demand: under one hundred units in nineteen sixty-five. Peak: thirty-eight thousand, February nineteen sixty-nine.",
+   "Outdating was hard to eliminate, it says, because filling requisitions instantly for subdepots throughout Vietnam was impossible.",
+   "Its conclusion: some waste of blood was the price to assure that not one fighting man would die for the want of blood."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0
+ }
+}
