@@ -66,3 +66,4 @@ Every topic = war or outbreak/disaster + a life on a clock + a protagonist. Foot
 - [ ] 028 HOW IT WORKS — Telemedicine on Ships and in the Arctic (DVIDS)
 - [ ] 029 HOW IT WORKS — Hypothermia: How Rescuers Rewarm the Body (DVIDS) — avoid overlap with CHANNEL 16 clips
 - [ ] 030 FIRST — Germ Theory: Handwashing to Antiseptic Surgery (NLM, archive.org)
+- [x] 2026-12-01 013 OUTBREAK — Yambuku 1976: how the first Ebola outbreak was found, named and stopped (WHO Bulletin 1978, Breman 2016; videoId 5PAVRGTYvmw)
