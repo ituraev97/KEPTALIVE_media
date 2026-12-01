@@ -27,7 +27,7 @@ TOTAL = t
 print("TOTAL", round(TOTAL, 1), flush=True)
 
 GRADE = ("eq=contrast=1.06:saturation=0.96:gamma=0.98,colorbalance=bs=0.03:bm=0.01:rh=0.02,vignette=angle=PI/5,format=yuv420p")
-def gkey(name, opts): return name + "_" + hashlib.md5(json.dumps(opts, sort_keys=True).encode()).hexdigest()[:6]
+def gkey(name, opts): return name + "_" + hashlib.md5(json.dumps({k: v for k, v in opts.items() if k != "bg"}, sort_keys=True).encode()).hexdigest()[:6]
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", "-r", str(FPS)]
 
 def render(idx, shot, d):
@@ -47,8 +47,17 @@ def _render(idx, shot, d, out, n):
         vf = (f"[0:v]fps={FPS},trim=end_frame={min(n, nint)},setpts=PTS-STARTPTS[a];"
               f"[1:v]loop=loop=-1:size=1,fps={FPS},trim=end_frame={max(0, n - nint) + 1},setsar=1,setpts=PTS-STARTPTS[b];"  # RULE: graphics hold perfectly still after their intro (no zoom/drift -> no jitter)
               f"[a][b]concat=n=2:v=1,trim=end_frame={n},format=yuv420p,fade=t=in:st=0:d=0.2[v]")
-        run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"gfx/{key}/f%04d.jpg",
-             "-loop", "1", "-i", frames[-1], "-filter_complex", vf, "-map", "[v]", "-frames:v", str(n), "-an"] + ENC + [out])
+        bg = o.get("bg")
+        if bg:  # 2026-12-01 (frozen-picture gate): the card sits over dark, blurred MOVING footage (lighten blend), never on a flat background
+            bclip, bss = f"{CLIPS}/{bg[0]}.mp4", float(bg[1]); bcd = dur(bclip)
+            if bss + d > bcd - 0.4: bss = max(0.0, bcd - d - 0.4)
+            vf2 = (f"[2:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=9,eq=brightness=-0.34:saturation=0.5,format=yuv420p,setsar=1[bgv];"
+                   + vf.replace("[v]", "[gv]") + ";[gv][bgv]blend=all_mode=lighten,format=yuv420p[v]")
+            run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"gfx/{key}/f%04d.jpg",
+                 "-loop", "1", "-i", frames[-1], "-ss", f"{bss}", "-t", f"{d + 0.5:.3f}", "-i", bclip, "-filter_complex", vf2, "-map", "[v]", "-frames:v", str(n), "-an"] + ENC + [out])
+        else:
+            run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"gfx/{key}/f%04d.jpg",
+                 "-loop", "1", "-i", frames[-1], "-filter_complex", vf, "-map", "[v]", "-frames:v", str(n), "-an"] + ENC + [out])
     elif src.startswith("img:"):
         img = IMGS[src[4:]]; kb = o.get("kb", "in")
         z = "min(zoom+0.0008,1.22)" if kb == "in" else "1.15"

@@ -1,0 +1,959 @@
+1
+00:00:01,000 --> 00:00:04,254
+In September 1976, a hospital in the rainforest of
+
+2
+00:00:04,254 --> 00:00:06,791
+central Africa had five syringes. Five.
+
+3
+00:00:06,791 --> 00:00:09,980
+That was all it used for every injection it gave.
+
+4
+00:00:10,430 --> 00:00:13,255
+They were used again and again, and only now and
+
+5
+00:00:13,255 --> 00:00:13,961
+then rinsed.
+
+6
+00:00:13,961 --> 00:00:16,786
+Within four weeks, 11 of the hospital's 17 staff
+
+7
+00:00:16,786 --> 00:00:19,670
+were dead, and nobody knew what was killing them.
+
+8
+00:00:20,120 --> 00:00:23,221
+This is the story of how a disease with no name was
+
+9
+00:00:23,221 --> 00:00:26,200
+found, named, and stopped, in less than 11 weeks.
+
+10
+00:00:26,200 --> 00:00:27,720
+The first Ebola outbreak.
+
+11
+00:00:29,720 --> 00:00:31,200
+Start with the hospital.
+
+12
+00:00:32,200 --> 00:00:35,207
+The Yambuku Mission Hospital had 120 beds, in
+
+13
+00:00:35,207 --> 00:00:36,209
+northern Zaire.
+
+14
+00:00:36,209 --> 00:00:39,350
+Zaire is the country we now call the Democratic
+
+15
+00:00:39,350 --> 00:00:40,820
+Republic of the Congo.
+
+16
+00:00:41,270 --> 00:00:43,936
+On August twenty-sixth, a school headmaster came to
+
+17
+00:00:43,936 --> 00:00:46,341
+its outpatient clinic with chills and a fever.
+
+18
+00:00:46,341 --> 00:00:48,955
+He had just come back from a two-week trip through
+
+19
+00:00:48,955 --> 00:00:49,739
+northern Zaire.
+
+20
+00:00:49,739 --> 00:00:52,197
+Along the road, he had bought antelope meat and
+
+21
+00:00:52,197 --> 00:00:53,190
+smoked monkey meat.
+
+22
+00:00:53,640 --> 00:00:55,027
+It looked like malaria.
+
+23
+00:00:55,027 --> 00:00:57,981
+So he got the standard treatment, an injection of
+
+24
+00:00:57,981 --> 00:00:58,705
+chloroquine.
+
+25
+00:00:58,705 --> 00:01:01,900
+His fever eased, and for a few days he seemed better.
+
+26
+00:01:02,350 --> 00:01:05,306
+That same week, on August twenty-eighth, another man
+
+27
+00:01:05,306 --> 00:01:08,204
+was admitted with a nosebleed, dysentery and fever.
+
+28
+00:01:08,204 --> 00:01:10,307
+He stayed two days, and then he left.
+
+29
+00:01:10,307 --> 00:01:13,490
+The village he named as his home had never heard of him.
+
+30
+00:01:13,940 --> 00:01:15,693
+Injections were routine there.
+
+31
+00:01:15,693 --> 00:01:16,920
+Patients wanted them.
+
+32
+00:01:16,920 --> 00:01:19,899
+Staff gave them for many things, including vitamins
+
+33
+00:01:19,899 --> 00:01:21,009
+for pregnant women.
+
+34
+00:01:21,009 --> 00:01:23,814
+Five glass syringes and metal needles served the
+
+35
+00:01:23,814 --> 00:01:26,676
+outpatient clinic, the wards, the prenatal clinic
+
+36
+00:01:26,676 --> 00:01:28,020
+and the village visits.
+
+37
+00:01:28,470 --> 00:01:31,199
+A week later, the headmaster's fever came back, with
+
+38
+00:01:31,199 --> 00:01:33,980
+a terrible headache and bleeding from his intestines.
+
+39
+00:01:33,980 --> 00:01:35,397
+He died on September sixth.
+
+40
+00:01:35,397 --> 00:01:37,601
+By then, other patients who had been given
+
+41
+00:01:37,601 --> 00:01:40,278
+injections at the hospital were falling sick in the
+
+42
+00:01:40,278 --> 00:01:40,750
+same way.
+
+43
+00:01:41,200 --> 00:01:43,518
+The World Health Organization's report on the
+
+44
+00:01:43,518 --> 00:01:44,805
+outbreak says it plainly.
+
+45
+00:01:44,805 --> 00:01:47,381
+Almost every case was a person who had received an
+
+46
+00:01:47,381 --> 00:01:50,059
+injection at the hospital, or had close contact with
+
+47
+00:01:50,059 --> 00:01:50,780
+a sick person.
+
+48
+00:01:51,230 --> 00:01:54,175
+Women between fifteen and twenty-nine were hit hardest.
+
+49
+00:01:54,175 --> 00:01:56,639
+The reason was the prenatal clinic, where they
+
+50
+00:01:56,639 --> 00:01:57,710
+received injections.
+
+51
+00:01:58,160 --> 00:02:00,100
+Then the hospital started to empty.
+
+52
+00:02:01,100 --> 00:02:02,366
+Patients were fleeing.
+
+53
+00:02:02,366 --> 00:02:03,689
+Staff were falling ill.
+
+54
+00:02:03,689 --> 00:02:06,565
+The first alert came from Doctor Ngoy Mushola, the
+
+55
+00:02:06,565 --> 00:02:09,557
+chief medical officer of the Bumba Zone, who reached
+
+56
+00:02:09,557 --> 00:02:11,340
+Yambuku on September fifteenth.
+
+57
+00:02:11,790 --> 00:02:14,701
+His report to the capital, Kinshasa, was the first
+
+58
+00:02:14,701 --> 00:02:16,564
+to describe the mystery disease.
+
+59
+00:02:16,564 --> 00:02:19,126
+Fever, headache, stomach pain, and bleeding.
+
+60
+00:02:19,126 --> 00:02:21,746
+From September fifth to the twenty-second, he
+
+61
+00:02:21,746 --> 00:02:24,250
+counted thirty cases and twenty-two deaths.
+
+62
+00:02:24,700 --> 00:02:26,013
+He was undercounting.
+
+63
+00:02:26,013 --> 00:02:29,014
+Later studies found more than 120 cases in those
+
+64
+00:02:29,014 --> 00:02:32,140
+weeks, and more than half were tied to injections.
+
+65
+00:02:32,590 --> 00:02:36,011
+On September twenty-third, a national team traveled
+
+66
+00:02:36,011 --> 00:02:39,499
+from Kinshasa, led by a microbiologist, Jean-Jacques
+
+67
+00:02:39,499 --> 00:02:40,505
+Muyembé-Tamfun.
+
+68
+00:02:40,505 --> 00:02:43,590
+Their first guess was typhoid or yellow fever.
+
+69
+00:02:44,040 --> 00:02:46,957
+They took liver samples from three nurses who had died.
+
+70
+00:02:46,957 --> 00:02:49,663
+And they took a sick Belgian nun, a midwife who had
+
+71
+00:02:49,663 --> 00:02:51,997
+been delivering babies, back to the capital.
+
+72
+00:02:51,997 --> 00:02:55,020
+Two commercial flights, with another sister and a priest.
+
+73
+00:02:55,470 --> 00:02:58,893
+In Kinshasa, the tests for yellow fever were inconclusive.
+
+74
+00:02:58,893 --> 00:03:01,666
+On September twenty-eighth, just before the nun
+
+75
+00:03:01,666 --> 00:03:05,030
+died, a Belgian doctor took one more sample of her blood.
+
+76
+00:03:05,480 --> 00:03:08,877
+In early October, a helicopter team of Belgian and
+
+77
+00:03:08,877 --> 00:03:10,983
+French doctors flew to Yambuku.
+
+78
+00:03:10,983 --> 00:03:12,681
+Their advice was drastic.
+
+79
+00:03:12,681 --> 00:03:13,972
+Close the hospital.
+
+80
+00:03:13,972 --> 00:03:17,437
+And put the whole Bumba Zone, 275,000 people, under
+
+81
+00:03:17,437 --> 00:03:18,660
+strict quarantine.
+
+82
+00:03:19,110 --> 00:03:20,533
+The advice was accepted.
+
+83
+00:03:20,533 --> 00:03:22,076
+Airplanes stopped landing.
+
+84
+00:03:22,076 --> 00:03:24,389
+People stopped moving between villages.
+
+85
+00:03:24,389 --> 00:03:27,710
+Riverboats were forbidden to dock along the Zaire River.
+
+86
+00:03:28,160 --> 00:03:32,164
+By the end, 13 of the hospital's 17 staff had fallen ill.
+
+87
+00:03:32,164 --> 00:03:33,920
+Eleven of them were dead.
+
+88
+00:03:34,720 --> 00:03:37,380
+Meanwhile, the nun's blood was crossing the world.
+
+89
+00:03:38,380 --> 00:03:41,202
+It reached the Institute of Tropical Medicine in
+
+90
+00:03:41,202 --> 00:03:43,788
+Antwerp, Belgium, on September twenty-ninth.
+
+91
+00:03:43,788 --> 00:03:45,611
+The vial had broken on the way.
+
+92
+00:03:45,611 --> 00:03:48,080
+A piece of her liver arrived the next day.
+
+93
+00:03:48,530 --> 00:03:51,545
+A young microbiologist named Peter Piot and two
+
+94
+00:03:51,545 --> 00:03:54,496
+colleagues put the samples into cell cultures.
+
+95
+00:03:54,496 --> 00:03:55,971
+The cells began to die.
+
+96
+00:03:55,971 --> 00:03:59,243
+Then an electron microscopist, Wim Jacob, looked at
+
+97
+00:03:59,243 --> 00:04:00,590
+what was inside them.
+
+98
+00:04:01,040 --> 00:04:04,230
+It looked like Marburg virus, a known and feared killer.
+
+99
+00:04:04,230 --> 00:04:06,907
+So the World Health Organization gave an order.
+
+100
+00:04:06,907 --> 00:04:09,811
+Send everything, immediately, to a laboratory built
+
+101
+00:04:09,811 --> 00:04:11,520
+to hold the deadliest viruses.
+
+102
+00:04:11,970 --> 00:04:13,746
+There was one more problem.
+
+103
+00:04:13,746 --> 00:04:17,035
+In Antwerp, and in Paris, scientists had worked on
+
+104
+00:04:17,035 --> 00:04:17,955
+an open bench.
+
+105
+00:04:17,955 --> 00:04:19,929
+Lab coats, gloves, and bleach.
+
+106
+00:04:19,929 --> 00:04:23,349
+A thermos arrived in Paris from Kinshasa, and a test
+
+107
+00:04:23,349 --> 00:04:24,730
+tube inside it broke.
+
+108
+00:04:25,180 --> 00:04:27,687
+In Atlanta, Patricia Webb, James Lange and Karl
+
+109
+00:04:27,687 --> 00:04:29,820
+Johnson had almost nothing to work with.
+
+110
+00:04:29,820 --> 00:04:32,273
+A few drops of serum from a recovered patient,
+
+111
+00:04:32,273 --> 00:04:35,260
+squeezed from a black cotton plug in a broken test tube.
+
+112
+00:04:35,710 --> 00:04:38,509
+They tested it against a known Marburg virus.
+
+113
+00:04:38,509 --> 00:04:40,687
+The survivor's blood did not react.
+
+114
+00:04:40,687 --> 00:04:42,740
+It reacted only to the new virus.
+
+115
+00:04:42,740 --> 00:04:45,850
+On October thirteenth, photographs were taken of a
+
+116
+00:04:45,850 --> 00:04:47,530
+virus nobody had ever seen.
+
+117
+00:04:47,980 --> 00:04:49,696
+It looked like Marburg.
+
+118
+00:04:49,696 --> 00:04:51,113
+It was not Marburg.
+
+119
+00:04:51,113 --> 00:04:52,680
+It was something new.
+
+120
+00:04:53,680 --> 00:04:55,120
+And it was not alone.
+
+121
+00:04:56,120 --> 00:04:58,831
+In late September, the World Health Organization
+
+122
+00:04:58,831 --> 00:05:01,429
+learned of a similar disease killing people in
+
+123
+00:05:01,429 --> 00:05:02,277
+southern Sudan.
+
+124
+00:05:02,277 --> 00:05:05,214
+It had started even earlier, on June twenty-seventh,
+
+125
+00:05:05,214 --> 00:05:06,400
+in the town of Nzara.
+
+126
+00:05:06,850 --> 00:05:09,322
+Many of the first victims worked in a cotton
+
+127
+00:05:09,322 --> 00:05:11,681
+factory, where bats hung from the rafters.
+
+128
+00:05:11,681 --> 00:05:14,265
+The disease then spread to the town of Maridi,
+
+129
+00:05:14,265 --> 00:05:16,680
+mostly through hospitals and close contact.
+
+130
+00:05:16,680 --> 00:05:18,590
+Many health workers were infected.
+
+131
+00:05:19,040 --> 00:05:21,603
+In the factory's cloth room, thirty-seven percent of
+
+132
+00:05:21,603 --> 00:05:22,884
+the workers were infected.
+
+133
+00:05:22,884 --> 00:05:25,004
+The Sudan outbreak would sicken two hundred
+
+134
+00:05:25,004 --> 00:05:25,940
+eighty-four people.
+
+135
+00:05:26,390 --> 00:05:28,357
+Were the two outbreaks connected?
+
+136
+00:05:28,357 --> 00:05:31,517
+Investigators looked hard for a link, and found none.
+
+137
+00:05:31,517 --> 00:05:34,438
+A traveler could cover the distance in four days.
+
+138
+00:05:34,438 --> 00:05:37,240
+But the two viruses turned out to be different.
+
+139
+00:05:37,690 --> 00:05:40,217
+The numbers showed it.
+
+140
+00:05:40,217 --> 00:05:44,238
+In Zaire, 280 of 318 patients died.
+
+141
+00:05:44,238 --> 00:05:46,650
+In Sudan, 151 of 284.
+
+142
+00:05:47,100 --> 00:05:48,820
+The virus needed a name.
+
+143
+00:05:49,820 --> 00:05:52,034
+Karl Johnson, the scientific director of the
+
+144
+00:05:52,034 --> 00:05:54,499
+International Commission, wanted to make sure the
+
+145
+00:05:54,499 --> 00:05:56,662
+people of Yambuku would not be stigmatized.
+
+146
+00:05:56,662 --> 00:05:59,228
+A village should not be remembered as the home of a
+
+147
+00:05:59,228 --> 00:05:59,580
+plague.
+
+148
+00:06:00,030 --> 00:06:02,721
+So he looked at the map and picked a river.
+
+149
+00:06:02,721 --> 00:06:05,851
+The Ebola River, about 60 kilometers from Yambuku,
+
+150
+00:06:05,851 --> 00:06:07,979
+and not even in the outbreak area.
+
+151
+00:06:07,979 --> 00:06:10,796
+The Commission accepted the name in Kinshasa.
+
+152
+00:06:10,796 --> 00:06:13,550
+A meeting in London in 1977 accepted it too.
+
+153
+00:06:14,000 --> 00:06:16,879
+That is why a disease from Yambuku carries the name
+
+154
+00:06:16,879 --> 00:06:18,460
+of a river it never touched.
+
+155
+00:06:19,260 --> 00:06:21,240
+Now the outbreak had to be stopped.
+
+156
+00:06:22,240 --> 00:06:24,990
+On October eighteenth, an International Commission
+
+157
+00:06:24,990 --> 00:06:26,145
+gathered in Kinshasa.
+
+158
+00:06:26,145 --> 00:06:28,785
+Scientists from Zaire, Belgium, France, Britain,
+
+159
+00:06:28,785 --> 00:06:30,710
+South Africa and the United States.
+
+160
+00:06:30,710 --> 00:06:33,020
+Several of them knew smallpox eradication.
+
+161
+00:06:33,470 --> 00:06:37,198
+Teams searched about 550 villages, house by house.
+
+162
+00:06:37,198 --> 00:06:39,510
+They found cases in 55 of them.
+
+163
+00:06:39,960 --> 00:06:41,763
+The measures sound simple.
+
+164
+00:06:41,763 --> 00:06:43,566
+Isolate every sick person.
+
+165
+00:06:43,566 --> 00:06:45,092
+Bury the dead quickly.
+
+166
+00:06:45,092 --> 00:06:47,242
+Trace everyone who had contact.
+
+167
+00:06:47,242 --> 00:06:49,600
+And the communities accepted them.
+
+168
+00:06:50,050 --> 00:06:52,557
+The virus turned out to be less contagious than
+
+169
+00:06:52,557 --> 00:06:53,303
+anyone feared.
+
+170
+00:06:53,303 --> 00:06:56,077
+Family members of a sick person caught it about five
+
+171
+00:06:56,077 --> 00:06:57,143
+percent of the time.
+
+172
+00:06:57,143 --> 00:06:59,757
+The highest risk, about twenty percent, was among
+
+173
+00:06:59,757 --> 00:07:02,370
+spouses, parents, children, brothers and sisters.
+
+174
+00:07:02,820 --> 00:07:05,579
+Blood tests later found only thirty-eight survivors,
+
+175
+00:07:05,579 --> 00:07:08,127
+and several of them had barely been sick at all.
+
+176
+00:07:08,127 --> 00:07:10,780
+That hinted the virus had been in the area before.
+
+177
+00:07:11,230 --> 00:07:14,255
+In Kinshasa, an infected health worker moved around
+
+178
+00:07:14,255 --> 00:07:16,509
+the city freely for at least 48 hours.
+
+179
+00:07:16,509 --> 00:07:18,644
+Everyone expected a second outbreak.
+
+180
+00:07:18,644 --> 00:07:19,475
+It never came.
+
+181
+00:07:19,475 --> 00:07:22,381
+Staff at the hospital were kept from moving about
+
+182
+00:07:22,381 --> 00:07:23,330
+for three weeks.
+
+183
+00:07:23,780 --> 00:07:26,005
+Doctors also tried the one idea they had.
+
+184
+00:07:26,005 --> 00:07:28,718
+They collected blood plasma from survivors, hoping
+
+185
+00:07:28,718 --> 00:07:29,911
+it carried protection.
+
+186
+00:07:29,911 --> 00:07:32,678
+In November, a worker at the Porton Down laboratory
+
+187
+00:07:32,678 --> 00:07:35,120
+was stuck by a needle with infected material.
+
+188
+00:07:35,570 --> 00:07:38,696
+The worker got an experimental drug, interferon, and
+
+189
+00:07:38,696 --> 00:07:42,123
+two units of survivor plasma shipped urgently from Zaire.
+
+190
+00:07:42,123 --> 00:07:43,385
+The worker recovered.
+
+191
+00:07:43,385 --> 00:07:45,790
+Whether the plasma helped, nobody knows.
+
+192
+00:07:46,240 --> 00:07:50,219
+When it was over, there had been 318 cases, and 280
+
+193
+00:07:50,219 --> 00:07:51,701
+deaths. 88 percent.
+
+194
+00:07:51,701 --> 00:07:55,680
+And the outbreak was stopped in less than 11 weeks.
+
+195
+00:07:56,480 --> 00:07:58,150
+What did they leave behind?
+
+196
+00:07:59,150 --> 00:08:01,984
+Two rules from that autumn are still used.
+
+197
+00:08:01,984 --> 00:08:04,616
+A maximum incubation period of 21 days.
+
+198
+00:08:04,616 --> 00:08:08,530
+And a 42-day quarantine for a population that was exposed.
+
+199
+00:08:08,980 --> 00:08:11,843
+They also left a question nobody could answer.
+
+200
+00:08:11,843 --> 00:08:13,709
+Where did the virus come from?
+
+201
+00:08:13,709 --> 00:08:16,385
+The teams collected insects, rodents, pigs,
+
+202
+00:08:16,385 --> 00:08:17,568
+antelopes and bats.
+
+203
+00:08:17,568 --> 00:08:19,310
+None of them grew the virus.
+
+204
+00:08:19,760 --> 00:08:23,375
+In 1979, a new team sampled more than 1,600 animals,
+
+205
+00:08:23,375 --> 00:08:24,696
+including 463 bats.
+
+206
+00:08:24,696 --> 00:08:26,364
+Every test was negative.
+
+207
+00:08:26,364 --> 00:08:29,910
+The World Health Organization says today that fruit
+
+208
+00:08:29,910 --> 00:08:32,760
+bats are thought to be the natural hosts.
+
+209
+00:08:33,210 --> 00:08:36,247
+And in 1977, one more case turned up in the village
+
+210
+00:08:36,247 --> 00:08:39,285
+of Tandala, in the same country, with no known link
+
+211
+00:08:39,285 --> 00:08:39,940
+to Yambuku.
+
+212
+00:08:39,940 --> 00:08:42,739
+The virus, investigators concluded, was already
+
+213
+00:08:42,739 --> 00:08:43,990
+living in the region.
+
+214
+00:08:44,440 --> 00:08:47,415
+Then came 2013 to 2016, in West Africa.
+
+215
+00:08:47,415 --> 00:08:51,535
+More than 11,000 deaths, among more than 28,000 cases.
+
+216
+00:08:51,535 --> 00:08:54,968
+In 1976, it took about five weeks to raise an
+
+217
+00:08:54,968 --> 00:08:56,494
+international alert.
+
+218
+00:08:56,494 --> 00:08:59,240
+In Guinea, it took more than twelve.
+
+219
+00:08:59,690 --> 00:09:02,731
+The scientists who were there in 1976 wrote a review
+
+220
+00:09:02,731 --> 00:09:03,608
+of the lessons.
+
+221
+00:09:03,608 --> 00:09:05,363
+One warning has not gone away.
+
+222
+00:09:05,363 --> 00:09:07,994
+Contaminated injections, they write, remain a
+
+223
+00:09:07,994 --> 00:09:08,930
+constant danger.
+
+224
+00:09:09,380 --> 00:09:12,191
+Today there are two licensed vaccines against Ebola
+
+225
+00:09:12,191 --> 00:09:15,001
+virus disease, and two antibody treatments that the
+
+226
+00:09:15,001 --> 00:09:17,040
+World Health Organization recommends.
+
+227
+00:09:17,490 --> 00:09:20,529
+In September 2025, the Democratic Republic of the
+
+228
+00:09:20,529 --> 00:09:23,879
+Congo declared its 16th outbreak since that first one.
+
+229
+00:09:23,879 --> 00:09:27,290
+It was declared over on December first, with 45 deaths.
+
+230
+00:09:27,740 --> 00:09:28,658
+Five syringes.
+
+231
+00:09:28,658 --> 00:09:29,576
+A broken vial.
+
+232
+00:09:29,576 --> 00:09:32,068
+A few drops of serum on a cotton plug.
+
+233
+00:09:32,068 --> 00:09:35,477
+That is how the world first met a virus it had never
+
+234
+00:09:35,477 --> 00:09:39,280
+seen, and how a few scientists, at open benches, named it.
+
+235
+00:09:40,280 --> 00:09:41,494
+Next on KEPT ALIVE:
+
+236
+00:09:41,494 --> 00:09:44,752
+more stories about how medicine keeps people alive.
+
+237
+00:09:44,752 --> 00:09:46,860
+Subscribe so you don't miss them.
+
+238
+00:09:47,660 --> 00:09:48,984
+For education only.
+
+239
+00:09:48,984 --> 00:09:50,865
+This is not medical advice.
+
+240
+00:09:50,865 --> 00:09:54,140
+If you have a health concern, talk to a doctor.

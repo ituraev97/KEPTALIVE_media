@@ -156,7 +156,7 @@ LINES = [
  ("Next on KEPT ALIVE: more stories about how medicine keeps people alive. Subscribe so you don't miss them.",
   [G("stat", a="SUBSCRIBE", b="REAL MEDICINE · REAL FOOTAGE", c="KEPT ALIVE")], dict(kind="calm", gap=0.8)),
  ("For education only. This is not medical advice. If you have a health concern, talk to a doctor.",
-  [G("end", label="KEPT ALIVE · OUTBREAK 013", stamp="EBOLA 1976")], dict(kind="calm", gap=2.6)),
+  [G("end", label="KEPT ALIVE · OUTBREAK 013", stamp="EBOLA 1976")], dict(kind="calm", gap=6.0)),
 ]
 
 
@@ -164,28 +164,48 @@ LINES = [
 # No public-domain film of the 1976 outbreak exists, so 1976 lines run over maps, documents and CLEARLY LABELED footage of the same kind of work from later outbreaks.
 import random
 def _tag(h, k): return (h, k)
-CL = {  # clip -> (label, kicker), windows (lo, hi) in seconds
- "cdc_tpBZkSPxX58": ("CONGO FOREST LANDSCAPE · CDC VIDEO", "DEMOCRATIC REPUBLIC OF THE CONGO · 2019 · NOT 1976"),
+CL = {  # clip -> (label, kicker); label must describe what is literally in the picture
+ "cdc_tpBZkSPxX58": ("FOREST VILLAGE FROM THE AIR · FROM A CDC VIDEO", "EASTERN DR CONGO · 2019 · NOT 1976"),
+ "cdc2_tpBZkSPxX58": ("EBOLA TREATMENT CENTER AND VILLAGE LIFE · CDC VIDEO", "DR CONGO · 2019 · NOT 1976"),
  "cdc_Vaksx_Tko_g": ("FREETOWN AND RIVER SCENES · CDC VIDEO", "SIERRA LEONE · 2015 · NOT 1976"),
  "cdc_XDnyqgapbZM": ("CONAKRY AND CLINIC STAFF · CDC VIDEO", "GUINEA · 2014–2016 · NOT 1976"),
+ "cdc2_XDnyqgapbZM": ("CDC EMERGENCY OPERATIONS CENTER · CDC VIDEO", "ATLANTA · 2014–2019 · NOT 1976"),
  "cdc_XqAtVDP_ELE": ("CDC FIELD AND LAB WORK · CDC VIDEO", "WEST AFRICA · 2014–2016 · NOT 1976"),
  "cdc_fHnw9W_GdaM": ("EBOLA CHECKPOINT AND COMMUNITY MEETING · CDC VIDEO", "SIERRA LEONE · 2014–2016 · NOT 1976"),
+ "cdc2_fHnw9W_GdaM": ("VILLAGE AND COMMUNITY MEETING · CDC VIDEO", "WEST AFRICA · 2014–2016 · NOT 1976"),
  "cdc_DNBL_Exso9Q": ("CDC EBOLA RESPONSE · CDC VIDEO", "WEST AFRICA · 2014 · NOT 1976"),
+ "cdc2_DNBL_Exso9Q": ("CDC EBOLA RESPONSE · CDC VIDEO", "2014 · NOT 1976"),
  "cdc_NkwJTYYCIbs": ("CDC TRAINING IN THE FIELD · CDC VIDEO", "GUINEA-BISSAU · 2018 · NOT 1976"),
  "cdc_rwdkVenedZQ": ("CONTACT TRACING AND LAB WORK · CDC VIDEO", "WEST AFRICA · 2014–2015 · NOT 1976"),
+ "cdc2_rwdkVenedZQ": ("CONTACT TRACING, STREETS AND HOMES · CDC VIDEO", "WEST AFRICA · 2014–2015 · NOT 1976"),
  "dvids_375113": ("ARMY ENGINEERS BUILD AN EBOLA TREATMENT UNIT · DVIDS", "LIBERIA · NOV. 2014 · NOT 1976"),
  "dvids_384510": ("ARMY AVIATION SUPPORTS THE EBOLA RESPONSE · DVIDS", "LIBERIA · DEC. 2014 · NOT 1976"),
  "dvids_391346": ("ARMY MOBILE LAB TEAM · DVIDS", "LIBERIA · FEB. 2015 · NOT 1976"),
+ "dvids_767761": ("EBOLA VACCINE AND LAB WORK · DVIDS", "U.S. MILITARY RESEARCH · NOT 1976"),
+ "dvids_408352": ("AIR TRANSPORT FOR THE EBOLA RESPONSE · DVIDS", "OPERATION UNITED ASSISTANCE · 2014–15 · NOT 1976"),
+ "dvids_408353": ("OPERATION UNITED ASSISTANCE IN LIBERIA · DVIDS", "2014–15 · NOT 1976"),
+ "dvids_408349": ("OPERATION UNITED ASSISTANCE · DVIDS", "2014–15 · NOT 1976"),
+ "dvids_481513": ("ISOLATION SYSTEM TRAINING ON A C-17 · DVIDS", "SCOTT AFB, ILLINOIS · AUG. 2016 · TRAINING"),
+ "dvids_693718": ("PROTECTIVE EQUIPMENT TRAINING · DVIDS", "BURUNDI · 2019 · TRAINING"),
+ "dvids_420240": ("PORTABLE ISOLATION CHAMBER FOR AIR TRANSPORT · DVIDS", "DOBBINS AIR RESERVE BASE · TRAINING"),
+ "dvids_397998": ("MEDICAL EMERGENCY EXERCISE · DVIDS", "TRAINING EXERCISE · NOT 1976"),
+ "dvids_403250": ("LIBERIA EBOLA RESPONSE · DVIDS", "2014 · NOT 1976"),
+ "dvids_744922": ("AIR TRANSPORT AND MAPS · DVIDS", "EBOLA RESPONSE · NOT 1976"),
+ "dvids_1005522": ("TRANSPORT ISOLATION SYSTEM · DVIDS 3D MODEL", "U.S. MILITARY · NOT 1976"),
 }
 WIN = {  # pool -> [(clip, lo, hi)]
- "field": [("cdc_tpBZkSPxX58", 22, 33), ("cdc_Vaksx_Tko_g", 0, 11), ("cdc_XDnyqgapbZM", 0, 11), ("cdc_Vaksx_Tko_g", 24, 33), ("cdc_NkwJTYYCIbs", 8, 17), ("cdc_XqAtVDP_ELE", 20, 30), ("cdc_Vaksx_Tko_g", 45, 56), ("cdc_DNBL_Exso9Q", 78, 90), ("cdc_tpBZkSPxX58", 73, 84), ("cdc_XDnyqgapbZM", 45, 56)],
- "lab": [("cdc_rwdkVenedZQ", 11, 22), ("cdc_XqAtVDP_ELE", 51, 72), ("dvids_391346", 8, 22)],
- "ops": [("cdc_DNBL_Exso9Q", 62, 73), ("cdc_XDnyqgapbZM", 56, 67), ("cdc_fHnw9W_GdaM", 44, 55)],
- "heli": [("dvids_384510", 14, 55)],
- "trace": [("cdc_rwdkVenedZQ", 60, 86), ("cdc_fHnw9W_GdaM", 34, 45), ("cdc_NkwJTYYCIbs", 8, 17)],
- "wa": [("cdc_DNBL_Exso9Q", 34, 56), ("cdc_Vaksx_Tko_g", 0, 11), ("dvids_375113", 8, 55), ("cdc_fHnw9W_GdaM", 34, 45), ("cdc_DNBL_Exso9Q", 78, 90), ("cdc_XqAtVDP_ELE", 20, 30)],
- "drc": [("cdc_tpBZkSPxX58", 73, 84), ("cdc_tpBZkSPxX58", 22, 33)],
+ "field": [("cdc_tpBZkSPxX58", 22, 33), ("cdc2_tpBZkSPxX58", 9, 18), ("cdc_Vaksx_Tko_g", 0, 11), ("dvids_408353", 19, 32), ("cdc2_fHnw9W_GdaM", 12, 25), ("cdc_Vaksx_Tko_g", 24, 33), ("cdc2_rwdkVenedZQ", 15, 30), ("cdc_NkwJTYYCIbs", 8, 17), ("cdc_XqAtVDP_ELE", 20, 30), ("dvids_408349", 32, 38), ("cdc2_DNBL_Exso9Q", 45, 63), ("cdc_DNBL_Exso9Q", 78, 90), ("cdc2_tpBZkSPxX58", 0, 9), ("cdc_tpBZkSPxX58", 73, 84), ("dvids_408353", 6, 12), ("dvids_403250", 22, 44), ("cdc_XDnyqgapbZM", 45, 56)],
+ "lab": [("cdc_rwdkVenedZQ", 11, 22), ("cdc_XqAtVDP_ELE", 51, 59), ("dvids_767761", 17, 41), ("dvids_391346", 8, 22)],
+ "ops": [("cdc_DNBL_Exso9Q", 62, 73), ("cdc2_XDnyqgapbZM", 18, 36), ("cdc_XDnyqgapbZM", 56, 67), ("cdc_fHnw9W_GdaM", 44, 55)],
+ "heli": [("dvids_384510", 14, 55), ("dvids_408352", 6, 19), ("dvids_408352", 38, 45), ("dvids_744922", 30, 36)],
+ "ppe": [("dvids_481513", 8, 17), ("dvids_481513", 19.5, 26), ("dvids_693718", 30, 36), ("dvids_693718", 15, 30), ("dvids_420240", 3, 15), ("dvids_397998", 10, 30), ("dvids_1005522", 10, 30)],
+ "trace": [("dvids_408352", 13, 19), ("cdc2_rwdkVenedZQ", 0, 8), ("cdc_fHnw9W_GdaM", 34, 45), ("cdc2_fHnw9W_GdaM", 12, 25)],
+ "wa": [("cdc_DNBL_Exso9Q", 38, 56), ("cdc2_DNBL_Exso9Q", 9, 18), ("dvids_744922", 15, 25), ("dvids_375113", 8, 55), ("cdc_fHnw9W_GdaM", 34, 45), ("dvids_408353", 6, 38), ("dvids_408349", 13, 19)],
+ "drc": [("cdc2_tpBZkSPxX58", 9, 18), ("cdc_tpBZkSPxX58", 73, 84), ("cdc2_tpBZkSPxX58", 0, 9)],
 }
+WIN["bg"] = [("dvids_375113", 8, 55), ("dvids_384510", 14, 55), ("dvids_744922", 0, 14), ("dvids_767761", 0, 17), ("dvids_693718", 0, 15), ("dvids_481513", 8, 40), ("cdc_DNBL_Exso9Q", 0, 34), ("dvids_403250", 22, 44),
+ ("dvids_408349", 0, 13), ("dvids_408352", 19, 38), ("dvids_408353", 38, 50), ("cdc2_XDnyqgapbZM", 18, 36), ("dvids_397998", 5, 85), ("dvids_408353", 12, 38), ("cdc2_DNBL_Exso9Q", 45, 63), ("cdc_Vaksx_Tko_g", 24, 33)]
+FALLBACK = ["field", "ops", "trace", "wa", "lab", "heli", "ppe", "drc"]
 POOL_OF = {"TBD_open": "field", "TBD_road": "field", "TBD_clinic": "field", "TBD_women": "field", "TBD_mystery1": "field", "TBD_mystery2": "field", "TBD_team": "ops", "TBD_flight": "heli",
  "TBD_lab1": "lab", "TBD_heli": "heli", "TBD_river": "field", "TBD_lab2": "lab", "TBD_lab3": "lab", "TBD_cdc1": "lab", "TBD_em": "lab", "TBD_cotton": "field", "TBD_name1": "field",
  "TBD_team2": "ops", "TBD_village": "trace", "TBD_porton": "lab", "TBD_bats": "field", "TBD_forest": "field", "TBD_wa1": "wa", "TBD_vax": "lab", "TBD_wa2": "drc"}
@@ -208,18 +228,25 @@ MAPS = {  # placeholder -> map graphic (our own, labeled)
             cities=[dict(ll=[23.3, 1.1], name="YAMBUKU", d=0.2, color="#F2B33D", anchor="end"), dict(ll=[15.3, -4.3], name="KINSHASA", sub="NO URBAN OUTBREAK", d=0.9, color="#6CF29A")])),
 }
 _rng = random.Random(13)
-_cur, _used_cl = {}, {}
+_cur, _used = {}, {}
+def _take(pool, dur):
+    c = WIN[pool]
+    for k in range(len(c)):
+        idx = (_cur.get(pool, 0) + k) % len(c); clip, lo, hi = c[idx]; key = (clip, lo, hi)
+        at = _used.get(key, lo)
+        if at + dur <= hi + 0.01:
+            _used[key] = at + dur + 0.5; _cur[pool] = idx + 1; return (clip, round(at, 1))
+    return None
 def _pick(pool, n, dur):
-    c = WIN[pool]; out = []
-    order = c[:]; _rng.shuffle(order) if False else None
+    out = []
     for _ in range(n):
-        for k in range(len(c)):
-            idx = (_cur.get(pool, 0) + k) % len(c); clip, lo, hi = c[idx]; key = (clip, lo, hi)
-            at = _used_cl.get(key, lo)
-            if at + dur <= hi + 0.01:
-                _used_cl[key] = at + dur + 0.6; _cur[pool] = idx + 1; out.append((clip, round(at, 1))); break
-        else:
-            _cur[pool] = 0; clip, lo, hi = c[0]; out.append((clip, round(lo + _rng.random() * max(0, hi - lo - dur), 1)))
+        got = _take(pool, dur)
+        if not got:
+            for fb in FALLBACK:
+                got = _take(fb, dur)
+                if got: break
+        if not got: raise SystemExit(f"footage pool exhausted at pool {pool}")
+        out.append(got)
     return out
 def _expand():
     for i, (txt, shots, o) in enumerate(LINES):
@@ -233,9 +260,17 @@ def _expand():
                 LINES[i] = (txt, [G("map", **m)], o); continue
             pool = POOL_OF[name]; n = 1 if secs < 8 else 2 if secs < 15 else 3; dur = max(3.0, round(secs / n + 0.8, 1))
             picks = _pick(pool, n, dur)
-            first = picks[0][0]; lab, kick = CL[first]; same = [p for p in picks if p[0] == first]
+            labs = {CL[c][0] for c, _ in picks}
+            lab, kick = CL[picks[0][0]] if len(labs) == 1 else ("FOOTAGE FROM LATER EBOLA RESPONSES · CDC · DVIDS", "NOT 1976")
             LINES[i] = (txt, [C(cl, st, mode="fit") for cl, st in picks], dict(o, tag=(lab, kick)))
 _expand()
+def _bg():
+    for i, (txt, shots, o) in enumerate(LINES):
+        if all(sh[0].startswith("g:") for sh in shots):
+            est = min(16.0, len(txt.split()) / 2.6 + o.get("gap", 0.45) + 1.0)
+            clip, at = _take("bg", est) or _take("bg", 6.0) or ("dvids_375113", 10.0)
+            LINES[i] = (txt, [(n_, ss_, dict(o_, bg=(clip, at))) for n_, ss_, o_ in shots], o)
+_bg()
 
 DISPLAY = [
  ("Moo-yem-bay Tahm-foon", "Muyembé-Tamfun"), ("Peter Pee-oh", "Peter Piot"), ("Vim Yah-kob", "Wim Jacob"), ("En-zah-ra", "Nzara"), ("Tan-dah-la", "Tandala"), ("Ma-ree-dee", "Maridi"), ("Boomba Zone", "Bumba Zone"),
@@ -252,5 +287,10 @@ META = dict(
     case=CASE, label="KEPT ALIVE · OUTBREAK",
     title="Yambuku 1976",
     hint="Yambuku, Ebola, Ngoy Mushola, Muyembe-Tamfun, Piot, Wim Jacob, Karl Johnson, Nzara, Maridi, Bumba, Porton Down, chloroquine",
-    imgs={}, mute_nat=[], training=[], credit="",
+    imgs={}, mute_nat=sorted({sh[0] for _l in LINES for sh in _l[1] if not sh[0].startswith("g:")}),
+    training=["dvids_481513", "dvids_693718", "dvids_420240", "dvids_397998"],
+    credit=("Footage (public domain, U.S. government): CDC videos on YouTube/Internet Archive and U.S. DoD via DVIDS, from later Ebola outbreaks (2014-2019), labeled NOT 1976. No film of the 1976 outbreak is used."
+            r"\NSources: WHO Bulletin 1978 (International Commission); Breman et al., J Infect Dis 2016; CDC; WHO. Maps and graphics: KEPT ALIVE."
+            r"\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with the CDC, WHO or DoD."
+            r"\NFor education only. This is not medical advice."),
 )

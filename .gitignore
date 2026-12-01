@@ -23,3 +23,6 @@ episodes/*/cards/
 episodes/*/shorts/
 episodes/*/vo/
 episodes/*/gfx/
+episodes/*/sd/**/*.wav
+episodes/*/sd/*.wav
+episodes/*/shorts/*.png

@@ -8,7 +8,7 @@ for t, shots, o in E.LINES:
     for s in shots:
         if s[0].startswith("g:"):
             name, opts = s[0][2:], s[2]
-            key = name + "_" + hashlib.md5(json.dumps(opts, sort_keys=True).encode()).hexdigest()[:6]
-            out[key] = dict(key=key, name=name, opts=opts, intro=2.4)
+            key = name + "_" + hashlib.md5(json.dumps({k: v for k, v in opts.items() if k != "bg"}, sort_keys=True).encode()).hexdigest()[:6]
+            out[key] = dict(key=key, name=name, opts={k: v for k, v in opts.items() if k != "bg"}, intro=2.4)
 json.dump(list(out.values()), open(os.path.join(ep, "gspec.json"), "w"), indent=1)
 print(len(out), "graphics")

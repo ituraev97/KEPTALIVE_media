@@ -82,7 +82,7 @@ TRAIN = set(str(x) for x in META.get("training", []))
 for sg in T["segs"]:  # honesty: every shot from a training exercise carries a TRAINING badge (top-left)
     if str(sg["src"]) in TRAIN:
         add(sg["t"], sg["t"] + sg["d"], "Badge", r"{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE", 4)
-add(0.6, 7.0, "Credit", r"{\fad(400,400)\an9\pos(1880,40)\fs20}Footage: U.S. government via DVIDS · Independent channel, not affiliated with the DoD, NIH or CDC", 5)
+add(0.6, 7.0, "Credit", r"{\fad(400,400)\an9\pos(1880,40)\fs20}Footage: CDC and U.S. DoD via DVIDS (public domain), later outbreaks, labeled NOT 1976 · Independent channel", 5)
 open("subs.ass", "w", encoding="utf-8").write(head + "\n".join(ev) + "\n")
 open("subs_en.srt", "w", encoding="utf-8").write("\n".join(srt))
 

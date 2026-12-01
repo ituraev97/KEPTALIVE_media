@@ -21,6 +21,66 @@
   "intro": 2.4
  },
  {
+  "key": "map_e4408b",
+  "name": "map",
+  "opts": {
+   "kicker": "YAMBUKU \u00b7 NORTHERN ZAIRE \u00b7 1976",
+   "title": "ZAIRE, NOW THE DR CONGO",
+   "footer": "SOURCE: WHO BULLETIN 1978 \u00b7 MAP: KEPT ALIVE",
+   "map": {
+    "bounds": [
+     [
+      10,
+      -8
+     ],
+     [
+      36,
+      12
+     ]
+    ],
+    "highlight": {
+     "180": "#0E3A35"
+    },
+    "rings": [
+     {
+      "ll": [
+       23.3,
+       1.1
+      ],
+      "r": 44,
+      "n": 3,
+      "d": 0.4,
+      "color": "#F2B33D"
+     }
+    ],
+    "cities": [
+     {
+      "ll": [
+       23.3,
+       1.1
+      ],
+      "name": "YAMBUKU",
+      "sub": "MISSION HOSPITAL \u00b7 120 BEDS",
+      "d": 0.3,
+      "color": "#F2B33D"
+     },
+     {
+      "ll": [
+       15.3,
+       -4.3
+      ],
+      "name": "KINSHASA",
+      "sub": "CAPITAL",
+      "d": 0.5,
+      "anchor": "start"
+     }
+    ],
+    "arcs": []
+   }
+  },
+  "intro": 2.4
+ },
+ {
   "key": "steps_5a6bb7",
   "name": "steps",
   "opts": {
@@ -112,6 +172,115 @@
   "intro": 2.4
  },
  {
+  "key": "map_6adc84",
+  "name": "map",
+  "opts": {
+   "kicker": "THE NUN'S BLOOD \u00b7 SEPT. 28 \u2013 OCT. 13, 1976",
+   "title": "KINSHASA TO ANTWERP, ATLANTA",
+   "footer": "SOURCE: BREMAN ET AL., J INFECT DIS 2016",
+   "map": {
+    "bounds": [
+     [
+      -100,
+      -8
+     ],
+     [
+      32,
+      58
+     ]
+    ],
+    "highlight": {
+     "180": "#0E3A35",
+     "56": "#143A44",
+     "826": "#143A44",
+     "840": "#143A44"
+    },
+    "arcs": [
+     {
+      "to": [
+       4.4,
+       51.2
+      ],
+      "d": 0.3,
+      "bend": -0.15,
+      "from": [
+       15.3,
+       -4.3
+      ]
+     },
+     {
+      "to": [
+       -1.7,
+       51.1
+      ],
+      "d": 1.0,
+      "bend": 0.2,
+      "from": [
+       4.4,
+       51.2
+      ]
+     },
+     {
+      "to": [
+       -84.4,
+       33.8
+      ],
+      "d": 1.6,
+      "bend": 0.18,
+      "from": [
+       -1.7,
+       51.1
+      ]
+     }
+    ],
+    "cities": [
+     {
+      "ll": [
+       15.3,
+       -4.3
+      ],
+      "name": "KINSHASA",
+      "d": 0.2,
+      "anchor": "start"
+     },
+     {
+      "ll": [
+       4.4,
+       51.2
+      ],
+      "name": "ANTWERP",
+      "sub": "OCT. 5 SENT ON",
+      "d": 0.5,
+      "anchor": "end",
+      "dy": -60
+     },
+     {
+      "ll": [
+       -1.7,
+       51.1
+      ],
+      "name": "PORTON DOWN",
+      "sub": "ARRIVED OCT. 5",
+      "d": 1.1,
+      "anchor": "end",
+      "dy": 20
+     },
+     {
+      "ll": [
+       -84.4,
+       33.8
+      ],
+      "name": "ATLANTA \u00b7 CDC",
+      "sub": "OCT. 11\u201313",
+      "d": 1.7,
+      "color": "#F2B33D"
+     }
+    ]
+   }
+  },
+  "intro": 2.4
+ },
+ {
   "key": "doc_f00633",
   "name": "doc",
   "opts": {
@@ -130,6 +299,130 @@
    "case": "JUNE \u2013 NOVEMBER 1976",
    "n": "IV",
    "t": "TWO OUTBREAKS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "map_93f207",
+  "name": "map",
+  "opts": {
+   "kicker": "SOUTHERN SUDAN \u00b7 1976",
+   "title": "NZARA AND MARIDI",
+   "footer": "SOURCE: BREMAN ET AL., J INFECT DIS 2016 \u00b7 CDC",
+   "map": {
+    "bounds": [
+     [
+      22,
+      0
+     ],
+     [
+      36,
+      9
+     ]
+    ],
+    "highlight": {
+     "728": "#3A1C1C",
+     "180": "#0E3A35"
+    },
+    "rings": [
+     {
+      "ll": [
+       29.5,
+       4.7
+      ],
+      "r": 44,
+      "n": 3,
+      "d": 0.4,
+      "color": "#FF5A4A"
+     }
+    ],
+    "cities": [
+     {
+      "ll": [
+       29.5,
+       4.64
+      ],
+      "name": "NZARA",
+      "sub": "FIRST DEATHS \u00b7 JUNE 27",
+      "d": 0.3,
+      "color": "#FF5A4A",
+      "anchor": "end"
+     },
+     {
+      "ll": [
+       29.47,
+       4.92
+      ],
+      "name": "MARIDI",
+      "sub": "AUGUST 6",
+      "d": 0.8,
+      "anchor": "start",
+      "dy": -80
+     }
+    ],
+    "arcs": []
+   }
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "map_04e35d",
+  "name": "map",
+  "opts": {
+   "kicker": "TWO OUTBREAKS \u00b7 1976",
+   "title": "ZAIRE AND SUDAN",
+   "footer": "SOURCE: WHO BULLETIN 1978 \u00b7 BREMAN ET AL., 2016",
+   "map": {
+    "bounds": [
+     [
+      10,
+      -6
+     ],
+     [
+      38,
+      12
+     ]
+    ],
+    "highlight": {
+     "180": "#0E3A35",
+     "728": "#3A1C1C"
+    },
+    "arcs": [
+     {
+      "to": [
+       29.5,
+       4.7
+      ],
+      "from": [
+       23.3,
+       1.1
+      ]
+     }
+    ],
+    "cities": [
+     {
+      "ll": [
+       23.3,
+       1.1
+      ],
+      "name": "YAMBUKU",
+      "sub": "ZAIRE \u00b7 318 CASES",
+      "d": 0.3,
+      "color": "#F2B33D",
+      "anchor": "end"
+     },
+     {
+      "ll": [
+       29.5,
+       4.7
+      ],
+      "name": "NZARA \u00b7 MARIDI",
+      "sub": "SUDAN \u00b7 284 CASES",
+      "d": 0.6,
+      "color": "#FF5A4A"
+     }
+    ]
+   }
   },
   "intro": 2.4
  },
@@ -205,6 +498,67 @@
     }
    ],
    "footer": "SOURCE: WHO BULLETIN 1978 \u00b7 INTERNATIONAL COMMISSION REPORT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "map_71bc05",
+  "name": "map",
+  "opts": {
+   "kicker": "KINSHASA \u00b7 1976",
+   "title": "THE CAPITAL DID NOT BURN",
+   "footer": "SOURCE: BREMAN ET AL., J INFECT DIS 2016",
+   "map": {
+    "bounds": [
+     [
+      10,
+      -8
+     ],
+     [
+      28,
+      6
+     ]
+    ],
+    "highlight": {
+     "180": "#0E3A35"
+    },
+    "arcs": [
+     {
+      "to": [
+       15.3,
+       -4.3
+      ],
+      "d": 0.3,
+      "bend": -0.2,
+      "from": [
+       23.3,
+       1.1
+      ]
+     }
+    ],
+    "cities": [
+     {
+      "ll": [
+       23.3,
+       1.1
+      ],
+      "name": "YAMBUKU",
+      "d": 0.2,
+      "color": "#F2B33D",
+      "anchor": "end"
+     },
+     {
+      "ll": [
+       15.3,
+       -4.3
+      ],
+      "name": "KINSHASA",
+      "sub": "NO URBAN OUTBREAK",
+      "d": 0.9,
+      "color": "#6CF29A"
+     }
+    ]
+   }
   },
   "intro": 2.4
  },
