@@ -1,0 +1,26 @@
+{
+ "s1/vo": {
+  "lines": [
+   "Nineteen seventy-six. One hospital in Zaire had five syringes. Five.",
+   "They were used again and again, and only now and then rinsed.",
+   "Within four weeks, eleven of the hospital's seventeen staff were dead.",
+   "The outbreak killed two hundred eighty of three hundred eighteen patients. And it was stopped in under eleven weeks.",
+   "The virus was named after a river that never touched the village. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.0
+ }
+}

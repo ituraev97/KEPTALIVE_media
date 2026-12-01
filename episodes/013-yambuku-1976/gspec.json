@@ -1,0 +1,280 @@
+[
+ {
+  "key": "title_cdbc0d",
+  "name": "title",
+  "opts": {
+   "kicker": "OUTBREAK \u00b7 013",
+   "title": "YAMBUKU",
+   "sub": "THE FIRST <span style=\"color:#2BB3A3\">EBOLA</span> OUTBREAK",
+   "size": 230
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c0add6",
+  "name": "chapter",
+  "opts": {
+   "case": "AUGUST 1976",
+   "n": "I",
+   "t": "THE HOSPITAL"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "steps_5a6bb7",
+  "name": "steps",
+  "opts": {
+   "kicker": "YAMBUKU MISSION HOSPITAL \u00b7 1976",
+   "title": "FIVE SYRINGES",
+   "items": [
+    [
+     "OUTPATIENT CLINIC",
+     "Same syringes"
+    ],
+    [
+     "MEDICAL WARDS",
+     "Same syringes"
+    ],
+    [
+     "PRENATAL CLINIC",
+     "Same syringes"
+    ],
+    [
+     "VILLAGE VISITS",
+     "Same syringes"
+    ]
+   ],
+   "footer": "SOURCE: BREMAN ET AL., J INFECT DIS 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_5ab256",
+  "name": "doc",
+  "opts": {
+   "header": "WORLD HEALTH ORGANIZATION \u00b7 BULLETIN \u00b7 1978",
+   "title": "EBOLA HAEMORRHAGIC FEVER IN ZAIRE, 1976",
+   "tsize": 64,
+   "body": "Almost all cases had received injections at the hospital or had close contact with another case.",
+   "source": "SOURCE: WHO BULLETIN 1978 \u00b7 INTERNATIONAL COMMISSION REPORT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_aa6e9c",
+  "name": "chapter",
+  "opts": {
+   "case": "SEPTEMBER 1976",
+   "n": "II",
+   "t": "THE MYSTERY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_755f34",
+  "name": "stat",
+  "opts": {
+   "a": "22",
+   "b": "DEATHS COUNTED, SEPT. 5\u201322, 1976, BY THE BUMBA ZONE'S CHIEF MEDICAL OFFICER",
+   "c": "LATER STUDIES FOUND MORE THAN 120 CASES \u00b7 SOURCE: BREMAN ET AL., J INFECT DIS 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "phases_048ec0",
+  "name": "phases",
+  "opts": {
+   "kicker": "YAMBUKU MISSION HOSPITAL STAFF \u00b7 1976",
+   "title": "THE STAFF",
+   "left": {
+    "label": "STAFF",
+    "num": "17",
+    "desc": "PEOPLE"
+   },
+   "right": {
+    "label": "DIED",
+    "num": "11",
+    "desc": "STAFF MEMBERS"
+   },
+   "active": 1,
+   "footer": "SOURCE: BREMAN ET AL., J INFECT DIS 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_db665f",
+  "name": "chapter",
+  "opts": {
+   "case": "SEPT. 29 \u2013 OCT. 14, 1976",
+   "n": "III",
+   "t": "THE BROKEN VIAL"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_f00633",
+  "name": "doc",
+  "opts": {
+   "header": "WORLD HEALTH ORGANIZATION \u00b7 OCTOBER 1976",
+   "title": "SEND ALL SPECIMENS NOW",
+   "tsize": 80,
+   "body": "Antwerp is told to ship to Porton Down, in Britain. Some samples go on to the CDC in Atlanta.",
+   "source": "SOURCE: BREMAN ET AL., J INFECT DIS 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_4c90ba",
+  "name": "chapter",
+  "opts": {
+   "case": "JUNE \u2013 NOVEMBER 1976",
+   "n": "IV",
+   "t": "TWO OUTBREAKS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "phases_3df566",
+  "name": "phases",
+  "opts": {
+   "kicker": "1976 \u00b7 TWO DIFFERENT VIRUSES",
+   "title": "DEATHS AMONG CASES",
+   "left": {
+    "label": "ZAIRE \u00b7 318 CASES",
+    "num": "88%",
+    "desc": "DIED"
+   },
+   "right": {
+    "label": "SUDAN \u00b7 284 CASES",
+    "num": "53%",
+    "desc": "DIED"
+   },
+   "active": 0,
+   "footer": "SOURCES: WHO BULLETIN 1978 \u00b7 BREMAN ET AL., J INFECT DIS 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_feb498",
+  "name": "chapter",
+  "opts": {
+   "case": "OCTOBER 1976 \u2013 1977",
+   "n": "V",
+   "t": "A NAME"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_5d3900",
+  "name": "chapter",
+  "opts": {
+   "case": "OCTOBER \u2013 NOVEMBER 1976",
+   "n": "VI",
+   "t": "ELEVEN WEEKS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_bbc21b",
+  "name": "stat",
+  "opts": {
+   "a": "55",
+   "b": "OF ABOUT 550 VILLAGES SEARCHED HOUSE BY HOUSE HAD CASES",
+   "c": "SOURCE: WHO BULLETIN 1978 \u00b7 INTERNATIONAL COMMISSION REPORT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "cards3_e9868e",
+  "name": "cards3",
+  "opts": {
+   "kicker": "HOW OFTEN FAMILY MEMBERS CAUGHT IT",
+   "title": "SECONDARY ATTACK RATE",
+   "cards": [
+    {
+     "h": "5%",
+     "t": "All household contacts"
+    },
+    {
+     "h": "20%",
+     "t": "Closest relatives: spouse, parent, child, sibling"
+    },
+    {
+     "h": "38",
+     "t": "Confirmed survivors"
+    }
+   ],
+   "footer": "SOURCE: WHO BULLETIN 1978 \u00b7 INTERNATIONAL COMMISSION REPORT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_c98028",
+  "name": "stat",
+  "opts": {
+   "a": "280",
+   "b": "DEATHS AMONG 318 CASES \u00b7 STOPPED IN LESS THAN 11 WEEKS",
+   "c": "YAMBUKU, ZAIRE \u00b7 1976 \u00b7 SOURCE: BREMAN ET AL., J INFECT DIS 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_22751c",
+  "name": "chapter",
+  "opts": {
+   "case": "1976 \u2013 TODAY",
+   "n": "VII",
+   "t": "WHAT IT LEFT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "phases_44e489",
+  "name": "phases",
+  "opts": {
+   "kicker": "RULES FROM 1976 STILL IN USE",
+   "title": "21 AND 42",
+   "left": {
+    "label": "MAXIMUM INCUBATION",
+    "num": "21",
+    "desc": "DAYS"
+   },
+   "right": {
+    "label": "QUARANTINE OF EXPOSED POPULATION",
+    "num": "42",
+    "desc": "DAYS"
+   },
+   "active": 1,
+   "footer": "SOURCE: BREMAN ET AL., J INFECT DIS 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "quote_6bfbfc",
+  "name": "quote",
+  "opts": {
+   "q": "Contaminated injections, as occurred in 1976, remain a constant danger.",
+   "w": "BREMAN ET AL. \u00b7 JOURNAL OF INFECTIOUS DISEASES \u00b7 2016"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_61e240",
+  "name": "stat",
+  "opts": {
+   "a": "SUBSCRIBE",
+   "b": "REAL MEDICINE \u00b7 REAL FOOTAGE",
+   "c": "KEPT ALIVE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_0354da",
+  "name": "end",
+  "opts": {
+   "label": "KEPT ALIVE \u00b7 OUTBREAK 013",
+   "stamp": "EBOLA 1976"
+  },
+  "intro": 2.4
+ }
+]

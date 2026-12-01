@@ -159,6 +159,84 @@ LINES = [
   [G("end", label="KEPT ALIVE · OUTBREAK 013", stamp="EBOLA 1976")], dict(kind="calm", gap=2.6)),
 ]
 
+
+# ---------------- footage plan (auto-allocated windows; see FOOTAGE.md) ----------------
+# No public-domain film of the 1976 outbreak exists, so 1976 lines run over maps, documents and CLEARLY LABELED footage of the same kind of work from later outbreaks.
+import random
+def _tag(h, k): return (h, k)
+CL = {  # clip -> (label, kicker), windows (lo, hi) in seconds
+ "cdc_tpBZkSPxX58": ("CONGO FOREST LANDSCAPE · CDC VIDEO", "DEMOCRATIC REPUBLIC OF THE CONGO · 2019 · NOT 1976"),
+ "cdc_Vaksx_Tko_g": ("FREETOWN AND RIVER SCENES · CDC VIDEO", "SIERRA LEONE · 2015 · NOT 1976"),
+ "cdc_XDnyqgapbZM": ("CONAKRY AND CLINIC STAFF · CDC VIDEO", "GUINEA · 2014–2016 · NOT 1976"),
+ "cdc_XqAtVDP_ELE": ("CDC FIELD AND LAB WORK · CDC VIDEO", "WEST AFRICA · 2014–2016 · NOT 1976"),
+ "cdc_fHnw9W_GdaM": ("EBOLA CHECKPOINT AND COMMUNITY MEETING · CDC VIDEO", "SIERRA LEONE · 2014–2016 · NOT 1976"),
+ "cdc_DNBL_Exso9Q": ("CDC EBOLA RESPONSE · CDC VIDEO", "WEST AFRICA · 2014 · NOT 1976"),
+ "cdc_NkwJTYYCIbs": ("CDC TRAINING IN THE FIELD · CDC VIDEO", "GUINEA-BISSAU · 2018 · NOT 1976"),
+ "cdc_rwdkVenedZQ": ("CONTACT TRACING AND LAB WORK · CDC VIDEO", "WEST AFRICA · 2014–2015 · NOT 1976"),
+ "dvids_375113": ("ARMY ENGINEERS BUILD AN EBOLA TREATMENT UNIT · DVIDS", "LIBERIA · NOV. 2014 · NOT 1976"),
+ "dvids_384510": ("ARMY AVIATION SUPPORTS THE EBOLA RESPONSE · DVIDS", "LIBERIA · DEC. 2014 · NOT 1976"),
+ "dvids_391346": ("ARMY MOBILE LAB TEAM · DVIDS", "LIBERIA · FEB. 2015 · NOT 1976"),
+}
+WIN = {  # pool -> [(clip, lo, hi)]
+ "field": [("cdc_tpBZkSPxX58", 22, 33), ("cdc_Vaksx_Tko_g", 0, 11), ("cdc_XDnyqgapbZM", 0, 11), ("cdc_Vaksx_Tko_g", 24, 33), ("cdc_NkwJTYYCIbs", 8, 17), ("cdc_XqAtVDP_ELE", 20, 30), ("cdc_Vaksx_Tko_g", 45, 56), ("cdc_DNBL_Exso9Q", 78, 90), ("cdc_tpBZkSPxX58", 73, 84), ("cdc_XDnyqgapbZM", 45, 56)],
+ "lab": [("cdc_rwdkVenedZQ", 11, 22), ("cdc_XqAtVDP_ELE", 51, 72), ("dvids_391346", 8, 22)],
+ "ops": [("cdc_DNBL_Exso9Q", 62, 73), ("cdc_XDnyqgapbZM", 56, 67), ("cdc_fHnw9W_GdaM", 44, 55)],
+ "heli": [("dvids_384510", 14, 55)],
+ "trace": [("cdc_rwdkVenedZQ", 60, 86), ("cdc_fHnw9W_GdaM", 34, 45), ("cdc_NkwJTYYCIbs", 8, 17)],
+ "wa": [("cdc_DNBL_Exso9Q", 34, 56), ("cdc_Vaksx_Tko_g", 0, 11), ("dvids_375113", 8, 55), ("cdc_fHnw9W_GdaM", 34, 45), ("cdc_DNBL_Exso9Q", 78, 90), ("cdc_XqAtVDP_ELE", 20, 30)],
+ "drc": [("cdc_tpBZkSPxX58", 73, 84), ("cdc_tpBZkSPxX58", 22, 33)],
+}
+POOL_OF = {"TBD_open": "field", "TBD_road": "field", "TBD_clinic": "field", "TBD_women": "field", "TBD_mystery1": "field", "TBD_mystery2": "field", "TBD_team": "ops", "TBD_flight": "heli",
+ "TBD_lab1": "lab", "TBD_heli": "heli", "TBD_river": "field", "TBD_lab2": "lab", "TBD_lab3": "lab", "TBD_cdc1": "lab", "TBD_em": "lab", "TBD_cotton": "field", "TBD_name1": "field",
+ "TBD_team2": "ops", "TBD_village": "trace", "TBD_porton": "lab", "TBD_bats": "field", "TBD_forest": "field", "TBD_wa1": "wa", "TBD_vax": "lab", "TBD_wa2": "drc"}
+MAPS = {  # placeholder -> map graphic (our own, labeled)
+ "TBD_map": dict(kicker="YAMBUKU · NORTHERN ZAIRE · 1976", title="ZAIRE, NOW THE DR CONGO", footer="SOURCE: WHO BULLETIN 1978 · MAP: KEPT ALIVE",
+   map=dict(bounds=[[10, -8], [36, 12]], highlight={180: "#0E3A35"}, rings=[dict(ll=[23.3, 1.1], r=44, n=3, d=0.4, color="#F2B33D")],
+            cities=[dict(ll=[23.3, 1.1], name="YAMBUKU", sub="MISSION HOSPITAL · 120 BEDS", d=0.3, color="#F2B33D"), dict(ll=[15.3, -4.3], name="KINSHASA", sub="CAPITAL", d=0.5, anchor="start")])),
+ "TBD_map2": dict(kicker="TWO OUTBREAKS · 1976", title="ZAIRE AND SUDAN", footer="SOURCE: WHO BULLETIN 1978 · BREMAN ET AL., 2016",
+   map=dict(bounds=[[10, -6], [38, 12]], highlight={180: "#0E3A35", 728: "#3A1C1C"}, arcs=[dict(from_=[23.3, 1.1], to=[29.5, 4.7])],
+            cities=[dict(ll=[23.3, 1.1], name="YAMBUKU", sub="ZAIRE · 318 CASES", d=0.3, color="#F2B33D", anchor="end"), dict(ll=[29.5, 4.7], name="NZARA · MARIDI", sub="SUDAN · 284 CASES", d=0.6, color="#FF5A4A")])),
+ "TBD_antwerp": dict(kicker="THE NUN'S BLOOD · SEPT. 28 – OCT. 13, 1976", title="KINSHASA TO ANTWERP, ATLANTA", footer="SOURCE: BREMAN ET AL., J INFECT DIS 2016",
+   map=dict(bounds=[[-100, -8], [32, 58]], highlight={180: "#0E3A35", 56: "#143A44", 826: "#143A44", 840: "#143A44"},
+            arcs=[dict(from_=[15.3, -4.3], to=[4.4, 51.2], d=0.3, bend=-0.15), dict(from_=[4.4, 51.2], to=[-1.7, 51.1], d=1.0, bend=0.2), dict(from_=[-1.7, 51.1], to=[-84.4, 33.8], d=1.6, bend=0.18)],
+            cities=[dict(ll=[15.3, -4.3], name="KINSHASA", d=0.2, anchor="start"), dict(ll=[4.4, 51.2], name="ANTWERP", sub="OCT. 5 SENT ON", d=0.5, anchor="end", dy=-60), dict(ll=[-1.7, 51.1], name="PORTON DOWN", sub="ARRIVED OCT. 5", d=1.1, anchor="end", dy=20), dict(ll=[-84.4, 33.8], name="ATLANTA · CDC", sub="OCT. 11–13", d=1.7, color="#F2B33D")])),
+ "TBD_sudan": dict(kicker="SOUTHERN SUDAN · 1976", title="NZARA AND MARIDI", footer="SOURCE: BREMAN ET AL., J INFECT DIS 2016 · CDC",
+   map=dict(bounds=[[22, 0], [36, 9]], highlight={728: "#3A1C1C", 180: "#0E3A35"}, rings=[dict(ll=[29.5, 4.7], r=44, n=3, d=0.4, color="#FF5A4A")],
+            cities=[dict(ll=[29.5, 4.64], name="NZARA", sub="FIRST DEATHS · JUNE 27", d=0.3, color="#FF5A4A", anchor="end"), dict(ll=[29.47, 4.92], name="MARIDI", sub="AUGUST 6", d=0.8, anchor="start", dy=-80)])),
+ "TBD_kin": dict(kicker="KINSHASA · 1976", title="THE CAPITAL DID NOT BURN", footer="SOURCE: BREMAN ET AL., J INFECT DIS 2016",
+   map=dict(bounds=[[10, -8], [28, 6]], highlight={180: "#0E3A35"}, arcs=[dict(from_=[23.3, 1.1], to=[15.3, -4.3], d=0.3, bend=-0.2)],
+            cities=[dict(ll=[23.3, 1.1], name="YAMBUKU", d=0.2, color="#F2B33D", anchor="end"), dict(ll=[15.3, -4.3], name="KINSHASA", sub="NO URBAN OUTBREAK", d=0.9, color="#6CF29A")])),
+}
+_rng = random.Random(13)
+_cur, _used_cl = {}, {}
+def _pick(pool, n, dur):
+    c = WIN[pool]; out = []
+    order = c[:]; _rng.shuffle(order) if False else None
+    for _ in range(n):
+        for k in range(len(c)):
+            idx = (_cur.get(pool, 0) + k) % len(c); clip, lo, hi = c[idx]; key = (clip, lo, hi)
+            at = _used_cl.get(key, lo)
+            if at + dur <= hi + 0.01:
+                _used_cl[key] = at + dur + 0.6; _cur[pool] = idx + 1; out.append((clip, round(at, 1))); break
+        else:
+            _cur[pool] = 0; clip, lo, hi = c[0]; out.append((clip, round(lo + _rng.random() * max(0, hi - lo - dur), 1)))
+    return out
+def _expand():
+    for i, (txt, shots, o) in enumerate(LINES):
+        sh0 = shots[0][0] if shots and not shots[0][0].startswith("g:") else None
+        if sh0 and sh0.startswith("TBD_"):
+            name = sh0; words = len(txt.split()); secs = words / 2.6
+            if name in MAPS:
+                m = dict(MAPS[name]); mp = dict(m["map"]); mp["arcs"] = [dict(a, **{"from": a["from_"]}) for a in mp.get("arcs", [])]
+                for a in mp["arcs"]: a.pop("from_", None)
+                m["map"] = mp
+                LINES[i] = (txt, [G("map", **m)], o); continue
+            pool = POOL_OF[name]; n = 1 if secs < 8 else 2 if secs < 15 else 3; dur = max(3.0, round(secs / n + 0.8, 1))
+            picks = _pick(pool, n, dur)
+            first = picks[0][0]; lab, kick = CL[first]; same = [p for p in picks if p[0] == first]
+            LINES[i] = (txt, [C(cl, st, mode="fit") for cl, st in picks], dict(o, tag=(lab, kick)))
+_expand()
+
 DISPLAY = [
  ("Moo-yem-bay Tahm-foon", "Muyembé-Tamfun"), ("Peter Pee-oh", "Peter Piot"), ("Vim Yah-kob", "Wim Jacob"), ("En-zah-ra", "Nzara"), ("Tan-dah-la", "Tandala"), ("Ma-ree-dee", "Maridi"), ("Boomba Zone", "Bumba Zone"),
  ("nineteen seventy-six", "1976"), ("nineteen seventy-seven", "1977"), ("nineteen seventy-nine", "1979"), ("twenty thirteen to twenty sixteen", "2013 to 2016"), ("twenty twenty-five", "2025"),

@@ -1,0 +1,49 @@
+{
+ "A": {
+  "left": {
+   "number": "5",
+   "label": "SYRINGES"
+  },
+  "right": {
+   "img": "img/forest.jpg",
+   "pos": "40% 40%",
+   "zoom": 1.25
+  },
+  "split": 0.4,
+  "tag": "OUTBREAK",
+  "line1": "ONE HOSPITAL",
+  "line2": "11 OF 17 STAFF DEAD",
+  "line2color": "red"
+ },
+ "B": {
+  "left": {
+   "q": [
+    "WHO",
+    "NAMED",
+    "EBOLA?"
+   ]
+  },
+  "right": {
+   "img": "img/forest.jpg",
+   "pos": "60% 55%",
+   "zoom": 1.6
+  },
+  "split": 0.46,
+  "tag": "YAMBUKU 1976",
+  "line2": "A RIVER 60 KM AWAY",
+  "line2color": "yellow"
+ },
+ "C": {
+  "left": {
+   "img": "img/forest.jpg",
+   "pos": "50% 50%",
+   "zoom": 1.0,
+   "cover": true
+  },
+  "split": 1,
+  "tag": "EBOLA 1976",
+  "line1": "280 DEAD IN 11 WEEKS",
+  "line2": "A VIRUS NO ONE KNEW",
+  "line2color": "red"
+ }
+}
