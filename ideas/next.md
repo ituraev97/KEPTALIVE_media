@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-01
+# Ideas for today — 2026-12-02
 
 Written automatically by the analytics dashboard. Verdict: Канал буксует: 15 загрузок за 7 дней дали 654 просмотра, Shorts с цифровыми заголовками собирают 0–16, а long (40 мин) — 1–2 просмотра; работают только истории с героем (Gza6ZUo-wTg — 979, score 24,78).
 
