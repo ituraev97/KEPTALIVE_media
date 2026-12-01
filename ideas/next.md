@@ -1,45 +1,45 @@
-# Ideas for today — 2026-11-30
+# Ideas for today — 2026-12-01
 
-Written automatically by the analytics dashboard. Verdict: 15 Shorts за 7 дней набрали 1 649 просмотров, хотя Gza6ZUo-wTg ранее набрал 979 (score 26,46); long — 1–2 просмотра, нового long нет с 25.11.
+Written automatically by the analytics dashboard. Verdict: Канал буксует: 15 загрузок за 7 дней дали 654 просмотра, Shorts с цифровыми заголовками собирают 0–16, а long (40 мин) — 1–2 просмотра; работают только истории с героем (Gza6ZUo-wTg — 979, score 24,78).
 
 ## 20261129-keptalive-1 · P1 · short
 **1976: How a Handful of Doctors Stopped the First Ebola Outbreak #shorts**
 
-Why: Свежие новости: Al Jazeera (10,6 ч) — «Ebola deaths surpass 6,000 in DR Congo’s worst outbreak», ABC (10 ч); тема эпидемии и жизней на кону.
+Why: Новости 8–19 ч назад (AP, NBC, DW): вспышка Эболы в ДРК превысила 6 000 смертей и «растёт экспоненциально» (ООН).
 Evidence: —
 
-## 20261128-keptalive-1 · P1 · long
-**Horrors of Civil War Medicine: What Surgeons Actually Knew in 1863**
+## 20261201-keptalive-2 · P1 · long
+**Yambuku, 1976: The Doctors Who Flew Into an Unknown Virus**
 
-Why: У Paul McAllister XwCvd62JAmU — 507 тыс., xM_zcyfd4Ac — 104 тыс.; наш Short Gza6ZUo-wTg о ранах Гражданской войны — 979 (score 26,46); по указанию владельца следующий прогон — LONG.
-Evidence: https://youtu.be/XwCvd62JAmU, https://youtu.be/xM_zcyfd4Ac, https://youtu.be/Gza6ZUo-wTg
+Why: Тот же сигнал (Эбола ДРК >6 000, новости ≤19 ч) + конкурент History of Infections «The 10 Diseases Your Grandparents Feared Most» — outlier 7,65.
+Evidence: https://youtu.be/SqrUsSLlW_4
 
-## 20261129-keptalive-3 · P2 · short
-**Measles in the Civil War: Why It Killed Thousands of Soldiers #shorts**
+## 20261130-keptalive-5 · P2 · short
+**Polio Patients Lived Inside This Machine. Some for Decades #shorts**
 
-Why: Свежая новость WKRC (42,4 ч): «Measles outbreak accelerates in Ohio; 1 week total nearly matches all of last year».
-Evidence: —
+Why: Поиск канала: «iron lung» 7, «polio» 5 — запросы уже приводят зрителей; формат «образ + человек» работает (Gza6ZUo-wTg score 24,78).
+Evidence: https://youtu.be/Gza6ZUo-wTg
 
 ## 20261128-keptalive-3 · P2 · short
 **Vietnam: How Dustoff Helicopters Got the Wounded to Surgery Fast #shorts**
 
-Why: Продолжение лучшего «образного» Short l3i7edbKDyo (раненые снаружи вертолёта в Корее) — 459, score 12,41.
+Why: Продолжение рабочего Short l3i7edbKDyo (Korea, раненые снаружи вертолёта) — score 11,62.
 Evidence: https://youtu.be/l3i7edbKDyo
 
-## 20261130-keptalive-5 · P3 · short
-**Polio Patients Lived Inside This Machine. Some for Decades #shorts**
+## 20261128-keptalive-4 · P3 · short
+**He Refused to Carry a Rifle. He Still Earned the Medal of Honor — Not Desmond Doss #shorts**
 
-Why: Поисковые запросы канала: «iron lung» (7), «polio» (5); прорыв History of Infections SqrUsSLlW_4 «The 10 Diseases Your Grandparents Feared Most» (outlier 11,62, 9 ч).
-Evidence: https://youtu.be/SqrUsSLlW_4
+Why: Short про Desmond Doss fRsCTyIbp0Q — hot 7,49, лучший за неделю; продолжение того же героя-паттерна.
+Evidence: https://youtu.be/fRsCTyIbp0Q
 
 ## What works on this channel now
-- Gza6ZUo-wTg «Sabres and Bayonets: 922 Recorded Wounds. Gunshot: 245,790» — 979, score 26,46: резкий контраст двух чисел.
-- l3i7edbKDyo «Korea: Wounded Soldiers Rode Outside the Helicopter» — 459 (12,41); InrMRHvksYM (спасатели Coast Guard) — 309 (8,35); fRsCTyIbp0Q (Desmond Doss) — 296 (8,0). Яркий образ или конкретный человек.
-- Ранние Shorts о гриппе 1918 года (Metricool, 07.11) — 1 108–1 230 просмотров.
+- Gza6ZUo-wTg «Sabres and Bayonets: 922 Recorded Wounds. Gunshot: 245,790» — 979, score 24,78.
+- l3i7edbKDyo «Korea: Wounded Soldiers Rode Outside the Helicopter» — 459, score 11,62; fRsCTyIbp0Q «Desmond Doss Refused a Rifle. He Saved About 75 Men» — 296, hot 7,49.
+- Паттерн: конкретный образ/человек + действие; поиск (1 092) — «tourniquet», «iron lung», «blood bank», «polio».
 
 ## What does not work
-- Shorts-«таблицы» с долями: 92Z14fmPsXI «43 in 100…» — 6, TJJ1Fbn7mwg «80-85%…» — 8, 0SIHUpV8Y48 — 6, jKWp0Kobeow — 0.
-- Long 40+ мин: MPX0ZAizBjo (2 556 с) — 2, pEBuGcRKNtg — 1; в последнем замеренном long 45% хронометража — застывшая картинка.
+- Статистические заголовки: ysnQb_m2dB8 «Measles Deaths per 1,000, Civil War 2.02 vs WWI 0.63» — 0, WRJzNQgrbWY (typhoid per 1,000) — 6, 92Z14fmPsXI — 7.
+- Long 40+ мин: MPX0ZAizBjo — 2 просмотра, pEBuGcRKNtg — 1; часы long за год — 2,7.
 
 ## Fix
-Прекратить Shorts-«таблицы» долей (92Z14fmPsXI — 6, TJJ1Fbn7mwg — 8, 0SIHUpV8Y48 — 6).
+Переименовать ysnQb_m2dB8 (0 просмотров) в «Measles Swept Through Civil War Camps. Here's Why It Was So Deadly» — корь сейчас в новостях (1 707 случаев в Пенсильвании).
