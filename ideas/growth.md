@@ -118,6 +118,7 @@ How: `python3 tools/cinema/tts_client.py request-spec <RUN> spec.json --creds /t
 - 42.6 minutes long — aim for 10–15
 
 ## This channel
+- OWNER 2026-12-01: long videos are back — always one long in the pipe (two-run long: START = research+script+order relay voice; next run FINISH = build+finalize+upload). Official pages (army.mil, cdc.gov, nps.gov, nlm, history.army.mil) via tools/cinema/web_client.py (server WEB RELAY). Never repeat a topic already in episodes/.
 - NO LONG VIDEO SINCE 2026-11-25 (owner 2026-11-30). The LONG/OFF cadence check read Metricool — YouTube posts are no longer there: use `upload_client.py schedule keptalive` instead. Next run = LONG run unless a long is scheduled (not held) for today/tomorrow. Long videos get 1–5 views: keep them 15–25 min, not 40–50 (token budget + retention).
 - QA 2026-11-29: music is only 2–3 dB under the voice — lower it ~12 dB (mixcheck must PASS); text-card-only Shorts with the bottom half empty → add real footage/scans filling the frame; scans must be readable; headlines never cut off; fix the scan-stitching bug (two offset copies overlapping).
 - MUSIC TOO LOUD (measured 2026-11-29 on the latest long video): the background is only 8.1 dB under the narration (target ≥ 15 dB while speaking, mixcheck.py ≥ 12). Lower the music bed by ~6 dB and duck it harder under the voice in this channel's mix script before the next video.
