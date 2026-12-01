@@ -1,32 +1,37 @@
 #!/usr/bin/env python3
-"""Directed narration with Kokoro. usage: tts_ep.py <episode_dir> [voice]
-Each line's opts['kind'] sets tempo (calm|punch|tense|slow|drive|question); sentences are synthesized
-separately and joined with short natural pauses, so the read is not one flat monotone stream.
-Writes <ep>/vo/raw_NN.wav (skips existing). Base speed: TTS_SPEED (default 0.98). Voice processing: vfx.py."""
-import sys, os, re, importlib.util, numpy as np, soundfile as sf, librosa
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import vfx
-ep = os.path.abspath(sys.argv[1])
-spec = importlib.util.spec_from_file_location("episode", os.path.join(ep, "episode.py")); E = importlib.util.module_from_spec(spec); spec.loader.exec_module(E)
-voice = sys.argv[2] if len(sys.argv) > 2 else getattr(E, "META", {}).get("voice", vfx.VOICE)
-from kokoro_onnx import Kokoro
-M = os.environ.get("KOKORO_DIR", "/home/claude/tts")
-k = Kokoro(f"{M}/kokoro-v1.0.onnx", f"{M}/voices-v1.0.bin")
-BASE = float(os.environ.get("TTS_SPEED", "0.98"))
-SPEED = {"calm": 1.0, "punch": 0.93, "tense": 1.0, "slow": 0.9, "drive": 1.0, "question": 0.96}
-PAUSE = {"calm": .28, "punch": .42, "tense": .22, "slow": .5, "drive": .18, "question": .4}
-os.makedirs(f"{ep}/vo", exist_ok=True)
-tot = 0
-for i, (t, shots, o) in enumerate(E.LINES, 1):
-    f = f"{ep}/vo/raw_{i:02d}.wav"
-    if not os.path.exists(f):
-        kind = o.get("kind", "calm"); parts = []
-        sents = [s for s in re.split(r"(?<=[.!?])\s+", t.strip()) if s]
-        for j, s in enumerate(sents):
-            sp = BASE * SPEED[kind] * (0.95 if s.endswith("?") else 1.0) * (0.94 if len(s.split()) <= 4 else 1.0)  # short punch lines land slower
-            a, sr = k.create(s, voice=voice, speed=sp, lang="en-us")
-            a, _ = librosa.effects.trim(a, top_db=38)
-            parts.append(a)
-            if j < len(sents) - 1: parts.append(np.zeros(int(sr * PAUSE[kind]), dtype=np.float32))
-        sf.write(f, vfx.process(np.concatenate(parts), sr), sr)
-    a, sr = sf.read(f); tot += len(a) / sr
-print("speech seconds:", round(tot, 1))
+"""Long-video narration = Chatterbox Turbo via the TTS relay, channel voice `keptalive` (owner 2026-11-29: Kokoro retired).
+  python3 pipeline/tts_ep.py request <RUN> <episode_dir> [--hint "Names"]   # order the voice as soon as LINES are final
+  python3 pipeline/tts_ep.py fetch   <RUN> <episode_dir> [--timeout 7200]   # wait + unzip -> <ep>/vo/raw_NN.wav
+  python3 pipeline/tts_ep.py check   <episode_dir>                          # all raw_NN.wav present? prints speech seconds
+A long (~120 lines) takes ~1–2 h on the relay: request it early, it may be fetched by the NEXT run (two-run long).
+Never edit LINES after `request` (lines and wavs would no longer match). Drive creds: /tmp/drive_creds.json.
+build_ep.py turns vo/raw_NN.wav into vo/l_NN.wav (EQ/compressor/loudnorm) — unchanged."""
+import sys, os, json, subprocess, importlib.util, argparse
+P = os.path.dirname(os.path.abspath(__file__)); TC = os.path.join(P, "..", "tools", "cinema", "tts_client.py")
+CREDS = os.environ.get("DRIVE_CREDS", "/tmp/drive_creds.json")
+TONE = {"calm": "calm", "slow": "calm", "punch": "normal", "tense": "normal", "drive": "normal", "question": "normal"}
+
+def lines(ep):
+    spec = importlib.util.spec_from_file_location("episode", os.path.join(ep, "episode.py"))
+    E = importlib.util.module_from_spec(spec); spec.loader.exec_module(E); return E
+
+ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["request", "fetch", "check"]); ap.add_argument("a"); ap.add_argument("b", nargs="?")
+ap.add_argument("--hint", default=""); ap.add_argument("--timeout", default="7200"); a = ap.parse_args()
+if a.cmd == "check":
+    ep = os.path.abspath(a.a); E = lines(ep); import soundfile as sf; tot = 0; miss = []
+    for i in range(1, len(E.LINES) + 1):
+        f = f"{ep}/vo/raw_{i:02d}.wav"
+        if os.path.exists(f): info = sf.info(f); tot += info.frames / info.samplerate
+        else: miss.append(i)
+    print("speech seconds:", round(tot, 1), "| missing lines:", miss or "none"); sys.exit(1 if miss else 0)
+run, ep = a.a, os.path.abspath(a.b); E = lines(ep)
+if a.cmd == "request":
+    L = E.LINES
+    spec = {"vo": {"lines": [t for t, _, _ in L], "names": [f"raw_{i:02d}.wav" for i in range(1, len(L) + 1)],
+                   "tones": [TONE.get(o.get("kind", "calm"), "normal") for _, _, o in L], "tempo": 1.0, "speed": 1.0}}
+    sp = os.path.join(ep, "tts_spec.json"); json.dump(spec, open(sp, "w"), indent=1)
+    hint = a.hint or getattr(E, "META", {}).get("hint", "")
+    sys.exit(subprocess.call([sys.executable, TC, "request-spec", run, sp, "--creds", CREDS, "--voice", "keptalive"] + (["--hint", hint] if hint else [])))
+r = subprocess.call([sys.executable, TC, "wait", run, ep, "--creds", CREDS, "--timeout", a.timeout])
+if r: sys.exit(r)
+sys.exit(subprocess.call([sys.executable, __file__, "check", ep]))

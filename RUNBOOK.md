@@ -4,6 +4,11 @@ Run notes go to RUNBOOK_NOTES.md (append there, never here). Promote a note into
 > - Thumbnails v6 (section "Thumbnails v6" near the end): thumb_A and thumb_B are made with `tools/thumbkit/thumbkit.py` + AI pictures from `tools/img_client.py` (request them at the START of the run); only thumb_C uses this channel's old generator. Every run must at least request the AI pictures; if they do not arrive in time, say so in the report.
 > - EMOTION FIRST: every thumbnail shows a strong emotion (rage, shock, fear, disbelief) — never a calm face; the AI may only re-light a real face, never change it.
 > - Promise rule + subtitles + minimal bleeps (section "Promise, clips & subtitles" at the end).
+> - **LONG VIDEOS BACK — OWNER 2026-12-01 ("нужно выкладывать видосы"; overrides "Long-video cadence", Format v3 length/hosting and every line that lets a run skip the long):**
+>   1. **Always one long in the pipe (two-run long).** Every run first checks `episodes/` for a long in progress (`episode.py` + `tts_spec.json`, no `upload.json`). If there is one → FINISH it this run: `python3 pipeline/tts_ep.py fetch <RUN> $EP`, footage `wait`, graphics, `build_ep.py`, finish, `python3 tools/cinema/finalize.py` (must PASS), upload via `tools/cinema/upload_client.py` (publishAt = next free day 13:00 ET), write `$EP/upload.json` with the videoId. Then START the next long (step 2). If none is in progress → START one. Result: a long every ~2 days, and no run has to research + voice + build a long before 13:00 ET.
+>   2. **START = research + script + orders only:** pick the topic (ideas/next.md P1 for long; NEVER a topic already covered in `episodes/` or `topics.md` — take the next idea instead), fetch sources, write `episode.py` (10–15 min, ~1,600–2,300 words, per ideas/growth.md), order the voice `python3 pipeline/tts_ep.py request <RUN> $EP --hint "<names>"` (Chatterbox Turbo, voice `keptalive`; Kokoro is gone from the pipeline) and the footage `tools/footage_client.py request`, commit the episode folder. The next run finishes it.
+>   3. **Official sources ARE reachable now:** cloud WebFetch cannot open army.mil / cdc.gov / nps.gov / nlm / history.army.mil, so use the server relay: `python3 tools/cinema/web_client.py get <RUN>-src /home/claude/src URL1 URL2 ... --creds /tmp/drive_creds.json` (≤ 30 URLs, ~2–5 min) → one .txt per page with `URL / FETCHED_FROM / VIA`. Cite the official URL in sources.md; when VIA = wayback also list the FETCHED_FROM archive copy. "Official page unreachable" is no longer a reason to skip a long or a Short — only a page that comes back FAIL from the relay is.
+>   4. Long = YouTube upload relay only (no Drive/Metricool hosting). Shorts cadence unchanged (max 2/day); the 18:00 Short on a long's publish day is its trailer.
 > - VOICE PACE (owner 2026-11-24: "the voice speeds up and talks too fast"): long-form narration is NEVER sped up — `speed`/`tempo`/`tempos` ≤ 1.0 for the long video (the relay now clamps long-form to 1.0 and Shorts to 1.10). Target 150–165 words per minute: budget ≈ 155 words per minute of narration when you size the script, short sentences, commas where a speaker breathes; do not cram to hit a duration — cut words instead.
 
 
@@ -143,7 +148,7 @@ mkdir -p /home/claude/clips && cp /home/claude/keptalive_media/clips.json /home/
 EP=/home/claude/keptalive_media/episodes/NNN-slug; P=/home/claude/keptalive_media/pipeline; CL=/home/claude/clips
 W=/home/claude/keptalive_media/tools/waitfor.sh
 bg() { n=$1; shift; setsid nohup bash -c "$*; echo EXIT \$?" > $EP/$n.log 2>&1 < /dev/null & echo $! > $EP/$n.pid; }
-bg tts   "python3 $P/tts_ep.py $EP"      # am_fenrir + processing (vfx.py) — the channel voice, do not change
+bg tts   "python3 $P/tts_ep.py fetch $RUN $EP"   # relay voice ordered in the START run (tts_ep.py request); Kokoro retired
 bash $W $EP/tts.log "^speech seconds:|^EXIT |Traceback" 540 $(cat $EP/tts.pid)
 bg gfx   "cd $P && python3 make_gspec.py $EP && node graphics.mjs $EP/gspec.json $EP/gfx"   # may run in parallel with tts
 bash $W $EP/gfx.log "^EXIT |Error" 540 $(cat $EP/gfx.pid)
