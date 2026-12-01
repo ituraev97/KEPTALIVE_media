@@ -1,0 +1,178 @@
+# KEPT ALIVE · OUTBREAK 013 — Yambuku, 1976: How the First Ebola Outbreak Was Found, Named and Stopped
+# Each entry: (vo_text, shots, opts). shot: C(clip, start, mode="fit"|"fill", fy=..) | G(graphic, **opts)
+# opts: gap (sec after line), tag (lower third: headline, kicker), kind (calm|punch|tense|slow|drive|question)
+# Facts: WHO Bulletin 1978 (International Commission report), Breman et al. J Infect Dis 2016 (PMC5050466), CDC outbreak table, WHO Ebola fact sheet.  See sources.md.
+# No patient is named. No patients, bodies or illness on screen. Footage honesty is set in FOOTAGE.md (shots are placeholders until clips.json is final).
+C = lambda i, s, **k: (str(i), s, k)
+G = lambda name, **k: ("g:" + name, 0, k)
+CASE = "OUTBREAK · 013"
+S = "<span style=\"color:#2BB3A3\">{}</span>"
+SRC_WHO = "SOURCE: WHO BULLETIN 1978 · INTERNATIONAL COMMISSION REPORT"
+SRC_JID = "SOURCE: BREMAN ET AL., J INFECT DIS 2016"
+
+LINES = [
+ # ---------------- COLD OPEN ----------------
+ ("In September nineteen seventy-six, a hospital in the rainforest of central Africa had five syringes. Five. That was all it used for every injection it gave.",
+  [C("TBD_open", 1.0)], dict(kind="punch")),
+ ("They were used again and again, and only now and then rinsed. Within four weeks, eleven of the hospital's seventeen staff were dead, and nobody knew what was killing them.",
+  [C("TBD_open", 8.0)], dict(kind="tense")),
+ ("This is the story of how a disease with no name was found, named, and stopped, in less than eleven weeks. The first Ebola outbreak.",
+  [G("title", kicker=CASE, title="YAMBUKU", sub="THE FIRST " + S.format("EBOLA") + " OUTBREAK", size=230)], dict(kind="drive", gap=2.0)),
+
+ # ---------------- I. THE MISSION HOSPITAL ----------------
+ ("Start with the hospital.",
+  [G("chapter", case="AUGUST 1976", n="I", t="THE HOSPITAL")], dict(gap=1.0, kind="calm")),
+ ("The Yambuku Mission Hospital had one hundred twenty beds, in northern Zaire. Zaire is the country we now call the Democratic Republic of the Congo.",
+  [C("TBD_map", 1.0)], dict(kind="calm")),
+ ("On August twenty-sixth, a school headmaster came to its outpatient clinic with chills and a fever. He had just come back from a two-week trip through northern Zaire. Along the road, he had bought antelope meat and smoked monkey meat.",
+  [C("TBD_road", 1.0)], dict(kind="calm")),
+ ("It looked like malaria. So he got the standard treatment, an injection of chloroquine. His fever eased, and for a few days he seemed better.",
+  [C("TBD_clinic", 1.0)], dict(kind="normal")),
+ ("That same week, on August twenty-eighth, another man was admitted with a nosebleed, dysentery and fever. He stayed two days, and then he left. The village he named as his home had never heard of him.",
+  [C("TBD_road", 9.0)], dict(kind="tense")),
+ ("Injections were routine there. Patients wanted them. Staff gave them for many things, including vitamins for pregnant women. Five glass syringes and metal needles served the outpatient clinic, the wards, the prenatal clinic and the village visits.",
+  [G("steps", kicker="YAMBUKU MISSION HOSPITAL · 1976", title="FIVE SYRINGES", items=[["OUTPATIENT CLINIC", "Same syringes"], ["MEDICAL WARDS", "Same syringes"], ["PRENATAL CLINIC", "Same syringes"], ["VILLAGE VISITS", "Same syringes"]],
+     footer=SRC_JID)], dict(kind="drive")),
+ ("A week later, the headmaster's fever came back, with a terrible headache and bleeding from his intestines. He died on September sixth. By then, other patients who had been given injections at the hospital were falling sick in the same way.",
+  [C("TBD_clinic", 9.0)], dict(kind="tense")),
+ ("The World Health Organization's report on the outbreak says it plainly. Almost every case was a person who had received an injection at the hospital, or had close contact with a sick person.",
+  [G("doc", header="WORLD HEALTH ORGANIZATION · BULLETIN · 1978", title="EBOLA HAEMORRHAGIC FEVER IN ZAIRE, 1976", tsize=64, body="Almost all cases had received injections at the hospital or had close contact with another case.",
+     source=SRC_WHO)], dict(kind="calm")),
+ ("Women between fifteen and twenty-nine were hit hardest. The reason was the prenatal clinic, where they received injections.",
+  [C("TBD_women", 1.0)], dict(kind="calm")),
+
+ # ---------------- II. THE MYSTERY ----------------
+ ("Then the hospital started to empty.",
+  [G("chapter", case="SEPTEMBER 1976", n="II", t="THE MYSTERY")], dict(gap=1.0, kind="calm")),
+ ("Patients were fleeing. Staff were falling ill. The first alert came from Doctor Ngoy Mushola, the chief medical officer of the Boomba Zone, who reached Yambuku on September fifteenth.",
+  [C("TBD_mystery1", 1.0)], dict(kind="tense")),
+ ("His report to the capital, Kinshasa, was the first to describe the mystery disease. Fever, headache, stomach pain, and bleeding. From September fifth to the twenty-second, he counted thirty cases and twenty-two deaths.",
+  [G("stat", a="22", b="DEATHS COUNTED, SEPT. 5–22, 1976, BY THE BUMBA ZONE'S CHIEF MEDICAL OFFICER", c="LATER STUDIES FOUND MORE THAN 120 CASES · " + SRC_JID)], dict(kind="drive")),
+ ("He was undercounting. Later studies found more than one hundred twenty cases in those weeks, and more than half were tied to injections.",
+  [C("TBD_mystery2", 1.0)], dict(kind="tense")),
+ ("On September twenty-third, a national team traveled from Kinshasa, led by a microbiologist, Jean-Jacques Moo-yem-bay Tahm-foon. Their first guess was typhoid or yellow fever.",
+  [C("TBD_team", 1.0)], dict(kind="normal")),
+ ("They took liver samples from three nurses who had died. And they took a sick Belgian nun, a midwife who had been delivering babies, back to the capital. Two commercial flights, with another sister and a priest.",
+  [C("TBD_flight", 1.0)], dict(kind="calm")),
+ ("In Kinshasa, the tests for yellow fever were inconclusive. On September twenty-eighth, just before the nun died, a Belgian doctor took one more sample of her blood.",
+  [C("TBD_lab1", 1.0)], dict(kind="slow")),
+ ("In early October, a helicopter team of Belgian and French doctors flew to Yambuku. Their advice was drastic. Close the hospital. And put the whole Bumba Zone, two hundred seventy-five thousand people, under strict quarantine.",
+  [C("TBD_heli", 1.0)], dict(kind="drive")),
+ ("The advice was accepted. Airplanes stopped landing. People stopped moving between villages. Riverboats were forbidden to dock along the Zaire River.",
+  [C("TBD_river", 1.0)], dict(kind="tense")),
+ ("By the end, thirteen of the hospital's seventeen staff had fallen ill. Eleven of them were dead.",
+  [G("phases", kicker="YAMBUKU MISSION HOSPITAL STAFF · 1976", title="THE STAFF", left=dict(label="STAFF", num="17", desc="PEOPLE"),
+     right=dict(label="DIED", num="11", desc="STAFF MEMBERS"), active=1, footer=SRC_JID)], dict(kind="slow", gap=0.8)),
+
+ # ---------------- III. THE BROKEN VIAL ----------------
+ ("Meanwhile, the nun's blood was crossing the world.",
+  [G("chapter", case="SEPT. 29 – OCT. 14, 1976", n="III", t="THE BROKEN VIAL")], dict(gap=1.0, kind="calm")),
+ ("It reached the Institute of Tropical Medicine in Antwerp, Belgium, on September twenty-ninth. The vial had broken on the way. A piece of her liver arrived the next day.",
+  [C("TBD_antwerp", 1.0)], dict(kind="tense")),
+ ("A young microbiologist named Peter Pee-oh and two colleagues put the samples into cell cultures. The cells began to die. Then an electron microscopist, Vim Yah-kob, looked at what was inside them.",
+  [C("TBD_lab2", 1.0)], dict(kind="drive")),
+ ("It looked like Marburg virus, a known and feared killer. So the World Health Organization gave an order. Send everything, immediately, to a laboratory built to hold the deadliest viruses.",
+  [G("doc", header="WORLD HEALTH ORGANIZATION · OCTOBER 1976", title="SEND ALL SPECIMENS NOW", tsize=80, body="Antwerp is told to ship to Porton Down, in Britain. Some samples go on to the CDC in Atlanta.",
+     source=SRC_JID)], dict(kind="drive")),
+ ("There was one more problem. In Antwerp, and in Paris, scientists had worked on an open bench. Lab coats, gloves, and bleach. A thermos arrived in Paris from Kinshasa, and a test tube inside it broke.",
+  [C("TBD_lab3", 1.0)], dict(kind="tense")),
+ ("In Atlanta, Patricia Webb, James Lange and Karl Johnson had almost nothing to work with. A few drops of serum from a recovered patient, squeezed from a black cotton plug in a broken test tube.",
+  [C("TBD_cdc1", 1.0)], dict(kind="calm")),
+ ("They tested it against a known Marburg virus. The survivor's blood did not react. It reacted only to the new virus. On October thirteenth, photographs were taken of a virus nobody had ever seen.",
+  [C("TBD_em", 1.0)], dict(kind="drive")),
+ ("It looked like Marburg. It was not Marburg. It was something new.",
+  [C("TBD_em", 9.0)], dict(kind="punch", gap=1.0)),
+
+ # ---------------- IV. TWO OUTBREAKS ----------------
+ ("And it was not alone.",
+  [G("chapter", case="JUNE – NOVEMBER 1976", n="IV", t="TWO OUTBREAKS")], dict(gap=1.0, kind="calm")),
+ ("In late September, the World Health Organization learned of a similar disease killing people in southern Sudan. It had started even earlier, on June twenty-seventh, in the town of En-zah-ra.",
+  [C("TBD_sudan", 1.0)], dict(kind="tense")),
+ ("Many of the first victims worked in a cotton factory, where bats hung from the rafters. The disease then spread to the town of Ma-ree-dee, mostly through hospitals and close contact. Many health workers were infected.",
+  [C("TBD_cotton", 1.0)], dict(kind="calm")),
+ ("In the factory's cloth room, thirty-seven percent of the workers were infected. The Sudan outbreak would sicken two hundred eighty-four people.",
+  [C("TBD_cotton", 9.0)], dict(kind="calm")),
+ ("Were the two outbreaks connected? Investigators looked hard for a link, and found none. A traveler could cover the distance in four days. But the two viruses turned out to be different.",
+  [C("TBD_map2", 1.0)], dict(kind="question")),
+ ("The numbers showed it. In Zaire, two hundred eighty of three hundred eighteen patients died. In Sudan, one hundred fifty-one of two hundred eighty-four.",
+  [G("phases", kicker="1976 · TWO DIFFERENT VIRUSES", title="DEATHS AMONG CASES", left=dict(label="ZAIRE · 318 CASES", num="88%", desc="DIED"),
+     right=dict(label="SUDAN · 284 CASES", num="53%", desc="DIED"), active=0, footer="SOURCES: WHO BULLETIN 1978 · BREMAN ET AL., J INFECT DIS 2016")], dict(kind="drive")),
+
+ # ---------------- V. THE NAME ----------------
+ ("The virus needed a name.",
+  [G("chapter", case="OCTOBER 1976 – 1977", n="V", t="A NAME")], dict(gap=1.0, kind="calm")),
+ ("Karl Johnson, the scientific director of the International Commission, wanted to make sure the people of Yambuku would not be stigmatized. A village should not be remembered as the home of a plague.",
+  [C("TBD_name1", 1.0)], dict(kind="calm")),
+ ("So he looked at the map and picked a river. The Ebola River, about sixty kilometers from Yambuku, and not even in the outbreak area. The Commission accepted the name in Kinshasa. A meeting in London in nineteen seventy-seven accepted it too.",
+  [C("TBD_map", 6.0)], dict(kind="drive")),
+ ("That is why a disease from Yambuku carries the name of a river it never touched.",
+  [C("TBD_river", 8.0)], dict(kind="slow", gap=0.8)),
+
+ # ---------------- VI. ELEVEN WEEKS ----------------
+ ("Now the outbreak had to be stopped.",
+  [G("chapter", case="OCTOBER – NOVEMBER 1976", n="VI", t="ELEVEN WEEKS")], dict(gap=1.0, kind="calm")),
+ ("On October eighteenth, an International Commission gathered in Kinshasa. Scientists from Zaire, Belgium, France, Britain, South Africa and the United States. Several of them knew smallpox eradication.",
+  [C("TBD_team2", 1.0)], dict(kind="drive")),
+ ("Teams searched about five hundred fifty villages, house by house. They found cases in fifty-five of them.",
+  [G("stat", a="55", b="OF ABOUT 550 VILLAGES SEARCHED HOUSE BY HOUSE HAD CASES", c=SRC_WHO)], dict(kind="drive")),
+ ("The measures sound simple. Isolate every sick person. Bury the dead quickly. Trace everyone who had contact. And the communities accepted them.",
+  [C("TBD_village", 1.0)], dict(kind="tense")),
+ ("The virus turned out to be less contagious than anyone feared. Family members of a sick person caught it about five percent of the time. The highest risk, about twenty percent, was among spouses, parents, children, brothers and sisters.",
+  [G("cards3", kicker="HOW OFTEN FAMILY MEMBERS CAUGHT IT", title="SECONDARY ATTACK RATE", cards=[dict(h="5%", t="All household contacts"), dict(h="20%", t="Closest relatives: spouse, parent, child, sibling"), dict(h="38", t="Confirmed survivors")],
+     footer=SRC_WHO)], dict(kind="calm")),
+ ("Blood tests later found only thirty-eight survivors, and several of them had barely been sick at all. That hinted the virus had been in the area before.",
+  [C("TBD_village", 9.0)], dict(kind="calm")),
+ ("In Kinshasa, an infected health worker moved around the city freely for at least forty-eight hours. Everyone expected a second outbreak. It never came. Staff at the hospital were kept from moving about for three weeks.",
+  [C("TBD_kin", 1.0)], dict(kind="tense")),
+ ("Doctors also tried the one idea they had. They collected blood plasma from survivors, hoping it carried protection. In November, a worker at the Porton Down laboratory was stuck by a needle with infected material.",
+  [C("TBD_porton", 1.0)], dict(kind="calm")),
+ ("The worker got an experimental drug, interferon, and two units of survivor plasma shipped urgently from Zaire. The worker recovered. Whether the plasma helped, nobody knows.",
+  [C("TBD_porton", 9.0)], dict(kind="calm")),
+ ("When it was over, there had been three hundred eighteen cases, and two hundred eighty deaths. Eighty-eight percent. And the outbreak was stopped in less than eleven weeks.",
+  [G("stat", a="280", b="DEATHS AMONG 318 CASES · STOPPED IN LESS THAN 11 WEEKS", c="YAMBUKU, ZAIRE · 1976 · " + SRC_JID)], dict(kind="drive", gap=0.8)),
+
+ # ---------------- VII. WHAT IT LEFT ----------------
+ ("What did they leave behind?",
+  [G("chapter", case="1976 – TODAY", n="VII", t="WHAT IT LEFT")], dict(gap=1.0, kind="calm")),
+ ("Two rules from that autumn are still used. A maximum incubation period of twenty-one days. And a forty-two-day quarantine for a population that was exposed.",
+  [G("phases", kicker="RULES FROM 1976 STILL IN USE", title="21 AND 42", left=dict(label="MAXIMUM INCUBATION", num="21", desc="DAYS"),
+     right=dict(label="QUARANTINE OF EXPOSED POPULATION", num="42", desc="DAYS"), active=1, footer=SRC_JID)], dict(kind="drive")),
+ ("They also left a question nobody could answer. Where did the virus come from? The teams collected insects, rodents, pigs, antelopes and bats. None of them grew the virus.",
+  [C("TBD_bats", 1.0)], dict(kind="question")),
+ ("In nineteen seventy-nine, a new team sampled more than sixteen hundred animals, including four hundred sixty-three bats. Every test was negative. The World Health Organization says today that fruit bats are thought to be the natural hosts.",
+  [C("TBD_forest", 1.0)], dict(kind="calm")),
+ ("And in nineteen seventy-seven, one more case turned up in the village of Tan-dah-la, in the same country, with no known link to Yambuku. The virus, investigators concluded, was already living in the region.",
+  [C("TBD_forest", 9.0)], dict(kind="tense")),
+ ("Then came twenty thirteen to twenty sixteen, in West Africa. More than eleven thousand deaths, among more than twenty-eight thousand cases. In nineteen seventy-six, it took about five weeks to raise an international alert. In Guinea, it took more than twelve.",
+  [C("TBD_wa1", 1.0)], dict(kind="tense")),
+ ("The scientists who were there in nineteen seventy-six wrote a review of the lessons. One warning has not gone away. Contaminated injections, they write, remain a constant danger.",
+  [G("quote", q="Contaminated injections, as occurred in 1976, remain a constant danger.", w="BREMAN ET AL. · JOURNAL OF INFECTIOUS DISEASES · 2016")], dict(kind="slow")),
+ ("Today there are two licensed vaccines against Ebola virus disease, and two antibody treatments that the World Health Organization recommends.",
+  [C("TBD_vax", 1.0)], dict(kind="calm")),
+ ("In September twenty twenty-five, the Democratic Republic of the Congo declared its sixteenth outbreak since that first one. It was declared over on December first, with forty-five deaths.",
+  [C("TBD_wa2", 1.0)], dict(kind="calm")),
+ ("Five syringes. A broken vial. A few drops of serum on a cotton plug. That is how the world first met a virus it had never seen, and how a few scientists, at open benches, named it.",
+  [C("TBD_em", 15.0)], dict(kind="slow", gap=1.0)),
+ ("Next on KEPT ALIVE: more stories about how medicine keeps people alive. Subscribe so you don't miss them.",
+  [G("stat", a="SUBSCRIBE", b="REAL MEDICINE · REAL FOOTAGE", c="KEPT ALIVE")], dict(kind="calm", gap=0.8)),
+ ("For education only. This is not medical advice. If you have a health concern, talk to a doctor.",
+  [G("end", label="KEPT ALIVE · OUTBREAK 013", stamp="EBOLA 1976")], dict(kind="calm", gap=2.6)),
+]
+
+DISPLAY = [
+ ("Moo-yem-bay Tahm-foon", "Muyembé-Tamfun"), ("Peter Pee-oh", "Peter Piot"), ("Vim Yah-kob", "Wim Jacob"), ("En-zah-ra", "Nzara"), ("Tan-dah-la", "Tandala"), ("Ma-ree-dee", "Maridi"), ("Boomba Zone", "Bumba Zone"),
+ ("nineteen seventy-six", "1976"), ("nineteen seventy-seven", "1977"), ("nineteen seventy-nine", "1979"), ("twenty thirteen to twenty sixteen", "2013 to 2016"), ("twenty twenty-five", "2025"),
+ ("one hundred twenty beds", "120 beds"), ("one hundred twenty cases", "120 cases"), ("two hundred seventy-five thousand", "275,000"), ("two hundred eighty of three hundred eighteen", "280 of 318"),
+ ("one hundred fifty-one of two hundred eighty-four", "151 of 284"), ("three hundred eighteen cases, and two hundred eighty deaths", "318 cases, and 280 deaths"), ("five hundred fifty villages", "550 villages"),
+ ("fifty-five of them", "55 of them"), ("sixteen hundred animals", "1,600 animals"), ("four hundred sixty-three bats", "463 bats"), ("eleven thousand deaths", "11,000 deaths"), ("twenty-eight thousand cases", "28,000 cases"),
+ ("eleven of the hospital's seventeen", "11 of the hospital's 17"), ("thirteen of the hospital's seventeen", "13 of the hospital's 17"), ("forty-eight hours", "48 hours"), ("forty-two-day", "42-day"), ("twenty-one days", "21 days"),
+ ("Eighty-eight percent", "88 percent"), ("eleven weeks", "11 weeks"), ("sixty kilometers", "60 kilometers"), ("forty-five deaths", "45 deaths"), ("sixteenth", "16th"),
+]
+DISPLAY = sorted(DISPLAY, key=lambda x: -len(x[0]))  # longest first
+
+META = dict(
+    case=CASE, label="KEPT ALIVE · OUTBREAK",
+    title="Yambuku 1976",
+    hint="Yambuku, Ebola, Ngoy Mushola, Muyembe-Tamfun, Piot, Wim Jacob, Karl Johnson, Nzara, Maridi, Bumba, Porton Down, chloroquine",
+    imgs={}, mute_nat=[], training=[], credit="",
+)
