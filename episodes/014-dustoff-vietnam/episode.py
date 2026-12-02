@@ -1,0 +1,113 @@
+# KEPT ALIVE · THE SAVE 014 — Dust Off: How Army Helicopter Ambulances Changed Who Survived in Vietnam
+# Each entry: (vo_text, shots, opts). shot: C(clip, start) | G(graphic, **opts). opts: gap, tag, kind (calm|punch|tense|slow|drive|question)
+# Source: Dorland & Nanney, "Dust Off: Army Aeromedical Evacuation in Vietnam" (CMH Pub 90-28, 1982, public domain; archive.org dustoffarmyaerom00dorl_0); Vietnam Center & Archive (Texas Tech) Dustoff exhibit. See sources.md.
+# Picture plan (to be finished by the NEXT run): no 1962-68 film exists for most lines -> maps, document crops of the CMH book, NARA films (labelled by year/unit) and 2026 DVIDS hoist/medevac TRAINING footage labelled "NOT VIETNAM".
+C = lambda i, s, **k: (str(i), s, k)
+G = lambda name, **k: ("g:" + name, 0, k)
+CASE = "THE SAVE · 014"
+S = "<span style=\"color:#2BB3A3\">{}</span>"
+SRC = "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+
+LINES = [
+ # ---------------- COLD OPEN ----------------
+ ("July first, nineteen sixty-four. A helicopter hovers over a battlefield in the Mekong Delta, and an adviser on the ground is telling the pilot to leave.",
+  [C("TBD_open", 1.0)], dict(kind="punch")),
+ ("Enemy fire is hitting his aircraft. An American sergeant, an adviser, wounded in the leg by mortar shrapnel, is down there, with several wounded Vietnamese soldiers. An adviser radios him to get out of the area. His answer, as the Army's official history records it: When I have your wounded. Other accounts word it slightly differently.",
+  [C("TBD_open", 8.0)], dict(kind="tense")),
+ ("He did not make it back. The pilot was Major Charles Kelly. The Army's history says the spirit he set, flying for the wounded first, stayed with Dust Off until the end of the war.",
+  [G("title", kicker=CASE, title="DUST OFF", sub="THE HELICOPTER " + S.format("AMBULANCES") + " OF VIETNAM", size=230)], dict(kind="drive", gap=2.0)),
+
+ # ---------------- I. FIVE HUEYS ----------------
+ ("Start in April nineteen sixty-two, when almost nothing about this was ready.",
+  [G("chapter", case="APRIL 1962", n="I", t="FIVE HUEYS")], dict(gap=1.0, kind="calm")),
+ ("The Army's fifty-seventh Medical Detachment, Helicopter Ambulance, arrived in Vietnam with five Hueys. They set up in the seaside town of Nha Trang. The unit had not been authorized a cook, so its commander got six months of C-rations.",
+  [C("TBD_map", 1.0)], dict(kind="calm")),
+ ("Its men made up their own survival kits from whatever they could find. A machete, canned water, a compass, extra ammunition, a signaling mirror. They had to improvise.",
+  [C("TBD_kit", 1.0)], dict(kind="normal")),
+ ("The first mission came on May twelfth: a request from Tuy Hoa, sixty-five kilometers up the coast. An American captain advising Vietnamese forces had a very high fever, and was carried to the Eighth Field Hospital. Soon after, the unit began evacuating Vietnamese soldiers too. But most of that summer, the helicopters waited.",
+  [C("TBD_heli1", 1.0)], dict(kind="calm")),
+ ("By the end of June, the detachment had evacuated only twelve Americans and fourteen Vietnamese soldiers. Most of the fighting was far to the south, out of range.",
+  [G("stat", a="26", b="PATIENTS EVACUATED BY THE 57TH BY THE END OF JUNE 1962", c="12 AMERICANS · 14 VIETNAMESE · " + SRC)], dict(kind="drive")),
+ ("There was also a rule in the way. According to the history, the U.S. Military Assistance Advisory Group prohibited the unit from evacuating Vietnamese soldiers and civilians. The commander, Captain John Temperelli, found that unrealistic. He had to work closely with local officials, and to use Vietnamese radio channels, so the unit ended up honoring their requests.",
+  [C("TBD_radio", 1.0)], dict(kind="normal")),
+ ("In the years ahead, the history says, the air ambulances carried the wounded of all nationalities, even those of the enemy.",
+  [G("doc", header="U.S. ARMY CENTER OF MILITARY HISTORY · 1982", title="DUST OFF: ARMY AEROMEDICAL EVACUATION IN VIETNAM", tsize=58, body="In the years ahead the air ambulances carried the wounded of all nationalities, even those of the enemy.", source=SRC)], dict(kind="calm")),
+
+ # ---------------- II. THE NAME ----------------
+ ("For a year, the unit did not even have a name on the radio.",
+  [G("chapter", case="1963", n="II", t="A NAME ON THE RADIO")], dict(gap=1.0, kind="calm")),
+ ("The pilots used the word Army and the tail number of the aircraft. A helicopter whose serial number ended in one-two-three-four-five was simply Army one-two-three-four-five. And they talked among themselves on any vacant frequency they could find.",
+  [C("TBD_radio", 8.0)], dict(kind="normal")),
+ ("Major Lloyd Spencer took command in late February nineteen sixty-three, and later that year decided that had to change. He went to the Navy office that controlled every call word in South Vietnam and read through a list of unused ones.",
+  [C("TBD_book", 1.0)], dict(kind="calm")),
+ ("Most were better for assault helicopters. One was not. Dust Off. The countryside was dry, and a helicopter landing in a field blew dust, dirt, blankets and shelter halves all over the men on the ground. The name stuck for the rest of the war.",
+  [C("TBD_dust", 1.0)], dict(kind="drive")),
+ ("Spencer also protected the mission. Commanders wanted to use his helicopters for routine errands. With the support of General Joseph Stilwell, he kept the unit on its medical work. If it carried healthy passengers at all, the passengers had to be ready to be dropped off in the middle of nowhere, if a call came in.",
+  [C("TBD_heli2", 1.0)], dict(kind="normal")),
+
+ # ---------------- III. KELLY ----------------
+ ("Then, in nineteen sixty-four, the unit got its leader.",
+  [G("chapter", case="1964", n="III", t="THE KELLY RULE")], dict(gap=1.0, kind="calm")),
+ ("Major Charles Kelly, from Georgia, took command of the fifty-seventh. The history calls him gruff and stubborn. His motto, as recalled by the Vietnam Archive at Texas Tech: No compromises. No rationalization. Fly the mission. Now.",
+  [C("TBD_kelly", 1.0)], dict(kind="punch")),
+ ("When higher commands pressed the unit to put removable red crosses on helicopters and accept general-purpose missions, Kelly did something different. He told his men the fifty-seventh must prove its worth beyond any shadow of doubt. So the unit stopped waiting for requests, and began to look for missions.",
+  [C("TBD_night", 1.0)], dict(kind="tense")),
+ ("Kelly himself flew almost every night. At dusk, he and his crew left Soc Trang and headed southwest over marshes, toward Ca Mau, an old haunt of the Viet Minh that the French had never been able to dislodge.",
+  [C("TBD_night", 9.0)], dict(kind="tense")),
+ ("When the Army Medical Service's aviation office tried to send new pilots to nonmedical units for combat training, Kelly wrote back in late June. Quote. Our job is evacuation of casualties from the battlefield. This we are doing day and night, without escort aircraft, and with only one ship for each mission.",
+  [G("doc", header="MAJ. CHARLES L. KELLY · JUNE 1964 · AS QUOTED IN THE ARMY HISTORY", title="OUR JOB IS EVACUATION OF CASUALTIES FROM THE BATTLEFIELD", tsize=54, body="This we are doing day and night, without escort aircraft, and with only one ship for each mission.", source=SRC)], dict(kind="calm")),
+ ("Days after he wrote it, on July first, he got the call from near Vinh Long, the one we began with. A bullet passed through the open side door. He murmured, my God, and died. The helicopter rolled over and crashed. His crew survived, and was later picked up by other Dust Off aircraft, along with the wounded.",
+  [C("TBD_open", 15.0)], dict(kind="slow")),
+ ("He received the Distinguished Service Cross, after his death. The history says the men of the fifty-seventh heard that General Stilwell, Kelly's commander for the last six months, wept at the news. At Soc Trang, Captain Patrick Brady took over Detachment A. The commander of the Thirteenth Aviation Battalion called him in and asked what would change now that Kelly was gone. Brady told him the unit would keep flying missions exactly as Kelly had taught them, accepting any call for help.",
+  [C("TBD_brady", 1.0)], dict(kind="calm")),
+
+ # ---------------- IV. THE HOIST ----------------
+ ("Two years later, the mission got a new tool, and a new kind of danger.",
+  [G("chapter", case="MAY 1966", n="IV", t="THE HOIST")], dict(gap=1.0, kind="calm")),
+ ("The Army Surgeon General's Office said as early as November nineteen sixty-two that air ambulances needed a hoisting device. Mounted just inside the cabin door of the Huey, the winch could lower a litter or a harness to soldiers on the ground below, where a helicopter could not land. The standard hoist eventually fitted to later Hueys could lift up to six hundred pounds on one load, and lower about two hundred fifty feet.",
+  [C("TBD_hoist1", 1.0)], dict(kind="normal")),
+ ("The first hoist mission in Vietnam was flown on May seventeenth, nineteen sixty-six, at Nha Trang. Within a week, the hoist proved unreliable, prone to jam and break during a lift. It was grounded two months for repairs and redesign.",
+  [C("TBD_hoist2", 1.0)], dict(kind="tense")),
+ ("It stayed a maintenance problem for the rest of the war. And the history says it functioned well enough to save several thousand lives. But the history says the crews knew a helicopter at a high hover was the most vulnerable target in the war.",
+  [C("TBD_hoist3", 1.0)], dict(kind="calm")),
+ ("The numbers back them up. In the peak years, nineteen sixty-five to sixty-nine, only about one mission in sixty used the hoist. Yet one out of every ten enemy hits on air ambulances happened on a hoist mission. The history says a standard mission took an enemy hit about once every three hundred eleven trips. A hoist mission, once every forty-four. The history calls them seven times as dangerous.",
+  [G("stat", a="7×", b="HOIST MISSIONS WERE ABOUT SEVEN TIMES AS DANGEROUS AS STANDARD ONES", c="ENEMY HIT ONCE PER 44 HOIST TRIPS VS. ONCE PER 311 STANDARD TRIPS · " + SRC)], dict(kind="drive")),
+ ("About eight thousand hoist missions were flown in the war.",
+  [C("TBD_hoist4", 1.0)], dict(kind="slow")),
+
+ # ---------------- V. BRADY ----------------
+ ("And then there was the fog.",
+  [G("chapter", case="JANUARY 6, 1968", n="V", t="THE DAY IN THE FOG")], dict(gap=1.0, kind="calm")),
+ ("On the night of January fifth, nineteen sixty-eight, a South Vietnamese patrol came back to a camp in the mountains west of Chu Lai with wounded men. A Special Forces medic called for a Dust Off. The first helicopter could not land. Fog and darkness hid the ground.",
+  [C("TBD_fog1", 1.0)], dict(kind="calm")),
+ ("At seven in the morning, another crew tried and failed. Then Major Patrick Brady, the same Brady who had been in Soc Trang, and his crew volunteered. The fog was so thick that none of them could see their own rotor tips.",
+  [C("TBD_fog2", 1.0)], dict(kind="tense")),
+ ("So Brady lowered his side window, and tilted the helicopter sideways. The rotor blades blew enough fog away for him to make out the trail below. Hovering slowly along it, drawing enemy fire, he found the camp. He landed in a clearing less than twenty meters square, between the camp's defensive wires, loaded two critical patients and four others, and climbed out through the fog.",
+  [C("TBD_fog3", 1.0)], dict(kind="tense")),
+ ("That was his first mission of the day. Another call came in. A company of the hundred ninety-eighth Light Infantry Brigade had been hit the evening before, and for nine hours the enemy pounded it with mortars and rockets. By dawn it had sixty wounded. Another pilot had tried to reach it and had to turn back, because of vertigo in the zero visibility.",
+  [C("TBD_fog4", 1.0)], dict(kind="normal")),
+ ("Brady found a hole in the clouds, dropped to treetop level, and flew twenty minutes low over the valley. His surprise approach, the history says, threw off the enemy's aim. He landed. His medical team loaded the most seriously wounded. And he came back, again and again. Three other helicopters tried to follow his route. None of them could make it all the way.",
+  [C("TBD_fog5", 1.0)], dict(kind="drive")),
+ ("On four trips into that valley, he and his crew evacuated eighteen litter patients and twenty-one walking wounded. The history says nine of those soldiers certainly would not have survived the hours before the fog lifted.",
+  [G("stat", a="39", b="WOUNDED CARRIED OUT IN FOUR TRIPS: 18 ON LITTERS, 21 WALKING", c="NINE OF THEM, THE HISTORY SAYS, WOULD NOT HAVE LIVED UNTIL THE FOG LIFTED · " + SRC)], dict(kind="drive")),
+ ("And that was only part of his day. By night he had flown three aircraft and evacuated fifty-one wounded soldiers, including from a minefield, where a mine went off five meters from his crew. For that one day, Patrick Brady received the Medal of Honor.",
+  [C("TBD_brady", 9.0)], dict(kind="slow")),
+
+ # ---------------- VI. THE NUMBERS ----------------
+ ("So did it work? The Army's own history tried to count.",
+  [G("chapter", case="1962–1973", n="VI", t="THE NUMBERS")], dict(gap=1.0, kind="calm")),
+ ("From May nineteen sixty-two through March nineteen seventy-three, the air ambulances moved between eight hundred fifty thousand and nine hundred thousand allied military personnel and Vietnamese civilians. About half were Vietnamese. About forty-five percent were U.S. military personnel.",
+  [G("stat", a="850,000+", b="PEOPLE CARRIED BY ARMY AIR AMBULANCES, MAY 1962 TO MARCH 1973", c="BETWEEN 850,000 AND 900,000 · ABOUT HALF VIETNAMESE · ABOUT 45% U.S. MILITARY · " + SRC)], dict(kind="drive")),
+ ("Now the comparison the authors drew. Of Army soldiers admitted to a medical facility, the share who died was four point five percent in World War Two. Two point five percent in Korea. And two point six percent in Vietnam, in a country with bad roads and thick jungle, and despite many hopeless patients the helicopters brought in just before they died.",
+  [G("cards3", kicker="DEATHS AMONG ARMY SOLDIERS ADMITTED TO A MEDICAL FACILITY", title="THREE WARS", items=[["WORLD WAR II", "4.5%"], ["KOREA", "2.5%"], ["VIETNAM", "2.6%"]], footer=SRC)], dict(kind="tense")),
+ ("Another measure, deaths as a share of hits, fell from twenty-nine point three percent in World War Two, to twenty-six point three in Korea, to nineteen percent in Vietnam. But without that link between the battlefield and the hospitals, it seems likely, they wrote, that the death rate would have been higher, perhaps even higher than in World War Two. The history adds that helicopter evacuation was only one part of the care.",
+  [C("TBD_num1", 1.0)], dict(kind="calm")),
+ ("The cost fell hardest on the aviators. About fourteen hundred Army officers and warrant officers served as air ambulance pilots. About forty were killed by hostile fire or crashes induced by it. Another hundred eighty were wounded or injured by hostile fire. Forty-eight more died in non-hostile crashes, many at night and in bad weather. Slightly more than a third of the aviators became casualties. And air ambulances were lost to hostile fire at three point three times the rate of other helicopter missions.",
+  [G("cards3", kicker="ARMY AIR AMBULANCE PILOTS IN VIETNAM · ABOUT 1,400 SERVED", title="THE PRICE", items=[["KILLED BY HOSTILE FIRE*", "≈ 40"], ["WOUNDED OR INJURED BY HOSTILE FIRE", "≈ 180"], ["KILLED IN NON-HOSTILE CRASHES", "48"]], footer="*INCLUDES CRASHES INDUCED BY HOSTILE FIRE · " + SRC)], dict(kind="tense")),
+ ("The next time you hear a helicopter ambulance overhead, you are hearing the descendant of an idea that Kelly's unit fought to protect: that a medical aircraft's job is the wounded.",
+  [C("TBD_today1", 1.0)], dict(kind="slow")),
+ ("Next time, on KEPT ALIVE: another place where the clock decided who lived. Stay with us.",
+  [G("end", title="NEXT: THE SAVE", sub="SUBSCRIBE · KEPT ALIVE")], dict(kind="calm")),
+ ("For education only. This is not medical advice. If you have a health concern, talk to a doctor.",
+  [G("end", title="FOR EDUCATION ONLY", sub="NOT MEDICAL ADVICE")], dict(kind="calm", gap=2.0)),
+]

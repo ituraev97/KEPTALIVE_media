@@ -1,0 +1,50 @@
+{
+ "s1/vo": {
+  "lines": [
+   "March sixteenth, nineteen thirty-seven, Chicago: Doctor Bernard Fantus opens a blood bank. Blood stored ten days, then unheard of, HHS says.",
+   "Before, hospitals kept a donor roster with phone numbers, and called a volunteer to rush in, HHS says.",
+   "Fantus coined the name. The Chicago Tribune says he'd planned a Blood Preservation Laboratory.",
+   "Cost, per Cook County Health: fifteen hundred dollars in nineteen thirty-seven. First year: one thousand three hundred sixty-four transfusions.",
+   "In twenty seventeen, HHS said, on average, every two seconds someone in the U.S. gets a transfusion."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "calm",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "May seventeenth, nineteen sixty-six, Nha Trang: Captain Donald Retzlaff flies Vietnam's first hoist mission, says the Army history.",
+   "Within a week, the hoist proved unreliable, prone to jam and break during a lift. Grounded two months.",
+   "The standard hoist later fitted could lift up to six hundred pounds, lowering a litter about two hundred fifty feet.",
+   "On hoist missions, crews knew a helicopter at a high hover was the most vulnerable target in the war.",
+   "A maintenance problem to the end, but it worked well enough to save several thousand lives, the history says."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "calm",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0
+ }
+}
