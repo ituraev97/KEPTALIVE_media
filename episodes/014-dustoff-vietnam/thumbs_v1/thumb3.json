@@ -1,0 +1,54 @@
+{
+ "A": {
+  "left": {
+   "img": "img/lz.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1969 ARMY FILM"
+  },
+  "right": {
+   "number": "51",
+   "label": "WOUNDED, ONE DAY"
+  },
+  "split": 0.5,
+  "tag": "VIETNAM",
+  "line1": "ZERO VISIBILITY",
+  "line2": "DUST OFF \u00b7 1968",
+  "line2color": "red",
+  "size1": 104,
+  "size2": 104
+ },
+ "B": {
+  "left": {
+   "q": [
+    "HOIST",
+    "MISSIONS:",
+    "HIT 7X",
+    "AS OFTEN?"
+   ]
+  },
+  "right": {
+   "img": "img/hoist.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "2026 TRAINING \u00b7 NOT VIETNAM"
+  },
+  "split": 0.5,
+  "tag": "VIETNAM \u00b7 1965\u201369"
+ },
+ "C": {
+  "left": {
+   "img": "img/emblem2.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1969 ARMY FILM"
+  },
+  "split": 1,
+  "tag": "JULY 1, 1964",
+  "line1": "WHEN I HAVE YOUR WOUNDED",
+  "line2": "DUST OFF \u00b7 VIETNAM",
+  "line2color": "yellow",
+  "size1": 96,
+  "size2": 100
+ }
+}
