@@ -1,0 +1,47 @@
+{
+ "A": {
+  "left": {
+   "img": "img/lz.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1969 ARMY FILM"
+  },
+  "split": 1,
+  "tag": "JULY 1, 1964",
+  "line1": "HE DIDN'T",
+  "line2": "MAKE IT BACK",
+  "line2color": "red",
+  "size1": 120,
+  "size2": 120
+ },
+ "B": {
+  "left": {
+   "img": "img/emblem2.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1969 ARMY FILM"
+  },
+  "split": 1,
+  "tag": "JULY 1, 1964",
+  "line1": "HE REFUSED TO LEAVE",
+  "line2": "THE WOUNDED",
+  "line2color": "yellow",
+  "size1": 96,
+  "size2": 104
+ },
+ "C": {
+  "left": {
+   "img": "img/lz.jpg",
+   "cover": true,
+   "pos": "20% 50%",
+   "chip": "1969 ARMY FILM"
+  },
+  "split": 1,
+  "tag": "UNDER FIRE · 1964",
+  "line1": "TOLD TO LEAVE",
+  "line2": "HE DIDN'T MAKE IT BACK",
+  "line2color": "red",
+  "size1": 120,
+  "size2": 84
+ }
+}

@@ -1,0 +1,317 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:01.80,Sub,,0,0,0,,{\fad(80,80)}July 1, 1964.
+Dialogue: 0,0:00:01.82,0:00:05.06,Sub,,0,0,0,,{\fad(80,80)}A helicopter hovers over a battlefield in the Mekong
+Dialogue: 0,0:00:05.08,0:00:08.20,Sub,,0,0,0,,{\fad(80,80)}Delta, and an adviser on the ground is telling the
+Dialogue: 0,0:00:08.22,0:00:09.14,Sub,,0,0,0,,{\fad(80,80)}pilot to leave.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:00:11.06,0:00:13.12,Sub,,0,0,0,,{\fad(80,80)}Enemy fire is hitting his aircraft.
+Dialogue: 0,0:00:13.14,0:00:16.21,Sub,,0,0,0,,{\fad(80,80)}An American sergeant, an adviser, wounded in the leg
+Dialogue: 0,0:00:16.23,0:00:19.00,Sub,,0,0,0,,{\fad(80,80)}by mortar shrapnel, is down there, with several
+Dialogue: 0,0:00:19.02,0:00:20.66,Sub,,0,0,0,,{\fad(80,80)}wounded Vietnamese soldiers.
+Dialogue: 0,0:00:20.68,0:00:23.33,Sub,,0,0,0,,{\fad(80,80)}An adviser radios him to get out of the area.
+Dialogue: 0,0:00:23.35,0:00:26.54,Sub,,0,0,0,,{\fad(80,80)}His answer, as the Army's official history records it:
+Dialogue: 0,0:00:26.56,0:00:28.03,Sub,,0,0,0,,{\fad(80,80)}When I have your wounded.
+Dialogue: 0,0:00:28.05,0:00:30.64,Sub,,0,0,0,,{\fad(80,80)}Other accounts word it slightly differently.
+Dialogue: 2,0:00:11.31,0:00:17.06,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:00:11.31,0:00:17.06,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:11.31,0:00:17.06,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:00:11.31,0:00:17.06,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:00:50.48,0:00:53.32,Sub,,0,0,0,,{\fad(80,80)}The Army's 57th Medical Detachment, Helicopter
+Dialogue: 0,0:00:53.34,0:00:56.19,Sub,,0,0,0,,{\fad(80,80)}Ambulance, arrived in Vietnam with five Hueys.
+Dialogue: 0,0:00:56.21,0:00:58.99,Sub,,0,0,0,,{\fad(80,80)}They set up in the seaside town of Nha Trang.
+Dialogue: 0,0:00:59.01,0:01:01.91,Sub,,0,0,0,,{\fad(80,80)}The unit had not been authorized a cook, so its
+Dialogue: 0,0:01:01.93,0:01:04.28,Sub,,0,0,0,,{\fad(80,80)}commander got six months of C-rations.
+Dialogue: 2,0:00:50.73,0:00:56.48,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:00:50.73,0:00:56.48,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:50.73,0:00:56.48,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:00:50.73,0:00:56.48,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:01:06.20,0:01:08.94,Sub,,0,0,0,,{\fad(80,80)}Its men made up their own survival kits from
+Dialogue: 0,0:01:08.96,0:01:10.51,Sub,,0,0,0,,{\fad(80,80)}whatever they could find.
+Dialogue: 0,0:01:10.53,0:01:13.08,Sub,,0,0,0,,{\fad(80,80)}A machete, canned water, a compass, extra
+Dialogue: 0,0:01:13.10,0:01:15.02,Sub,,0,0,0,,{\fad(80,80)}ammunition, a signaling mirror.
+Dialogue: 0,0:01:15.04,0:01:16.40,Sub,,0,0,0,,{\fad(80,80)}They had to improvise.
+Dialogue: 2,0:01:06.45,0:01:12.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:01:06.45,0:01:12.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:06.45,0:01:12.20,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:01:06.45,0:01:12.20,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:01:18.32,0:01:20.50,Sub,,0,0,0,,{\fad(80,80)}The first mission came on May twelfth:
+Dialogue: 0,0:01:20.52,0:01:23.45,Sub,,0,0,0,,{\fad(80,80)}a request from Tuy Hoa, 65 kilometers up the coast.
+Dialogue: 0,0:01:23.47,0:01:26.45,Sub,,0,0,0,,{\fad(80,80)}An American captain advising Vietnamese forces had a
+Dialogue: 0,0:01:26.47,0:01:29.46,Sub,,0,0,0,,{\fad(80,80)}very high fever, and was carried to the Eighth Field
+Dialogue: 0,0:01:29.48,0:01:29.98,Sub,,0,0,0,,{\fad(80,80)}Hospital.
+Dialogue: 0,0:01:30.00,0:01:32.75,Sub,,0,0,0,,{\fad(80,80)}Soon after, the unit began evacuating Vietnamese
+Dialogue: 0,0:01:32.77,0:01:33.50,Sub,,0,0,0,,{\fad(80,80)}soldiers too.
+Dialogue: 0,0:01:33.52,0:01:36.28,Sub,,0,0,0,,{\fad(80,80)}But most of that summer, the helicopters waited.
+Dialogue: 2,0:01:18.57,0:01:24.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:01:18.57,0:01:24.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:18.57,0:01:24.32,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:01:18.57,0:01:24.32,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 + 1969 ARMY FILM · U.S. ARMY
+Dialogue: 0,0:01:49.22,0:01:51.03,Sub,,0,0,0,,{\fad(80,80)}There was also a rule in the way.
+Dialogue: 0,0:01:51.05,0:01:52.91,Sub,,0,0,0,,{\fad(80,80)}According to the history, the U.S.
+Dialogue: 0,0:01:52.93,0:01:55.62,Sub,,0,0,0,,{\fad(80,80)}Military Assistance Advisory Group prohibited the
+Dialogue: 0,0:01:55.64,0:01:58.66,Sub,,0,0,0,,{\fad(80,80)}unit from evacuating Vietnamese soldiers and civilians.
+Dialogue: 0,0:01:58.68,0:02:01.43,Sub,,0,0,0,,{\fad(80,80)}The commander, Captain John Temperelli, found that
+Dialogue: 0,0:02:01.45,0:02:02.09,Sub,,0,0,0,,{\fad(80,80)}unrealistic.
+Dialogue: 0,0:02:02.11,0:02:04.91,Sub,,0,0,0,,{\fad(80,80)}He had to work closely with local officials, and to
+Dialogue: 0,0:02:04.93,0:02:07.73,Sub,,0,0,0,,{\fad(80,80)}use Vietnamese radio channels, so the unit ended up
+Dialogue: 0,0:02:07.75,0:02:09.06,Sub,,0,0,0,,{\fad(80,80)}honoring their requests.
+Dialogue: 2,0:01:49.47,0:01:55.22,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:01:49.47,0:01:55.22,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:49.47,0:01:55.22,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:01:49.47,0:01:55.22,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:02:24.36,0:02:27.24,Sub,,0,0,0,,{\fad(80,80)}The pilots used the word Army and the tail number of
+Dialogue: 0,0:02:27.26,0:02:27.96,Sub,,0,0,0,,{\fad(80,80)}the aircraft.
+Dialogue: 0,0:02:27.98,0:02:30.25,Sub,,0,0,0,,{\fad(80,80)}A helicopter whose serial number ended in
+Dialogue: 0,0:02:30.27,0:02:32.43,Sub,,0,0,0,,{\fad(80,80)}one-two-three-four-five was simply Army
+Dialogue: 0,0:02:32.45,0:02:33.76,Sub,,0,0,0,,{\fad(80,80)}one-two-three-four-five.
+Dialogue: 0,0:02:33.78,0:02:36.33,Sub,,0,0,0,,{\fad(80,80)}And they talked among themselves on any vacant
+Dialogue: 0,0:02:36.35,0:02:37.78,Sub,,0,0,0,,{\fad(80,80)}frequency they could find.
+Dialogue: 2,0:02:24.61,0:02:30.36,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:02:24.61,0:02:30.36,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:24.61,0:02:30.36,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:02:24.61,0:02:30.36,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 + 1969 ARMY FILM · U.S. ARMY
+Dialogue: 0,0:02:39.70,0:02:42.49,Sub,,0,0,0,,{\fad(80,80)}Major Lloyd Spencer took command in late February
+Dialogue: 0,0:02:42.51,0:02:45.53,Sub,,0,0,0,,{\fad(80,80)}1963, and later that year decided that had to change.
+Dialogue: 0,0:02:45.55,0:02:48.29,Sub,,0,0,0,,{\fad(80,80)}He went to the Navy office that controlled every
+Dialogue: 0,0:02:48.31,0:02:51.16,Sub,,0,0,0,,{\fad(80,80)}call word in South Vietnam and read through a list
+Dialogue: 0,0:02:51.18,0:02:52.02,Sub,,0,0,0,,{\fad(80,80)}of unused ones.
+Dialogue: 2,0:02:39.95,0:02:45.70,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:02:39.95,0:02:45.70,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:39.95,0:02:45.70,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:02:39.95,0:02:45.70,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 + 1969 ARMY FILM · U.S. ARMY
+Dialogue: 0,0:02:53.94,0:02:57.17,Sub,,0,0,0,,{\fad(80,80)}Most were better for assault helicopters. One was not.
+Dialogue: 0,0:02:57.19,0:02:57.72,Sub,,0,0,0,,{\fad(80,80)}Dust Off.
+Dialogue: 0,0:02:57.74,0:03:00.85,Sub,,0,0,0,,{\fad(80,80)}The countryside was dry, and a helicopter landing in
+Dialogue: 0,0:03:00.87,0:03:03.98,Sub,,0,0,0,,{\fad(80,80)}a field blew dust, dirt, blankets and shelter halves
+Dialogue: 0,0:03:04.00,0:03:05.85,Sub,,0,0,0,,{\fad(80,80)}all over the men on the ground.
+Dialogue: 0,0:03:05.87,0:03:08.20,Sub,,0,0,0,,{\fad(80,80)}The name stuck for the rest of the war.
+Dialogue: 2,0:02:54.19,0:02:59.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:02:54.19,0:02:59.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:54.19,0:02:59.94,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:02:54.19,0:02:59.94,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:03:10.12,0:03:11.90,Sub,,0,0,0,,{\fad(80,80)}Spencer also protected the mission.
+Dialogue: 0,0:03:11.92,0:03:14.59,Sub,,0,0,0,,{\fad(80,80)}Commanders wanted to use his helicopters for routine
+Dialogue: 0,0:03:14.61,0:03:15.00,Sub,,0,0,0,,{\fad(80,80)}errands.
+Dialogue: 0,0:03:15.02,0:03:17.68,Sub,,0,0,0,,{\fad(80,80)}With the support of General Joseph Stilwell, he kept
+Dialogue: 0,0:03:17.70,0:03:19.17,Sub,,0,0,0,,{\fad(80,80)}the unit on its medical work.
+Dialogue: 0,0:03:19.19,0:03:21.44,Sub,,0,0,0,,{\fad(80,80)}If it carried healthy passengers at all, the
+Dialogue: 0,0:03:21.46,0:03:24.07,Sub,,0,0,0,,{\fad(80,80)}passengers had to be ready to be dropped off in the
+Dialogue: 0,0:03:24.09,0:03:25.98,Sub,,0,0,0,,{\fad(80,80)}middle of nowhere, if a call came in.
+Dialogue: 2,0:03:10.37,0:03:16.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:03:10.37,0:03:16.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:10.37,0:03:16.12,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:03:10.37,0:03:16.12,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 + 1969 ARMY FILM · U.S. ARMY
+Dialogue: 0,0:03:32.90,0:03:36.38,Sub,,0,0,0,,{\fad(80,80)}Major Charles Kelly, from Georgia, took command of
+Dialogue: 0,0:03:36.40,0:03:37.00,Sub,,0,0,0,,{\fad(80,80)}the 57th.
+Dialogue: 0,0:03:37.02,0:03:39.87,Sub,,0,0,0,,{\fad(80,80)}The history calls him gruff and stubborn.
+Dialogue: 0,0:03:39.89,0:03:43.23,Sub,,0,0,0,,{\fad(80,80)}His motto, as recalled by the Vietnam Archive at
+Dialogue: 0,0:03:43.25,0:03:44.00,Sub,,0,0,0,,{\fad(80,80)}Texas Tech:
+Dialogue: 0,0:03:44.02,0:03:45.04,Sub,,0,0,0,,{\fad(80,80)}No compromises.
+Dialogue: 0,0:03:45.06,0:03:46.37,Sub,,0,0,0,,{\fad(80,80)}No rationalization.
+Dialogue: 0,0:03:46.39,0:03:47.84,Sub,,0,0,0,,{\fad(80,80)}Fly the mission. Now.
+Dialogue: 2,0:03:33.15,0:03:38.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:03:33.15,0:03:38.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:33.15,0:03:38.90,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:03:33.15,0:03:38.90,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:03:49.76,0:03:52.10,Sub,,0,0,0,,{\fad(80,80)}When higher commands pressed the unit to put
+Dialogue: 0,0:03:52.12,0:03:54.61,Sub,,0,0,0,,{\fad(80,80)}removable red crosses on helicopters and accept
+Dialogue: 0,0:03:54.63,0:03:57.61,Sub,,0,0,0,,{\fad(80,80)}general-purpose missions, Kelly did something different.
+Dialogue: 0,0:03:57.63,0:04:00.39,Sub,,0,0,0,,{\fad(80,80)}He told his men the 57th must prove its worth beyond
+Dialogue: 0,0:04:00.41,0:04:01.47,Sub,,0,0,0,,{\fad(80,80)}any shadow of doubt.
+Dialogue: 0,0:04:01.49,0:04:04.20,Sub,,0,0,0,,{\fad(80,80)}So the unit stopped waiting for requests, and began
+Dialogue: 0,0:04:04.22,0:04:05.32,Sub,,0,0,0,,{\fad(80,80)}to look for missions.
+Dialogue: 2,0:03:50.01,0:03:55.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:03:50.01,0:03:55.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:50.01,0:03:55.76,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:03:50.01,0:03:55.76,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:04:07.24,0:04:09.37,Sub,,0,0,0,,{\fad(80,80)}Kelly himself flew almost every night.
+Dialogue: 0,0:04:09.39,0:04:12.20,Sub,,0,0,0,,{\fad(80,80)}At dusk, he and his crew left Soc Trang and headed
+Dialogue: 0,0:04:12.22,0:04:15.08,Sub,,0,0,0,,{\fad(80,80)}southwest over marshes, toward Ca Mau, an old haunt
+Dialogue: 0,0:04:15.10,0:04:18.02,Sub,,0,0,0,,{\fad(80,80)}of the Viet Minh that the French had never been able
+Dialogue: 0,0:04:18.04,0:04:18.70,Sub,,0,0,0,,{\fad(80,80)}to dislodge.
+Dialogue: 2,0:04:07.49,0:04:13.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:04:07.49,0:04:13.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:07.49,0:04:13.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:04:07.49,0:04:13.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 + 1969 ARMY FILM · U.S. ARMY
+Dialogue: 0,0:04:40.46,0:04:43.37,Sub,,0,0,0,,{\fad(80,80)}Days after he wrote it, on July first, he got the
+Dialogue: 0,0:04:43.39,0:04:46.24,Sub,,0,0,0,,{\fad(80,80)}call from near Vinh Long, the one we began with.
+Dialogue: 0,0:04:46.26,0:04:48.81,Sub,,0,0,0,,{\fad(80,80)}A bullet passed through the open side door.
+Dialogue: 0,0:04:48.83,0:04:50.61,Sub,,0,0,0,,{\fad(80,80)}He murmured, my God, and died.
+Dialogue: 0,0:04:50.63,0:04:52.94,Sub,,0,0,0,,{\fad(80,80)}The helicopter rolled over and crashed.
+Dialogue: 0,0:04:52.96,0:04:55.99,Sub,,0,0,0,,{\fad(80,80)}His crew survived, and was later picked up by other
+Dialogue: 0,0:04:56.01,0:04:58.50,Sub,,0,0,0,,{\fad(80,80)}Dust Off aircraft, along with the wounded.
+Dialogue: 2,0:04:40.71,0:04:46.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:04:40.71,0:04:46.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:40.71,0:04:46.46,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:04:40.71,0:04:46.46,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:05:00.42,0:05:03.05,Sub,,0,0,0,,{\fad(80,80)}He received the Distinguished Service Cross, after
+Dialogue: 0,0:05:03.07,0:05:03.58,Sub,,0,0,0,,{\fad(80,80)}his death.
+Dialogue: 0,0:05:03.60,0:05:06.08,Sub,,0,0,0,,{\fad(80,80)}The history says the men of the 57th heard that
+Dialogue: 0,0:05:06.10,0:05:08.84,Sub,,0,0,0,,{\fad(80,80)}General Stilwell, Kelly's commander for the last six
+Dialogue: 0,0:05:08.86,0:05:10.17,Sub,,0,0,0,,{\fad(80,80)}months, wept at the news.
+Dialogue: 0,0:05:10.19,0:05:12.55,Sub,,0,0,0,,{\fad(80,80)}At Soc Trang, Captain Patrick Brady took over
+Dialogue: 0,0:05:12.57,0:05:13.24,Sub,,0,0,0,,{\fad(80,80)}Detachment A.
+Dialogue: 0,0:05:13.26,0:05:15.95,Sub,,0,0,0,,{\fad(80,80)}The commander of the 13th Aviation Battalion called
+Dialogue: 0,0:05:15.97,0:05:18.55,Sub,,0,0,0,,{\fad(80,80)}him in and asked what would change now that Kelly
+Dialogue: 0,0:05:18.57,0:05:19.03,Sub,,0,0,0,,{\fad(80,80)}was gone.
+Dialogue: 0,0:05:19.05,0:05:21.68,Sub,,0,0,0,,{\fad(80,80)}Brady told him the unit would keep flying missions
+Dialogue: 0,0:05:21.70,0:05:24.44,Sub,,0,0,0,,{\fad(80,80)}exactly as Kelly had taught them, accepting any call
+Dialogue: 0,0:05:24.46,0:05:24.92,Sub,,0,0,0,,{\fad(80,80)}for help.
+Dialogue: 2,0:05:00.67,0:05:06.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:05:00.67,0:05:06.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:00.67,0:05:06.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:05:00.67,0:05:06.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:05:32.74,0:05:35.65,Sub,,0,0,0,,{\fad(80,80)}The Army Surgeon General's Office said as early as
+Dialogue: 0,0:05:35.67,0:05:38.63,Sub,,0,0,0,,{\fad(80,80)}November 1962 that air ambulances needed a hoisting
+Dialogue: 0,0:05:38.65,0:05:39.04,Sub,,0,0,0,,{\fad(80,80)}device.
+Dialogue: 0,0:05:39.06,0:05:42.03,Sub,,0,0,0,,{\fad(80,80)}Mounted just inside the cabin door of the Huey, the
+Dialogue: 0,0:05:42.05,0:05:45.01,Sub,,0,0,0,,{\fad(80,80)}winch could lower a litter or a harness to soldiers
+Dialogue: 0,0:05:45.03,0:05:48.23,Sub,,0,0,0,,{\fad(80,80)}on the ground below, where a helicopter could not land.
+Dialogue: 0,0:05:48.25,0:05:51.22,Sub,,0,0,0,,{\fad(80,80)}The standard hoist eventually fitted to later Hueys
+Dialogue: 0,0:05:51.24,0:05:54.14,Sub,,0,0,0,,{\fad(80,80)}could lift up to 600 pounds on one load, and lower
+Dialogue: 0,0:05:54.16,0:05:55.02,Sub,,0,0,0,,{\fad(80,80)}about 250 feet.
+Dialogue: 2,0:05:32.99,0:05:38.74,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 674 0 l 674 132 l 0 132{\p0}
+Dialogue: 3,0:05:32.99,0:05:38.74,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:32.99,0:05:38.74,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NOT VIETNAM · TRAINING
+Dialogue: 3,0:05:32.99,0:05:38.74,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}2026 · MARINE HOIST TRAINING
+Dialogue: 0,0:05:56.94,0:05:59.96,Sub,,0,0,0,,{\fad(80,80)}The first hoist mission in Vietnam was flown on May
+Dialogue: 0,0:05:59.98,0:06:01.87,Sub,,0,0,0,,{\fad(80,80)}seventeenth, 1966, at Nha Trang.
+Dialogue: 0,0:06:01.89,0:06:04.97,Sub,,0,0,0,,{\fad(80,80)}Within a week, the hoist proved unreliable, prone to
+Dialogue: 0,0:06:04.99,0:06:06.64,Sub,,0,0,0,,{\fad(80,80)}jam and break during a lift.
+Dialogue: 0,0:06:06.66,0:06:09.74,Sub,,0,0,0,,{\fad(80,80)}It was grounded two months for repairs and redesign.
+Dialogue: 2,0:05:57.19,0:06:02.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 674 0 l 674 132 l 0 132{\p0}
+Dialogue: 3,0:05:57.19,0:06:02.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:57.19,0:06:02.94,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NOT VIETNAM · TRAINING
+Dialogue: 3,0:05:57.19,0:06:02.94,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}2026 · MARINE HOIST TRAINING
+Dialogue: 0,0:06:11.66,0:06:14.46,Sub,,0,0,0,,{\fad(80,80)}It stayed a maintenance problem for the rest of the war.
+Dialogue: 0,0:06:14.48,0:06:16.92,Sub,,0,0,0,,{\fad(80,80)}And the history says it functioned well enough to
+Dialogue: 0,0:06:16.94,0:06:18.33,Sub,,0,0,0,,{\fad(80,80)}save several thousand lives.
+Dialogue: 0,0:06:18.35,0:06:20.89,Sub,,0,0,0,,{\fad(80,80)}But the history says the crews knew a helicopter at
+Dialogue: 0,0:06:20.91,0:06:23.66,Sub,,0,0,0,,{\fad(80,80)}a high hover was the most vulnerable target in the war.
+Dialogue: 2,0:06:11.91,0:06:17.66,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 674 0 l 674 132 l 0 132{\p0}
+Dialogue: 3,0:06:11.91,0:06:17.66,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:11.91,0:06:17.66,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NOT VIETNAM · TRAINING
+Dialogue: 3,0:06:11.91,0:06:17.66,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}2026 · MARINE HOIST TRAINING
+Dialogue: 0,0:06:50.70,0:06:53.56,Sub,,0,0,0,,{\fad(80,80)}About 8,000 hoist missions were flown in the war.
+Dialogue: 2,0:06:50.95,0:06:53.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 674 0 l 674 132 l 0 132{\p0}
+Dialogue: 3,0:06:50.95,0:06:53.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:50.95,0:06:53.98,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NOT VIETNAM · TRAINING
+Dialogue: 3,0:06:50.95,0:06:53.98,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}2026 · MARINE HOIST TRAINING
+Dialogue: 0,0:06:58.82,0:07:01.60,Sub,,0,0,0,,{\fad(80,80)}On the night of January fifth, 1968, a South
+Dialogue: 0,0:07:01.62,0:07:04.40,Sub,,0,0,0,,{\fad(80,80)}Vietnamese patrol came back to a camp in the
+Dialogue: 0,0:07:04.42,0:07:07.13,Sub,,0,0,0,,{\fad(80,80)}mountains west of Chu Lai with wounded men.
+Dialogue: 0,0:07:07.15,0:07:09.99,Sub,,0,0,0,,{\fad(80,80)}A Special Forces medic called for a Dust Off.
+Dialogue: 0,0:07:10.01,0:07:12.28,Sub,,0,0,0,,{\fad(80,80)}The first helicopter could not land.
+Dialogue: 0,0:07:12.30,0:07:14.32,Sub,,0,0,0,,{\fad(80,80)}Fog and darkness hid the ground.
+Dialogue: 2,0:06:59.07,0:07:04.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:06:59.07,0:07:04.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:59.07,0:07:04.82,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:06:59.07,0:07:04.82,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:07:16.24,0:07:19.39,Sub,,0,0,0,,{\fad(80,80)}At seven in the morning, another crew tried and failed.
+Dialogue: 0,0:07:19.41,0:07:22.15,Sub,,0,0,0,,{\fad(80,80)}Then Major Patrick Brady, the same Brady who had
+Dialogue: 0,0:07:22.17,0:07:24.69,Sub,,0,0,0,,{\fad(80,80)}been in Soc Trang, and his crew volunteered.
+Dialogue: 0,0:07:24.71,0:07:27.45,Sub,,0,0,0,,{\fad(80,80)}The fog was so thick that none of them could see
+Dialogue: 0,0:07:27.47,0:07:28.66,Sub,,0,0,0,,{\fad(80,80)}their own rotor tips.
+Dialogue: 2,0:07:16.49,0:07:22.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:07:16.49,0:07:22.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:16.49,0:07:22.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:07:16.49,0:07:22.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:07:30.58,0:07:33.25,Sub,,0,0,0,,{\fad(80,80)}So Brady lowered his side window, and tilted the
+Dialogue: 0,0:07:33.27,0:07:34.37,Sub,,0,0,0,,{\fad(80,80)}helicopter sideways.
+Dialogue: 0,0:07:34.39,0:07:37.06,Sub,,0,0,0,,{\fad(80,80)}The rotor blades blew enough fog away for him to
+Dialogue: 0,0:07:37.08,0:07:38.46,Sub,,0,0,0,,{\fad(80,80)}make out the trail below.
+Dialogue: 0,0:07:38.48,0:07:41.15,Sub,,0,0,0,,{\fad(80,80)}Hovering slowly along it, drawing enemy fire, he
+Dialogue: 0,0:07:41.17,0:07:41.99,Sub,,0,0,0,,{\fad(80,80)}found the camp.
+Dialogue: 0,0:07:42.01,0:07:44.62,Sub,,0,0,0,,{\fad(80,80)}He landed in a clearing less than twenty meters
+Dialogue: 0,0:07:44.64,0:07:47.42,Sub,,0,0,0,,{\fad(80,80)}square, between the camp's defensive wires, loaded
+Dialogue: 0,0:07:47.44,0:07:50.22,Sub,,0,0,0,,{\fad(80,80)}two critical patients and four others, and climbed
+Dialogue: 0,0:07:50.24,0:07:51.34,Sub,,0,0,0,,{\fad(80,80)}out through the fog.
+Dialogue: 2,0:07:30.83,0:07:36.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:07:30.83,0:07:36.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:30.83,0:07:36.58,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:07:30.83,0:07:36.58,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:07:53.26,0:07:55.56,Sub,,0,0,0,,{\fad(80,80)}That was his first mission of the day.
+Dialogue: 0,0:07:55.58,0:07:56.84,Sub,,0,0,0,,{\fad(80,80)}Another call came in.
+Dialogue: 0,0:07:56.86,0:07:59.83,Sub,,0,0,0,,{\fad(80,80)}A company of the 198th Light Infantry Brigade had
+Dialogue: 0,0:07:59.85,0:08:02.94,Sub,,0,0,0,,{\fad(80,80)}been hit the evening before, and for nine hours the
+Dialogue: 0,0:08:02.96,0:08:05.50,Sub,,0,0,0,,{\fad(80,80)}enemy pounded it with mortars and rockets.
+Dialogue: 0,0:08:05.52,0:08:07.08,Sub,,0,0,0,,{\fad(80,80)}By dawn it had 60 wounded.
+Dialogue: 0,0:08:07.10,0:08:10.19,Sub,,0,0,0,,{\fad(80,80)}Another pilot had tried to reach it and had to turn
+Dialogue: 0,0:08:10.21,0:08:13.12,Sub,,0,0,0,,{\fad(80,80)}back, because of vertigo in the zero visibility.
+Dialogue: 2,0:07:53.51,0:07:59.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:07:53.51,0:07:59.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:53.51,0:07:59.26,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:07:53.51,0:07:59.26,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:08:15.04,0:08:18.08,Sub,,0,0,0,,{\fad(80,80)}Brady found a hole in the clouds, dropped to treetop
+Dialogue: 0,0:08:18.10,0:08:21.07,Sub,,0,0,0,,{\fad(80,80)}level, and flew twenty minutes low over the valley.
+Dialogue: 0,0:08:21.09,0:08:24.01,Sub,,0,0,0,,{\fad(80,80)}His surprise approach, the history says, threw off
+Dialogue: 0,0:08:24.03,0:08:25.60,Sub,,0,0,0,,{\fad(80,80)}the enemy's aim. He landed.
+Dialogue: 0,0:08:25.62,0:08:28.59,Sub,,0,0,0,,{\fad(80,80)}His medical team loaded the most seriously wounded.
+Dialogue: 0,0:08:28.61,0:08:30.59,Sub,,0,0,0,,{\fad(80,80)}And he came back, again and again.
+Dialogue: 0,0:08:30.61,0:08:33.53,Sub,,0,0,0,,{\fad(80,80)}Three other helicopters tried to follow his route.
+Dialogue: 0,0:08:33.55,0:08:35.82,Sub,,0,0,0,,{\fad(80,80)}None of them could make it all the way.
+Dialogue: 2,0:08:15.29,0:08:21.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 738 0 l 738 132 l 0 132{\p0}
+Dialogue: 3,0:08:15.29,0:08:21.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:15.29,0:08:21.04,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:08:15.29,0:08:21.04,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1969 ARMY FILM · DUST OFF CREWS
+Dialogue: 0,0:08:51.20,0:08:53.16,Sub,,0,0,0,,{\fad(80,80)}And that was only part of his day.
+Dialogue: 0,0:08:53.18,0:08:56.07,Sub,,0,0,0,,{\fad(80,80)}By night he had flown three aircraft and evacuated
+Dialogue: 0,0:08:56.09,0:08:58.87,Sub,,0,0,0,,{\fad(80,80)}51 wounded soldiers, including from a minefield,
+Dialogue: 0,0:08:58.89,0:09:01.66,Sub,,0,0,0,,{\fad(80,80)}where a mine went off five meters from his crew.
+Dialogue: 0,0:09:01.68,0:09:04.58,Sub,,0,0,0,,{\fad(80,80)}For that one day, Patrick Brady received the Medal
+Dialogue: 0,0:09:04.60,0:09:05.10,Sub,,0,0,0,,{\fad(80,80)}of Honor.
+Dialogue: 2,0:08:51.45,0:08:57.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:08:51.45,0:08:57.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:51.45,0:08:57.20,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:08:51.45,0:08:57.20,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 + 1969 ARMY FILM · U.S. ARMY
+Dialogue: 0,0:09:52.19,0:09:55.03,Sub,,0,0,0,,{\fad(80,80)}Another measure, deaths as a share of hits, fell
+Dialogue: 0,0:09:55.05,0:09:57.77,Sub,,0,0,0,,{\fad(80,80)}from 29.3 percent in World War Two, to 26.3 in
+Dialogue: 0,0:09:57.79,0:09:59.68,Sub,,0,0,0,,{\fad(80,80)}Korea, to 19 percent in Vietnam.
+Dialogue: 0,0:09:59.70,0:10:02.60,Sub,,0,0,0,,{\fad(80,80)}But without that link between the battlefield and
+Dialogue: 0,0:10:02.62,0:10:05.71,Sub,,0,0,0,,{\fad(80,80)}the hospitals, it seems likely, they wrote, that the
+Dialogue: 0,0:10:05.73,0:10:08.51,Sub,,0,0,0,,{\fad(80,80)}death rate would have been higher, perhaps even
+Dialogue: 0,0:10:08.53,0:10:10.24,Sub,,0,0,0,,{\fad(80,80)}higher than in World War Two.
+Dialogue: 0,0:10:10.26,0:10:13.34,Sub,,0,0,0,,{\fad(80,80)}The history adds that helicopter evacuation was only
+Dialogue: 0,0:10:13.36,0:10:14.59,Sub,,0,0,0,,{\fad(80,80)}one part of the care.
+Dialogue: 2,0:09:52.44,0:09:58.19,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:09:52.44,0:09:58.19,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:52.44,0:09:58.19,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:09:52.44,0:09:58.19,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 + 1969 ARMY FILM · U.S. ARMY
+Dialogue: 0,0:10:46.05,0:10:48.31,Sub,,0,0,0,,{\fad(80,80)}The next time you hear a helicopter ambulance
+Dialogue: 0,0:10:48.33,0:10:50.90,Sub,,0,0,0,,{\fad(80,80)}overhead, you are hearing the descendant of an idea
+Dialogue: 0,0:10:50.92,0:10:52.73,Sub,,0,0,0,,{\fad(80,80)}that Kelly's unit fought to protect:
+Dialogue: 0,0:10:52.75,0:10:55.01,Sub,,0,0,0,,{\fad(80,80)}that a medical aircraft's job is the wounded.
+Dialogue: 2,0:10:46.30,0:10:52.05,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 674 0 l 674 132 l 0 132{\p0}
+Dialogue: 3,0:10:46.30,0:10:52.05,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:46.30,0:10:52.05,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NOT VIETNAM · TRAINING
+Dialogue: 3,0:10:46.30,0:10:52.05,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}2026 · MARINE HOIST TRAINING
+Dialogue: 5,0:11:08.13,0:11:12.33,Credit,,0,0,0,,{\fad(400,0)}Footage (public domain, U.S. government): U.S. Army Signal Corps films 1967 and 1969 from the National Archives (via Internet Archive), shown as illustrations and labeled; U.S. Marine Corps hoist training 2026 via DVIDS, labeled NOT VIETNAM.\\NSource: Dorland and Nanney, Dust Off: Army Aeromedical Evacuation in Vietnam (U.S. Army Center of Military History, 1982). Maps and graphics: KEPT ALIVE.\\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\\NFor education only. This is not medical advice.
+Dialogue: 4,0:05:32.73,0:05:40.33,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 4,0:05:40.33,0:05:47.90,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 4,0:05:56.93,0:06:03.57,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 4,0:06:03.57,0:06:11.67,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 4,0:06:11.67,0:06:17.90,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 4,0:06:17.90,0:06:25.57,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 4,0:06:50.70,0:06:55.47,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 4,0:10:46.03,0:10:56.93,Badge,,0,0,0,,{\an7\pos(60,48)}{\c&HA3B32B&}●{\c&HEFF2EE&} TRAINING EXERCISE
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Footage: CDC and U.S. DoD via DVIDS (public domain), later outbreaks, labeled NOT 1976 · Independent channel

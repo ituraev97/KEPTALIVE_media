@@ -1,0 +1,74 @@
+{
+ "s1/vo": {
+  "lines": [
+   "January sixth, nineteen sixty-eight. The fog is so thick the helicopter crew cannot see their own rotor tips.",
+   "Major Patrick Brady lowers his side window, and tilts the helicopter sideways. The rotor blades blow just enough fog away to see a trail.",
+   "He lands in a clearing less than twenty meters square, and carries out six wounded men.",
+   "By night he has flown three aircraft, and evacuated fifty-one wounded soldiers.",
+   "It earned him the Medal of Honor. The full story of Dust Off is on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "July first, nineteen sixty-four. Enemy fire is hitting a helicopter over the Mekong Delta.",
+   "An American adviser on the ground radios the pilot to get out of the area. The Army's history records the answer: When I have your wounded.",
+   "The pilot, Major Charles Kelly, commanded the Army's fifty-seventh Medical Detachment. A bullet came through the open door. He did not make it back.",
+   "His crew survived. Other Dust Off aircraft picked them up.",
+   "The history says the Kelly spirit stayed with Dust Off until the end of the war. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "calm",
+   "calm"
+  ],
+  "tempo": 1.0
+ },
+ "s3/vo": {
+  "lines": [
+   "In the peak years, only about one Dust Off mission in sixty used the hoist. Yet one in ten enemy hits happened on one.",
+   "A standard mission took an enemy hit about once every three hundred eleven trips.",
+   "A hoist mission, once every forty-four.",
+   "The Army's history calls them seven times as dangerous. The crews knew a helicopter at a high hover was the most vulnerable target in the war.",
+   "About eight thousand were flown. The history says the hoist worked well enough to save several thousand lives. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "hype",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0
+ }
+}

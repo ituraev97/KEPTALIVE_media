@@ -3,3 +3,4 @@
 20261201-keptalive-2 | 2026-12-01 | Yambuku 1976: How the First Ebola Outbreak Was Found and Stopped (long, videoId 5PAVRGTYvmw, publish 2026-12-01 23:00Z)
 20261202-keptalive-2 (blood bank) | 2026-12-02 | Before the Blood Bank, Hospitals Kept a Donor Phone List #shorts (publish 2026-12-02 23:00Z)
 20261128-keptalive-3 (Dust Off hoist, from the book) | 2026-12-02 | The Rescue Hoist That Proved Unreliable in a Week #shorts (publish 2026-12-03 15:00Z)
+20261203-keptalive-1 (014 long) | 2026-12-03 | Dust Off: The Helicopter Crews Who Flew Into Fire in Vietnam (long, publish 2026-12-03 18:00Z) + Shorts s1 trailer (23:00Z), s2 'When I Have Your Wounded' (12-04 15:00Z), s3 hoist 1 hit per 44 trips (12-04 23:00Z)

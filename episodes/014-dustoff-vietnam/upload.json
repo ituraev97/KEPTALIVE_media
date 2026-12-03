@@ -1,0 +1,5 @@
+{"long": {"run": "keptalive-014-long3", "videoId": "lnXQx3KZgMU", "url": "https://youtu.be/lnXQx3KZgMU", "publishAt": "2026-12-03T18:00:00Z", "title": "Major Kelly Was Told to Leave Under Fire: “When I Have Your Wounded”"},
+ "short_trailer": {"run": "keptalive-014-s1c", "videoId": "xD6OExlLg5Q", "url": "https://youtu.be/xD6OExlLg5Q", "publishAt": "2026-12-03T23:00:00Z"},
+ "short_2": {"run": "keptalive-014-s2c", "videoId": "CwOuBnegKFI", "url": "https://youtu.be/CwOuBnegKFI", "publishAt": "2026-12-04T15:00:00Z"},
+ "short_3": {"run": "keptalive-014-s3c", "videoId": "oGRZfYgqzS0", "url": "https://youtu.be/oGRZfYgqzS0", "publishAt": "2026-12-04T23:00:00Z"},
+ "stale_requests_pending_do_not_reuse": ["keptalive-014-s1", "keptalive-014-s2", "keptalive-014-s3", "keptalive-014-s1b", "keptalive-014-s2b", "keptalive-014-s3b"]}

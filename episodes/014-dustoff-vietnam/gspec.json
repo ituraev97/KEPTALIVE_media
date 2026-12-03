@@ -1,0 +1,209 @@
+[
+ {
+  "key": "title_cb0bcc",
+  "name": "title",
+  "opts": {
+   "kicker": "THE SAVE \u00b7 014",
+   "title": "DUST OFF",
+   "sub": "THE HELICOPTER <span style=\"color:#2BB3A3\">AMBULANCES</span> OF VIETNAM",
+   "size": 230
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_f86d52",
+  "name": "chapter",
+  "opts": {
+   "case": "APRIL 1962",
+   "n": "I",
+   "t": "FIVE HUEYS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_b7ac34",
+  "name": "stat",
+  "opts": {
+   "a": "26",
+   "b": "PATIENTS EVACUATED BY THE 57TH BY THE END OF JUNE 1962",
+   "c": "12 AMERICANS \u00b7 14 VIETNAMESE \u00b7 SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_ec3dce",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1982",
+   "title": "DUST OFF: ARMY AEROMEDICAL EVACUATION IN VIETNAM",
+   "tsize": 58,
+   "body": "In the years ahead the air ambulances carried the wounded of all nationalities, even those of the enemy.",
+   "source": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_2d0fd3",
+  "name": "chapter",
+  "opts": {
+   "case": "1963",
+   "n": "II",
+   "t": "A NAME ON THE RADIO"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_ac3679",
+  "name": "chapter",
+  "opts": {
+   "case": "1964",
+   "n": "III",
+   "t": "THE KELLY RULE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_2fbc4c",
+  "name": "doc",
+  "opts": {
+   "header": "MAJ. CHARLES L. KELLY \u00b7 JUNE 1964 \u00b7 AS QUOTED IN THE ARMY HISTORY",
+   "title": "OUR JOB IS EVACUATION OF CASUALTIES FROM THE BATTLEFIELD",
+   "tsize": 54,
+   "body": "This we are doing day and night, without escort aircraft, and with only one ship for each mission.",
+   "source": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_75688b",
+  "name": "chapter",
+  "opts": {
+   "case": "MAY 1966",
+   "n": "IV",
+   "t": "THE HOIST"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_31c39b",
+  "name": "stat",
+  "opts": {
+   "a": "7\u00d7",
+   "b": "HOIST MISSIONS WERE ABOUT SEVEN TIMES AS DANGEROUS AS STANDARD ONES",
+   "c": "ENEMY HIT ONCE PER 44 HOIST TRIPS VS. ONCE PER 311 STANDARD TRIPS \u00b7 SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_0638b7",
+  "name": "chapter",
+  "opts": {
+   "case": "JANUARY 6, 1968",
+   "n": "V",
+   "t": "THE DAY IN THE FOG"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_4cd709",
+  "name": "stat",
+  "opts": {
+   "a": "39",
+   "b": "WOUNDED CARRIED OUT IN FOUR TRIPS: 18 ON LITTERS, 21 WALKING",
+   "c": "NINE OF THEM, THE HISTORY SAYS, WOULD NOT HAVE LIVED UNTIL THE FOG LIFTED \u00b7 SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_88a78b",
+  "name": "chapter",
+  "opts": {
+   "case": "1962\u20131973",
+   "n": "VI",
+   "t": "THE NUMBERS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_7e5ab7",
+  "name": "stat",
+  "opts": {
+   "a": "850,000+",
+   "b": "PEOPLE CARRIED BY ARMY AIR AMBULANCES, MAY 1962 TO MARCH 1973",
+   "c": "BETWEEN 850,000 AND 900,000 \u00b7 ABOUT HALF VIETNAMESE \u00b7 ABOUT 45% U.S. MILITARY \u00b7 SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "cards3_4de891",
+  "name": "cards3",
+  "opts": {
+   "kicker": "DEATHS AMONG ARMY SOLDIERS ADMITTED TO A MEDICAL FACILITY",
+   "title": "THREE WARS",
+   "cards": [
+    {
+     "h": "4.5%",
+     "t": "WORLD WAR II",
+     "size": 100
+    },
+    {
+     "h": "2.5%",
+     "t": "KOREA",
+     "size": 100
+    },
+    {
+     "h": "2.6%",
+     "t": "VIETNAM",
+     "size": 100
+    }
+   ],
+   "footer": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "cards3_05a387",
+  "name": "cards3",
+  "opts": {
+   "kicker": "ARMY AIR AMBULANCE PILOTS IN VIETNAM \u00b7 ABOUT 1,400 SERVED",
+   "title": "THE PRICE",
+   "cards": [
+    {
+     "h": "\u2248 40",
+     "t": "KILLED BY HOSTILE FIRE*",
+     "size": 100
+    },
+    {
+     "h": "\u2248 180",
+     "t": "WOUNDED OR INJURED BY HOSTILE FIRE",
+     "size": 100
+    },
+    {
+     "h": "48",
+     "t": "KILLED IN NON-HOSTILE CRASHES",
+     "size": 100
+    }
+   ],
+   "footer": "*INCLUDES CRASHES INDUCED BY HOSTILE FIRE \u00b7 SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_9a15f7",
+  "name": "end",
+  "opts": {
+   "title": "NEXT: THE SAVE",
+   "sub": "SUBSCRIBE \u00b7 KEPT ALIVE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_e7fe2a",
+  "name": "end",
+  "opts": {
+   "title": "FOR EDUCATION ONLY",
+   "sub": "NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

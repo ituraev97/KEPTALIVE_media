@@ -51,7 +51,7 @@ def _render(idx, shot, d, out, n):
         if bg:  # 2026-12-01 (frozen-picture gate): the card sits over dark, blurred MOVING footage (lighten blend), never on a flat background
             bclip, bss = f"{CLIPS}/{bg[0]}.mp4", float(bg[1]); bcd = dur(bclip)
             if bss + d > bcd - 0.4: bss = max(0.0, bcd - d - 0.4)
-            vf2 = (f"[2:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=9,eq=brightness=-0.34:saturation=0.5,format=yuv420p,setsar=1[bgv];"
+            vf2 = (f"[2:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=2.5,eq=brightness=-0.30:saturation=0.65,format=yuv420p,setsar=1[bgv];"
                    + vf.replace("[v]", "[gv]") + ";[gv][bgv]blend=all_mode=lighten,format=yuv420p[v]")
             run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"gfx/{key}/f%04d.jpg",
                  "-loop", "1", "-i", frames[-1], "-ss", f"{bss}", "-t", f"{d + 0.5:.3f}", "-i", bclip, "-filter_complex", vf2, "-map", "[v]", "-frames:v", str(n), "-an"] + ENC + [out])
@@ -91,6 +91,7 @@ def _render(idx, shot, d, out, n):
         if mode == "fill":  # crop the active picture to 16:9 (static crop, vertical position fy 0..1)
             fy = o.get("fy", 0.5)
             vf = (f"crop={box},{rate},crop=iw:min(ih\\,iw*9/16):0:(ih-min(ih\\,iw*9/16))*{fy},"
+                  + (f"crop=iw/{o['z']}:ih/{o['z']}:(iw-iw/{o['z']})*{o.get('fx',0.5)}:(ih-ih/{o['z']})*{o.get('fy2',0.5)}," if o.get("z", 1) > 1 else "") +
                   f"scale={W}:{H}:flags=lanczos,setsar=1,{GRADE}")
         else:  # fit: full active picture centred over a blurred, darkened copy of itself (no stretching, no black bars)
             vf = (f"crop={box},{rate},split[a][b];[a]scale=480:270:force_original_aspect_ratio=increase,crop=480:270,gblur=sigma=12,"
@@ -104,8 +105,9 @@ def _render(idx, shot, d, out, n):
 segs, files, acc, idx = [], [], 0.0, 0
 for i, (txt, shots, o) in enumerate(LINES):
     a = 0.0 if i == 0 else starts[i]; b = starts[i + 1] if i + 1 < len(LINES) else TOTAL
+    bo = (starts[i] + vd[i] + LINES[i][2].get("gap_old", LINES[i][2].get("gap", 0.45))) if "gap_old" in LINES[i][2] else b  # extra pause goes to the LAST shot only (earlier shots keep their length -> cache)
     for j, shot in enumerate(shots):
-        d = round((a + (b - a) * (j + 1) / len(shots) - acc) * FPS) / FPS
+        d = round((a + ((bo if j < len(shots) - 1 else b) - a) * (j + 1) / len(shots) - acc) * FPS) / FPS if j < len(shots) - 1 else round((b - acc) * FPS) / FPS
         f, real, ss_used = render(idx, shot, d); files.append(f)
         segs.append(dict(t=acc, d=real, src=shot[0], ss=ss_used, line=i)); acc += real; idx += 1
     print(f"line {i+1}/{len(LINES)}", flush=True)

@@ -99,11 +99,11 @@ LINES = [
  ("From May nineteen sixty-two through March nineteen seventy-three, the air ambulances moved between eight hundred fifty thousand and nine hundred thousand allied military personnel and Vietnamese civilians. About half were Vietnamese. About forty-five percent were U.S. military personnel.",
   [G("stat", a="850,000+", b="PEOPLE CARRIED BY ARMY AIR AMBULANCES, MAY 1962 TO MARCH 1973", c="BETWEEN 850,000 AND 900,000 · ABOUT HALF VIETNAMESE · ABOUT 45% U.S. MILITARY · " + SRC)], dict(kind="drive")),
  ("Now the comparison the authors drew. Of Army soldiers admitted to a medical facility, the share who died was four point five percent in World War Two. Two point five percent in Korea. And two point six percent in Vietnam, in a country with bad roads and thick jungle, and despite many hopeless patients the helicopters brought in just before they died.",
-  [G("cards3", kicker="DEATHS AMONG ARMY SOLDIERS ADMITTED TO A MEDICAL FACILITY", title="THREE WARS", items=[["WORLD WAR II", "4.5%"], ["KOREA", "2.5%"], ["VIETNAM", "2.6%"]], footer=SRC)], dict(kind="tense")),
+  [G("cards3", kicker="DEATHS AMONG ARMY SOLDIERS ADMITTED TO A MEDICAL FACILITY", title="THREE WARS", cards=[dict(h='4.5%', t='WORLD WAR II', size=100), dict(h='2.5%', t='KOREA', size=100), dict(h='2.6%', t='VIETNAM', size=100)], footer=SRC)], dict(kind="tense")),
  ("Another measure, deaths as a share of hits, fell from twenty-nine point three percent in World War Two, to twenty-six point three in Korea, to nineteen percent in Vietnam. But without that link between the battlefield and the hospitals, it seems likely, they wrote, that the death rate would have been higher, perhaps even higher than in World War Two. The history adds that helicopter evacuation was only one part of the care.",
   [C("TBD_num1", 1.0)], dict(kind="calm")),
  ("The cost fell hardest on the aviators. About fourteen hundred Army officers and warrant officers served as air ambulance pilots. About forty were killed by hostile fire or crashes induced by it. Another hundred eighty were wounded or injured by hostile fire. Forty-eight more died in non-hostile crashes, many at night and in bad weather. Slightly more than a third of the aviators became casualties. And air ambulances were lost to hostile fire at three point three times the rate of other helicopter missions.",
-  [G("cards3", kicker="ARMY AIR AMBULANCE PILOTS IN VIETNAM · ABOUT 1,400 SERVED", title="THE PRICE", items=[["KILLED BY HOSTILE FIRE*", "≈ 40"], ["WOUNDED OR INJURED BY HOSTILE FIRE", "≈ 180"], ["KILLED IN NON-HOSTILE CRASHES", "48"]], footer="*INCLUDES CRASHES INDUCED BY HOSTILE FIRE · " + SRC)], dict(kind="tense")),
+  [G("cards3", kicker="ARMY AIR AMBULANCE PILOTS IN VIETNAM · ABOUT 1,400 SERVED", title="THE PRICE", cards=[dict(h='≈ 40', t='KILLED BY HOSTILE FIRE*', size=100), dict(h='≈ 180', t='WOUNDED OR INJURED BY HOSTILE FIRE', size=100), dict(h='48', t='KILLED IN NON-HOSTILE CRASHES', size=100)], footer="*INCLUDES CRASHES INDUCED BY HOSTILE FIRE · " + SRC)], dict(kind="tense")),
  ("The next time you hear a helicopter ambulance overhead, you are hearing the descendant of an idea that Kelly's unit fought to protect: that a medical aircraft's job is the wounded.",
   [C("TBD_today1", 1.0)], dict(kind="slow")),
  ("Next time, on KEPT ALIVE: another place where the clock decided who lived. Stay with us.",
@@ -111,3 +111,63 @@ LINES = [
  ("For education only. This is not medical advice. If you have a health concern, talk to a doctor.",
   [G("end", title="FOR EDUCATION ONLY", sub="NOT MEDICAL ADVICE")], dict(kind="calm", gap=2.0)),
 ]
+
+
+# ---- picture plan (built 2026-12-03): real shots only, every footage line carries a lower-third label ----
+IMGDIR = "/home/claude/work/stills014"
+_PLAN = {'1': [['d69_lz', 1.0, None]], '2': [['d69_air', 22.0, None], ['d69_n1', 1.0, None], ['d69_air', 26.0, None]], '5': [['d69_pad24b', 1.0, None], ['d69_n1', 7.0, None]], '6': [['d69_crew', 1.0, None]], '7': [['lc_pad', 1.0, None], ['d69_pad24b', 9.3, None], ['lc_pad', 8.3, None]], '9': [['d69_map', 1.0, None], ['d69_n1', 13.0, None], ['d69_crew', 12.9, None]], '12': [['d69_rotor', 9.0, None], ['lc_pad', 15.7, None]], '13': [['img', 'p42', 'pan'], ['lc_pad', 23.8, None]], '14': [['d69_n1', 19.0, None], ['d69_land', 1.0, None]], '15': [['d69_pad24b', 16.7, None], ['lc_pad', 31.4, None]], '17': [['d69_emblem', 1.0, None], ['d69_n1', 26.0, None]], '18': [['d69_land', 9.6, None], ['d69_walk', 16.5, None], ['d69_redcross', 1.0, None]], '19': [['d69_n2', 1.0, None], ['lc_pad', 40.8, None]], '21': [['d69_air', 23.9, None], ['d69_lz', 27.3, None], ['d69_n2', 8.0, None]], '22': [['d69_walk', 18.2, None], ['d69_redcross', 7.5, None], ['d69_rotor', 1.0, None]], '24': [['img', 'p83', 'pan'], ['mc13', 54.0, None], ['mc13', 60.0, None]], '25': [['mc13', 66.0, None], ['mc13', 84.0, None]], '26': [['mc13', 24.0, None], ['mc13', 90.0, None]], '28': [['mc13', 96.0, None]], '30': [['d69_n3', 1.0, None], ['d69_air', 31.3, None]], '31': [['d69_land', 23.5, None], ['d69_n3', 8.0, None]], '32': [['d69_air', 30.0, None], ['d69_redcross', 17.1, None], ['d69_lz', 51.5, None]], '33': [['d69_n4', 9.0, None], ['d69_crew', 20.8, None], ['d69_lz', 59.7, None]], '34': [['d69_redcross', 1.0, None], ['d69_n4', 16.0, None], ['d69_land', 39.1, None]], '36': [['img', 'p78', 'pan'], ['d69_emblem', 1.0, None]], '40': [['lc_pad', 48.0, None], ['d69_land', 47.4, None], ['d69_n2', 4.0, None]], '42': [['mc13', 102.0, None]]}
+_BG = {'3': ['d69_air', 17.6], '8': ['d69_lz', 9.8], '10': ['d69_land', 56.2], '20': ['d69_air', 34.0], '27': ['d69_air', 24.0], '35': ['d69_air', 30.2], '37': ['d69_lz', 21.6], '38': ['d69_redcross', 9.3], '39': ['d69_air', 21.0], '41': ['d69_n1', 24.0], '43': ['d69_n1', 32.0], '44': ['d69_lz', 28.0], '4': ['d69_n1', 1.0], '23': ['d69_n1', 8.0], '11': ['d69_air', 25.0], '16': ['d69_air', 28.0], '29': ['d69_air', 35.0]}
+_LAB = {
+ "d69": ("1969 ARMY FILM · DUST OFF CREWS", "ILLUSTRATIVE · NOT THE EVENT DESCRIBED"),
+ "lc": ("1967 ARMY FILM · AIR AMBULANCES", "ILLUSTRATIVE · NOT THE EVENT DESCRIBED"),
+ "mc13": ("2026 · MARINE HOIST TRAINING", "NOT VIETNAM · TRAINING"),
+ "img": ("U.S. ARMY CENTER OF MILITARY HISTORY · 1982", "BOOK PAGE · DUST OFF"),
+ "mix": ("1967 + 1969 ARMY FILM · U.S. ARMY", "ILLUSTRATIVE · NOT THE EVENT DESCRIBED"),
+}
+def _apply():
+    for k, shots in _PLAN.items():
+        i = int(k) - 1; txt, _old, o = LINES[i]; new = []; kinds = set()
+        for a, b, c in shots:
+            if a == "img": new.append(("img:" + b, 0, dict(kb=c))); kinds.add("img")
+            else:
+                _n = globals().get("_N", 0); globals()["_N"] = _n + 1; _Z = [(1.0,.5,.5),(1.35,.2,.3),(1.2,.8,.7),(1.5,.5,.2),(1.25,.15,.8),(1.4,.85,.4),(1.0,.5,.5),(1.6,.35,.65)][_n % 8]
+                new.append((a, b, dict(mode="fill" if not a.startswith("mc13") else "fit", fy=0.5, z=_Z[0], fx=_Z[1], fy2=_Z[2]))); kinds.add("d69" if a.startswith("d69") else "lc" if a.startswith("lc") else "mc13")
+        kind = list(kinds)[0] if len(kinds) == 1 else ("mix" if kinds - {"img"} != {"mc13"} or True else "mc13")
+        if kinds == {"img", "mc13"}: kind = "mc13"
+        o2 = dict(o, tag=_LAB[kind]) if kind != "mc13" or True else o
+        if len(new) > 1 and new[0][0].startswith("img:"): new = new[1:] + new[:1]
+        LINES[i] = (txt, new, o2)
+    for k, (c, at) in _BG.items():
+        i = int(k) - 1; txt, shots, o = LINES[i]
+        LINES[i] = (txt, [(n_, ss_, dict(o_, bg=(c, at))) for n_, ss_, o_ in shots], o)
+_apply()
+
+DISPLAY = [
+ ("July first, nineteen sixty-four", "July 1, 1964"), ("nineteen sixty-four", "1964"), ("nineteen sixty-two", "1962"), ("nineteen sixty-three", "1963"), ("nineteen sixty-six", "1966"), ("nineteen sixty-eight", "1968"),
+ ("nineteen sixty-five to sixty-nine", "1965 to 1969"), ("nineteen seventy-three", "1973"), ("sixty-five kilometers", "65 kilometers"), ("fifty-seventh", "57th"), ("Fifty-seventh", "57th"),
+ ("six hundred pounds", "600 pounds"), ("two hundred fifty feet", "250 feet"), ("three hundred eleven", "311"), ("forty-four", "44"), ("seven times", "7 times"),
+ ("eight thousand", "8,000"), ("eight hundred fifty thousand and nine hundred thousand", "850,000 and 900,000"), ("forty-five percent", "45 percent"),
+ ("four point five percent", "4.5 percent"), ("two point five percent", "2.5 percent"), ("two point six percent", "2.6 percent"),
+ ("twenty-nine point three percent", "29.3 percent"), ("twenty-six point three", "26.3"), ("nineteen percent", "19 percent"),
+ ("fourteen hundred", "1,400"), ("forty-eight", "48"), ("hundred ninety-eighth", "198th"), ("Thirteenth", "13th"), ("fifty-one", "51"),
+ ("eighteen litter patients and twenty-one walking wounded", "18 litter patients and 21 walking wounded"), ("sixty wounded", "60 wounded"),
+]
+DISPLAY = sorted(DISPLAY, key=lambda x: -len(x[0]))
+
+META = dict(
+    case=CASE, label="KEPT ALIVE · THE SAVE", title="Dust Off",
+    hint="Kelly, Temperelli, Spencer, Stilwell, Retzlaff, Soc Trang, Nha Trang, Chu Lai, Tuy Hoa, Ca Mau, Vinh Long, Viet Minh, Huey",
+    imgs={"p42": IMGDIR + "/pad_42.jpg", "p14": IMGDIR + "/pad_14.jpg", "p83": IMGDIR + "/pad_83.jpg", "p129": IMGDIR + "/pad_129.jpg", "p78": IMGDIR + "/pad_78.jpg"},
+    mute_nat=sorted({sh[0] for _l in LINES for sh in _l[1] if not sh[0].startswith(("g:", "img:"))}),
+    training=["mc13"],
+    credit=("Footage (public domain, U.S. government): U.S. Army Signal Corps films 1967 and 1969 from the National Archives (via Internet Archive), shown as illustrations and labeled; U.S. Marine Corps hoist training 2026 via DVIDS, labeled NOT VIETNAM."
+            r"\\NSource: Dorland and Nanney, Dust Off: Army Aeromedical Evacuation in Vietnam (U.S. Army Center of Military History, 1982). Maps and graphics: KEPT ALIVE."
+            r"\\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency."
+            r"\\NFor education only. This is not medical advice."),
+)
+
+
+# ---- pauses (2026-12-03): relay QA needs the narration >= 12 dB over the pauses (mixcheck); gaps between lines were 0.45 s -> 1.9 s of music-only air.
+for _i, (_t, _s, _o) in enumerate(LINES):
+    if _i < len(LINES) - 1 and _o.get("gap", 0.45) < 1.9:
+        _o["gap_old"] = _o.get("gap", 0.45); _o["gap"] = 1.9
