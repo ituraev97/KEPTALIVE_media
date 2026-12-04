@@ -46,6 +46,30 @@ The niche and the topic are fine. We lose on the title, the thumbnail and speed.
      that pays for it, promise 3 concrete things (the limit, the hidden sources, the first warning sign), then follow it through the body in
      order / by timeline (minute 1, hour 1, week 1, week 4). Winners use flat AI slides; our 3D glass body is the advantage. No medical advice,
      numbers from NIH ODS / textbooks, say what the research does NOT show.
+8. THUMBNAILS — measured 2026-12-04 on 1,041 winning thumbnails (small channels, 20k+ views this month) vs 470 losers vs 68 of ours.
+   In EVERY niche winners are: BRIGHTER (brightness 110–150 of 255; ours 70–110), with LESS near-black area (10–35%; ours 35–60%),
+   LESS saturated (natural photo / painting look, not a neon poster), with MORE real picture detail (people, objects fill the frame;
+   ours were flat background + text), and with almost NO yellow/red paint (ours 5–15x more). Losers differ from winners the same way we do.
+   MANDATORY: run `python3 tools/cinema/thumb_check.py THUMB.jpg --channel <id>` (no LLM; benchmarks = winners of this niche). FAIL = redo.
+   The old advice "bright subject on a dark background" is WRONG for us: do not use it.
+   What the winners show (looked at 640 of them):
+   - lastcontact: the aircraft in daylight + a PERSON (pilot, victim, investigator face) + one red arrow or circle on the failure point +
+     2–3 words in a white/red box ("NO ONE SURVIVED", "ONE FATAL MISTAKE?", "NEW EVIDENCE!"). Cutaway plane with coloured people inside wins often.
+   - coldwarrant: 1–3 BIG real faces of the named criminals (mugshot / news photo), each face ≥ 1/4 of the frame, 2–3 words
+     ("KILLED IN PRISON", "THE REAL SHOT CALLER", "SNITCHES"). No silhouettes, no waveforms, no "WIRETAP" badges.
+   - sworn: the real face of the fraudster (court / news photo), often two faces; text = the sum or the verdict in plain words
+     ("$53M TOWN MONEY GONE FOR 22 YEARS", "NOBODY LISTENED", "LIFE RUINED").
+   - reel41: a painted or colourised SCENE with soldiers' faces and an emotion (surprise, fear, eating, cold), short question or exclamation
+     in the corner ("THEY EAT THIS?!", "HE SPEAKS GERMAN?!", "SEALED ALIVE"). Ships-from-above and smoke on black lose.
+   - megaplans: bright aerial of the structure filling the frame + sometimes a leader's face + 2–3 words ("STILL NOT BUILT", "NEOM FAILED!",
+     "TOO SLOW?", "WHO'S LAUGHING NOW?"). Blue sky, sand, water. Never a satellite map texture or a number card.
+   - howmade: NO text at all. A bright, clean factory hall, a conveyor full of ONE strange object repeated many times, workers in coloured
+     uniforms looking at it. The stranger the raw material, the better.
+   - bookplume long (body): the organ or body drawn large and bright + the everyday object (bottle, food) + 2–4 words
+     ("AFTER 70?", "JUST 2 SPOONS", "INSIDE YOUR BRAIN"). Cartoon or realistic both win; clinical dark renders do not.
+   - hotfix: the game's own bright key art / characters or a creator's shocked face; for retrospectives the console or box on a plain
+     bright background with 2 words ("PIRACY WON", "THE END.").
+   Text on any thumbnail: at most 4 words, white with black outline, ONE accent colour; it must add to the title, not repeat it.
 
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
@@ -205,18 +229,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 3,103,030 | 59 min | Everflame (64,800 subs, 3 mo) | He Survived The Shipwreck On A Hidden Island… But What Happened Next Was Worse | Ki-cgQGeAvI
-- 1,750,593 | 20 min | True Survival Stories (9,800 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
-- 1,704,526 | 8 min | Alborz Family (7,190 subs, 5 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
-- 1,160,142 | 13 min | Wild Survival 4K (1,360 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
-- 566,350 | 16 min | Pulso Animal (1,010 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
-- 501,615 | 94 min | Panther & Film (3,550 subs, 2 mo) | This Movie is Based on True Events! They get into a disaster and are forced to survive | Drama 🎬 | gF4zC_UFbK4
-- 351,250 | 23 min | Filmica  (30,900 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
-- 347,615 | 19 min | Filmafia  (5,010 subs, 6 mo) | Jab Ek Chhoti Si Galti Ne Use Jungle Mein Akela Chhod Diya ( JUNGLE Movie Explained | a10IwafVqjU
-- 253,808 | 21 min | Atlas One (10,700 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
-- 203,437 | 62 min | Stick It Out (2,570 subs, 2 mo) | Zombie Outbreak: 100 Days Trapped On The 40th Floor (Full Movie) | 5ToFKF3HpZY
-- 193,211 | 9 min | Wild Pulse Films (580 subs, 1 mo) | A Wolf Grabbed a Baby Moose — But Its Mother Fought Back | YLILxQ0lcsg
-- 172,781 | 23 min | True Survival Stories (9,800 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 2,013,859 | 11 min | BuzzYank Hindi (11,200 subs, 72 mo) | No Escape! A Snow Leopard and Wolves Hunt This Ibex Family | oHjgajF3API
-- 897,871 | 192 min | Unreal Planet Earth (56,900 subs, 26 mo) | SOUTHERN OCEAN | What Really Survives in the World's Wildest Ocean? | Full Documentary | gXahAtuaDWM
-- 564,243 | 50 min | Pure WW2 (80,200 subs, 20 mo) | Pervitin: The Drug Behind the Blitzkrieg I Pure WW2 | 7ScHEFcPOfc
+- 3,265,303 | 59 min | Everflame (65,400 subs, 3 mo) | He Survived The Shipwreck On A Hidden Island… But What Happened Next Was Worse | Ki-cgQGeAvI
+- 1,791,438 | 20 min | True Survival Stories (10,000 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
+- 1,707,105 | 8 min | Alborz Family (7,200 subs, 5 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
+- 1,160,569 | 13 min | Wild Survival 4K (1,370 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
+- 570,437 | 16 min | Pulso Animal (1,020 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
+- 352,811 | 23 min | Filmica  (30,900 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
+- 348,041 | 19 min | Filmafia  (5,010 subs, 6 mo) | Jab Ek Chhoti Si Galti Ne Use Jungle Mein Akela Chhod Diya ( JUNGLE Movie Explained | a10IwafVqjU
+- 255,438 | 21 min | Atlas One (10,700 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
+- 205,491 | 62 min | Stick It Out (2,580 subs, 2 mo) | Zombie Outbreak: 100 Days Trapped On The 40th Floor (Full Movie) | 5ToFKF3HpZY
+- 176,885 | 23 min | True Survival Stories (10,000 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 146,719 | 16 min | Pulso Animal (1,020 subs, 2 mo) | Baboon Family vs Eagles and Leopard… A Mother's Fight to Save Her Baby! | Wildlife Documentary | nR62CCb6rLk
+- 144,993 | 17 min | Pulso Animal (1,020 subs, 2 mo) | Golden Eagle Targets a Bear Cub… Then the Hunter Becomes the Hunted! | Wildlife Documentary | -NeQp8qvRsg
+- 143,686 | 13 min | Achados Vivos (6,530 subs, 1 mo) | Ele sobreviveu ao impossível! Melhor história de sobrevivência até hoje! | uGhR0ETEO0w
+- 137,225 | 16 min | James Ruiz (736 subs, 5 mo) | Correcting EVERY Vietnam War Bullsh*t ever told | 6KhLc-cLXjI
+- 2,036,571 | 11 min | BuzzYank Hindi (11,400 subs, 72 mo) | No Escape! A Snow Leopard and Wolves Hunt This Ibex Family | oHjgajF3API
