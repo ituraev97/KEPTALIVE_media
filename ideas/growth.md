@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-03)
+# FIX FIRST — automatic health check of this channel (2026-12-04)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -205,18 +205,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,863,616 | 59 min | Everflame (63,900 subs, 3 mo) | He Survived The Shipwreck On A Hidden Island… But What Happened Next Was Worse | Ki-cgQGeAvI
-- 1,680,704 | 8 min | Alborz Family (7,180 subs, 5 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
-- 1,159,420 | 13 min | Wild Survival 4K (1,360 subs, 1 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
-- 555,579 | 16 min | Pulso Animal (1,000 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
-- 346,506 | 23 min | Filmica  (30,900 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
-- 346,195 | 19 min | Filmafia  (5,010 subs, 6 mo) | Jab Ek Chhoti Si Galti Ne Use Jungle Mein Akela Chhod Diya ( JUNGLE Movie Explained | a10IwafVqjU
-- 252,288 | 21 min | Atlas One (10,600 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
-- 202,501 | 62 min | Stick It Out (2,550 subs, 2 mo) | Zombie Outbreak: 100 Days Trapped On The 40th Floor (Full Movie) | 5ToFKF3HpZY
-- 169,367 | 23 min | True Survival Stories (9,580 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 146,339 | 16 min | Pulso Animal (1,000 subs, 2 mo) | Baboon Family vs Eagles and Leopard… A Mother's Fight to Save Her Baby! | Wildlife Documentary | nR62CCb6rLk
-- 139,380 | 13 min | Achados Vivos (6,320 subs, 1 mo) | Ele sobreviveu ao impossível! Melhor história de sobrevivência até hoje! | uGhR0ETEO0w
-- 137,205 | 16 min | James Ruiz (736 subs, 5 mo) | Correcting EVERY Vietnam War Bullsh*t ever told | 6KhLc-cLXjI
-- 113,369 | 26 min | The Backstory (18,800 subs, 2 mo) | The Tragic Story of the Frustaci Septuplets – Only 3 Survived | _e8TPNdGZeM
-- 4,767,808 | 48 min | One Year Inside (43,300 subs, 85 mo) | Trapped In Walmart After Closing 1 Year (Full Story) | 3pkkFlH7-pU
-- 879,890 | 192 min | Unreal Planet Earth (56,900 subs, 26 mo) | SOUTHERN OCEAN | What Really Survives in the World's Wildest Ocean? | Full Documentary | gXahAtuaDWM
+- 3,103,030 | 59 min | Everflame (64,800 subs, 3 mo) | He Survived The Shipwreck On A Hidden Island… But What Happened Next Was Worse | Ki-cgQGeAvI
+- 1,750,593 | 20 min | True Survival Stories (9,800 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
+- 1,704,526 | 8 min | Alborz Family (7,190 subs, 5 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
+- 1,160,142 | 13 min | Wild Survival 4K (1,360 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
+- 566,350 | 16 min | Pulso Animal (1,010 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
+- 501,615 | 94 min | Panther & Film (3,550 subs, 2 mo) | This Movie is Based on True Events! They get into a disaster and are forced to survive | Drama 🎬 | gF4zC_UFbK4
+- 351,250 | 23 min | Filmica  (30,900 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
+- 347,615 | 19 min | Filmafia  (5,010 subs, 6 mo) | Jab Ek Chhoti Si Galti Ne Use Jungle Mein Akela Chhod Diya ( JUNGLE Movie Explained | a10IwafVqjU
+- 253,808 | 21 min | Atlas One (10,700 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
+- 203,437 | 62 min | Stick It Out (2,570 subs, 2 mo) | Zombie Outbreak: 100 Days Trapped On The 40th Floor (Full Movie) | 5ToFKF3HpZY
+- 193,211 | 9 min | Wild Pulse Films (580 subs, 1 mo) | A Wolf Grabbed a Baby Moose — But Its Mother Fought Back | YLILxQ0lcsg
+- 172,781 | 23 min | True Survival Stories (9,800 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 2,013,859 | 11 min | BuzzYank Hindi (11,200 subs, 72 mo) | No Escape! A Snow Leopard and Wolves Hunt This Ibex Family | oHjgajF3API
+- 897,871 | 192 min | Unreal Planet Earth (56,900 subs, 26 mo) | SOUTHERN OCEAN | What Really Survives in the World's Wildest Ocean? | Full Documentary | gXahAtuaDWM
+- 564,243 | 50 min | Pure WW2 (80,200 subs, 20 mo) | Pervitin: The Drug Behind the Blitzkrieg I Pure WW2 | 7ScHEFcPOfc
