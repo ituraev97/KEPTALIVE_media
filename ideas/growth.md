@@ -244,6 +244,8 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - 42.6 minutes long — aim for 10–15
 
 ## This channel
+- 2026-12-04: the same Shorts were requested under 3 run ids (014-s1 / s1b / s1c) -> 3 identical videos, the channel hit YouTube's daily upload limit and long 015 failed with "exceeded the number of videos". NEVER re-request the same file under a new run id unless done_<RUN>.json says rejected or failed; wait for it. The relay now answers duplicate:true for a repeated file. Re-request long 015 ONCE in the next run (new run id).
+- 2026-12-04 topic check: "Who Gets Saved First? Napoleon's Surgeon vs. DARPA Robots" is an abstract comparison, not what wins here. Follow DEMAND FIRST item 7: survival stories of NAMED people from the PROVEN list.
 - OWNER 2026-12-01: long videos are back — always one long in the pipe (two-run long: START = research+script+order relay voice; next run FINISH = build+finalize+upload). Official pages (army.mil, cdc.gov, nps.gov, nlm, history.army.mil) via tools/cinema/web_client.py (server WEB RELAY). Never repeat a topic already in episodes/.
 - NO LONG VIDEO SINCE 2026-11-25 (owner 2026-11-30). The LONG/OFF cadence check read Metricool — YouTube posts are no longer there: use `upload_client.py schedule keptalive` instead. Next run = LONG run unless a long is scheduled (not held) for today/tomorrow. Long videos get 1–5 views: keep them 15–25 min, not 40–50 (token budget + retention).
 - QA 2026-11-29: music is only 2–3 dB under the voice — lower it ~12 dB (mixcheck must PASS); text-card-only Shorts with the bottom half empty → add real footage/scans filling the frame; scans must be readable; headlines never cut off; fix the scan-stitching bug (two offset copies overlapping).
