@@ -1,0 +1,50 @@
+{
+ "s1/vo": {
+  "lines": [
+   "In seventeen ninety-two, a French army surgeon sees wounded men left where they fell until the battle ends.",
+   "Dominique Jean Larrey sees care often comes twenty-four to thirty-six hours late. His fix: flying ambulances.",
+   "Horse-drawn wagons built to move fast, taking friend and enemy alike to a field hospital about three miles behind the lines.",
+   "A medical review says that at its peak, the delay in care fell to about one hour.",
+   "In twenty twenty-six, robots in DARPA's Triage Challenge, in simulated disasters, took on the same problem. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "Union ambulances came in two-wheeled and four-wheeled types. A nineteen eleven book says the two-wheeled ones were soon found intolerable.",
+   "The two-wheeled ones transmitted every bump in the road by a direct jolt to the patient.",
+   "A caption on a Fifty-seventh New York photo says their rocking proved a torment to sufferers.",
+   "The four-wheeled Rucker, the book's caption says, was accepted late in the war. It gave complete satisfaction.",
+   "The book credits Dr. Jonathan Letterman with organizing the ambulance corps. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.0
+ }
+}

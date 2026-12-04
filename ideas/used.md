@@ -4,3 +4,4 @@
 20261202-keptalive-2 (blood bank) | 2026-12-02 | Before the Blood Bank, Hospitals Kept a Donor Phone List #shorts (publish 2026-12-02 23:00Z)
 20261128-keptalive-3 (Dust Off hoist, from the book) | 2026-12-02 | The Rescue Hoist That Proved Unreliable in a Week #shorts (publish 2026-12-03 15:00Z)
 20261203-keptalive-1 (014 long) | 2026-12-03 | Dust Off: The Helicopter Crews Who Flew Into Fire in Vietnam (long, publish 2026-12-03 18:00Z) + Shorts s1 trailer (23:00Z), s2 'When I Have Your Wounded' (12-04 15:00Z), s3 hoist 1 hit per 44 trips (12-04 23:00Z)
+20261204-keptalive-long (015 long, triage Larrey/DARPA) | 2026-12-04 | Who Gets Saved First? Napoleon's Surgeon vs. DARPA Robots (long, publish 2026-12-04 18:00Z) + Shorts s024: s1 Larrey 1 hour (12-05 15:00Z), s2 Union two-wheeled ambulance (12-05 23:00Z)

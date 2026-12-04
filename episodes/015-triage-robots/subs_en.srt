@@ -1,0 +1,979 @@
+1
+00:00:01,000 --> 00:00:03,169
+A tornado has hit an open air market.
+
+2
+00:00:03,169 --> 00:00:05,924
+Smoke fills the air, and the darkness is heavy.
+
+3
+00:00:05,924 --> 00:00:07,038
+It is a simulation.
+
+4
+00:00:07,038 --> 00:00:09,910
+And the ones sent in to search for the casualties
+
+5
+00:00:09,910 --> 00:00:11,200
+are robots and drones.
+
+6
+00:00:13,100 --> 00:00:16,237
+On November 13th, 2026, DARPA ended its Triage
+
+7
+00:00:16,237 --> 00:00:17,532
+Challenge in Texas.
+
+8
+00:00:17,532 --> 00:00:19,714
+One team left with $1.5 million.
+
+9
+00:00:19,714 --> 00:00:23,123
+And DARPA's director said, quote, we've decisively
+
+10
+00:00:23,123 --> 00:00:26,396
+proven that human-machine teams outperform every
+
+11
+00:00:26,396 --> 00:00:28,033
+approach to the problem.
+
+12
+00:00:28,033 --> 00:00:30,010
+But that's not enough, right?
+
+13
+00:00:31,910 --> 00:00:35,336
+In this episode, we follow one idea back to its start.
+
+14
+00:00:35,336 --> 00:00:38,318
+How sorting the wounded took shape in two wars.
+
+15
+00:00:38,318 --> 00:00:40,412
+What the robots were asked to do.
+
+16
+00:00:40,412 --> 00:00:42,950
+And what DARPA says is still unfinished.
+
+17
+00:00:44,950 --> 00:00:48,110
+It starts with a French surgeon, long before any robot.
+
+18
+00:00:50,010 --> 00:00:52,464
+His name was Dominique Jean Larrey.
+
+19
+00:00:52,464 --> 00:00:54,357
+He lived from 1766 to 1842.
+
+20
+00:00:54,357 --> 00:00:57,722
+He served Napoleon through 25 campaigns, and one
+
+21
+00:00:57,722 --> 00:01:01,298
+medical history review calls him the founder of the
+
+22
+00:01:01,298 --> 00:01:02,770
+modern triage system.
+
+23
+00:01:04,670 --> 00:01:07,112
+In 1792, he joined the Army of the Rhine.
+
+24
+00:01:07,112 --> 00:01:08,125
+He saw a problem.
+
+25
+00:01:08,125 --> 00:01:11,103
+The usual practice, that review says, was to leave
+
+26
+00:01:11,103 --> 00:01:14,201
+the wounded where they fell, and gather them up when
+
+27
+00:01:14,201 --> 00:01:15,392
+the battle was over.
+
+28
+00:01:15,392 --> 00:01:18,490
+Larrey saw that care often came 24 to 36 hours late.
+
+29
+00:01:20,390 --> 00:01:23,250
+So he proposed what he called flying ambulances.
+
+30
+00:01:23,250 --> 00:01:26,050
+Wagons pulled by horses, built to move fast and
+
+31
+00:01:26,050 --> 00:01:27,719
+carry what a surgeon needed.
+
+32
+00:01:27,719 --> 00:01:30,757
+They took the wounded, friend and enemy alike, from
+
+33
+00:01:30,757 --> 00:01:31,949
+active battlefields.
+
+34
+00:01:31,949 --> 00:01:35,047
+They gathered casualties at a field hospital about 3
+
+35
+00:01:35,047 --> 00:01:36,418
+miles behind the lines.
+
+36
+00:01:36,418 --> 00:01:39,456
+In the Egyptian campaigns, the review says, he used
+
+37
+00:01:39,456 --> 00:01:40,350
+camels instead.
+
+38
+00:01:42,250 --> 00:01:45,560
+At its peak, the review says, his system cut the
+
+39
+00:01:45,560 --> 00:01:49,490
+delay in care from 24 to 36 hours down to about one hour.
+
+40
+00:01:51,390 --> 00:01:54,208
+Napoleon himself said, quote, if the army were to
+
+41
+00:01:54,208 --> 00:01:57,198
+raise a column to the memory of anyone, it should be
+
+42
+00:01:57,198 --> 00:01:58,233
+to that of Larrey.
+
+43
+00:01:58,233 --> 00:02:00,189
+All the wounded are of his family.
+
+44
+00:02:00,189 --> 00:02:02,374
+He was known as father to the wounded.
+
+45
+00:02:02,374 --> 00:02:05,134
+And in the retreat from Russia, the review says,
+
+46
+00:02:05,134 --> 00:02:08,010
+beaten French soldiers risked their lives to carry
+
+47
+00:02:08,010 --> 00:02:10,310
+him out, calling, save him who saved us.
+
+48
+00:02:12,210 --> 00:02:15,450
+70 years later, America faced the same problem.
+
+49
+00:02:17,350 --> 00:02:20,201
+The same review says the British Army did not use
+
+50
+00:02:20,201 --> 00:02:22,063
+ambulances for another 60 years.
+
+51
+00:02:22,063 --> 00:02:25,030
+And, in the review's telling, the United States did
+
+52
+00:02:25,030 --> 00:02:27,590
+not begin evacuating the wounded from active
+
+53
+00:02:27,590 --> 00:02:29,510
+battlefields until the Civil War.
+
+54
+00:02:31,410 --> 00:02:34,228
+Jonathan Letterman, born in Pennsylvania in 1824,
+
+55
+00:02:34,228 --> 00:02:37,103
+became medical director of the Army of the Potomac
+
+56
+00:02:37,103 --> 00:02:37,850
+in June 1862.
+
+57
+00:02:37,850 --> 00:02:40,668
+After the Second Battle of Manassas, the National
+
+58
+00:02:40,668 --> 00:02:43,083
+Park Service says, it was clear that major
+
+59
+00:02:43,083 --> 00:02:44,520
+improvements were needed.
+
+60
+00:02:44,520 --> 00:02:47,510
+Letterman started the Ambulance Corps, and developed
+
+61
+00:02:47,510 --> 00:02:50,615
+a system of triage for prioritizing patient treatment.
+
+62
+00:02:50,615 --> 00:02:53,490
+After Antietam he wrote that the wounded had every
+
+63
+00:02:53,490 --> 00:02:54,870
+care bestowed upon them.
+
+64
+00:02:56,770 --> 00:02:59,338
+His evacuation system had three clear stations.
+
+65
+00:02:59,338 --> 00:03:01,797
+Field dressing stations, field hospitals, and
+
+66
+00:03:01,797 --> 00:03:02,890
+permanent hospitals.
+
+67
+00:03:04,790 --> 00:03:07,243
+The Military Health System adds that wounded
+
+68
+00:03:07,243 --> 00:03:09,752
+soldiers were brought to a triage center, for
+
+69
+00:03:09,752 --> 00:03:12,484
+evaluation and treatment based on the severity of
+
+70
+00:03:12,484 --> 00:03:13,320
+their injuries.
+
+71
+00:03:13,320 --> 00:03:16,052
+Then to a field hospital, at a safe distance from
+
+72
+00:03:16,052 --> 00:03:16,610
+artillery.
+
+73
+00:03:18,510 --> 00:03:22,223
+The first big test came at Antietam, on September
+
+74
+00:03:22,223 --> 00:03:23,057
+17th, 1862.
+
+75
+00:03:23,057 --> 00:03:26,922
+Health dot mil calls it the bloodiest single day in
+
+76
+00:03:26,922 --> 00:03:27,983
+American wars.
+
+77
+00:03:27,983 --> 00:03:31,848
+More than 22,000 were killed, wounded or missing in
+
+78
+00:03:31,848 --> 00:03:32,530
+12 hours.
+
+79
+00:03:34,430 --> 00:03:37,424
+At Gettysburg, the same source says, 800 men moved
+
+80
+00:03:37,424 --> 00:03:39,520
+through the tiers of care each day.
+
+81
+00:03:39,520 --> 00:03:42,813
+After news of Fredericksburg reached General Ulysses S.
+
+82
+00:03:42,813 --> 00:03:45,807
+Grant, he set up an ambulance corps in the Army of
+
+83
+00:03:45,807 --> 00:03:46,406
+Tennessee.
+
+84
+00:03:46,406 --> 00:03:49,160
+The whole Union Army adopted the plan in 1864.
+
+85
+00:03:49,160 --> 00:03:52,154
+Today, the Park Service calls Letterman the Father
+
+86
+00:03:52,154 --> 00:03:54,010
+of Modern Battlefield Medicine.
+
+87
+00:03:55,910 --> 00:03:57,244
+Now the idea itself.
+
+88
+00:03:57,244 --> 00:03:59,780
+What does it mean to sort the wounded?
+
+89
+00:04:01,680 --> 00:04:04,654
+The word triage comes from the French verb trier.
+
+90
+00:04:04,654 --> 00:04:05,686
+It means to sort.
+
+91
+00:04:05,686 --> 00:04:08,781
+An emergency medicine journal, in two thousand six,
+
+92
+00:04:08,781 --> 00:04:11,876
+says it was applied to sorting probably around 1792
+
+93
+00:04:11,876 --> 00:04:12,483
+by Larrey.
+
+94
+00:04:12,483 --> 00:04:15,275
+Another review puts the first triage somewhere
+
+95
+00:04:15,275 --> 00:04:18,431
+between 1792 and 1801, and questions how much credit
+
+96
+00:04:18,431 --> 00:04:19,402
+Larrey deserves.
+
+97
+00:04:19,402 --> 00:04:22,497
+Larrey wrote, quote, we would always start with the
+
+98
+00:04:22,497 --> 00:04:25,532
+most dangerously wounded without regard to rank or
+
+99
+00:04:25,532 --> 00:04:26,260
+distinction.
+
+100
+00:04:28,160 --> 00:04:30,812
+Those less severely wounded, he said, must wait
+
+101
+00:04:30,812 --> 00:04:33,239
+until the gravely hurt have been addressed.
+
+102
+00:04:33,239 --> 00:04:36,456
+The review calls that a highly unusual idea for its time.
+
+103
+00:04:36,456 --> 00:04:38,600
+It is sorting by urgency, not by rank.
+
+104
+00:04:40,500 --> 00:04:42,012
+Historians are careful here.
+
+105
+00:04:42,012 --> 00:04:44,767
+A different review says the early history of triage
+
+106
+00:04:44,767 --> 00:04:47,522
+is not fully clear, and much of its origin is still
+
+107
+00:04:47,522 --> 00:04:47,954
+unknown.
+
+108
+00:04:47,954 --> 00:04:50,601
+It suggests that in the Napoleonic wars, priority
+
+109
+00:04:50,601 --> 00:04:53,247
+may have gone to those who could fight again, and
+
+110
+00:04:53,247 --> 00:04:55,300
+says Larrey's idea differed from that.
+
+111
+00:04:57,200 --> 00:05:00,261
+That review also says the word was recorded during
+
+112
+00:05:00,261 --> 00:05:03,384
+the American Civil War, and points to an older root
+
+113
+00:05:03,384 --> 00:05:04,363
+in sorting wool.
+
+114
+00:05:04,363 --> 00:05:06,629
+The tools changed over two centuries.
+
+115
+00:05:06,629 --> 00:05:07,914
+The question did not.
+
+116
+00:05:07,914 --> 00:05:09,200
+Who needs help first.
+
+117
+00:05:11,100 --> 00:05:13,820
+Now fast forward to a problem that has not gone away.
+
+118
+00:05:15,720 --> 00:05:16,961
+DARPA puts it simply.
+
+119
+00:05:16,961 --> 00:05:20,033
+When earthquakes, major accidents or attacks happen,
+
+120
+00:05:20,033 --> 00:05:23,400
+there are often far more victims than medical responders.
+
+121
+00:05:25,300 --> 00:05:27,770
+Triage, DARPA says, is the process of quickly
+
+122
+00:05:27,770 --> 00:05:30,680
+assessing patients to determine who needs care first.
+
+123
+00:05:30,680 --> 00:05:33,425
+Current methods, DARPA says, cannot always predict
+
+124
+00:05:33,425 --> 00:05:35,236
+who needs life saving care first.
+
+125
+00:05:35,236 --> 00:05:37,981
+Typically a handful of medics make those decisions
+
+126
+00:05:37,981 --> 00:05:39,793
+in chaotic, dangerous conditions.
+
+127
+00:05:39,793 --> 00:05:42,483
+And every casualty's life hinges on the speed and
+
+128
+00:05:42,483 --> 00:05:44,020
+accuracy of those decisions.
+
+129
+00:05:45,920 --> 00:05:48,890
+Colonel Jeremy Pamplin, a retired Army doctor and
+
+130
+00:05:48,890 --> 00:05:52,041
+the program manager, says, quote, in a mass casualty
+
+131
+00:05:52,041 --> 00:05:54,405
+event, every minute makes a difference.
+
+132
+00:05:54,405 --> 00:05:57,920
+But today's triage methods are time consuming and fragile.
+
+133
+00:05:59,820 --> 00:06:02,437
+So DARPA launched a challenge in 2022.
+
+134
+00:06:02,437 --> 00:06:05,674
+A prize competition, in three events over three
+
+135
+00:06:05,674 --> 00:06:08,291
+years, with teams in three categories.
+
+136
+00:06:08,291 --> 00:06:10,082
+Systems, Data and Virtual.
+
+137
+00:06:10,082 --> 00:06:13,388
+The first event took place in September 2024, in
+
+138
+00:06:13,388 --> 00:06:14,421
+Perry, Georgia.
+
+139
+00:06:14,421 --> 00:06:17,933
+In September 2025, the second event presented teams
+
+140
+00:06:17,933 --> 00:06:21,377
+with degraded sensing, dynamic obstacles, darkness
+
+141
+00:06:21,377 --> 00:06:24,958
+and rugged terrain, and teams had to work with human
+
+142
+00:06:24,958 --> 00:06:25,440
+medics.
+
+143
+00:06:27,340 --> 00:06:30,295
+The goal, DARPA says, is autonomous systems, such as
+
+144
+00:06:30,295 --> 00:06:32,910
+drones and robots, that can locate casualties,
+
+145
+00:06:32,910 --> 00:06:35,808
+identify signs of injury, and pass critical data to
+
+146
+00:06:35,808 --> 00:06:36,661
+response teams.
+
+147
+00:06:36,661 --> 00:06:39,502
+They are built to work alongside human medics, who
+
+148
+00:06:39,502 --> 00:06:40,980
+provide the hands-on care.
+
+149
+00:06:40,980 --> 00:06:43,935
+Colonel Stacy Shackelford of the Joint Trauma System
+
+150
+00:06:43,935 --> 00:06:46,720
+says, quote, by deploying remote technologies, we
+
+151
+00:06:46,720 --> 00:06:49,618
+can better ensure that we get the right patients to
+
+152
+00:06:49,618 --> 00:06:52,005
+the right level of care in the right time.
+
+153
+00:06:52,005 --> 00:06:54,847
+A second contest asked algorithms to predict, from
+
+154
+00:06:54,847 --> 00:06:57,461
+limited clinical data, what life saving help a
+
+155
+00:06:57,461 --> 00:06:59,280
+casualty would need hours later.
+
+156
+00:07:01,180 --> 00:07:04,800
+In November 2026, the test became the hardest yet.
+
+157
+00:07:06,700 --> 00:07:09,674
+The Finals were held at Disaster City, near College
+
+158
+00:07:09,674 --> 00:07:10,548
+Station, Texas.
+
+159
+00:07:10,548 --> 00:07:13,522
+DARPA calls it a purpose built testbed, designed to
+
+160
+00:07:13,522 --> 00:07:15,038
+be realistic and rigorous.
+
+161
+00:07:15,038 --> 00:07:18,420
+The systems competition ran from November 5th to the 13th.
+
+162
+00:07:20,320 --> 00:07:23,357
+Ray Ivie, the director of research at Texas A and M
+
+163
+00:07:23,357 --> 00:07:25,978
+Engineering Extension Services, which trains
+
+164
+00:07:25,978 --> 00:07:28,956
+responders at the site, told KBTX that FEMA teams,
+
+165
+00:07:28,956 --> 00:07:31,755
+fire, police and even the military train there.
+
+166
+00:07:31,755 --> 00:07:34,852
+Triage with robots and sensors, he said, is directly
+
+167
+00:07:34,852 --> 00:07:36,400
+in line with what they do.
+
+168
+00:07:38,300 --> 00:07:41,610
+DARPA says teams faced darkness, smoke, fire, varied
+
+169
+00:07:41,610 --> 00:07:43,519
+terrain, buildings and rubble.
+
+170
+00:07:43,519 --> 00:07:46,702
+KBTX reported scenarios that ranged from nighttime
+
+171
+00:07:46,702 --> 00:07:50,012
+war zones to a neighborhood devastated by a tornado.
+
+172
+00:07:50,012 --> 00:07:53,449
+The events were simulated, and so were the casualties.
+
+173
+00:07:53,449 --> 00:07:56,441
+DARPA's list of test conditions includes smoke,
+
+174
+00:07:56,441 --> 00:07:59,369
+partial and full obstructions, multi-story and
+
+175
+00:07:59,369 --> 00:08:01,660
+indoor spaces, and extreme lighting.
+
+176
+00:08:03,560 --> 00:08:05,564
+What did the machines have to do?
+
+177
+00:08:05,564 --> 00:08:08,723
+DARPA says drones and ground robots, fully or partly
+
+178
+00:08:08,723 --> 00:08:11,821
+autonomous, had to locate casualties, identify life
+
+179
+00:08:11,821 --> 00:08:14,797
+threatening injuries, conduct trauma assessments,
+
+180
+00:08:14,797 --> 00:08:17,773
+and capture vital signs from a standoff distance.
+
+181
+00:08:17,773 --> 00:08:20,810
+Then share what they found with human medic teams.
+
+182
+00:08:22,710 --> 00:08:25,062
+The first lane tested four gates.
+
+183
+00:08:25,062 --> 00:08:26,345
+Locate casualties.
+
+184
+00:08:26,345 --> 00:08:28,270
+A swift initial assessment.
+
+185
+00:08:28,270 --> 00:08:30,337
+A detailed trauma evaluation.
+
+186
+00:08:30,337 --> 00:08:31,477
+And vital signs.
+
+187
+00:08:31,477 --> 00:08:34,970
+The second lane tested human and machine teaming.
+
+188
+00:08:36,870 --> 00:08:38,948
+Teams earned points for passing gates.
+
+189
+00:08:38,948 --> 00:08:41,517
+Scores reflected speed and accuracy, with bonus
+
+190
+00:08:41,517 --> 00:08:44,196
+points for reporting casualties within what DARPA
+
+191
+00:08:44,196 --> 00:08:45,508
+calls the golden window.
+
+192
+00:08:45,508 --> 00:08:47,914
+That is the period after injury when medical
+
+193
+00:08:47,914 --> 00:08:50,210
+treatment is most likely to prevent death.
+
+194
+00:08:52,110 --> 00:08:54,850
+Then came the awards, on November 13th.
+
+195
+00:08:56,750 --> 00:09:00,253
+RoboScout won the Systems competition and $1.5 million.
+
+196
+00:09:00,253 --> 00:09:02,546
+DART took second place and $500,000.
+
+197
+00:09:02,546 --> 00:09:05,795
+DARPA lists the grand prize and the runner-up award
+
+198
+00:09:05,795 --> 00:09:08,979
+as going to the teams that saved the most lives in
+
+199
+00:09:08,979 --> 00:09:12,674
+simulated scenarios on the human and machine teaming lane.
+
+200
+00:09:12,674 --> 00:09:15,795
+In the Data competition, a team called Disruptors
+
+201
+00:09:15,795 --> 00:09:16,750
+won $1 million.
+
+202
+00:09:18,650 --> 00:09:21,368
+DART also won three of the gate prizes.
+
+203
+00:09:21,368 --> 00:09:25,062
+Find and locate, rapid triage, and trauma assessment.
+
+204
+00:09:25,062 --> 00:09:28,060
+RoboScout won the gate for accurate vitals.
+
+205
+00:09:28,060 --> 00:09:30,848
+Two self-funded teams took the technical
+
+206
+00:09:30,848 --> 00:09:32,242
+capabilities awards.
+
+207
+00:09:32,242 --> 00:09:35,866
+UAS DTU won $300,000, and Guardian Angel one hundred
+
+208
+00:09:35,866 --> 00:09:36,912
+fifty thousand.
+
+209
+00:09:36,912 --> 00:09:40,327
+KBTX reported that the top teams shared more than
+
+210
+00:09:40,327 --> 00:09:41,930
+$3.8 million in prizes.
+
+211
+00:09:43,830 --> 00:09:46,596
+DARPA Director Stephen Winchell said, quote, we've
+
+212
+00:09:46,596 --> 00:09:48,920
+decisively proven that human-machine teams
+
+213
+00:09:48,920 --> 00:09:51,742
+outperform every approach to the problem in some of
+
+214
+00:09:51,742 --> 00:09:54,618
+the most rigorous, large scale, complex environments
+
+215
+00:09:54,618 --> 00:09:55,836
+that you've ever seen.
+
+216
+00:09:55,836 --> 00:09:57,440
+But that's not enough, right?
+
+217
+00:09:59,340 --> 00:10:02,050
+So what is proven, and what is not?
+
+218
+00:10:03,950 --> 00:10:06,349
+Winchell said some teams did very well at
+
+219
+00:10:06,349 --> 00:10:07,519
+identifying victims.
+
+220
+00:10:07,519 --> 00:10:10,561
+Others did well at triage, lifesaving or evacuation.
+
+221
+00:10:10,561 --> 00:10:13,954
+So there is a lot the community can learn from each other.
+
+222
+00:10:13,954 --> 00:10:16,880
+The pages we read list prizes and rankings, but no
+
+223
+00:10:16,880 --> 00:10:18,108
+count of lives saved.
+
+224
+00:10:18,108 --> 00:10:20,390
+And everything happened in an exercise.
+
+225
+00:10:22,290 --> 00:10:25,383
+Colonel Pamplin told KBTX he hopes the community can
+
+226
+00:10:25,383 --> 00:10:28,239
+take these tools to real world use cases, harden
+
+227
+00:10:28,239 --> 00:10:30,023
+them, and take the next steps.
+
+228
+00:10:30,023 --> 00:10:32,819
+Kimberly Elenberg of team Chiron, who served on
+
+229
+00:10:32,819 --> 00:10:35,913
+active duty for 28 years and was a medic instructor,
+
+230
+00:10:35,913 --> 00:10:39,184
+said she did not always have the tools her team needed.
+
+231
+00:10:39,184 --> 00:10:42,099
+A student from the Delhi Technological University
+
+232
+00:10:42,099 --> 00:10:45,490
+team, UAS DTU, called the challenge a very good test bed.
+
+233
+00:10:47,390 --> 00:10:49,708
+Winchell closed with a message to the teams.
+
+234
+00:10:49,708 --> 00:10:52,343
+Quote, keep pushing hard, because this is the most
+
+235
+00:10:52,343 --> 00:10:55,030
+important thing that you're going to be working on.
+
+236
+00:10:56,930 --> 00:11:00,170
+From a surgeon who sorted the wounded by hand, to a
+
+237
+00:11:00,170 --> 00:11:01,948
+drone searching in the dark.
+
+238
+00:11:01,948 --> 00:11:03,536
+The question is the same.
+
+239
+00:11:03,536 --> 00:11:04,870
+Who needs help first.
+
+240
+00:11:06,770 --> 00:11:08,491
+Next time, on KEPT ALIVE:
+
+241
+00:11:08,491 --> 00:11:11,795
+another place where the clock decided who lived.
+
+242
+00:11:11,795 --> 00:11:12,690
+Stay with us.
+
+243
+00:11:14,590 --> 00:11:16,016
+For education only.
+
+244
+00:11:16,016 --> 00:11:18,042
+This is not medical advice.
+
+245
+00:11:18,042 --> 00:11:21,570
+If you have a health concern, talk to a doctor.

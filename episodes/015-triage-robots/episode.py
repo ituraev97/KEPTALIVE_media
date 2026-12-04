@@ -117,3 +117,76 @@ LINES = [
  ("For education only. This is not medical advice. If you have a health concern, talk to a doctor.",
   [G("end", title="FOR EDUCATION ONLY", sub="NOT MEDICAL ADVICE")], dict(kind="calm", gap=2.0)),
 ]
+
+
+# ====== PICTURE PLAN (2026-12-04): TBD ids replaced by real shots ======
+IMGDIR = "/home/claude/work/s015/img"   # rebuilt by make_stills.py (public-domain scans via archive.org)
+_PLAN = {"1": [["1029499", 226.0, None], ["1029499", 48.05, None], ["1029498", 239.87, None]], "2": [["1029498", 187, None], ["1029498", 508.15, None], ["1029498", 172.24, None], ["1029498", 612, None]], "23": [["1029278", 38, None], ["1029278", 76.41, None]], "24": [["1029498", 393, None], ["1029498", 698, None], ["1029279", 65.06, None], ["1029498", 716, None], ["1029498", 750.32, None]], "27": [["1029498", 112.46, None], ["1029498", 167.35, None], ["1029498", 306, None], ["1029278", 176.0, None], ["1029279", 124.29, None], ["1029498", 205, None], ["1029498", 342, None]], "29": [["1029278", 1, None], ["1029278", 21.82, None], ["1029279", 154.02, None]], "30": [["1029278", 70.04, None], ["1029278", 94.33, None], ["1029278", 81.67, None], ["1029278", 188, None]], "31": [["1029499", 240, None], ["1029499", 180.83, None], ["1029499", 880, None], ["1029499", 900, None], ["1029499", 262, None], ["1029499", 495, None]], "32": [["1029279", 31.23, None], ["1029279", 58.02, None], ["1029279", 69.7, None], ["1029279", 87.19, None]], "34": [["1029498", 527, None], ["1029498", 544, None], ["1029498", 480, None]], "37": [["1029279", 134.23, None], ["1029278", 128, None], ["1029278", 162, None], ["1029278", 205.3, None], ["1029498", 733, None], ["1029498", 19, None]], "40": [["1029498", 580.61, None], ["1029498", 646, None], ["1029498", 662.69, None], ["1029498", 742.01, None]], "41": [["1029499", 600.94, None], ["1029499", 642, None], ["1029499", 682, None], ["1029499", 742, None], ["1029499", 860.1, None]], "42": [["1029499", 702, None], ["1029499", 722, None]], "43": [["img", "larrey_face", "in"], ["1029499", 839.81, None]], "5": [["img", "larrey_pt", "in"], ["img", "memo_title", "pan"], ["img", "larrey_face", "in"]], "6": [["img", "eylau_a", "in"], ["img", "memo_p16", "pan"], ["img", "eylau_b", "in"]], "7": [["img", "memo_fa", "in"], ["img", "larrey_uni", "pan"], ["img", "memo_fa_line", "in"], ["img", "memo_p20", "pan"]], "11": [["img", "amb_types", "in"], ["img", "amb_shop", "pan"], ["img", "amb_citypt", "in"]], "12": [["img", "let_staff", "in"], ["img", "bearers", "in"], ["img", "amb_front", "pan"], ["img", "antietam_farm", "in"], ["img", "amb_train", "pan"]], "14": [["img", "amb57", "in"], ["img", "amb_parked", "pan"], ["img", "field_hosp", "in"]], "16": [["img", "corps_hosp", "in"], ["img", "red_rover", "pan"], ["img", "hosp_barracks", "in"], ["img", "amb_front", "in"]], "19": [["img", "memo_p20", "in"], ["img", "larrey_uni", "in"]], "20": [["img", "memo_title", "in"], ["img", "memo_p16", "in"], ["img", "memo_fa", "pan"]], "21": [["img", "hosp_barracks", "pan"], ["img", "amb_shop", "in"], ["img", "memo_p20", "pan"]]}
+_TAG = {
+ "mod": ("DARPA TRIAGE CHALLENGE FINALS · NOV 2026", "SIMULATED SCENARIOS · NOT A REAL EVENT"),
+ "lar": ("LARREY · PORTRAIT PAINTING AND 1815 BOOK", "ILLUSTRATIVE · PUBLIC DOMAIN"),
+ "eyl": ("ILLUSTRATIVE · 1807 PAINTING OF EYLAU", "NOT THE ARMY OF THE RHINE, 1792"),
+ "cw":  ("CIVIL WAR PHOTOGRAPHS · ILLUSTRATIVE", "PHOTOGRAPHIC HISTORY OF THE CIVIL WAR, 1911"),
+ "book": ("LARREY · MEMOIRS OF MILITARY SURGERY", "ENGLISH EDITION, 1815 · PUBLIC DOMAIN"),
+}
+_KIND = {5: "lar", 6: "eyl", 7: "book", 11: "cw", 12: "cw", 14: "cw", 16: "cw", 19: "book", 20: "book", 21: "cw", 43: "mod"}
+def _apply():
+    for k, shots in _PLAN.items():
+        i = int(k) - 1; txt, _old, o = LINES[i]; new = []
+        for a, b, c in shots:
+            if a == "img": new.append(("img:" + b, 0, dict(kb=c)))
+            else: new.append((a, b, dict(mode="fill", fy=0.5)))
+        tag = _TAG[_KIND.get(int(k), "mod")]
+        LINES[i] = (txt, new, dict(o, tag=tag))
+_apply()
+
+META = dict(
+    case=CASE, label="KEPT ALIVE · THE SAVE", title="Triage",
+    hint="Larrey, Dominique Jean Larrey, Letterman, Antietam, Manassas, Fredericksburg, Pamplin, Shackelford, Winchell, RoboScout, DART, Disruptors, Chiron, Delhi, Ivie, KBTX, Elenberg",
+    imgs={k: IMGDIR + "/" + k + ".jpg" for k in sorted({b for v in _PLAN.values() for a, b, c in v if a == "img"})},
+    mute_nat=sorted({sh[0] for _l in LINES for sh in _l[1] if not sh[0].startswith(("g:", "img:"))}),
+    training=[],
+    credit=("Footage (public domain, U.S. government): DARPA Triage Challenge Finals, Disaster City, Texas, November 2026, via DVIDS (video 1029278, 1029279, 1029498, 1029499) - the scenarios and casualties were simulated."
+            r"\\NImages (public domain): Photographic History of the Civil War, vol. 7 (1911) and Larrey, Memoirs of Military Surgery (English edition, 1815), via Internet Archive; paintings of Larrey and of Eylau (1807, shown as illustration), via Internet Archive."
+            r"\\NSources: DARPA Triage Challenge pages and news release (Nov 2026), KBTX, PMC11246613, EMJ 2006, National Park Service, health.mil. Graphics: KEPT ALIVE."
+            r"\\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency."
+            r"\\NFor education only. This is not medical advice."),
+)
+
+# ---- pauses: relay QA needs the narration >= 12 dB over the pauses (mixcheck): music-only gaps of 1.9 s (as in 014)
+for _i, (_t, _s, _o) in enumerate(LINES):
+    if _i < len(LINES) - 1 and _o.get("gap", 0.45) < 1.9:
+        _o["gap_old"] = _o.get("gap", 0.45); _o["gap"] = 1.9
+
+# ---- subtitle display: number words -> digits (longest phrases first)
+def _years():
+    ones = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9}
+    teens = {"ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19}
+    tens = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+    out = []
+    for cw, c in (("seventeen", 17), ("eighteen", 18), ("twenty", 20)):
+        for tw, t in tens.items():
+            out.append((f"{cw} {tw}", f"{c}{t}"))
+            for ow, o in ones.items(): out.append((f"{cw} {tw}-{ow}", f"{c}{t + o}"))
+        for ow, o in ones.items(): out.append((f"{cw} oh {ow}", f"{c}0{o}"))
+    return out
+DISPLAY = _years() + [
+ ("three point eight million dollars", "$3.8 million"), ("three hundred thousand dollars", "$300,000"), ("one point five million dollars", "$1.5 million"),
+ ("five hundred thousand dollars", "$500,000"), ("one hundred fifty thousand dollars", "$150,000"), ("one million dollars", "$1 million"), ("twenty-five campaigns", "25 campaigns"),
+ ("twenty-two thousand", "22,000"), ("twenty-eight years", "28 years"), ("eight hundred men", "800 men"), ("twenty-four to thirty-six hours", "24 to 36 hours"),
+ ("twenty-four", "24"), ("thirty-six", "36"), ("twelve hours", "12 hours"), ("sixty years", "60 years"), ("Seventy years", "70 years"), ("three miles", "3 miles"),
+ ("November thirteenth", "November 13th"), ("November fifth to the thirteenth", "November 5th to the 13th"), ("September seventeenth", "September 17th"), ("November fifth", "November 5th"),
+]
+DISPLAY = sorted(DISPLAY, key=lambda x: -len(x[0]))
+
+# ---- moving background under cards (frozen-picture gate): dark blurred moving footage, lighten-blended (build_ep bg=(clip, start))
+_BGS = [("1029498", 515.0), ("1029279", 103.0), ("1029499", 704.0), ("1029498", 548.0), ("1029279", 111.0), ("1029499", 722.0), ("1029498", 124.0), ("1029278", 36.0)]
+_n = 0
+for _i, (_t, _s, _o) in enumerate(LINES):
+    _new = []
+    for _sh in _s:
+        if _sh[0].startswith("g:"):
+            _c, _a = _BGS[_n % len(_BGS)]; _n += 1
+            _sh = (_sh[0], _sh[1], dict(_sh[2], bg=(_c, _a + 3.0 * (_n // len(_BGS)))))
+        _new.append(_sh)
+    LINES[_i] = (_t, _new, _o)

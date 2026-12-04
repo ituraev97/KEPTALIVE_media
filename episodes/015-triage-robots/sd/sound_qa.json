@@ -1,0 +1,13 @@
+{
+ "ebur128": "Summary: Integrated loudness: I: -14.0 LUFS Threshold: -24.7 LUFS Loudness range: LRA: 4.7 LU Threshold: -34.7 LUFS LRA low: -18.0 LUFS LRA high: -13.3 LUFS True peak: Peak: -1.5 dBFS",
+ "silences_over_1s": 0,
+ "clipped_samples": 0,
+ "music_under_voice_db": 30.3,
+ "music_tracks": [
+  "music_tension_02.mp3",
+  "music_tension_01.mp3",
+  "music_somber_01.mp3",
+  "music_somber_03.mp3"
+ ],
+ "event_peaks_min": 0.046
+}

@@ -1,0 +1,260 @@
+[
+ {
+  "key": "title_2f4e6a",
+  "name": "title",
+  "opts": {
+   "kicker": "THE SAVE \u00b7 015",
+   "title": "ROBOTS THAT FIND THE WOUNDED",
+   "sub": "HOW <span style=\"color:#2BB3A3\">TRIAGE</span> BEGAN",
+   "size": 200
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_5e4d70",
+  "name": "chapter",
+  "opts": {
+   "case": "FRANCE \u00b7 1792",
+   "n": "I",
+   "t": "THE FLYING AMBULANCE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_dad506",
+  "name": "stat",
+  "opts": {
+   "a": "1 HOUR",
+   "b": "DELAY IN CARE AT THE PEAK OF LARREY'S AMBULANCES, DOWN FROM 24 TO 36 HOURS",
+   "c": "SOURCE: PMC11246613, DOMINIQUE-JEAN LARREY, THE FOUNDER OF THE MODERN TRIAGE SYSTEM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_4d4a28",
+  "name": "doc",
+  "opts": {
+   "header": "NAPOLEON \u00b7 AS QUOTED IN A 2024 REVIEW",
+   "title": "ALL THE WOUNDED ARE OF HIS FAMILY",
+   "tsize": 64,
+   "body": "If the army were to raise a column to the memory of anyone, it should be to that of Larrey.",
+   "source": "SOURCE: PMC11246613"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_62038e",
+  "name": "chapter",
+  "opts": {
+   "case": "UNITED STATES \u00b7 1862",
+   "n": "II",
+   "t": "THE LETTERMAN SYSTEM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "cards3_bfff29",
+  "name": "cards3",
+  "opts": {
+   "kicker": "THE LETTERMAN SYSTEM \u00b7 AS DESCRIBED BY THE NATIONAL PARK SERVICE",
+   "title": "THREE STATIONS",
+   "cards": [
+    {
+     "h": "FIELD DRESSING",
+     "t": "STATIONS",
+     "size": 60
+    },
+    {
+     "h": "FIELD",
+     "t": "HOSPITALS",
+     "size": 60
+    },
+    {
+     "h": "PERMANENT",
+     "t": "HOSPITALS",
+     "size": 60
+    }
+   ],
+   "footer": "SOURCE: NATIONAL PARK SERVICE, JONATHAN LETTERMAN"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_a0afa6",
+  "name": "stat",
+  "opts": {
+   "a": "22,000+",
+   "b": "KILLED, WOUNDED OR MISSING AT ANTIETAM IN 12 HOURS",
+   "c": "SOURCE: HEALTH.MIL, SEPT 2026"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_a75484",
+  "name": "chapter",
+  "opts": {
+   "case": "THE IDEA",
+   "n": "III",
+   "t": "WHO GOES FIRST"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_f2aac3",
+  "name": "doc",
+  "opts": {
+   "header": "DOMINIQUE JEAN LARREY \u00b7 AS QUOTED IN A 2024 REVIEW",
+   "title": "WITHOUT REGARD TO RANK OR DISTINCTION",
+   "tsize": 60,
+   "body": "We would always start with the most dangerously wounded without regard to rank or distinction.",
+   "source": "SOURCE: PMC11246613"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_b89315",
+  "name": "chapter",
+  "opts": {
+   "case": "THE PROBLEM",
+   "n": "IV",
+   "t": "TOO MANY, TOO FEW"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_97b074",
+  "name": "doc",
+  "opts": {
+   "header": "COL. JEREMY C. PAMPLIN, M.D., U.S. ARMY (RET.) \u00b7 PROGRAM MANAGER",
+   "title": "EVERY MINUTE MAKES A DIFFERENCE",
+   "tsize": 64,
+   "body": "Today's triage methods are time consuming and fragile.",
+   "source": "SOURCE: DARPA TRIAGE CHALLENGE PAGES \u00b7 NOV 2026"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_159e33",
+  "name": "stat",
+  "opts": {
+   "a": "3",
+   "b": "EVENTS OVER THREE YEARS, STARTING IN 2022",
+   "c": "SYSTEMS \u00b7 DATA \u00b7 VIRTUAL \u00b7 SOURCE: DARPA TRIAGE CHALLENGE PAGES \u00b7 NOV 2026"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_2f2112",
+  "name": "chapter",
+  "opts": {
+   "case": "NOVEMBER 2026",
+   "n": "V",
+   "t": "DISASTER CITY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "cards3_e9b85d",
+  "name": "cards3",
+  "opts": {
+   "kicker": "SYSTEMS FINALS \u00b7 LANE 1 \u00b7 FOUR GATES",
+   "title": "THE GATES (LANE 1)",
+   "cards": [
+    {
+     "h": "LOCATE",
+     "t": "CASUALTIES",
+     "size": 70
+    },
+    {
+     "h": "ASSESS",
+     "t": "SWIFT, THEN DETAILED TRAUMA",
+     "size": 70
+    },
+    {
+     "h": "CAPTURE",
+     "t": "VITAL SIGNS",
+     "size": 70
+    }
+   ],
+   "footer": "SOURCE: DVIDS \u00b7 DARPA TRIAGE CHALLENGE FINALS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_4ea741",
+  "name": "chapter",
+  "opts": {
+   "case": "NOVEMBER 13, 2026",
+   "n": "VI",
+   "t": "THE RESULT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "cards3_684fbd",
+  "name": "cards3",
+  "opts": {
+   "kicker": "SYSTEMS + DATA \u00b7 GRAND PRIZES",
+   "title": "THE PODIUM",
+   "cards": [
+    {
+     "h": "$1.5M",
+     "t": "ROBOSCOUT \u00b7 SYSTEMS",
+     "size": 100
+    },
+    {
+     "h": "$500K",
+     "t": "DART \u00b7 RUNNER-UP",
+     "size": 100
+    },
+    {
+     "h": "$1M",
+     "t": "DISRUPTORS \u00b7 DATA",
+     "size": 100
+    }
+   ],
+   "footer": "SOURCE: DARPA TRIAGE CHALLENGE PAGES \u00b7 NOV 2026"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_44bf7b",
+  "name": "doc",
+  "opts": {
+   "header": "STEPHEN WINCHELL \u00b7 DARPA DIRECTOR \u00b7 NOV 2026 \u00b7 DARPA NEWS RELEASE OF NOV 16",
+   "title": "BUT THAT'S NOT ENOUGH, RIGHT?",
+   "tsize": 64,
+   "body": "We've decisively proven that human-machine teams outperform every approach to the problem.",
+   "source": "SOURCE: DARPA NEWS, NOV 16 2026"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_cb3cf2",
+  "name": "chapter",
+  "opts": {
+   "case": "WHAT'S NEXT",
+   "n": "VII",
+   "t": "WHAT'S STILL OPEN"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_9a15f7",
+  "name": "end",
+  "opts": {
+   "title": "NEXT: THE SAVE",
+   "sub": "SUBSCRIBE \u00b7 KEPT ALIVE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_e7fe2a",
+  "name": "end",
+  "opts": {
+   "title": "FOR EDUCATION ONLY",
+   "sub": "NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

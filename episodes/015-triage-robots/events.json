@@ -1,0 +1,106 @@
+{
+ "duration": 683.57,
+ "events": [
+  {
+   "t": 0.0,
+   "type": "open"
+  },
+  {
+   "t": 13.3,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 31.91,
+   "type": "chapter"
+  },
+  {
+   "t": 44.95,
+   "type": "chapter"
+  },
+  {
+   "t": 102.45,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 102.55,
+   "type": "number"
+  },
+  {
+   "t": 111.69,
+   "type": "doc"
+  },
+  {
+   "t": 132.21,
+   "type": "chapter"
+  },
+  {
+   "t": 177.07,
+   "type": "number"
+  },
+  {
+   "t": 198.81,
+   "type": "number"
+  },
+  {
+   "t": 235.91,
+   "type": "chapter"
+  },
+  {
+   "t": 241.98,
+   "type": "doc"
+  },
+  {
+   "t": 311.1,
+   "type": "chapter"
+  },
+  {
+   "t": 346.22,
+   "type": "doc"
+  },
+  {
+   "t": 360.12,
+   "type": "number"
+  },
+  {
+   "t": 421.18,
+   "type": "chapter"
+  },
+  {
+   "t": 503.01,
+   "type": "number"
+  },
+  {
+   "t": 532.11,
+   "type": "chapter"
+  },
+  {
+   "t": 536.95,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 537.05,
+   "type": "number"
+  },
+  {
+   "t": 558.85,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 584.03,
+   "type": "reveal",
+   "strength": 1
+  },
+  {
+   "t": 584.13,
+   "type": "doc"
+  },
+  {
+   "t": 599.34,
+   "type": "chapter"
+  }
+ ]
+}

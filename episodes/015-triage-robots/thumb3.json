@@ -1,0 +1,3 @@
+{"A":{"left":{"img":"img/larrey.jpg","cover":true,"pos":"50% 30%"},"right":{"img":"img/robot491.jpg","cover":true,"pos":"60% 50%"},"split":0.42,"tag":"NAPOLEON'S SURGEON vs ROBOTS","line1":"WHO GOES","line2":"FIRST?","line2color":"yellow","size1":140,"size2":160},
+"B":{"left":{"img":"img/robot449.jpg","cover":true,"pos":"50% 50%","chip":"DARPA TEST · SIMULATED"},"split":1,"tag":"DARPA 2026","line1":"WHO FINDS THE","line2":"WOUNDED FIRST?","line2color":"yellow","size1":100,"size2":110},
+"C":{"left":{"img":"img/larrey2.jpg","cover":true,"pos":"50% 20%"},"split":1,"tag":"1792","line1":"HE SORTED","line2":"THE WOUNDED","line2color":"yellow","size1":130,"size2":130}}
