@@ -5,7 +5,7 @@ CRED2 = "Pages: U.S. Army CMH, Dust Off (1982), public domain · Medal of Honor 
 LAB1 = "ARMY CMH BOOK 'DUST OFF' (1982) · PAGES 81-83\\NNIGHT HOIST: 2026 U.S. COAST GUARD · NOT VIETNAM · DVIDS"
 LAB2 = "ARMY CMH BOOK 'DUST OFF' (1982) · PAGES 96-98\\NBOOK PAGES · ILLUSTRATIVE"
 SHORTS = [
- dict(id="s1", credit=CRED1, hook="NIGHT + WEATHER ACCIDENTS KILLED MORE PILOTS THAN FIRE<br>[DUST OFF, VIETNAM]", broll=[("ph_n_died", 0.0, .5), ("ph_n_dust", 0.0, .5), ("ph_n_lights", 0.0, .5), ("ph_n_reduced", 0.0, .5), ("1030654", 8.0, .5)],
+ dict(id="s1", credit=CRED1, hook="NIGHT + WEATHER<br>[KILLED MORE PILOTS]", broll=[("ph_n_died", 0.0, .5), ("ph_n_dust", 0.0, .5), ("ph_n_lights", 0.0, .5), ("ph_n_reduced", 0.0, .5), ("1030654", 8.0, .5)],
       title="Night and Weather Killed More Dust Off Pilots Than Fire #shorts", label=LAB1,
       lines=[
   ("Army history says more Dust Off pilots died in night and weather accidents than from enemy fire.", [("ph_n_died", 0.0, .5)], "punch"),
@@ -14,7 +14,7 @@ SHORTS = [
   ("At night, the enemy could always hear the noisy Huey, but rarely see it.", [("ph_n_reduced", 0.0, .5)], "drive"),
   ("The history says only night hoist missions let the enemy get an accurate fix on an air ambulance. Full story on the channel.", [("1030654", 8.0, .5)], "slow"),
  ]),
- dict(id="s2", credit=CRED2, hook="FATHER OF FOUR. GLAUCOMA.<br>[DUST OFF PILOT, 1969]", broll=[("ph_b_age", 0.0, .5), ("ph_b_seven", 0.0, .5), ("ph_b_six", 0.0, .5), ("ph_b_thirty", 0.0, .5), ("ph_b_29", 0.0, .5)],
+ dict(id="s2", credit=CRED2, hook="FATHER OF FOUR<br>[WITH GLAUCOMA]", broll=[("ph_b_age", 0.0, .5), ("ph_b_seven", 0.0, .5), ("ph_b_six", 0.0, .5), ("ph_b_thirty", 0.0, .5), ("ph_b_29", 0.0, .5)],
       title="Pilot With Glaucoma Flew 11 Hours; 29 Wounded Evacuated #shorts", label=LAB2,
       lines=[
   ("A father of four, nearly fifty, put medicine in his eyes four times a day for glaucoma.", [("ph_b_age", 0.0, .5)], "punch"),

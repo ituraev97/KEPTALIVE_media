@@ -53,6 +53,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def chunks(text):  # 2-3 word caption chunks, breaking at punctuation
     out, cur = [], []
     for w in text.split():
+        if cur and len(" ".join(cur + [w])) > 21: out.append(" ".join(cur)); cur = []  # keep a caption chunk inside the 1080 px frame
         cur.append(w)
         if len(cur) == 3 or re.search(r"[.,!?]$", w) and len(cur) >= 2: out.append(" ".join(cur)); cur = []
     if cur: out.append(" ".join(cur))

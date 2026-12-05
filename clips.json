@@ -7441,5 +7441,39 @@
  },
  "ph_let_staff": {
   "cuts": []
+ },
+ "ph_n_died": {
+  "cuts": []
+ },
+ "ph_n_dust": {
+  "cuts": []
+ },
+ "ph_n_lights": {
+  "cuts": []
+ },
+ "ph_n_reduced": {
+  "cuts": []
+ },
+ "ph_b_age": {
+  "cuts": []
+ },
+ "ph_b_seven": {
+  "cuts": []
+ },
+ "ph_b_six": {
+  "cuts": []
+ },
+ "ph_b_thirty": {
+  "cuts": []
+ },
+ "ph_b_29": {
+  "cuts": []
+ },
+ "1031542": {
+  "cuts": [
+   8.275,
+   24.591,
+   44.645
+  ]
  }
 }
