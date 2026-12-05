@@ -1,0 +1,50 @@
+{
+ "s1/vo": {
+  "lines": [
+   "Army history says more Dust Off pilots died in night and weather accidents than from enemy fire.",
+   "Roads and towns were rarely well lit. Adequate lighting at the pickup zone rarely existed.",
+   "Within range of enemy fire, below one thousand feet, the helicopter doused its outside lights. About five hundred feet from touchdown: one quick flash of the landing light.",
+   "At night, the enemy could always hear the noisy Huey, but rarely see it.",
+   "The history says only night hoist missions let the enemy get an accurate fix on an air ambulance. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.1
+ },
+ "s2/vo": {
+  "lines": [
+   "A father of four, nearly fifty, put medicine in his eyes four times a day for glaucoma.",
+   "On October second, nineteen sixty-nine, Novosel had already flown seven hours when a call came for stranded soldiers at the Cambodian border.",
+   "Enemy fire forced him out at least six times. Each time, he came back.",
+   "Near dusk, an enemy soldier stood up about thirty feet in front of his helicopter and opened fire at him.",
+   "After eleven hours in the air, his crew had evacuated twenty-nine wounded South Vietnamese soldiers. Only one of them died. Novosel received the Medal of Honor. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.1
+ }
+}
