@@ -1,0 +1,185 @@
+[
+ {
+  "key": "title_20e7a7",
+  "name": "title",
+  "opts": {
+   "kicker": "THE SAVE \u00b7 016",
+   "title": "NOVOSEL",
+   "sub": "THE <span style=\"color:#2BB3A3\">DUST OFF</span> PILOT WITH GLAUCOMA",
+   "size": 230
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_479581",
+  "name": "chapter",
+  "opts": {
+   "case": "1922 \u2013 1945",
+   "n": "I",
+   "t": "TOO SHORT TO FLY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_49d56f",
+  "name": "chapter",
+  "opts": {
+   "case": "1960s",
+   "n": "II",
+   "t": "GIVING UP THE RANK"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_5c029e",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1982",
+   "title": "DUST OFF: ARMY AEROMEDICAL EVACUATION IN VIETNAM",
+   "tsize": 58,
+   "body": "In 1964 he had abandoned a lucrative pilot's job with Southern Airways and the rank of lieutenant colonel in the Air Force Reserve to serve as an Army pilot in Vietnam, where he joined the Dust Off team.",
+   "source": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_59bab6",
+  "name": "chapter",
+  "opts": {
+   "case": "1969",
+   "n": "III",
+   "t": "AN UNLIKELY HERO"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_6de7ca",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1982",
+   "title": "AN UNLIKELY HERO",
+   "tsize": 62,
+   "body": "Forty-eight years old and a father of four, he was in his second tour of duty in Vietnam... Four times a day he applied medication to his eyes to treat the glaucoma whose onset had recently prevented him from returning to work as a civilian airline pilot.",
+   "source": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_987c05",
+  "name": "chapter",
+  "opts": {
+   "case": "OCT 2, 1969 \u00b7 MORNING",
+   "n": "IV",
+   "t": "THE CALL"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_3c31fe",
+  "name": "stat",
+  "opts": {
+   "a": "7 H",
+   "b": "ALREADY FLOWN THAT DAY WHEN THE CALL CAME",
+   "c": "DUST OFF 88 \u00b7 82D MEDICAL DETACHMENT \u00b7 CMH 1982; ARMY.MIL 2023"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_eb75eb",
+  "name": "chapter",
+  "opts": {
+   "case": "OCT 2, 1969 \u00b7 AFTERNOON",
+   "n": "V",
+   "t": "SIX TIMES OUT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_d4965a",
+  "name": "chapter",
+  "opts": {
+   "case": "OCT 2, 1969",
+   "n": "VI",
+   "t": "THE BACK OF THE HELICOPTER"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_5b4e73",
+  "name": "chapter",
+  "opts": {
+   "case": "OCT 2, 1969 \u00b7 DUSK",
+   "n": "VII",
+   "t": "THE LAST TRIP"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_7db771",
+  "name": "chapter",
+  "opts": {
+   "case": "THE RESULT",
+   "n": "VIII",
+   "t": "THE COUNT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_de07e2",
+  "name": "stat",
+  "opts": {
+   "a": "29",
+   "b": "WOUNDED EVACUATED \u00b7 ONLY ONE DIED (CMH) \u00b7 15 EXTRACTIONS (CITATION)",
+   "c": "OCT 2, 1969 \u00b7 KIEN TUONG PROVINCE \u00b7 SOURCES: CMH, CMOHS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_aad488",
+  "name": "chapter",
+  "opts": {
+   "case": "DEC 1969 \u2013 1970",
+   "n": "IX",
+   "t": "FATHER AND SON"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_4a2c3c",
+  "name": "chapter",
+  "opts": {
+   "case": "1970 \u2013 2006",
+   "n": "X",
+   "t": "BARREN NUMBERS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_56fbe9",
+  "name": "stat",
+  "opts": {
+   "a": "5,589",
+   "b": "WOUNDED EVACUATED \u00b7 2,543 MISSIONS \u00b7 2,038 COMBAT HOURS",
+   "c": "SOURCE: ARMY.MIL (2023); NATIONAL MEDAL OF HONOR MUSEUM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_31fc7a",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "NEXT: BLOOD FOR VIETNAM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

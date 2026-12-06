@@ -1,0 +1,20 @@
+{
+ "https://archive.org/stream/CMHPub90-16/CMHPub90-16_djvu.txt": {
+  "file": "web/01_archive-org-stream-cmhpub90-16-cmhpub90-16-djvu-txt.txt",
+  "via": "direct",
+  "fetched_from": "https://archive.org/stream/CMHPub90-16/CMHPub90-16_djvu.txt",
+  "chars": 150000
+ },
+ "https://www.militaryblood.dod.mil/About/army_history.aspx?tb=2": {
+  "error": "direct 0, wayback bad, jina 422"
+ },
+ "https://achh.army.mil/history/book-vietnam-medicalsupport-chapter9/": {
+  "file": "web/03_achh-army-mil-history-book-vietnam-medicalsupport-chapter9.txt",
+  "via": "wayback",
+  "fetched_from": "https://web.archive.org/web/20250519142740/https://achh.army.mil/history/book-vietnam-medicalsupport-chapter9/",
+  "chars": 24240
+ },
+ "https://apps.dtic.mil/sti/tr/pdf/AD0765681.pdf": {
+  "error": "[Errno 2] No such file or directory: 'pdftotext'"
+ }
+}

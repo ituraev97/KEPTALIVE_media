@@ -1,0 +1,50 @@
+{
+ "s1/vo": {
+  "lines": [
+   "In December nineteen sixty-nine, Dust Off pilot Michael Novosel learned his twenty-year-old son was coming to fly in his unit.",
+   "An assignments officer called to ask if that was all right. Certainly, send him right down, Novosel said.",
+   "The Army account says the father flew in to rescue his son and his crew after their aircraft was disabled.",
+   "About a week later, his helicopter lost its tail rotor assembly. His son swooped in and picked up his father and his crew.",
+   "Hearing over the radio that his son was coming, he told his crew: I'll never hear the last of this. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.1
+ },
+ "s2/vo": {
+  "lines": [
+   "He was a lieutenant colonel in the Air Force Reserve and an airline pilot. Michael Novosel gave up both to fly Army helicopters in Vietnam.",
+   "Dust Off was the call sign of the Army's air ambulances.",
+   "The National Medal of Honor Museum says he gave up the rank solely for the chance to fly helicopters.",
+   "By the end of his Vietnam service, an Army article says, he had flown two thousand five hundred forty-three missions and evacuated five thousand five hundred eighty-nine wounded.",
+   "He received the Medal of Honor in nineteen seventy-one. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "calm"
+  ],
+  "tempo": 1.1
+ }
+}

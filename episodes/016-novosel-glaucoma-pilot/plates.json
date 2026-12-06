@@ -1,0 +1,24 @@
+[
+ {
+  "name": "plate_A.png",
+  "prompt": "cinematic photo, Vietnam War era US Army Huey medevac helicopter hovering low over tall elephant grass at dusk, red sunset sky, tracer fire streaking across the sky, smoke, dramatic backlight, dark moody, gritty film grain, high detail, no text",
+  "w": 1280,
+  "h": 720,
+  "seed": 11
+ },
+ {
+  "name": "plate_B.png",
+  "prompt": "same man, keep the exact same face and the exact same expression, re-lit with harsh orange firelight from the side, dark smoky background, cinematic, sharp, gritty high contrast, painted portrait look preserved",
+  "w": 1280,
+  "h": 720,
+  "seed": 12,
+  "ref": "img/novosel_portrait.png"
+ },
+ {
+  "name": "plate_C.png",
+  "prompt": "cinematic close-up of a Vietnam era helicopter cockpit seen from inside at dusk, pilot helmet silhouette against a fiery orange sky through the windshield, cracked plexiglass, dramatic, dark, film grain, no text, no logos",
+  "w": 1280,
+  "h": 720,
+  "seed": 13
+ }
+]

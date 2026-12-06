@@ -11,7 +11,7 @@ ABR=128
 PRESET=fast; [ "$MAXMB" -gt 100 ] && PRESET=veryfast
 VBR=$(python3 -c "print(int(($MAXMB*8*1024*0.97)/$D - $ABR))")
 echo "duration $D s -> video ${VBR}k"
-VF="fade=t=in:st=0:d=0.6,fade=t=out:st=$FO:d=0.8,ass=subs.ass"
+VF="fade=t=out:st=$FO:d=0.8,ass=subs.ass"
 ffmpeg -nostdin -v error -y -i video_raw.mp4 -vf "$VF" -c:v libx265 -preset $PRESET -b:v ${VBR}k -x265-params pass=1:log-level=error -an -f null /dev/null
 ffmpeg -nostdin -v error -y -i video_raw.mp4 -i mix.wav -vf "$VF" -c:v libx265 -preset $PRESET -b:v ${VBR}k -x265-params pass=2:log-level=error \
   -tag:v hvc1 -pix_fmt yuv420p -c:a aac -b:a ${ABR}k -ar 48000 -t "$D" -movflags +faststart "$OUT"

@@ -1,0 +1,16 @@
+{
+ "file": "long.upload.mp4",
+ "fail": [],
+ "warn": [],
+ "frame0_mean": 23.471788194444443,
+ "frame0_std": 39.020817573367516,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -14.1,
+ "true_peak": -1.4,
+ "lra": 5.1,
+ "low_energy_share": 0.256,
+ "weak_events": []
+}

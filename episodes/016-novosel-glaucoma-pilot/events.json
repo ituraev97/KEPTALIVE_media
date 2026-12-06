@@ -1,0 +1,73 @@
+{
+ "duration": 712.24,
+ "events": [
+  {
+   "t": 0.0,
+   "type": "open"
+  },
+  {
+   "t": 33.22,
+   "type": "chapter"
+  },
+  {
+   "t": 53.22,
+   "type": "chapter"
+  },
+  {
+   "t": 129.94,
+   "type": "chapter"
+  },
+  {
+   "t": 136.76,
+   "type": "doc"
+  },
+  {
+   "t": 173.4,
+   "type": "chapter"
+  },
+  {
+   "t": 179.98,
+   "type": "doc"
+  },
+  {
+   "t": 219.56,
+   "type": "chapter"
+  },
+  {
+   "t": 281.36,
+   "type": "number"
+  },
+  {
+   "t": 286.98,
+   "type": "chapter"
+  },
+  {
+   "t": 387.68,
+   "type": "chapter"
+  },
+  {
+   "t": 419.0,
+   "type": "chapter"
+  },
+  {
+   "t": 506.4,
+   "type": "chapter"
+  },
+  {
+   "t": 509.94,
+   "type": "number"
+  },
+  {
+   "t": 555.98,
+   "type": "chapter"
+  },
+  {
+   "t": 634.63,
+   "type": "chapter"
+  },
+  {
+   "t": 639.45,
+   "type": "number"
+  }
+ ]
+}
