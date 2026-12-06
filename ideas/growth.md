@@ -234,14 +234,8 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Audio: the relay now repairs small level problems itself (music up to ~4 dB too loud, loudness, peaks) and releases the video; `autofix` in done_<RUN>.json lists what it changed. Anything else (voice, picture, repeats, Shorts layout) is still rejected - fix and re-request.
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 
-## Last video — measured automatically (2026-11-29)
-"Why Disease Often Killed More U.S. Soldiers Than Combat, Explained": FIX in the next episode:
-- frozen picture 45% of the runtime (limit 10%), longest 18 s
-- repeated pictures 16% (limit 15%)
-- flat sound: loudness range 1.8 LU (need 4+)
-- frame 0 is black
-- served at 1080p max (1023 kbit/s) — upload the 1440p master (deliver.py)
-- 42.6 minutes long — aim for 10–15
+## Last video — measured automatically (2026-12-06)
+"Who Gets Saved First? Napoleon's Surgeon vs. DARPA Robots": PASSED every check (frozen picture, repeats, sound range, first frame, resolution).
 
 ## This channel
 - 2026-12-04: the same Shorts were requested under 3 run ids (014-s1 / s1b / s1c) -> 3 identical videos, the channel hit YouTube's daily upload limit and long 015 failed with "exceeded the number of videos". NEVER re-request the same file under a new run id unless done_<RUN>.json says rejected or failed; wait for it. The relay now answers duplicate:true for a repeated file. Re-request long 015 ONCE in the next run (new run id).
