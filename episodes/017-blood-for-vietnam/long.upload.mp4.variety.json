@@ -1,0 +1,14 @@
+{
+ "video": "long.upload.mp4",
+ "seconds": 770,
+ "checked": 767,
+ "repeat_share": 0.25,
+ "top_visual": 0.158,
+ "cross_share": 0.169,
+ "verdict": "FAIL",
+ "fails": [
+  "repeat_share 0.25 > 0.15: the same clip moments/stills/pages are shown again",
+  "top_visual 0.158 > 0.12: one picture dominates",
+  "cross_share 0.169 > 0.1: pictures reused from previous episodes"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "file": "episodes/017-blood-for-vietnam/long.upload.mp4",
+ "fail": [
+  "пик 0.7 dBTP (должен быть ≤ −1)"
+ ],
+ "warn": [],
+ "frame0_mean": 58.856770833333336,
+ "frame0_std": 40.93029906119853,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -14.0,
+ "true_peak": 0.7,
+ "lra": 4.8,
+ "low_energy_share": 0.257
+}
