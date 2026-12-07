@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-06)
+# FIX FIRST — automatic health check of this channel (2026-12-07)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -256,18 +256,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 1,972,761 | 20 min | True Survival Stories (11,000 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
-- 1,757,923 | 8 min | Alborz Family (7,340 subs, 5 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
-- 1,162,350 | 13 min | Wild Survival 4K (1,370 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
-- 981,701 | 21 min | AI Cinema By Bh (6,360 subs, 14 mo) | COVID-27: Zombie Outbreak | Full Horror Movie | #COVID27 #FullMovie | O8UpUaewOks
-- 636,310 | 35 min | Ruangcerita21 (33,000 subs, 1 mo) | POV: Terjebak di Sekolah Saat Kiamat Zombie | FULL MOVIE Spin-off (Part 1–12 + Ending) | Atx9c-Mx9mc
-- 610,247 | 16 min | Pulso Animal (1,080 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
-- 371,612 | 23 min | Filmica  (31,000 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
-- 352,918 | 19 min | Filmafia  (5,030 subs, 6 mo) | Jab Ek Chhoti Si Galti Ne Use Jungle Mein Akela Chhod Diya ( JUNGLE Movie Explained | a10IwafVqjU
-- 309,790 | 20 min | YogiFlix (3,150 subs, 3 mo) | 20 Feet Baraf Ke Neeche Dab Gayi Car, Andar Phans Gaye Pati Patni | Centigrade 2020 Movie Explained | tzhuDnpldEI
-- 263,855 | 21 min | Atlas One (10,800 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
-- 227,032 | 8 min | UNSEEN AARYA (1,000 subs, 12 mo) | The Untold Story of the World's Youngest Mother | vHp8C-6SPq4
-- 189,286 | 23 min | True Survival Stories (11,000 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
-- 154,029 | 13 min | Achados Vivos (7,290 subs, 1 mo) | Ele sobreviveu ao impossível! Melhor história de sobrevivência até hoje! | uGhR0ETEO0w
-- 151,145 | 17 min | Pulso Animal (1,080 subs, 2 mo) | Golden Eagle Targets a Bear Cub… Then the Hunter Becomes the Hunted! | Wildlife Documentary | -NeQp8qvRsg
-- 2,314,375 | 11 min | BuzzYank Hindi (11,900 subs, 72 mo) | No Escape! A Snow Leopard and Wolves Hunt This Ibex Family | oHjgajF3API
+- 2,029,492 | 20 min | True Survival Stories (11,200 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
+- 1,780,011 | 8 min | Alborz Family (7,390 subs, 5 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
+- 1,163,224 | 13 min | Wild Survival 4K (1,370 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
+- 1,001,016 | 21 min | AI Cinema By Bh (6,400 subs, 15 mo) | COVID-27: Zombie Outbreak | Full Horror Movie | #COVID27 #FullMovie | O8UpUaewOks
+- 656,970 | 35 min | Ruangcerita21 (34,100 subs, 1 mo) | POV: Terjebak di Sekolah Saat Kiamat Zombie | FULL MOVIE Spin-off (Part 1–12 + Ending) | Atx9c-Mx9mc
+- 623,052 | 16 min | Pulso Animal (1,100 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
+- 383,141 | 23 min | Filmica  (31,000 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
+- 355,192 | 19 min | Filmafia  (5,050 subs, 6 mo) | Jab Ek Chhoti Si Galti Ne Use Jungle Mein Akela Chhod Diya ( JUNGLE Movie Explained | a10IwafVqjU
+- 310,833 | 20 min | YogiFlix (3,160 subs, 3 mo) | 20 Feet Baraf Ke Neeche Dab Gayi Car, Andar Phans Gaye Pati Patni | Centigrade 2020 Movie Explained | tzhuDnpldEI
+- 273,986 | 12 min | Wild Pulse Films (722 subs, 1 mo) | A Wolf Grabbed a Baby Bison — But Its Mother Fought Back | Ify-7wMvYKw
+- 270,480 | 21 min | Atlas One (10,900 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
+- 230,291 | 8 min | UNSEEN AARYA (1,000 subs, 12 mo) | The Untold Story of the World's Youngest Mother | vHp8C-6SPq4
+- 195,477 | 23 min | True Survival Stories (11,200 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
+- 163,379 | 13 min | Achados Vivos (7,710 subs, 1 mo) | Ele sobreviveu ao impossível! Melhor história de sobrevivência até hoje! | uGhR0ETEO0w
+- 157,513 | 17 min | Pulso Animal (1,100 subs, 2 mo) | Golden Eagle Targets a Bear Cub… Then the Hunter Becomes the Hunted! | Wildlife Documentary | -NeQp8qvRsg
