@@ -1,0 +1,74 @@
+{
+ "s1/vo": {
+  "lines": [
+   "The Army's history says one blood box cost one dollar forty. The box it replaced cost one hundred dollars.",
+   "Major William Collins, who directed a blood bank at the 406th Medical Laboratory, suggested a styrofoam insert.",
+   "Filled with eighteen units of blood and wet ice, it kept ice adequate for forty-eight hours, twice as long as the old box.",
+   "Collins received nine hundred thirty-five dollars for the suggestion. The history says it saved fifty-six thousand dollars the first year.",
+   "The history says many would remember Vietnam as the war of the white styrofoam blood box. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.1
+ },
+ "s2/vo": {
+  "lines": [
+   "In nineteen sixty-five, the Army needed less than one hundred units of blood a month in Vietnam.",
+   "By February nineteen sixty-six, the requirement was eight thousand a month.",
+   "By nineteen sixty-eight, more than thirty thousand a month. The requirement peaked at thirty-eight thousand units, in February nineteen sixty-nine.",
+   "The history says medical officers planning in nineteen sixty-five could not envision those numbers.",
+   "By mid-nineteen seventy, requirements fell below fifteen thousand. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.1
+ },
+ "s3/vo": {
+  "lines": [
+   "From donor to patient, the Army's history says, liquid whole blood had a life expectancy of twenty-one days.",
+   "The first shipment of whole blood from the United States, two thousand thirty-six units, arrived in Japan in July nineteen sixty-six.",
+   "The history says blood was usually four to seven days old before it arrived in Vietnam.",
+   "The average amount that outdated unused was about twenty-nine percent, with extremes of nine and fifty percent.",
+   "Some waste, the history says, was the price of making sure no fighting man died for want of blood. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.1
+ }
+}

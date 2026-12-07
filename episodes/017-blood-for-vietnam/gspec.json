@@ -1,0 +1,261 @@
+[
+ {
+  "key": "doc_9d16f7",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1973",
+   "title": "THE MILITARY BLOOD PROGRAM",
+   "tsize": 64,
+   "body": "Blood is perishable, and its useful life is short. From donor to patient, liquified whole blood has a life expectancy of 21 days.",
+   "source": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "title_eb8df4",
+  "name": "title",
+  "opts": {
+   "kicker": "THE SAVE \u00b7 017",
+   "title": "BLOOD",
+   "sub": "HOW IT <span style=\"color:#2BB3A3\">REACHED VIETNAM</span>",
+   "size": 230
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_6ccb91",
+  "name": "chapter",
+  "opts": {
+   "case": "1965",
+   "n": "I",
+   "t": "A SMALL PROBLEM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_7fec3b",
+  "name": "stat",
+  "opts": {
+   "a": "38,000",
+   "b": "UNITS OF WHOLE BLOOD NEEDED IN ONE MONTH \u00b7 FEBRUARY 1969 (FROM FEWER THAN 100 A MONTH IN 1965)",
+   "c": "SOURCE: NEEL \u00b7 P. 114 (REQUIREMENTS)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c85818",
+  "name": "chapter",
+  "opts": {
+   "case": "1965 \u2013 1966",
+   "n": "II",
+   "t": "A PLAN THAT WOULD NOT WORK"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_691220",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1973",
+   "title": "A LESSON OF 1965",
+   "tsize": 70,
+   "body": "Planners had also become sharply aware that blood could not be handled as a routine supply item even in a dedicated medical supply system.",
+   "source": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_9ca141",
+  "name": "chapter",
+  "opts": {
+   "case": "JUNE 1966",
+   "n": "III",
+   "t": "ACROSS THE PACIFIC"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_64dbcd",
+  "name": "stat",
+  "opts": {
+   "a": "5,000",
+   "b": "UNITS A WEEK \u00b7 DAILY SHIPMENTS FROM THE U.S. BEGAN IN MID-AUGUST 1967",
+   "c": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_5f2e77",
+  "name": "chapter",
+  "opts": {
+   "case": "1967 \u2013 1969",
+   "n": "IV",
+   "t": "THE LAST MILES"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_d65c98",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1973",
+   "title": "UNIVERSAL DONOR BLOOD (EARLY 1965)",
+   "tsize": 62,
+   "body": "The great advantage of universal donor blood is that it is impossible to give a patient the wrong group of blood.",
+   "source": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_d67fc1",
+  "name": "chapter",
+  "opts": {
+   "case": "LATE 1965",
+   "n": "V",
+   "t": "THE BOX"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_9bf274",
+  "name": "stat",
+  "opts": {
+   "a": "115 \u2192 40",
+   "b": "POUNDS \u00b7 LOADED BOX: HOLLINGER (24 UNITS) VS. COLLINS (18 UNITS)",
+   "c": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_64aa2e",
+  "name": "stat",
+  "opts": {
+   "a": "$1.40",
+   "b": "THE COLLINS BOX \u00b7 THE HOLLINGER BOX COST $100",
+   "c": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_e4a734",
+  "name": "stat",
+  "opts": {
+   "a": "$935",
+   "b": "PAID TO MAJOR WILLIAM S. COLLINS II FOR HIS SUGGESTION \u00b7 FIRST-YEAR SAVING OF $56,000 (CMH)",
+   "c": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c127a0",
+  "name": "chapter",
+  "opts": {
+   "case": "1965 \u2013 1970",
+   "n": "VI",
+   "t": "FORWARD"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_0a0911",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1973",
+   "title": "CARE OF THE WOUNDED",
+   "tsize": 62,
+   "body": "This was a marked increase in the utilization of whole blood, since virtually none was used at the division level in World War II.",
+   "source": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_25bffb",
+  "name": "chapter",
+  "opts": {
+   "case": "VIETNAM",
+   "n": "VII",
+   "t": "THE PRICE OF WASTE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_7e97ad",
+  "name": "stat",
+  "opts": {
+   "a": "29%",
+   "b": "AVERAGE SHARE OF WHOLE BLOOD THAT EXPIRED UNUSED (RANGE 9% TO 50%)",
+   "c": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_85d337",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1973",
+   "title": "THE PRICE",
+   "tsize": 78,
+   "body": "Some waste of blood was the price that had to be paid to assure that not one fighting man would die for the want of blood.",
+   "source": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_64ff66",
+  "name": "chapter",
+  "opts": {
+   "case": "1966 \u2013 1970",
+   "n": "VIII",
+   "t": "THE DONORS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_e7f4f3",
+  "name": "stat",
+  "opts": {
+   "a": "1.2 M",
+   "b": "UNITS COLLECTED, INCL. U.S. SHIPMENTS TO JAPAN, 1966\u20131970 (NO DEC. 1970) \u00b7 1.09 M SHIPPED TO VIETNAM (406TH LAB TABLE)",
+   "c": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_d36655",
+  "name": "chapter",
+  "opts": {
+   "case": "1967 \u2013 1969",
+   "n": "IX",
+   "t": "THE COUNT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_da6c59",
+  "name": "stat",
+  "opts": {
+   "a": "364,900",
+   "b": "TRANSFUSIONS RECORDED MARCH 1967 \u2013 JUNE 1969 \u00b7 38 HEMOLYTIC REACTIONS",
+   "c": "SOURCE: NEEL, MEDICAL SUPPORT OF THE U.S. ARMY IN VIETNAM (U.S. ARMY CMH, 1973)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_ad4c62",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "NEXT: THE YELLOW FEVER VOLUNTEERS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

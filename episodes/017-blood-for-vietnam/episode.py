@@ -18,7 +18,7 @@ LINES = [
  ("The Army's history says the most desirable blood is the freshest available, of the recipient's own group and type, fully processed and cross matched. It calls that combination of perfections difficult to achieve in war.",
   [G("doc", header="U.S. ARMY CENTER OF MILITARY HISTORY · 1973", title="THE MILITARY BLOOD PROGRAM", tsize=64, body="Blood is perishable, and its useful life is short. From donor to patient, liquified whole blood has a life expectancy of 21 days.", source=SRC)], dict(kind="normal")),
  ("This is the story of how the Army built a blood system across the Pacific, and of a major who changed the box.",
-  [G("title", kicker=CASE, title="BLOOD", sub="HOW IT " + S.format("REACHED VIETNAM") + " IN TIME", size=230)], dict(kind="drive", gap=2.0)),
+  [G("title", kicker=CASE, title="BLOOD", sub="HOW IT " + S.format("REACHED VIETNAM"), size=230)], dict(kind="drive", gap=2.0)),
 
  # ---------------- I. A SMALL PROBLEM ----------------
  ("It began small.",
@@ -42,14 +42,14 @@ LINES = [
  ("Blood, the planners learned, could not be handled as a routine supply item, even in a dedicated medical supply system.",
   [G("doc", header="U.S. ARMY CENTER OF MILITARY HISTORY · 1973", title="A LESSON OF 1965", tsize=70, body="Planners had also become sharply aware that blood could not be handled as a routine supply item even in a dedicated medical supply system.", source=SRC)], dict(kind="slow")),
  ("So they designed a different system: a central depot in Saigon where all the blood from Japan would be received and sent on, and a chain of small forward storage depots, called subdepots, along the coast, next to hospitals and medical units.",
-  [I("p120", kb="in"), C("k17_map", 10.0)], dict(kind="normal")),
+  [C("k17_map", 10.0), C("k17_staff", 20.0)], dict(kind="normal")),
 
  # ---------------- III. ACROSS THE PACIFIC ----------------
  ("Then came June nineteen sixty-six.",
   [G("chapter", case="JUNE 1966", n="III", t="ACROSS THE PACIFIC")], dict(gap=1.0, kind="calm")),
  ("The blood donor resources in the Pacific had been exceeded. The blood program officer estimated that a thousand units of low titer group O blood would be needed every week. A request went to the Military Blood Program Agency, which the Army Surgeon General had set up in nineteen sixty-two to support emergency needs for whole blood in war.",
   [C("k17_air", 44.0), C("k17_staff", 0.5), C("k17_staff", 14.0)], dict(kind="normal")),
- ("Blood was collected at forty-two donor centers designated by the Army, Navy and Air Force, and flown to a joint laboratory at McGuire Air Force Base in New Jersey. All group O blood was tested for titer, the level of anti-A and anti-B antibodies in group O blood. Then it was flown by way of Elmendorf Air Force Base in Alaska to Yokota Air Base in Japan, re-iced at each stop if necessary.",
+ ("Blood was collected at forty-two donor centers designated by the Surgeons General of the Army, Navy and Air Force, and flown to a joint laboratory at McGuire Air Force Base in New Jersey. All group O blood was tested for titer, a check of antibody level. Then it was flown by way of Elmendorf Air Force Base in Alaska to Yokota Air Base in Japan, re-iced at each stop if necessary.",
   [C("k17_c141", 0.5), C("k17_c141", 11.0), C("k17_air", 54.0)], dict(kind="drive")),
  ("The first shipment from the United States, two thousand thirty-six units, arrived in Japan in July nineteen sixty-six. For the next year, two shipments a week arrived, fifteen hundred to twenty-five hundred units each.",
   [C("k17_c141", 22.0), C("k17_staff", 28.0)], dict(kind="normal")),
@@ -102,7 +102,7 @@ LINES = [
  ("The history lists the reasons for the excellence of care of the wounded: rapid evacuation, ready availability of whole blood, well-established forward hospitals, advanced surgical techniques, and improved medical management. Blood was one link in the chain.",
   [C("k17_huey", 62.0), C("k17_hosp", 50.0), C("k17_staff", 62.0)], dict(kind="normal")),
  ("Sometimes the blood moved forward was not all needed. In the Cambodian incursion in nineteen seventy, the bulk of the whole blood supply in Vietnam was moved forward for a task force, in anticipation of many casualties.",
-  [I("p121", kb="out"), C("k17_c130", 66.0)], dict(kind="normal")),
+  [I("p96", kb="out"), C("k17_c130", 66.0)], dict(kind="normal")),
  ("The estimate of five hundred to eight hundred casualties in the first three days failed to materialize. The usable portion of the blood was returned to the Ninth Medical Laboratory for redistribution.",
   [C("k17_huey", 70.0), C("k17_port", 92.0)], dict(kind="calm")),
 
@@ -121,10 +121,10 @@ LINES = [
  # ---------------- VIII. THE DONORS ----------------
  ("And where did all this blood come from?",
   [G("chapter", case="1966 – 1970", n="VIII", t="THE DONORS")], dict(gap=1.0, kind="calm")),
- ("The Four Hundred Sixth Medical Laboratory's own table lists the units collected each year for Vietnam: about a hundred thirty thousand in nineteen sixty-six, two hundred twenty-two thousand in nineteen sixty-seven, nearly four hundred thousand in nineteen sixty-eight.",
+ ("The Four Hundred Sixth Medical Laboratory's own table lists the units collected each year, counting blood sent from the United States: about a hundred thirty thousand in nineteen sixty-six, two hundred twenty-two thousand in nineteen sixty-seven, nearly four hundred thousand in nineteen sixty-eight.",
   [I("p119", kb="in"), C("k17_staff", 80.0)], dict(kind="normal")),
- ("The table's total for nineteen sixty-six through nineteen seventy, not counting December nineteen seventy, is about one million two hundred twelve thousand units collected, and about one million eighty-eight thousand shipped to Vietnam.",
-  [G("stat", a="1.2 M", b="UNITS OF BLOOD COLLECTED, 1966–1970 · 1.09 M SHIPPED TO VIETNAM (406TH MEDICAL LABORATORY TABLE)", c=SRC)], dict(kind="drive")),
+ ("The table's total for nineteen sixty-six through nineteen seventy, not counting December nineteen seventy, is about one million two hundred twelve thousand units collected, counting shipments from the United States, and about one million eighty-eight thousand shipped to Vietnam.",
+  [G("stat", a="1.2 M", b="UNITS COLLECTED, INCL. U.S. SHIPMENTS TO JAPAN, 1966–1970 (NO DEC. 1970) · 1.09 M SHIPPED TO VIETNAM (406TH LAB TABLE)", c=SRC)], dict(kind="drive")),
  ("The history says that for the first time in American military history, every unit of whole blood used to support the war was donated free of charge by military personnel, their dependents, and civilians employed at military installations.",
   [I("p126", kb="in"), C("k17_hosp", 70.0)], dict(kind="normal")),
  ("The history adds that no high-pressure advertising programs were permitted, yet nearly a million and a half volunteers gave blood, a figure it does not reconcile with its own table. Not once was it necessary to contract for blood from the American Red Cross.",
@@ -147,18 +147,7 @@ LINES = [
   [G("end", title="KEPT ALIVE", sub="FOR EDUCATION ONLY · NOT MEDICAL ADVICE")], dict(kind="calm")),
 ]
 
-_TAG = {
- "open":  ("ARCHIVAL FILM · U.S. ARMY · VIETNAM ERA", "ILLUSTRATIVE · NOT THIS EVENT"),
- "air":   ("ARCHIVAL FILM · U.S. AIR FORCE AIRLIFT", "ILLUSTRATIVE · NOT THESE SHIPMENTS"),
- "c141":  ("ARCHIVAL FILM · U.S. AIR FORCE C-141 · VIETNAM ERA", "ILLUSTRATIVE · NOT BLOOD SHIPMENTS"),
- "c130":  ("ARCHIVAL FILM · U.S. ARMY / AIR FORCE · VIETNAM ERA", "ILLUSTRATIVE · NOT THIS EVENT"),
- "port":  ("ARCHIVAL FILM · U.S. ARMY LOGISTICS IN VIETNAM", "ILLUSTRATIVE · NOT THIS EVENT"),
- "hosp":  ("ARCHIVAL FILM · U.S. ARMY MEDICAL SERVICE", "ILLUSTRATIVE · NOT THIS EVENT"),
- "ship":  ("ARCHIVAL FILM · PACIFIC SHIPPING, 1960s", "ILLUSTRATIVE · NOT THIS EVENT"),
- "map":   ("ARCHIVAL FILM · U.S. MILITARY, 1960s", "ILLUSTRATIVE · NOT THIS EVENT"),
- "staff": ("ARCHIVAL FILM · DOD STAFF FILM REPORT, 1966", "VIETNAM BUILDUP · ILLUSTRATIVE"),
- "huey":  ("ARCHIVAL FILM · U.S. ARMY HELICOPTERS · VIETNAM", "ILLUSTRATIVE · NOT THIS EVENT"),
-}
+_TAG = {k:("ARCHIVAL FILM · U.S. MILITARY, VIETNAM ERA","ILLUSTRATIVE · NOT THIS EVENT") for k in ["open","air","c141","c130","port","hosp","ship","map","staff","huey"]}
 for _i, (_t, _s, _o) in enumerate(LINES):
     for _sh in _s:
         if _sh[0].startswith("k17_"):
@@ -169,7 +158,7 @@ for _i, (_t, _s, _o) in enumerate(LINES):
 META = dict(
     case=CASE, label="KEPT ALIVE · THE SAVE", title="Blood",
     hint="Metzger, McGuire, Elmendorf, Yokota, Cam Ranh Bay, Nha Trang, Qui Nhon, Pleiku, Chu Lai, Da Nang, Long Binh, Hollinger, Collins, styrofoam, Starlifter, titer, Yokosuka",
-    imgs={"p115": "img/neel_p115_chart12.jpg", "p119": "img/neel_p119_table9.jpg", "p120": "img/neel_p120_map5.jpg", "p121": "img/neel_p121_cambodia_tet.jpg",
+    imgs={"p115": "img/neel_p115_chart12.jpg", "p119": "img/neel_p119_table9.jpg", "p120": "img/neel_p120_map5.jpg", "p121": "img/neel_p121_cambodia_tet.jpg", "p96": "img/neel_p96_cambodia.jpg",
           "p125": "img/neel_p125_collins.jpg", "p126": "img/neel_p126_donors.jpg", "p49": "img/neel_p49_forward.jpg"},
     mute_nat=sorted({sh[0] for _l in LINES for sh in _l[1] if not sh[0].startswith(("g:", "img:"))}),
     training=[],
