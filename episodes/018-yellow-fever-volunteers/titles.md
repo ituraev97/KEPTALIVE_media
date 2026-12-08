@@ -1,7 +1,7 @@
 # Titles and thumbnails — OUTBREAK 018 (yellow fever volunteers)
 Title options (<=60 chars, all true):
 A. The Men Who Let Mosquitoes Bite Them to Solve Yellow Fever   (59)
-B. Camp Lazear: The 1900 Experiment That Beat Yellow Fever   (56)  -- check: 'beat' is loose; fallback 'Explained Yellow Fever'
+B. The 1900 Experiment That Explained Yellow Fever   (47)
 C. He Volunteered to Be Bitten: Yellow Fever, Cuba 1900   (54)
 Avoid: 'saved millions', 'deadliest'. Facts: 1900, Cuba, mosquito, volunteers, paid $100 gold (contract).
 Thumbnail ideas (no AI faces; real PD portraits OK):

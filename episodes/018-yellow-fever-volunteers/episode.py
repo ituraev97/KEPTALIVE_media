@@ -38,12 +38,12 @@ LINES = [
   [G("chapter", case="CUBA · 1898 – 1900", n="I", t="THE FEVER")], dict(gap=1.0, kind="calm")),
  ("Yellow fever is a virus. In nineteen hundred, nobody knew that. Doctors knew the pattern. A sudden fever, aching, and in the worst cases a yellow tint to the skin, which gave the disease its name. Many of the sickest patients died.",
   [C("k18_hosp", 0.5)], dict(kind="calm")),
- ("Havana had lived with it for generations. One article puts the average at four hundred sixty-two yellow fever deaths a year in the city between eighteen ninety and nineteen hundred. Another says the disease had been endemic there for a hundred and forty years.",
+ ("Havana had lived with it for generations. One estimate puts the average at roughly four hundred sixty yellow fever deaths a year in the city between eighteen ninety and nineteen hundred. Another says the disease had been endemic there for a hundred and forty years.",
   [C("k18_havana", 0.5)], dict(kind="normal")),
  ("In eighteen ninety-eight, the United States went to war with Spain, and American soldiers came to Cuba. After the war the Army stayed to run the island. And the soldiers, like the Spanish immigrants who kept arriving, mostly had never been exposed to the disease.",
   [C("k18_war", 0.5)], dict(kind="normal")),
- ("The Military Medicine history of the Board says that between August and December of eighteen ninety-nine, over twelve thousand Spanish immigrants disembarked in Cuba. Newcomers like these had no immunity.",
-  [G("stat", a="12,000+", b="ARRIVED FROM SPAIN, AUG – DEC 1899 · NOT IMMUNE", c=SRC_MM)], dict(kind="calm")),
+ ("The Military Medicine history of the Board says that between August and December of eighteen ninety-nine, over twelve thousand Spanish immigrants disembarked in Cuba. Newcomers like these usually had little immunity.",
+  [G("stat", a="12,000+", b="ARRIVED FROM SPAIN, AUG – DEC 1899 · MOSTLY NOT IMMUNE", c=SRC_MM)], dict(kind="calm")),
  ("What caused it? The common belief was filth. Dirty streets, dirty clothing, dirty bedding. The Army cleaned Havana. And in nineteen hundred, an Army health report still counted three hundred and ten yellow fever deaths in the city.",
   [C("k18_havana", 12.0)], dict(kind="normal")),
  ("A Cuban doctor had suggested something stranger. On August fourteenth, eighteen eighty-one, Carlos Finlay presented his theory in Havana: that a mosquito carried yellow fever from one person to the next. According to the PBS timeline, he was met with silence.",
@@ -52,18 +52,18 @@ LINES = [
  # ---------------- II. THE BOARD ----------------
  ("Then, in nineteen hundred, the Army decided to test it.",
   [G("chapter", case="MAY – AUGUST 1900", n="II", t="THE BOARD")], dict(gap=1.0, kind="calm")),
- ("In May of nineteen hundred, Surgeon General George Sternberg set up a board of four. Major Walter Reed was its head. With him were James Carroll, Aristides Agramonte, and Jesse Lazear, a young Johns Hopkins scientist who had joined the Army to study tropical disease.",
+ ("In May of nineteen hundred, Surgeon General George Sternberg set up a board of four. Major Walter Reed was its head. With him were James Carroll, Aristides Agramonte, and Jesse Lazear, a Johns Hopkins-trained scientist who had joined the Army to study tropical disease.",
   [C("k18_portraits", 12.0)], dict(kind="normal")),
- ("Lazear and Agramonte were already in Cuba. Reed and Carroll left Washington in late June. And Finlay himself gave the Board its first mosquitoes.",
+ ("Lazear and Agramonte were already in Cuba. Reed and Carroll left Washington in late June. And Finlay himself helped the Board get its first mosquitoes.",
   [C("k18_lab", 0.5)], dict(kind="normal")),
  ("The mosquito had a name that changed over the years. Reed's board called it Culex fasciatus. Later it was Stegomyia, and today it is called Aedes aegypti.",
   [C("k18_mosq", 8.0)], dict(kind="calm")),
- ("An earlier clue came from Henry Rose Carter, who in eighteen ninety-eight noticed that in a Mississippi outbreak there was a delay of ten to seventeen days before one case led to another. That looked like something had to ripen somewhere in between. In a letter to Carter in nineteen oh one, Reed said Carter's Mississippi work did more to impress him with the importance of an intermediate host than everything else put together.",
+ ("An earlier clue came from Henry Rose Carter, who in eighteen ninety-eight noticed that in a Mississippi outbreak there was a delay of ten to seventeen days before one case led to another. That looked like something had to ripen somewhere in between. Reed later told Carter that his Mississippi work did more than anything else to impress him with the importance of an intermediate host.",
   [C("k18_lab", 10.0)], dict(kind="normal")),
  ("The first experiments were not conclusive. Then, on August twenty-seventh, nineteen hundred, James Carroll allowed a mosquito to bite him. It had earlier fed on yellow fever patients.",
   [C("k18_hosp", 10.0)], dict(kind="tense")),
  ("According to the Board's own report, he felt tired two days later and had fever on the thirty-first. Jaundice appeared on September third. He was seriously ill. He recovered.",
-  [G("doc", header="REED, CARROLL, AGRAMONTE & LAZEAR · 1900", title="THE FIRST POSITIVE CASE", tsize=60, body="Jaundice appeared on September 3d.", source=SRC_PN)], dict(kind="normal")),
+  [G("doc", header="REED, CARROLL, AGRAMONTE & LAZEAR · 1900", title="CARROLL · AUGUST 1900", tsize=60, body="Jaundice appeared on September 3d.", source=SRC_PN)], dict(kind="normal")),
  ("Carroll was not the only one. A soldier, William Dean, was bitten four days after Carroll, and he fell ill too.",
   [C("k18_hosp", 20.0)], dict(kind="calm")),
 
@@ -76,7 +76,7 @@ LINES = [
   [G("doc", header="REED, CARROLL, AGRAMONTE & LAZEAR · 1900", title="LAZEAR · SEPTEMBER 13", tsize=60, body="...he deliberately allowed this particular mosquito, which had settled on the back of his hand, to remain until it had satisfied its hunger.", source=SRC_PN)], dict(kind="tense")),
  ("He felt ill on the evening of September eighteenth. He died on the evening of September twenty-fifth, nineteen hundred, of yellow fever, at Columbia Barracks, Cuba.",
   [C("k18_hosp", 30.0)], dict(kind="slow")),
- ("A month later, the Board's preliminary note was presented to the American Public Health Association meeting in Indianapolis. The paper's second conclusion was plain: The mosquito serves as the intermediate host for the parasite of yellow fever.",
+ ("A month later, the Board's preliminary note was presented to the American Public Health Association meeting in Indianapolis. The paper's second conclusion was plain. In the Board's words, the mosquito serves as the intermediate host for the parasite of yellow fever.",
   [G("doc", header="PRELIMINARY NOTE · OCTOBER 1900", title="CONCLUSION 2", tsize=62, body="The mosquito serves as the intermediate host for the parasite of yellow fever.", source=SRC_PN)], dict(kind="normal")),
  ("But a few cases and a death were not enough for proof. Reed returned to Cuba in October, and this time he wanted a controlled experiment. He named it after the colleague he had lost.",
   [C("k18_camp", 0.5)], dict(kind="drive")),
@@ -92,7 +92,7 @@ LINES = [
   [C("k18_camp", 30.0)], dict(kind="tense")),
  ("The mosquito building was different. And one of the first men in the camp to get yellow fever was Private John Kissinger of the Hospital Corps. He had been bitten on November twentieth with no result. Bitten again on December fifth, he had chills on the evening of December eighth. The case was of moderate severity.",
   [C("k18_lab", 20.0)], dict(kind="normal")),
- ("Agramonte later wrote that Kissinger volunteered without seeking pay, in the interest of humanity and the cause of science. Moran, a civilian employee, made the same condition: no pay.",
+ ("Agramonte later wrote that Kissinger volunteered in the interest of humanity and the cause of science.",
   [G("doc", header="MILITARY MEDICINE · 2001", title="PRIVATE JOHN KISSINGER", tsize=60, body="...in the interest of humanity and the cause of science.", source=SRC_AG)], dict(kind="calm")),
  ("Then came Moran, on December twenty-first, and his case opened this film. Altogether, the Camp Lazear experiments produced several cases. None of the volunteers died.",
   [C("k18_open", 22.0)], dict(kind="normal")),
@@ -100,21 +100,21 @@ LINES = [
  # ---------------- V. THE CONTRACT ----------------
  ("Not everyone was a soldier, and not everyone refused the money.",
   [G("chapter", case="THE CONSENT", n="V", t="THE CONTRACT")], dict(gap=1.0, kind="calm")),
- ("Some volunteers were Spanish immigrants, recently arrived at the port of Havana. The surviving consent papers are in Spanish, with English translations.",
+ ("Some volunteers were Spanish immigrants, recently arrived in Cuba. The surviving consent papers are in Spanish, with English translations.",
   [C("k18_ship", 0.5)], dict(kind="calm")),
  ("The contract with Antonio Benigno, dated November twenty-sixth, nineteen hundred, survives. It says he would receive one hundred dollars in American gold. If he fell ill, he would receive a further hundred upon his recovery.",
   [G("doc", header="CONTRACT · ANTONIO BENIGNO · NOV 26, 1900", title="$100 IN AMERICAN GOLD", tsize=62, body="...binds himself not to leave the bounds of this camp during the period of the experiments.", source=SRC_MM)], dict(kind="drive")),
- ("If he died, two hundred dollars would be sent to his beneficiary. If he left camp during the experiments, he would forfeit the benefits. One ethics article gives larger sums for this phase, but the contract itself says one hundred.",
+ ("If he died, two hundred dollars would be sent to his beneficiary. If he left camp during the experiments, he would forfeit the benefits. Other accounts give different sums for later volunteers, but the surviving contract says one hundred.",
   [C("k18_ship", 12.0)], dict(kind="normal")),
  ("Reed told others that the American volunteers had also given written consent. The University of Virginia's collection notes that no consent documents for the Americans appear to survive.",
   [C("k18_camp", 40.0)], dict(kind="normal")),
- ("After a case on December fifteenth, the Spanish volunteers panicked. Agramonte recalled that Reed said they had lost all interest in the progress of science and left the camp. That source of volunteers ended there.",
+ ("After a case on December fifteenth, Agramonte recalled, many of the Spanish volunteers panicked and lost interest in the progress of science.",
   [C("k18_ship", 22.0)], dict(kind="normal")),
- ("So how should we judge it? On one side, there were written consent forms, doctors who tested the risk on themselves first, and volunteers who knew the name of the disease. On the other, a historian in the American Medical Association's Journal of Ethics argues that money, ignorance of the risks, and the promise of free medical care mattered as much as bravery.",
+ ("So how should we judge it? On one side, there were written consent forms, doctors who tested the risk on themselves first, On the other, an article in the American Medical Association's Journal of Ethics argues that money, ignorance of the risks, and the promise of free medical care also played a part.",
   [C("k18_hosp", 40.0)], dict(kind="slow")),
  ("The first phase, that article says, was haphazard. It also says Dean may have been given a misleading account of the risks. And not every experiment of that time was run by Reed.",
   [C("k18_lab", 30.0)], dict(kind="normal")),
- ("In nineteen oh one, a Cuban doctor, Juan Guiteras, ran his own series in Havana. By the Military Medicine count, seven people were infected, and other sources say eight. Three died, including an American nurse, Clara Maass. According to the Military Medicine history, those deaths led to an order to suspend experiments on American soldiers.",
+ ("In nineteen oh one, a Cuban doctor, Juan Guiteras, ran his own series in Havana. By the Military Medicine count, seven cases, while another source says eight people were inoculated. Three died, including an American nurse, Clara Maass. According to the Military Medicine history, the deaths led to an order to suspend such experiments.",
   [C("k18_hosp", 50.0)], dict(kind="slow")),
  ("The Camp Lazear volunteers all survived. But the line between consent and pressure, and between pay and persuasion, is the one modern research ethics were built to guard.",
   [C("k18_camp", 50.0)], dict(kind="calm")),
@@ -124,17 +124,17 @@ LINES = [
   [G("chapter", case="1901", n="VI", t="HAVANA SCOURED")], dict(gap=1.0, kind="calm")),
  ("Reed reported the findings in Havana on February sixth, nineteen oh one, at the Pan-American Medical Congress. The paper followed in the Journal of the American Medical Association on February sixteenth.",
   [C("k18_portraits", 36.0)], dict(kind="normal")),
- ("And Finlay's old theory finally had evidence behind it. Reed welcomed Finlay at Camp Lazear to see the tests. Finlay lived to see his idea proved. He died in Havana in nineteen fifteen.",
+ ("And Finlay's old theory finally had evidence behind it. Finlay lived to see his idea proved. He died in Havana in nineteen fifteen.",
   [C("k18_portraits", 44.0)], dict(kind="calm")),
- ("The Army's chief sanitary officer in Havana was William Gorgas, who had long blamed filth. The plan, in a phrase quoted in the Military Medicine history, was to give Havana a good scouring and a bath. But Gorgas had seen the Board's work, he wrote, and was convinced that the mosquito could convey yellow fever.",
+ ("The Army's chief sanitary officer in Havana was William Gorgas, who had long blamed filth. The plan, in a phrase quoted in the Military Medicine history, was to give Havana a good scouring and a bath. But Gorgas had seen the Board's work and, by his own account, was convinced that the mosquito could convey yellow fever.",
   [C("k18_clean", 0.5)], dict(kind="normal")),
  ("Mosquito control began in February nineteen oh one. The method was simple. Screen the rooms of the sick, so mosquitoes could not bite them and carry the virus on. Drain standing water. Cover or oil the rain barrels. Burn pyrethrum powder in sealed rooms to kill the insects.",
   [C("k18_clean", 12.0)], dict(kind="drive")),
  ("The numbers moved fast. The Military Medicine history says there were twelve yellow fever deaths in Havana in January and February of nineteen oh one, and then only six for the rest of the year.",
-  [G("stat", a="12 → 6", b="HAVANA YELLOW FEVER DEATHS · JAN–FEB 1901 vs. REST OF 1901", c=SRC_MM)], dict(kind="drive")),
- ("The last death of the occupation was on September twenty-eighth, nineteen oh one. From that September until July of nineteen oh two, the history says, there was not even a single case.",
+  [G("stat", a="12 → 6", b="HAVANA YELLOW FEVER DEATHS · JAN–FEB vs. 10 MONTHS OF 1901", c=SRC_MM)], dict(kind="drive")),
+ ("The last yellow fever death in Havana was on September twenty-eighth, nineteen oh one. From that September until July of nineteen oh two, the history says, there was not even a single case.",
   [C("k18_clean", 24.0)], dict(kind="normal")),
- ("A disease that had been in Havana for well over a century was, in the words of that history, essentially wiped out in less than a hundred and fifty days.",
+ ("A disease that had been in Havana for well over a century was, in the words of that history, essentially wiped out within months.",
   [C("k18_havana", 24.0)], dict(kind="calm")),
  ("Walter Reed did not live to see what came next. He died on November twenty-third, nineteen oh two, aged fifty-one, of peritonitis after his appendix ruptured. Gorgas went on to the Panama Canal Zone in nineteen oh four, to repeat the work at a larger scale.",
   [C("k18_portraits", 52.0)], dict(kind="slow")),
@@ -162,9 +162,39 @@ def _years():
     out += [("nineteen hundred", "1900"), ("eighteen eighty-one", "1881"), ("nineteen oh two", "1902"), ("nineteen oh one", "1901"), ("nineteen oh four", "1904")]
     return out
 DISPLAY = _years() + [
- ("four hundred sixty-two", "462"), ("a hundred and forty years", "140 years"), ("twelve thousand", "12,000"), ("fourteen feet by twenty", "14 by 20 feet"),
+ ("four hundred sixty", "460"), ("a hundred and forty years", "140 years"), ("twelve thousand", "12,000"), ("fourteen feet by twenty", "14 by 20 feet"),
  ("one hundred dollars", "$100"), ("two hundred dollars", "$200"), ("fifteen mosquitoes", "15 mosquitoes"), ("twenty nights", "20 nights"),
  ("a hundred and fifty days", "150 days"), ("ten to seventeen days", "10 to 17 days"), ("fifty-one", "51"),
 ]
 DISPLAY = sorted(DISPLAY, key=lambda x: -len(x[0]))
 # hard terms: Aedes aegypti = "AY-deez ay-JIP-tie"; Quemados = "kay-MAH-dohs"; Tiscornia = "tees-KOR-nya"; Agramonte = "ah-gra-MON-tay"; Guiteras = "ghee-TEH-rahs"; Maass = "mahss"; Finlay = "FIN-lay"; Gorgas = "GOR-gus"
+
+# ---- on-screen labels (per footage id; see labels.md). NO FILM OF THE 1900 EVENTS EXISTS: every shot is marked.
+_TAG = {
+ "open": ("CAMP LAZEAR 1900 PHOTO · MOSQUITO FILM, 1940s", "ILLUSTRATIVE · NOT THIS EVENT"),
+ "mosq": ("MOSQUITO FILM, 1940s", "ILLUSTRATIVE · NOT THIS EVENT"),
+ "havana": ("HAVANA 1898–1899 · EDISON FILMS", "ILLUSTRATIVE · NOT THIS EVENT"),
+ "war": ("U.S. TROOPS, CUBA 1898 · EDISON FILMS", "ILLUSTRATIVE · NOT THIS EVENT"),
+ "hosp": ("U.S. ARMY 1898 FILM · CAMP LAZEAR PHOTO", "ILLUSTRATIVE · NOT A HOSPITAL"),
+ "lab": ("NIH LAB-DESIGN FILM, 1966", "ILLUSTRATIVE · NOT THIS EVENT"),
+ "portraits": ("PUBLIC-DOMAIN PORTRAITS · KELLY, 1906", "HISTORICAL PHOTOS"),
+ "camp": ("U.S. ARMY CAMPS 1898 · EDISON FILMS", "ILLUSTRATIVE · NOT THIS EVENT"),
+ "ship": ("ELLIS ISLAND 1903 · ARMY TRANSPORT 1898", "ILLUSTRATIVE · NOT CUBA"),
+ "clean": ("MOSQUITO CONTROL, U.S. 1936", "ILLUSTRATIVE · NOT HAVANA 1901"),
+ "end": ("HAVANA HARBOR 1898 · EDISON FILM", "ILLUSTRATIVE · NOT THIS EVENT"),
+}
+for _i, (_t, _s, _o) in enumerate(LINES):
+    for _sh in _s:
+        if _sh[0].startswith("k18_"):
+            LINES[_i] = (_t, _s, dict(_o, tag=_TAG[_sh[0][4:]])); break
+
+META = dict(
+    case=CASE, label="KEPT ALIVE · OUTBREAK", title="Yellow Fever",
+    hint="Moran, Kissinger, Agramonte, Lazear, Carroll, Finlay, Gorgas, Guiteras, Maass, Benigno, Quemados, Aedes aegypti, Culex fasciatus",
+    imgs={},
+    mute_nat=sorted({sh[0] for _l in LINES for sh in _l[1] if not sh[0].startswith(("g:", "img:"))}),
+    training=[],
+    credit=("Archival film and photographs (public domain): see description. None of this material shows the events described; it is illustrative and marked on screen. Portraits: H. A. Kelly, Walter Reed and Yellow Fever (1906)."
+            r"\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency."
+            r"\NFor education only. This is not medical advice."),
+)

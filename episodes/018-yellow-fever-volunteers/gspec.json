@@ -1,0 +1,162 @@
+[
+ {
+  "key": "title_13f136",
+  "name": "title",
+  "opts": {
+   "kicker": "OUTBREAK \u00b7 018",
+   "title": "YELLOW FEVER",
+   "sub": "THE MEN WHO <span style=\"color:#2BB3A3\">LET THE MOSQUITOES IN</span>",
+   "size": 190
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_78d529",
+  "name": "chapter",
+  "opts": {
+   "case": "CUBA \u00b7 1898 \u2013 1900",
+   "n": "I",
+   "t": "THE FEVER"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_69f382",
+  "name": "stat",
+  "opts": {
+   "a": "12,000+",
+   "b": "ARRIVED FROM SPAIN, AUG \u2013 DEC 1899 \u00b7 MOSTLY NOT IMMUNE",
+   "c": "SOURCE: MILITARY MEDICINE 166, SUPPL. 1 (2001)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_bacdb5",
+  "name": "chapter",
+  "opts": {
+   "case": "MAY \u2013 AUGUST 1900",
+   "n": "II",
+   "t": "THE BOARD"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_5a9e69",
+  "name": "doc",
+  "opts": {
+   "header": "REED, CARROLL, AGRAMONTE & LAZEAR \u00b7 1900",
+   "title": "CARROLL \u00b7 AUGUST 1900",
+   "tsize": 60,
+   "body": "Jaundice appeared on September 3d.",
+   "source": "SOURCE: REED, CARROLL, AGRAMONTE, LAZEAR, 'THE ETIOLOGY OF YELLOW FEVER: A PRELIMINARY NOTE' (1900)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_a67c65",
+  "name": "chapter",
+  "opts": {
+   "case": "SEPTEMBER 1900",
+   "n": "III",
+   "t": "JESSE LAZEAR"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_74cb27",
+  "name": "doc",
+  "opts": {
+   "header": "REED, CARROLL, AGRAMONTE & LAZEAR \u00b7 1900",
+   "title": "LAZEAR \u00b7 SEPTEMBER 13",
+   "tsize": 60,
+   "body": "...he deliberately allowed this particular mosquito, which had settled on the back of his hand, to remain until it had satisfied its hunger.",
+   "source": "SOURCE: REED, CARROLL, AGRAMONTE, LAZEAR, 'THE ETIOLOGY OF YELLOW FEVER: A PRELIMINARY NOTE' (1900)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_0f154f",
+  "name": "doc",
+  "opts": {
+   "header": "PRELIMINARY NOTE \u00b7 OCTOBER 1900",
+   "title": "CONCLUSION 2",
+   "tsize": 62,
+   "body": "The mosquito serves as the intermediate host for the parasite of yellow fever.",
+   "source": "SOURCE: REED, CARROLL, AGRAMONTE, LAZEAR, 'THE ETIOLOGY OF YELLOW FEVER: A PRELIMINARY NOTE' (1900)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_9a79bb",
+  "name": "chapter",
+  "opts": {
+   "case": "NOV 1900 \u2013 JAN 1901",
+   "n": "IV",
+   "t": "CAMP LAZEAR"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_da3206",
+  "name": "doc",
+  "opts": {
+   "header": "MILITARY MEDICINE \u00b7 2001",
+   "title": "PRIVATE JOHN KISSINGER",
+   "tsize": 60,
+   "body": "...in the interest of humanity and the cause of science.",
+   "source": "SOURCE: AGRAMONTE, IN MILITARY MEDICINE 166, SUPPL. 1 (2001)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_b3dc07",
+  "name": "chapter",
+  "opts": {
+   "case": "THE CONSENT",
+   "n": "V",
+   "t": "THE CONTRACT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_45fcb4",
+  "name": "doc",
+  "opts": {
+   "header": "CONTRACT \u00b7 ANTONIO BENIGNO \u00b7 NOV 26, 1900",
+   "title": "$100 IN AMERICAN GOLD",
+   "tsize": 62,
+   "body": "...binds himself not to leave the bounds of this camp during the period of the experiments.",
+   "source": "SOURCE: MILITARY MEDICINE 166, SUPPL. 1 (2001)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_ea5a72",
+  "name": "chapter",
+  "opts": {
+   "case": "1901",
+   "n": "VI",
+   "t": "HAVANA SCOURED"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_0bda93",
+  "name": "stat",
+  "opts": {
+   "a": "12 \u2192 6",
+   "b": "HAVANA YELLOW FEVER DEATHS \u00b7 JAN\u2013FEB vs. 10 MONTHS OF 1901",
+   "c": "SOURCE: MILITARY MEDICINE 166, SUPPL. 1 (2001)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

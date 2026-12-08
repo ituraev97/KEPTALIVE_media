@@ -1,0 +1,1 @@
+PLAN["k18_lab"] = [f("nih_lab", 1660, 1690), f("nih_lab", 1760, 1800)]  # NIH/PHS 1966 'Laboratory Design for Microbiological Safety' (PD Mark): equipment, ducts, dials; replaces the licence-less Centron 1948 microscope film
