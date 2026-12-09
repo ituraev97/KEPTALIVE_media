@@ -1,0 +1,5 @@
+# s028 sources
+All facts: Spurgeon Neel, Medical Support of the U.S. Army in Vietnam 1965-1970 (CMH Pub 90-16, 1973, public domain), chapter IX pp.114-126, page scans read (archive.org CMHPub90-16). Extracts: ../017-blood-for-vietnam/sources.md.
+Independent fact-check 2026-12-09 (separate agent): s1 title reworded (38,000 = peak REQUIREMENT, Feb 1969), "six subdepots", plane/helicopter/ambulance; s2 line 5 "could not envision how far the need would climb", "That was the Eighth Field Hospital. In February 1965..."; s3 table = shipped by 406th Med Lab to Central Blood Bank 1966 through Nov 1970 (1,087,994), "credit for recruiting donors", "not once was it necessary, it says, to contract".
+Footage: archive.org DoD films (public domain): Logistics in Vietnam (dimoc.30229), Staff Film Reports 66-10B/66-18A (26959, 26967), Medical Supply System Part II (29810), USAF Airlift films (50241, 38355), Helicopter Orientation (29185) - illustrative, NOT these events.
+motion_check: 9-15 JUMPs per Short = film flicker/composite seams of archival film (checked by eye, see RUNBOOK_NOTES). qa_gate WARN only on text-block heuristic. Voice 114-121 Hz, -13.8..-14.0 LUFS.

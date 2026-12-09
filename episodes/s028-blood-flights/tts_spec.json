@@ -1,0 +1,74 @@
+{
+ "s1/vo": {
+  "lines": [
+   "At its peak, in February nineteen sixty-nine, the Army needed thirty-eight thousand units of blood a month in Vietnam. Where did it come from?",
+   "The history says donors gave at forty-two military-designated centers. The blood went to a laboratory at McGuire Air Force Base, New Jersey.",
+   "Then by air through Alaska to Japan, re-iced when needed along the way.",
+   "From Japan to Saigon, later Cam Ranh Bay. By then it was about seven days old.",
+   "Most went on by C-one-thirty to six subdepots, then plane, helicopter or ambulance to hospitals. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.1
+ },
+ "s2/vo": {
+  "lines": [
+   "Until spring nineteen sixty-five, one hospital in Vietnam gave every whole-blood transfusion. Its supply from Japan: ten units, every ten days.",
+   "That was the Eighth Field Hospital. In February nineteen sixty-five, the Vietcong made surprise attacks at Qui Nhon and Pleiku.",
+   "An Army mobile laboratory bled local donors to supply the needed one hundred twenty-three units of whole blood.",
+   "By February nineteen sixty-six, the requirement was eight thousand units a month.",
+   "Medical officers planning in late nineteen sixty-five, the history says, could not envision how far the need would climb. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.1
+ },
+ "s3/vo": {
+  "lines": [
+   "A table in the Army's history counts about one million, eighty-eight thousand units of blood shipped to Vietnam, nineteen sixty-six through November nineteen seventy.",
+   "For the first time in American military history, the history says, every unit was donated free of charge.",
+   "Donors: military personnel, their dependents, and civilians employed at military installations.",
+   "Not once was it necessary, it says, to contract for blood from the American Red Cross or the American Association of Blood Banks.",
+   "Most of the credit for recruiting donors, it says, goes to young officers and sergeants. Full story on the channel."
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "short_1": {
+  "run": "ka028-s1",
+  "publishAt": "2026-12-09T15:00:00Z",
+  "videoId": "KhgOdScTNsU",
+  "status": "uploaded"
+ },
+ "short_2": {
+  "run": "ka028-s2",
+  "publishAt": "2026-12-10T15:00:00Z",
+  "videoId": "0_tbIncW6jw",
+  "status": "uploaded"
+ },
+ "short_3": {
+  "run": "ka028-s3",
+  "publishAt": "2026-12-10T23:00:00Z",
+  "videoId": "MpBBMiqzC8I",
+  "status": "uploaded"
+ }
+}
