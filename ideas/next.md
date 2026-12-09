@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-07
+# Ideas for today — 2026-12-09
 
-Written automatically by the analytics dashboard. Verdict: За 7 дней 3 лонга и 14 шортов дали 6 828 просмотров: серия Dust Off — rpRJw2e_aTk 1 346 (score 20.71), q-KwSTheIxk 1 014 (15.6), xD6OExlLg5Q 1 006 (15.48), а лонги 0–4 просмотров (wmWLJqIpYmM 0, lnXQx3KZgMU 4).
+Written automatically by the analytics dashboard. Verdict: Серия Dust Off/кровь в Shorts даёт ~1 000–1 350 просмотров (rpRJw2e_aTk — 1 353, score 19.9), а свежий bU_g7kGr0z0 «Vietnam Blood Need» ускоряется (hot 8.0, vph_now 430.9); лонги — 1 просмотр.
+
+## 20261209-keptalive-1 · P1 · short
+**Vietnam Blood Flights: How Did 38,000 Units a Month Reach the Wounded? #shorts**
+
+Why: Свой Short bU_g7kGr0z0 ускоряется: hot 8.0, vph_now 430.9; сиквел той же серии «кровь».
+Evidence: https://youtu.be/bU_g7kGr0z0, https://youtu.be/s0YQQsHRLh4
 
 ## 20261207-keptalive-1 · P1 · short
 **Dust Off Crews Wore a Red Cross. Did It Protect Them in Vietnam? #shorts**
 
-Why: Серия Dust Off — главный прорыв: rpRJw2e_aTk 20.71, q-KwSTheIxk 15.6, xD6OExlLg5Q 15.48, D4uT97jXGjM 15.58.
-Evidence: https://youtu.be/rpRJw2e_aTk, https://youtu.be/D4uT97jXGjM, https://youtu.be/xD6OExlLg5Q
+Why: Серия Dust Off: rpRJw2e_aTk (1 353), q-KwSTheIxk (1 014), D4uT97jXGjM (1 011), xD6OExlLg5Q (1 006).
+Evidence: https://youtu.be/rpRJw2e_aTk, https://youtu.be/D4uT97jXGjM
 
-## 20261203-keptalive-1 · P1 · short
-**Vietnam: Blood Had an Expiry Date. How Did It Reach the Wounded in Time? #shorts**
+## 20261203-keptalive-2 · P1 · short
+**Ebola 1976: A Thermos Flown to Belgium Held a Virus Nobody Knew #shorts**
 
-Why: Продолжение s0YQQsHRLh4 (1 142, 17.57); 'blood bank' — 6 показов в поиске.
-Evidence: https://youtu.be/s0YQQsHRLh4, https://youtu.be/79_4QSbNbkY
+Why: Новость 11 ч: «Ebola Outbreak Nears 12,700 Cases as DRC Confirmed Deaths Reach 6289»; свой v88bhQ5xVXI «5 Syringes, 280 Deaths» — 413 (6.07).
+Evidence: https://youtu.be/v88bhQ5xVXI
 
 ## 20261207-keptalive-3 · P2 · short
 **How Many Battlefield Deaths Were Preventable? What the Army's Own Study Found #shorts**
 
-Why: 'avoidable deaths' — 16 показов в поиске канала; числовой шорт Gza6ZUo-wTg ('922 Recorded Wounds. Gunshot: 245,790') — 979 (15.06).
-Evidence: https://youtu.be/Gza6ZUo-wTg, https://youtu.be/cj8p6xrePbU
+Why: Поиск аудитории «avoidable deaths» (16) — главный запрос канала.
+Evidence: https://youtu.be/Gza6ZUo-wTg
 
-## 20261203-keptalive-2 · P2 · short
-**Ebola 1976: A Thermos Flown to Belgium Held a Virus Nobody Knew #shorts**
+## 20261209-keptalive-5 · P2 · short
+**Dust Off Pilots Flew Without Guns. How Many Were Lost? #shorts**
 
-Why: DW (21 ч): вспышка Ebola в ДР Конго 'растёт экспоненциально', ВОЗ (12 ч) предупреждает о насилии; наш v88bhQ5xVXI — 413 (6.35).
-Evidence: https://youtu.be/v88bhQ5xVXI, https://youtu.be/5PAVRGTYvmw
-
-## 20261207-keptalive-5 · P2 · long
-**Dust Off in Vietnam: How Helicopter Medevac Changed Who Lived**
-
-Why: Пять шортов Dust Off набрали 1 006–1 346 (score 15.5–20.7); лонги канала пока 0–4 просмотров, поэтому P2.
-Evidence: https://youtu.be/rpRJw2e_aTk, https://youtu.be/q-KwSTheIxk, https://youtu.be/lnXQx3KZgMU
+Why: Dust Off Shorts rpRJw2e_aTk, xD6OExlLg5Q — по ~1 000 просмотров каждый; тема «потери экипажей» — логичное продолжение (D4uT97jXGjM «1 Enemy Hit per 44 Trips»).
+Evidence: https://youtu.be/D4uT97jXGjM, https://youtu.be/xD6OExlLg5Q
 
 ## What works on this channel now
-- rpRJw2e_aTk ''When I Have Your Wounded': Dust Off, July 1, 1964' — 1 346 (20.71), удержание 78%: цитата героя + дата.
-- s0YQQsHRLh4 'Vietnam: Average 29% of Whole Blood Outdated' — 1 142 (17.57) и D4uT97jXGjM 'Dust Off Hoist Missions: 1 Enemy Hit per 44 Trips' — 1 013 (15.58).
-- v88bhQ5xVXI '5 Syringes, 280 Deaths: The First Ebola Outbreak' — 413 (6.35): число + вспышка.
+- rpRJw2e_aTk «'When I Have Your Wounded': Dust Off, July 1, 1964» — 1 353, score 19.9; D4uT97jXGjM «Hoist Missions: 1 Enemy Hit per 44 Trips» — 1 011.
+- s0YQQsHRLh4 «Vietnam: 29% of Whole Blood Outdated» — 1 144 (16.8); bU_g7kGr0z0 «Under 100 Units a Month to 38,000» — 533, hot 8.0.
+- Паттерн: реальная цитата/число из армейского источника по Vietnam medevac и крови; поиски «blood bank» (6), «avoidable deaths» (16).
 
 ## What does not work
-- ysnQb_m2dB8 (1), nl7y1eIGmc0 (3), jKWp0Kobeow (4), 0SIHUpV8Y48 (6): шорты о болезнях и потерях Гражданской и Испано-американской войн — единицы просмотров.
-- wmWLJqIpYmM 'Who Gets Saved First?' (0) и lnXQx3KZgMU (4): лонги почти не раздаются; FbcS7-DbKpw (5, 0.08) — старт слабый.
+- ysnQb_m2dB8 «Measles Deaths per 1,000, Civil War vs WWI» — 1 (0.01), nl7y1eIGmc0 «Didn't Bite the Bullet» — 3, jKWp0Kobeow «Diarrhea and Dysentery» — 4: Civil War статистика без истории человека.
+- Лонги p33JFfWMAYM «Mike Novosel» — 1 просмотр; xPrisbVeWF4 «$1.40 Box» — 18.
 
 ## Fix
-Остановить шорты о болезнях Гражданской и Испано-американской войн (1–6 просмотров) — слоты отдать серии Dust Off и крови.
+Остановить Civil War-статистику без героя (ysnQb_m2dB8, nl7y1eIGmc0, jKWp0Kobeow — 1–4 просмотра); лонг-эпизод 304 не форсировать.
