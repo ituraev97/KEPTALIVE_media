@@ -36,6 +36,7 @@ PLAN = {
  "k18_camp": [f("tampa", 15, 40), f("supplies", 15, 38), f("wyckoff", 15, 47)],
  "k18_ship": [f("ellis", 17, 53), f("whitney", 15, 34)],
  "k18_clean": [f("ccc", 97, 117), f("ccc", 124, 136), f("ccc", 182, 199), f("ccc", 340, 366), f("ccc", 405, 421)],
+ "k18_bg": [f("lee", 40, 90), f("evac", 49, 125), f("ellis", 60, 95)],  # dark moving background under cards (variety gate): fresh crowd footage not used elsewhere
  "k18_end": [f("morro", 38, 63), f("coptic", 15, 22.5), f("coptic", 26, 34)],
 }
 try:
@@ -57,8 +58,8 @@ def seg_film(src, ss, d, out):
         rate = "scale=960:-2:flags=lanczos,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
     else:
         rate = "fps=30"
-    vf = (f"{pre}{rate},split[a][b];[a]scale=480:270:force_original_aspect_ratio=increase,crop=480:270,gblur=sigma=12,eq=brightness=-0.12:saturation=0.8,"
-          f"scale={W}:{H}:flags=bicubic[bg];[b]scale=-2:{H}:flags=lanczos[fg];[bg][fg]overlay=(W-w)/2:0,setsar=1,format=yuv420p")
+    # 2026-12-10 variety gate: 4:3 films are cropped to fill 16:9 (no blurred pillarbox bars: every pillarboxed shot hashed alike)
+    vf = (f"{pre}{rate},crop=iw:min(ih\\,iw*9/16):0:(ih-min(ih\\,iw*9/16))*0.3,scale={W}:{H}:flags=lanczos,setsar=1,format=yuv420p")
     run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{ss}", "-i", path, "-t", f"{d}", "-vf", vf, "-r", "30", "-an"] + ENC + [out])
 
 def seg_still(name, d, out):

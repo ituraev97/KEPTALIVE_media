@@ -1,0 +1,77 @@
+{
+ "s1/vo": {
+  "lines": [
+   "In Vietnam, the Army's history says, air ambulances were lost to hostile fire at three point three times the rate of all other helicopter missions.",
+   "Even compared with nonmedical helicopters on combat missions, it was one point five times as high.",
+   "About fourteen hundred Army officers served as air ambulance pilots. About forty were killed by hostile fire, or by crashes it induced.",
+   "Forty-eight more were killed in nonhostile crashes, many at night and in bad weather on evacuation missions.",
+   "Slightly more than a third of the aviators became casualties, the history says. Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "December twenty-first, nineteen hundred, outside Havana. Fifteen mosquitoes that had fed on yellow fever patients are released into a screened wooden building.",
+   "A civilian Army employee, John Moran, has agreed to be bitten. A Board member later wrote that he asked for no pay.",
+   "Other volunteers signed a contract. One that survives, dated November twenty-sixth, offers one hundred dollars in American gold.",
+   "If he fell ill, a further hundred on recovery. If he left camp during the experiments, he would forfeit the benefits.",
+   "The full story of the Army's Yellow Fever Board is on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s3/vo": {
+  "lines": [
+   "International custom and the Geneva Conventions, the Army's history says, dictated that an ambulance not carry arms or ammunition.",
+   "But in Vietnam, the frequent enemy fire at air ambulances marked with red crosses made that policy unrealistic.",
+   "Early in the war, the crews started taking along pistols, rifles, and sometimes grenade launchers.",
+   "Ground crews installed extra armor plating on the backs and sides of the pilots' seats.",
+   "After hoist missions began in late 1966, the history says, only the First Cavalry's air ambulance platoon responded by putting machine guns on its aircraft. Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ }
+}

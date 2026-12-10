@@ -7475,5 +7475,41 @@
    24.591,
    44.645
   ]
+ },
+ "k18_open": {
+  "cuts": []
+ },
+ "k18_mosq": {
+  "cuts": []
+ },
+ "k18_havana": {
+  "cuts": []
+ },
+ "k18_war": {
+  "cuts": []
+ },
+ "k18_hosp": {
+  "cuts": []
+ },
+ "k18_lab": {
+  "cuts": []
+ },
+ "k18_portraits": {
+  "cuts": []
+ },
+ "k18_camp": {
+  "cuts": []
+ },
+ "k18_ship": {
+  "cuts": []
+ },
+ "k18_clean": {
+  "cuts": []
+ },
+ "k18_end": {
+  "cuts": []
+ },
+ "k18_bg": {
+  "cuts": []
  }
 }

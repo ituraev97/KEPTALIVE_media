@@ -1,0 +1,3 @@
+{"A": {"left": {"img": "img/camplazear_field.jpg", "cover": true, "pos": "50% 50%", "chip": "CAMP LAZEAR 1900 PHOTO"}, "split": 1, "tag": "1900", "line1": "LET IT BITE", "line2": "YELLOW FEVER, CUBA", "line2color": "white", "size1": 140, "size2": 100},
+ "B": {"left": {"img": "img/reed1901.jpg", "cover": true, "pos": "50% 25%", "chip": "WALTER REED, 1901"}, "split": 1, "tag": "TRUE STORY", "line1": "THE ARMY BOARD", "line2": "TESTED MOSQUITOES", "line2color": "white", "size1": 120, "size2": 105},
+ "C": {"left": {"img": "img/camplazear_building.jpg", "cover": true, "pos": "50% 50%", "chip": "CAMP LAZEAR 1900 PHOTO"}, "split": 1, "tag": "1900", "line1": "$100 IN GOLD", "line2": "SPANISH VOLUNTEER'S CONTRACT", "line2color": "yellow", "size1": 140, "size2": 80}}

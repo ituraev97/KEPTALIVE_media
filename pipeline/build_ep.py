@@ -51,7 +51,7 @@ def _render(idx, shot, d, out, n):
         if bg:  # 2026-12-01 (frozen-picture gate): the card sits over dark, blurred MOVING footage (lighten blend), never on a flat background
             bclip, bss = f"{CLIPS}/{bg[0]}.mp4", float(bg[1]); bcd = dur(bclip)
             if bss + d > bcd - 0.4: bss = max(0.0, bcd - d - 0.4)
-            vf2 = (f"[2:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=2.5,eq=brightness=-0.30:saturation=0.65,format=yuv420p,setsar=1[bgv];"
+            vf2 = (f"[2:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=2.5,eq=brightness={os.environ.get("BG_BRIGHT","-0.30")}:saturation=0.65,format=yuv420p,setsar=1[bgv];"
                    + vf.replace("[v]", "[gv]") + ";[gv][bgv]blend=all_mode=lighten,format=yuv420p[v]")
             run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"gfx/{key}/f%04d.jpg",
                  "-loop", "1", "-i", frames[-1], "-ss", f"{bss}", "-t", f"{d + 0.5:.3f}", "-i", bclip, "-filter_complex", vf2, "-map", "[v]", "-frames:v", str(n), "-an"] + ENC + [out])

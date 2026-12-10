@@ -1,0 +1,975 @@
+1
+00:00:01,000 --> 00:00:02,865
+December twenty-first, 1900.
+
+2
+00:00:02,865 --> 00:00:04,729
+A farm outside Havana, Cuba.
+
+3
+00:00:04,729 --> 00:00:08,059
+A civilian employee of the Army, John Moran, walks
+
+4
+00:00:08,059 --> 00:00:11,455
+into a small wood-frame building, divided in two by
+
+5
+00:00:11,455 --> 00:00:13,120
+a wire screen, and waits.
+
+6
+00:00:15,020 --> 00:00:17,535
+Fifteen mosquitoes that had fed on yellow fever
+
+7
+00:00:17,535 --> 00:00:20,103
+patients have just been released into the larger
+
+8
+00:00:20,103 --> 00:00:21,226
+half of the building.
+
+9
+00:00:21,226 --> 00:00:22,510
+They are part of a test.
+
+10
+00:00:22,510 --> 00:00:24,115
+Moran has agreed to be bitten.
+
+11
+00:00:24,115 --> 00:00:26,790
+One of the Board's own members later wrote that he
+
+12
+00:00:26,790 --> 00:00:27,700
+asked for no pay.
+
+13
+00:00:29,600 --> 00:00:30,378
+He is bitten.
+
+14
+00:00:30,378 --> 00:00:33,192
+Four days later, on Christmas morning, he feels
+
+15
+00:00:33,192 --> 00:00:34,569
+dizzy, with a headache.
+
+16
+00:00:34,569 --> 00:00:37,862
+The Army doctors watching him will confirm what he has.
+
+17
+00:00:37,862 --> 00:00:39,000
+It is yellow fever.
+
+18
+00:00:40,900 --> 00:00:43,880
+For centuries, nobody knew how yellow fever spread.
+
+19
+00:00:43,880 --> 00:00:46,509
+This building was part of the experiment that
+
+20
+00:00:46,509 --> 00:00:47,268
+changed that.
+
+21
+00:00:47,268 --> 00:00:48,962
+This is the story of the U.S.
+
+22
+00:00:48,962 --> 00:00:51,942
+Army Yellow Fever Board, and of the men who let the
+
+23
+00:00:51,942 --> 00:00:52,760
+mosquitoes in.
+
+24
+00:00:54,760 --> 00:00:56,460
+First, the disease.
+
+25
+00:00:58,360 --> 00:01:00,029
+Yellow fever is a virus.
+
+26
+00:01:00,029 --> 00:01:01,837
+In 1900, nobody knew that.
+
+27
+00:01:01,837 --> 00:01:03,575
+Doctors knew the pattern.
+
+28
+00:01:03,575 --> 00:01:06,913
+A sudden fever, aching, and in the worst cases a
+
+29
+00:01:06,913 --> 00:01:10,876
+yellow tint to the skin, which gave the disease its name.
+
+30
+00:01:10,876 --> 00:01:13,240
+Many of the sickest patients died.
+
+31
+00:01:15,140 --> 00:01:17,901
+Havana had lived with it for generations.
+
+32
+00:01:17,901 --> 00:01:21,336
+One estimate puts the average at roughly 460 yellow
+
+33
+00:01:21,336 --> 00:01:24,972
+fever deaths a year in the city between 1890 and 1900.
+
+34
+00:01:24,972 --> 00:01:28,407
+Another says the disease had been endemic there for
+
+35
+00:01:28,407 --> 00:01:29,080
+140 years.
+
+36
+00:01:30,980 --> 00:01:33,897
+In 1898, the United States went to war with Spain,
+
+37
+00:01:33,897 --> 00:01:35,939
+and American soldiers came to Cuba.
+
+38
+00:01:35,939 --> 00:01:38,739
+After the war the Army stayed to run the island.
+
+39
+00:01:38,739 --> 00:01:41,598
+And the soldiers, like the Spanish immigrants who
+
+40
+00:01:41,598 --> 00:01:44,573
+kept arriving, mostly had never been exposed to the
+
+41
+00:01:44,573 --> 00:01:45,040
+disease.
+
+42
+00:01:46,940 --> 00:01:49,999
+The Military Medicine history of the Board says that
+
+43
+00:01:49,999 --> 00:01:52,823
+between August and December of 1899, over 12,000
+
+44
+00:01:52,823 --> 00:01:55,117
+Spanish immigrants disembarked in Cuba.
+
+45
+00:01:55,117 --> 00:01:58,000
+Newcomers like these usually had little immunity.
+
+46
+00:01:59,900 --> 00:02:00,868
+What caused it?
+
+47
+00:02:00,868 --> 00:02:02,675
+The common belief was filth.
+
+48
+00:02:02,675 --> 00:02:05,579
+Dirty streets, dirty clothing, dirty bedding.
+
+49
+00:02:05,579 --> 00:02:07,128
+The Army cleaned Havana.
+
+50
+00:02:07,128 --> 00:02:10,225
+And in 1900, an Army health report still counted
+
+51
+00:02:10,225 --> 00:02:13,710
+three hundred and ten yellow fever deaths in the city.
+
+52
+00:02:15,610 --> 00:02:18,586
+A Cuban doctor had suggested something stranger.
+
+53
+00:02:18,586 --> 00:02:21,749
+On August fourteenth, 1881, Carlos Finlay presented
+
+54
+00:02:21,749 --> 00:02:23,051
+his theory in Havana:
+
+55
+00:02:23,051 --> 00:02:26,275
+that a mosquito carried yellow fever from one person
+
+56
+00:02:26,275 --> 00:02:27,020
+to the next.
+
+57
+00:02:27,020 --> 00:02:30,430
+According to the PBS timeline, he was met with silence.
+
+58
+00:02:32,330 --> 00:02:35,630
+Then, in 1900, the Army decided to test it.
+
+59
+00:02:37,530 --> 00:02:40,782
+In May of 1900, Surgeon General George Sternberg set
+
+60
+00:02:40,782 --> 00:02:41,970
+up a board of four.
+
+61
+00:02:41,970 --> 00:02:43,909
+Major Walter Reed was its head.
+
+62
+00:02:43,909 --> 00:02:46,973
+With him were James Carroll, Aristides Agramonte,
+
+63
+00:02:46,973 --> 00:02:50,163
+and Jesse Lazear, a Johns Hopkins-trained scientist
+
+64
+00:02:50,163 --> 00:02:53,290
+who had joined the Army to study tropical disease.
+
+65
+00:02:55,190 --> 00:02:57,755
+Lazear and Agramonte were already in Cuba.
+
+66
+00:02:57,755 --> 00:03:00,565
+Reed and Carroll left Washington in late June.
+
+67
+00:03:00,565 --> 00:03:03,558
+And Finlay himself helped the Board get its first
+
+68
+00:03:03,558 --> 00:03:04,230
+mosquitoes.
+
+69
+00:03:06,130 --> 00:03:09,822
+The mosquito had a name that changed over the years.
+
+70
+00:03:09,822 --> 00:03:12,590
+Reed's board called it Culex fasciatus.
+
+71
+00:03:12,590 --> 00:03:16,282
+Later it was Stegomyia, and today it is called Aedes
+
+72
+00:03:16,282 --> 00:03:16,850
+aegypti.
+
+73
+00:03:18,750 --> 00:03:21,512
+An earlier clue came from Henry Rose Carter, who in
+
+74
+00:03:21,512 --> 00:03:24,166
+1898 noticed that in a Mississippi outbreak there
+
+75
+00:03:24,166 --> 00:03:26,929
+was a delay of 10 to 17 days before one case led to
+
+76
+00:03:26,929 --> 00:03:27,362
+another.
+
+77
+00:03:27,362 --> 00:03:30,179
+That looked like something had to ripen somewhere in
+
+78
+00:03:30,179 --> 00:03:30,612
+between.
+
+79
+00:03:30,612 --> 00:03:33,429
+Reed later told Carter that his Mississippi work did
+
+80
+00:03:33,429 --> 00:03:35,974
+more than anything else to impress him with the
+
+81
+00:03:35,974 --> 00:03:37,870
+importance of an intermediate host.
+
+82
+00:03:39,770 --> 00:03:42,495
+The first experiments were not conclusive.
+
+83
+00:03:42,495 --> 00:03:45,804
+Then, on August twenty-seventh, 1900, James Carroll
+
+84
+00:03:45,804 --> 00:03:47,815
+allowed a mosquito to bite him.
+
+85
+00:03:47,815 --> 00:03:50,670
+It had earlier fed on yellow fever patients.
+
+86
+00:03:52,570 --> 00:03:55,593
+According to the Board's own report, he felt tired
+
+87
+00:03:55,593 --> 00:03:58,556
+two days later and had fever on the thirty-first.
+
+88
+00:03:58,556 --> 00:04:00,794
+Jaundice appeared on September third.
+
+89
+00:04:00,794 --> 00:04:02,910
+He was seriously ill. He recovered.
+
+90
+00:04:04,810 --> 00:04:06,646
+Carroll was not the only one.
+
+91
+00:04:06,646 --> 00:04:09,874
+A soldier, William Dean, was bitten four days after
+
+92
+00:04:09,874 --> 00:04:11,710
+Carroll, and he fell ill too.
+
+93
+00:04:13,610 --> 00:04:15,610
+Then the Board lost one of its own.
+
+94
+00:04:17,510 --> 00:04:20,064
+On August sixteenth, Lazear had been bitten by a
+
+95
+00:04:20,064 --> 00:04:22,670
+mosquito that had been infected ten days earlier,
+
+96
+00:04:22,670 --> 00:04:23,787
+and nothing happened.
+
+97
+00:04:23,787 --> 00:04:26,341
+On September thirteenth, at Las Animas Hospital,
+
+98
+00:04:26,341 --> 00:04:29,107
+while he was collecting blood from patients, another
+
+99
+00:04:29,107 --> 00:04:30,650
+mosquito settled on his hand.
+
+100
+00:04:32,550 --> 00:04:35,203
+The Board's published report says that, because the
+
+101
+00:04:35,203 --> 00:04:37,803
+earlier bite had done no harm, he deliberately let
+
+102
+00:04:37,803 --> 00:04:38,948
+this one keep feeding.
+
+103
+00:04:38,948 --> 00:04:41,392
+But a University of Virginia exhibit notes that
+
+104
+00:04:41,392 --> 00:04:43,473
+Lazear himself never revealed the actual
+
+105
+00:04:43,473 --> 00:04:46,074
+circumstances, so how it happened remains a matter
+
+106
+00:04:46,074 --> 00:04:47,010
+of interpretation.
+
+107
+00:04:48,910 --> 00:04:52,086
+He felt ill on the evening of September eighteenth.
+
+108
+00:04:52,086 --> 00:04:55,137
+He died on the evening of September twenty-fifth,
+
+109
+00:04:55,137 --> 00:04:58,250
+1900, of yellow fever, at Columbia Barracks, Cuba.
+
+110
+00:05:00,150 --> 00:05:02,628
+A month later, the Board's preliminary note was
+
+111
+00:05:02,628 --> 00:05:05,317
+presented to the American Public Health Association
+
+112
+00:05:05,317 --> 00:05:06,582
+meeting in Indianapolis.
+
+113
+00:05:06,582 --> 00:05:08,691
+The paper's second conclusion was plain.
+
+114
+00:05:08,691 --> 00:05:11,221
+In the Board's words, the mosquito serves as the
+
+115
+00:05:11,221 --> 00:05:13,910
+intermediate host for the parasite of yellow fever.
+
+116
+00:05:15,810 --> 00:05:18,827
+But a few cases and a death were not enough for proof.
+
+117
+00:05:18,827 --> 00:05:21,620
+Reed returned to Cuba in October, and this time he
+
+118
+00:05:21,620 --> 00:05:23,352
+wanted a controlled experiment.
+
+119
+00:05:23,352 --> 00:05:25,810
+He named it after the colleague he had lost.
+
+120
+00:05:27,710 --> 00:05:30,730
+Camp Lazear opened on November twentieth, 1900.
+
+121
+00:05:32,630 --> 00:05:35,425
+It stood in an open field about a mile from the town
+
+122
+00:05:35,425 --> 00:05:37,951
+of Quemados, near the Army's Columbia Barracks.
+
+123
+00:05:37,951 --> 00:05:40,424
+Floored hospital tents, and strict quarantine.
+
+124
+00:05:40,424 --> 00:05:43,058
+The volunteers agreed to stay inside the camp for
+
+125
+00:05:43,058 --> 00:05:44,670
+the length of the experiments.
+
+126
+00:05:46,570 --> 00:05:49,356
+The Army built two small wood-frame buildings.
+
+127
+00:05:49,356 --> 00:05:51,899
+One was for infected clothing and bedding.
+
+128
+00:05:51,899 --> 00:05:55,290
+The other, divided by a wire screen, was for mosquitoes.
+
+129
+00:05:57,190 --> 00:06:00,101
+The first test was against the old belief that filth
+
+130
+00:06:00,101 --> 00:06:01,221
+spread yellow fever.
+
+131
+00:06:01,221 --> 00:06:04,132
+Starting on November thirtieth, volunteers slept for
+
+132
+00:06:04,132 --> 00:06:06,988
+20 nights at a time in the clothing building, among
+
+133
+00:06:06,988 --> 00:06:09,899
+bedding and clothes soiled by yellow fever patients.
+
+134
+00:06:09,899 --> 00:06:12,138
+Seven men took part across three trials.
+
+135
+00:06:12,138 --> 00:06:13,370
+None of them got sick.
+
+136
+00:06:15,270 --> 00:06:17,133
+The mosquito building was different.
+
+137
+00:06:17,133 --> 00:06:19,720
+And one of the first men in the camp to get yellow
+
+138
+00:06:19,720 --> 00:06:22,566
+fever was Private John Kissinger of the Hospital Corps.
+
+139
+00:06:22,566 --> 00:06:25,463
+He had been bitten on November twentieth with no result.
+
+140
+00:06:25,463 --> 00:06:28,154
+Bitten again on December fifth, he had chills on the
+
+141
+00:06:28,154 --> 00:06:29,551
+evening of December eighth.
+
+142
+00:06:29,551 --> 00:06:31,310
+The case was of moderate severity.
+
+143
+00:06:33,210 --> 00:06:35,805
+Agramonte later wrote that Kissinger volunteered in
+
+144
+00:06:35,805 --> 00:06:38,350
+the interest of humanity and the cause of science.
+
+145
+00:06:40,250 --> 00:06:43,219
+Then came Moran, on December twenty-first, and his
+
+146
+00:06:43,219 --> 00:06:44,526
+case opened this film.
+
+147
+00:06:44,526 --> 00:06:47,376
+Altogether, the Camp Lazear experiments produced
+
+148
+00:06:47,376 --> 00:06:48,207
+several cases.
+
+149
+00:06:48,207 --> 00:06:49,870
+None of the volunteers died.
+
+150
+00:06:51,770 --> 00:06:54,454
+Not everyone was a soldier, and not everyone refused
+
+151
+00:06:54,454 --> 00:06:54,970
+the money.
+
+152
+00:06:56,870 --> 00:06:59,418
+Some volunteers were Spanish immigrants, recently
+
+153
+00:06:59,418 --> 00:07:00,250
+arrived in Cuba.
+
+154
+00:07:00,250 --> 00:07:02,798
+The surviving consent papers are in Spanish, with
+
+155
+00:07:02,798 --> 00:07:03,890
+English translations.
+
+156
+00:07:05,790 --> 00:07:08,898
+The contract with Antonio Benigno, dated November
+
+157
+00:07:08,898 --> 00:07:10,737
+twenty-sixth, 1900, survives.
+
+158
+00:07:10,737 --> 00:07:13,717
+It says he would receive $100 in American gold.
+
+159
+00:07:13,717 --> 00:07:16,888
+If he fell ill, he would receive a further hundred
+
+160
+00:07:16,888 --> 00:07:18,030
+upon his recovery.
+
+161
+00:07:19,930 --> 00:07:22,747
+If he died, $200 would be sent to his beneficiary.
+
+162
+00:07:22,747 --> 00:07:25,452
+If he left camp during the experiments, he would
+
+163
+00:07:25,452 --> 00:07:26,635
+forfeit the benefits.
+
+164
+00:07:26,635 --> 00:07:29,115
+Other accounts give different sums for later
+
+165
+00:07:29,115 --> 00:07:32,270
+volunteers, but the surviving contract says one hundred.
+
+166
+00:07:34,170 --> 00:07:36,569
+Reed told others that the American volunteers had
+
+167
+00:07:36,569 --> 00:07:37,891
+also given written consent.
+
+168
+00:07:37,891 --> 00:07:40,339
+The University of Virginia's collection notes that
+
+169
+00:07:40,339 --> 00:07:43,130
+no consent documents for the Americans appear to survive.
+
+170
+00:07:45,030 --> 00:07:47,523
+After a case on December fifteenth, Agramonte
+
+171
+00:07:47,523 --> 00:07:50,237
+recalled, many of the Spanish volunteers panicked
+
+172
+00:07:50,237 --> 00:07:52,730
+and lost interest in the progress of science.
+
+173
+00:07:54,630 --> 00:07:56,158
+So how should we judge it?
+
+174
+00:07:56,158 --> 00:07:58,860
+On one side, there were written consent forms,
+
+175
+00:07:58,860 --> 00:08:01,857
+doctors who tested the risk on themselves first, On
+
+176
+00:08:01,857 --> 00:08:04,501
+the other, an article in the American Medical
+
+177
+00:08:04,501 --> 00:08:07,438
+Association's Journal of Ethics argues that money,
+
+178
+00:08:07,438 --> 00:08:10,200
+ignorance of the risks, and the promise of free
+
+179
+00:08:10,200 --> 00:08:12,080
+medical care also played a part.
+
+180
+00:08:13,980 --> 00:08:16,774
+The first phase, that article says, was haphazard.
+
+181
+00:08:16,774 --> 00:08:19,569
+It also says Dean may have been given a misleading
+
+182
+00:08:19,569 --> 00:08:20,742
+account of the risks.
+
+183
+00:08:20,742 --> 00:08:23,760
+And not every experiment of that time was run by Reed.
+
+184
+00:08:25,660 --> 00:08:28,640
+In 1901, a Cuban doctor, Juan Guiteras, ran his own
+
+185
+00:08:28,640 --> 00:08:29,633
+series in Havana.
+
+186
+00:08:29,633 --> 00:08:32,554
+By the Military Medicine count, seven cases, while
+
+187
+00:08:32,554 --> 00:08:35,417
+another source says eight people were inoculated.
+
+188
+00:08:35,417 --> 00:08:38,514
+Three died, including an American nurse, Clara Maass.
+
+189
+00:08:38,514 --> 00:08:41,260
+According to the Military Medicine history, the
+
+190
+00:08:41,260 --> 00:08:44,240
+deaths led to an order to suspend such experiments.
+
+191
+00:08:46,140 --> 00:08:48,430
+The Camp Lazear volunteers all survived.
+
+192
+00:08:48,430 --> 00:08:51,063
+But the line between consent and pressure, and
+
+193
+00:08:51,063 --> 00:08:53,639
+between pay and persuasion, is the one modern
+
+194
+00:08:53,639 --> 00:08:55,700
+research ethics were built to guard.
+
+195
+00:08:57,600 --> 00:08:58,716
+The proof was in.
+
+196
+00:08:58,716 --> 00:09:00,750
+What would the Army do with it?
+
+197
+00:09:02,650 --> 00:09:05,301
+Reed reported the findings in Havana on February
+
+198
+00:09:05,301 --> 00:09:08,063
+sixth, 1901, at the Pan-American Medical Congress.
+
+199
+00:09:08,063 --> 00:09:10,770
+The paper followed in the Journal of the American
+
+200
+00:09:10,770 --> 00:09:13,090
+Medical Association on February sixteenth.
+
+201
+00:09:14,990 --> 00:09:18,392
+And Finlay's old theory finally had evidence behind it.
+
+202
+00:09:18,392 --> 00:09:20,619
+Finlay lived to see his idea proved.
+
+203
+00:09:20,619 --> 00:09:22,970
+He died in Havana in nineteen fifteen.
+
+204
+00:09:24,870 --> 00:09:27,451
+The Army's chief sanitary officer in Havana was
+
+205
+00:09:27,451 --> 00:09:29,756
+William Gorgas, who had long blamed filth.
+
+206
+00:09:29,756 --> 00:09:32,172
+The plan, in a phrase quoted in the Military
+
+207
+00:09:32,172 --> 00:09:35,027
+Medicine history, was to give Havana a good scouring
+
+208
+00:09:35,027 --> 00:09:35,631
+and a bath.
+
+209
+00:09:35,631 --> 00:09:38,486
+But Gorgas had seen the Board's work and, by his own
+
+210
+00:09:38,486 --> 00:09:41,012
+account, was convinced that the mosquito could
+
+211
+00:09:41,012 --> 00:09:42,110
+convey yellow fever.
+
+212
+00:09:44,010 --> 00:09:46,541
+Mosquito control began in February 1901.
+
+213
+00:09:46,541 --> 00:09:47,933
+The method was simple.
+
+214
+00:09:47,933 --> 00:09:51,033
+Screen the rooms of the sick, so mosquitoes could
+
+215
+00:09:51,033 --> 00:09:53,374
+not bite them and carry the virus on.
+
+216
+00:09:53,374 --> 00:09:54,702
+Drain standing water.
+
+217
+00:09:54,702 --> 00:09:56,600
+Cover or oil the rain barrels.
+
+218
+00:09:56,600 --> 00:10:00,270
+Burn pyrethrum powder in sealed rooms to kill the insects.
+
+219
+00:10:02,170 --> 00:10:03,445
+The numbers moved fast.
+
+220
+00:10:03,445 --> 00:10:06,326
+The Military Medicine history says there were twelve
+
+221
+00:10:06,326 --> 00:10:08,765
+yellow fever deaths in Havana in January and
+
+222
+00:10:08,765 --> 00:10:11,591
+February of 1901, and then only six for the rest of
+
+223
+00:10:11,591 --> 00:10:12,090
+the year.
+
+224
+00:10:13,990 --> 00:10:16,770
+The last yellow fever death in Havana was on
+
+225
+00:10:16,770 --> 00:10:18,665
+September twenty-eighth, 1901.
+
+226
+00:10:18,665 --> 00:10:21,886
+From that September until July of 1902, the history
+
+227
+00:10:21,886 --> 00:10:24,350
+says, there was not even a single case.
+
+228
+00:10:26,250 --> 00:10:28,974
+A disease that had been in Havana for well over a
+
+229
+00:10:28,974 --> 00:10:31,309
+century was, in the words of that history,
+
+230
+00:10:31,309 --> 00:10:33,310
+essentially wiped out within months.
+
+231
+00:10:35,210 --> 00:10:38,405
+Walter Reed did not live to see what came next.
+
+232
+00:10:38,405 --> 00:10:41,872
+He died on November twenty-third, 1902, aged 51, of
+
+233
+00:10:41,872 --> 00:10:44,592
+peritonitis after his appendix ruptured.
+
+234
+00:10:44,592 --> 00:10:48,059
+Gorgas went on to the Panama Canal Zone in 1904, to
+
+235
+00:10:48,059 --> 00:10:50,370
+repeat the work at a larger scale.
+
+236
+00:10:52,270 --> 00:10:55,261
+In 1909 the Army opened a hospital named for Reed.
+
+237
+00:10:55,261 --> 00:10:56,756
+Camp Lazear is long gone.
+
+238
+00:10:56,756 --> 00:10:59,568
+But the answer to a question that had stood for
+
+239
+00:10:59,568 --> 00:11:02,499
+centuries came from a handful of volunteers, paid
+
+240
+00:11:02,499 --> 00:11:05,430
+and unpaid, and from one man who died testing it.
+
+241
+00:11:07,330 --> 00:11:09,152
+This has been KEPT ALIVE.
+
+242
+00:11:09,152 --> 00:11:10,537
+For education only.
+
+243
+00:11:10,537 --> 00:11:12,505
+This is not medical advice.
+
+244
+00:11:12,505 --> 00:11:15,930
+If you have a health concern, talk to a doctor.

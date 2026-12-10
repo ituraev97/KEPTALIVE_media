@@ -188,6 +188,29 @@ for _i, (_t, _s, _o) in enumerate(LINES):
         if _sh[0].startswith("k18_"):
             LINES[_i] = (_t, _s, dict(_o, tag=_TAG[_sh[0][4:]])); break
 
+# ---- de-duplicated source windows (variety gate 2026-12-10): non-overlapping offsets inside each composite (portraits/hosp keep their planned offsets)
+_OFF = {"0|k18_open": 0.5, "1|k18_mosq": 0.5, "2|k18_open": 15.7, "6|k18_havana": 0.5, "7|k18_war": 0.5, "9|k18_havana": 16.5, "13|k18_lab": 0.5, "14|k18_mosq": 15.3, "15|k18_lab": 11.6, "24|k18_camp": 0.5, "26|k18_camp": 12.6, "27|k18_camp": 26.7, "28|k18_camp": 37.6, "29|k18_lab": 26.0, "31|k18_open": 24.4, "33|k18_ship": 0.5, "35|k18_ship": 9.6, "36|k18_camp": 55.8, "37|k18_ship": 24.1, "39|k18_lab": 32.2, "41|k18_camp": 66.9, "45|k18_clean": 0.5, "46|k18_clean": 19.8, "48|k18_clean": 38.2, "49|k18_havana": 32.4, "51|k18_end": 0.5}
+for _i, (_t, _s, _o) in enumerate(LINES):
+    LINES[_i] = (_t, [((_sh[0], _OFF.get(f'{_i}|{_sh[0]}', _sh[1]), _sh[2]) if not _sh[0].startswith('g:') else _sh) for _sh in _s], _o)
+
+# ---- variety gate: two lines moved to unused footage windows
+_REMAP = {39: ("k18_clean", 52.0), 40: ("k18_clean", 66.0)}
+for _i, (_c, _a) in _REMAP.items():
+    _t, _s, _o = LINES[_i]
+    LINES[_i] = (_t, [(_c, _a, _s[0][2])] + list(_s[1:]), dict(_o, tag=_TAG[_c[4:]]))
+
+# ---- moving background under cards (frozen-picture gate, 2026-12-10): dark blurred continuous archival film, lighten-blended
+_BGS = [("k18_bg", x) for x in [0.5, 14.6, 18.4, 31.5, 36.9, 49.4, 53.5, 70.0, 85.8, 91.0, 98.2, 103.5, 117.9, 123.1, 135.2]]
+_n = 0
+for _i, (_t, _s, _o) in enumerate(LINES):
+    _new = []
+    for _sh in _s:
+        if _sh[0].startswith("g:"):
+            _c, _a = _BGS[_n % len(_BGS)]; _n += 1
+            _sh = (_sh[0], _sh[1], dict(_sh[2], bg=(_c, _a)))
+        _new.append(_sh)
+    LINES[_i] = (_t, _new, _o)
+
 META = dict(
     case=CASE, label="KEPT ALIVE · OUTBREAK", title="Yellow Fever",
     hint="Moran, Kissinger, Agramonte, Lazear, Carroll, Finlay, Gorgas, Guiteras, Maass, Benigno, Quemados, Aedes aegypti, Culex fasciatus",
