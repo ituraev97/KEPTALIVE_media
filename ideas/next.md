@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-10
+# Ideas for today — 2026-12-11
 
 Written automatically by the analytics dashboard. Verdict: 26 385 просм. и 28 подписчиков; шорты про Dust Off и кровь для Вьетнама дают 1 000–1 356 просм. (score 14.4–19.4), все лонги — 0–8 просм.
 
