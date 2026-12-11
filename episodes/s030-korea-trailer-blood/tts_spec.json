@@ -1,0 +1,74 @@
+{
+ "s1/vo": {
+  "lines": [
+   "Before nineteen sixty-five, about ninety percent of air ambulance patients were Vietnamese, the Army's history says.",
+   "By nineteen sixty-six, the Vietnamese share fell to twenty-one percent.",
+   "As the U.S. handed over more fighting, it rose to sixty-two percent in nineteen seventy.",
+   "From May nineteen sixty-two to March nineteen seventy-three, the ambulances moved between eight hundred fifty thousand and nine hundred thousand allied troops and Vietnamese civilians.",
+   "Up to one hundred twenty thousand U.S. Army wounded in action admitted to a medical facility, ninety percent of that total, were probably carried by air ambulance."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "The Army's history compares deaths as a percentage of hits: World War Two, twenty-nine point three percent. Korea, twenty-six point three. Vietnam, only nineteen.",
+   "Among soldiers admitted to a medical facility, deaths were four point five percent in World War Two, two point five in Korea, two point six in Vietnam.",
+   "That came despite thick jungle, and hopeless patients brought in just before they died.",
+   "Helicopter evacuation was one part of Army medical care. Without that link, the authors say, it seems likely the death rate would have been higher, perhaps even above World War Two's."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s3/vo": {
+  "lines": [
+   "On January thirteenth, nineteen fifty-one, Captain Albert Sebourn gets an evacuation request from a schoolhouse surrounded by a large Chinese Communist force. Its only perimeter: a one-acre schoolyard.",
+   "Sebourn lands. A mortar round damages his helicopter.",
+   "Next morning, Captain Joseph Hely flies in ammunition. He spirals down, loads two patients, spirals out.",
+   "It violated the precept that helicopters not fly within range of enemy weapons, the Army's history says. Both captains won Distinguished Flying Crosses.",
+   "When the Korean War opened, the Army Medical Service had no helicopter ambulance units. Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ }
+}

@@ -70,3 +70,11 @@
 - variety gate on 4:3 archival film: blurred-pillarbox composites hash alike. Crop-fill (crop to 16:9) in make_clips seg_film, non-overlapping window offsets inside each composite (reassign overflow lines to unused footage), a dedicated moving background clip for cards, BG_BRIGHT env for card background brightness (pipeline/build_ep.py): repeat_share 0.204 -> 0.133 (PASS). qa_gate 'frozen picture' on g: cards needs bg=(clip,start) per card (episode.py _BGS).
 - Shorts from book pages: leaf = printed page + 11 (Dust Off); shorts.py reads vo/<sN>/l_00.wav (0-based): copy the relay's <sN>/vo/raw_01.. to vo/<sN>/l_00.. ; GAP=0.55.
 - WebFetch works after WebSearch returns the URL (NLM Preliminary Note: Lazear died at Columbia Barracks, confirmed). Still unverified from primary page: '~1 mile from Quemados' and 'Finlay helped the Board get its first mosquitoes' (MilMed DTIC PDF blocked).
+
+## 2026-12-11 (KEPT ALIVE run, 019 FINISH + s030 + 020 START)
+- Subagents carry the heavy lifting well: footage composites (one agent, ~50 min), Shorts scripts, fact-checks, START scripts. Brief each with RUNBOOK + the previous episode as reference; fact-check BEFORE voicing (019 had no factcheck.md although topics.md said so: 8 fixes, 4 lines re-voiced via a 4-line relay order ka019b = 7 min; re-fetch with `tts_client fetch <run> <workdir>` into a temp dir, copy raw_NN.wav, delete vo/l_NN.wav, rerun build_ep: unchanged segs reuse).
+- Never use a corporate (non-government) film as footage (Sikorsky 'Guardian Angel' removed, rights unverifiable).
+- motion_check on montaged archival composites (5-7 s hard-cut windows): ~400 JUMPs (371 JUMP, 22 REPEAT) are expected; finalize/qa_gate (variety 0.01, frozen none) is the real gate.
+- x264 crf18 of grainy archival film = 550+ MB for 13 min: use `-crf 23 -maxrate 3800k -bufsize 8000k` (295 MB). loudnorm+alimiter one-pass still left TP +0.1 dBTP: re-mux audio with `-af volume=-1.8dB,alimiter=limit=0.8:level=disabled` (video copy) -> -14.4 LUFS, TP -1.1, qa_gate PASS.
+- Packaging gate (pack ka019-pk1): score 4/10, title with numbers not in the description rejected; best = concrete scene title. Sent with packaging_ack.
+- Periscope Film items hosted on archive.org carry a burned-in timecode in the bottom 13% of 4:3 frames (crop with bias 0).

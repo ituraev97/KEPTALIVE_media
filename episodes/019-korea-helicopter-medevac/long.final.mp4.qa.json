@@ -1,0 +1,90 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/019-korea-helicopter-medevac/long.final.mp4",
+ "type": "long",
+ "duration": 807.58,
+ "size": "1920x1080",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "audio: true peak 0.1 dBTP (max -1)"
+ ],
+ "checks": {
+  "format": {
+   "size": "1920x1080",
+   "duration": 807.58,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 807.58,
+   "lufs": -12.6,
+   "true_peak": 0.1,
+   "lra": 4.8,
+   "rms_db": {
+    "1": -16.498785,
+    "2": -16.498802,
+    "all": -16.498794
+   },
+   "silences": [],
+   "status": "WARN"
+  },
+  "voice": {
+   "narrator_median_hz": 115.9,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -12.6,
+   "speech": -11.7,
+   "pauses": -28.5,
+   "voice_over_background_db": 14.7,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "bidir",
+   "frames": 808,
+   "gop_s": 5.12,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 278,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 94.1,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 57.77,
+   "change_0_to_3s": 55.38,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 808,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.01,
+   "repeat_share_sampled": 0.01,
+   "top_visual": 0.016,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": true,
+   "size": "1280x720",
+   "bytes": 151557,
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/019-korea-helicopter-medevac/long.final.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/019-korea-helicopter-medevac/long.final.mp4.qa.json",
+ "runtime_s": 45.2,
+ "checked": "2026-12-11T12:15:46+0500",
+ "file_size": 295413004
+}

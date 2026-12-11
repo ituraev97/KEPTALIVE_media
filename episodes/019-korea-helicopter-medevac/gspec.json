@@ -1,0 +1,122 @@
+[
+ {
+  "key": "title_c589a7",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 19",
+   "title": "THE SAVE",
+   "sub": "HOW THE HELICOPTER <span style=\"color:#D63A2F\">LEARNED TO CARRY THE WOUNDED</span>",
+   "size": 200
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_7d4a0c",
+  "name": "chapter",
+  "opts": {
+   "case": "BEFORE KOREA",
+   "n": "I",
+   "t": "THE IDEA"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_5cf851",
+  "name": "chapter",
+  "opts": {
+   "case": "JULY \u2013 AUGUST 1950",
+   "n": "II",
+   "t": "KOREA"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_262ba9",
+  "name": "chapter",
+  "opts": {
+   "case": "1951",
+   "n": "III",
+   "t": "THE ARMY'S OWN"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_592100",
+  "name": "stat",
+  "opts": {
+   "a": "11 AT PEAK \u00b7 ABOUT 17,700 BY WAR'S END",
+   "b": "ARMY HELICOPTER DETACHMENTS \u00b7 CASUALTIES EVACUATED (OTHER HELICOPTERS ALSO FLEW MEDEVACS)",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_34b6ff",
+  "name": "chapter",
+  "opts": {
+   "case": "THE H-13 SIOUX",
+   "n": "IV",
+   "t": "THE POD"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_1c461a",
+  "name": "chapter",
+  "opts": {
+   "case": "FEBRUARY \u2013 SEPTEMBER 1951",
+   "n": "V",
+   "t": "THE RULES"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_ace69f",
+  "name": "chapter",
+  "opts": {
+   "case": "1951 \u2013 1952",
+   "n": "VI",
+   "t": "THE LIMITS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_78464b",
+  "name": "stat",
+  "opts": {
+   "a": "ABOUT 1/3",
+   "b": "OF ONE UNIT'S POSSIBLE FLYING DAYS LOST TO PARTS SHORTAGES \u00b7 3 MONTHS, 1952",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_4ae9d2",
+  "name": "chapter",
+  "opts": {
+   "case": "1952 \u2013 1955",
+   "n": "VII",
+   "t": "WHAT CHANGED"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_94103a",
+  "name": "stat",
+  "opts": {
+   "a": "ABOUT 17,700 \u00b7 ALMOST 900,000",
+   "b": "KOREA: EVACUATED BY THE 3 ARMY DETACHMENTS \u00b7 VIETNAM: U.S. AND ALLIED SICK AND WOUNDED \u00b7 COUNTED DIFFERENTLY",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

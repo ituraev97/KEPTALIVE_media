@@ -1,0 +1,452 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:03.09,Sub,,0,0,0,,{\fad(80,80)}January thirteenth, 1951. Korea.
+Dialogue: 0,0:00:03.11,0:00:06.52,Sub,,0,0,0,,{\fad(80,80)}A helicopter pilot, Captain Albert Sebourn, receives
+Dialogue: 0,0:00:06.54,0:00:08.77,Sub,,0,0,0,,{\fad(80,80)}an urgent call for air evacuation.
+Dialogue: 0,0:00:08.79,0:00:11.94,Sub,,0,0,0,,{\fad(80,80)}A unit at a schoolhouse is surrounded by a large
+Dialogue: 0,0:00:11.96,0:00:13.52,Sub,,0,0,0,,{\fad(80,80)}Chinese Communist force.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 867 0 l 867 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA U.S. MARINE FILM · ARCHIVAL
+Dialogue: 0,0:00:15.44,0:00:18.65,Sub,,0,0,0,,{\fad(80,80)}Their only defense is the edge of a 1-acre schoolyard.
+Dialogue: 0,0:00:18.67,0:00:21.45,Sub,,0,0,0,,{\fad(80,80)}Sebourn lands in it, and shuts down the engine.
+Dialogue: 0,0:00:21.47,0:00:23.96,Sub,,0,0,0,,{\fad(80,80)}A mortar round hits beside the helicopter.
+Dialogue: 0,0:00:23.98,0:00:26.59,Sub,,0,0,0,,{\fad(80,80)}Nobody is hurt, but the aircraft is damaged.
+Dialogue: 0,0:00:26.61,0:00:29.52,Sub,,0,0,0,,{\fad(80,80)}When he tries to restart it, the battery is dead.
+Dialogue: 2,0:00:15.69,0:00:21.44,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:00:15.69,0:00:21.44,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:15.69,0:00:21.44,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:00:15.69,0:00:21.44,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:00:31.44,0:00:34.36,Sub,,0,0,0,,{\fad(80,80)}The next morning, a second pilot, Captain Joseph
+Dialogue: 0,0:00:34.38,0:00:36.26,Sub,,0,0,0,,{\fad(80,80)}Hely, flies in with ammunition.
+Dialogue: 0,0:00:36.28,0:00:38.65,Sub,,0,0,0,,{\fad(80,80)}Enemy machine guns fire tracers at him.
+Dialogue: 0,0:00:38.67,0:00:41.47,Sub,,0,0,0,,{\fad(80,80)}He spirals down into the schoolyard, loads two
+Dialogue: 0,0:00:41.49,0:00:43.06,Sub,,0,0,0,,{\fad(80,80)}patients, and spirals out.
+Dialogue: 0,0:00:43.08,0:00:45.94,Sub,,0,0,0,,{\fad(80,80)}Both pilots won the Distinguished Flying Cross.
+Dialogue: 2,0:00:31.69,0:00:37.44,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:00:31.69,0:00:37.44,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:31.69,0:00:37.44,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:00:31.69,0:00:37.44,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:01:04.92,0:01:07.13,Sub,,0,0,0,,{\fad(80,80)}Moving the wounded was always a problem.
+Dialogue: 0,0:01:07.15,0:01:10.03,Sub,,0,0,0,,{\fad(80,80)}After the first big battle of the Civil War, at Bull
+Dialogue: 0,0:01:10.05,0:01:12.81,Sub,,0,0,0,,{\fad(80,80)}Run, many of about 1,000 Union wounded depended on
+Dialogue: 0,0:01:12.83,0:01:15.55,Sub,,0,0,0,,{\fad(80,80)}friends and relatives to pick them up in a family
+Dialogue: 0,0:01:15.57,0:01:16.05,Sub,,0,0,0,,{\fad(80,80)}carriage.
+Dialogue: 0,0:01:16.07,0:01:18.89,Sub,,0,0,0,,{\fad(80,80)}Three days later, hundreds still lay where they had
+Dialogue: 0,0:01:18.91,0:01:19.28,Sub,,0,0,0,,{\fad(80,80)}fallen.
+Dialogue: 2,0:01:05.17,0:01:10.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:01:05.17,0:01:10.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:05.17,0:01:10.92,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:01:05.17,0:01:10.92,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1860s PHOTOS · 1909 · 1943 · 1918 · 1952 FILM
+Dialogue: 0,0:01:21.20,0:01:22.21,Sub,,0,0,0,,{\fad(80,80)}The Army learned.
+Dialogue: 0,0:01:22.23,0:01:25.61,Sub,,0,0,0,,{\fad(80,80)}Major Jonathan Letterman designed a chain of evacuation.
+Dialogue: 0,0:01:25.63,0:01:26.64,Sub,,0,0,0,,{\fad(80,80)}It had two goals.
+Dialogue: 0,0:01:26.66,0:01:30.10,Sub,,0,0,0,,{\fad(80,80)}Shorten the time between wounding and lifesaving surgery.
+Dialogue: 0,0:01:30.12,0:01:33.25,Sub,,0,0,0,,{\fad(80,80)}And carry a casualty no farther to the rear than his
+Dialogue: 0,0:01:33.27,0:01:34.22,Sub,,0,0,0,,{\fad(80,80)}wounds demanded.
+Dialogue: 2,0:01:21.45,0:01:27.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:01:21.45,0:01:27.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:21.45,0:01:27.20,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:01:21.45,0:01:27.20,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1860s PHOTOS · 1909 · 1943 · 1918 · 1952 FILM
+Dialogue: 0,0:01:36.14,0:01:37.26,Sub,,0,0,0,,{\fad(80,80)}Then came aircraft.
+Dialogue: 0,0:01:37.28,0:01:40.01,Sub,,0,0,0,,{\fad(80,80)}In 1909, at Pensacola, Florida, Captain George
+Dialogue: 0,0:01:40.03,0:01:42.83,Sub,,0,0,0,,{\fad(80,80)}Gosman, an Army doctor, helped build a craft in
+Dialogue: 0,0:01:42.85,0:01:45.52,Sub,,0,0,0,,{\fad(80,80)}which the pilot would sit beside the patient.
+Dialogue: 0,0:01:45.54,0:01:48.58,Sub,,0,0,0,,{\fad(80,80)}On its first powered flight it crashed into a tree.
+Dialogue: 0,0:01:48.60,0:01:51.57,Sub,,0,0,0,,{\fad(80,80)}He predicted, at one conference, that thousands of
+Dialogue: 0,0:01:51.59,0:01:54.08,Sub,,0,0,0,,{\fad(80,80)}patients would be saved by air evacuation.
+Dialogue: 0,0:01:54.10,0:01:56.60,Sub,,0,0,0,,{\fad(80,80)}His audience thought the idea impractical.
+Dialogue: 2,0:01:36.39,0:01:42.14,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:01:36.39,0:01:42.14,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:36.39,0:01:42.14,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:01:36.39,0:01:42.14,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1860s PHOTOS · 1909 · 1943 · 1918 · 1952 FILM
+Dialogue: 0,0:01:58.52,0:02:00.01,Sub,,0,0,0,,{\fad(80,80)}The helicopter came later.
+Dialogue: 0,0:02:00.03,0:02:02.68,Sub,,0,0,0,,{\fad(80,80)}On April twenty-third, 1944, Lieutenant Carter
+Dialogue: 0,0:02:02.70,0:02:05.58,Sub,,0,0,0,,{\fad(80,80)}Harman took a litter-bearing Sikorsky to pick up a
+Dialogue: 0,0:02:05.60,0:02:07.91,Sub,,0,0,0,,{\fad(80,80)}stranded party with casualties in Burma.
+Dialogue: 0,0:02:07.93,0:02:10.69,Sub,,0,0,0,,{\fad(80,80)}The history calls it the Army's first helicopter
+Dialogue: 0,0:02:10.71,0:02:12.26,Sub,,0,0,0,,{\fad(80,80)}medical evacuation mission.
+Dialogue: 2,0:01:58.77,0:02:04.52,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:01:58.77,0:02:04.52,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:58.77,0:02:04.52,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:01:58.77,0:02:04.52,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1860s PHOTOS · 1909 · 1943 · 1918 · 1952 FILM
+Dialogue: 0,0:02:14.18,0:02:17.25,Sub,,0,0,0,,{\fad(80,80)}But in World War Two, most evacuation from the front
+Dialogue: 0,0:02:17.27,0:02:19.03,Sub,,0,0,0,,{\fad(80,80)}was still by ground ambulance.
+Dialogue: 0,0:02:19.05,0:02:22.00,Sub,,0,0,0,,{\fad(80,80)}Then, in 1947, a new law created the Air Force and
+Dialogue: 0,0:02:22.02,0:02:24.97,Sub,,0,0,0,,{\fad(80,80)}left the Army with only about 200 light planes and
+Dialogue: 0,0:02:24.99,0:02:25.68,Sub,,0,0,0,,{\fad(80,80)}helicopters.
+Dialogue: 0,0:02:25.70,0:02:28.77,Sub,,0,0,0,,{\fad(80,80)}When Korea began three years later, the Army Medical
+Dialogue: 0,0:02:28.79,0:02:31.62,Sub,,0,0,0,,{\fad(80,80)}Service still had no helicopter ambulance units.
+Dialogue: 2,0:02:14.43,0:02:20.18,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:02:14.43,0:02:20.18,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:14.43,0:02:20.18,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:02:14.43,0:02:20.18,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1860s PHOTOS · 1909 · 1943 · 1918 · 1952 FILM
+Dialogue: 0,0:02:36.78,0:02:40.12,Sub,,0,0,0,,{\fad(80,80)}In July 1950, one evacuation hospital and one Mobile
+Dialogue: 0,0:02:40.14,0:02:43.03,Sub,,0,0,0,,{\fad(80,80)}Army Surgical Hospital, a MASH, supported all
+Dialogue: 0,0:02:43.05,0:02:44.65,Sub,,0,0,0,,{\fad(80,80)}American forces in Korea.
+Dialogue: 0,0:02:44.67,0:02:47.56,Sub,,0,0,0,,{\fad(80,80)}By the end of the year there were four mobile
+Dialogue: 0,0:02:47.58,0:02:48.79,Sub,,0,0,0,,{\fad(80,80)}surgical hospitals.
+Dialogue: 0,0:02:48.81,0:02:50.28,Sub,,0,0,0,,{\fad(80,80)}The buildup was timely.
+Dialogue: 0,0:02:50.30,0:02:53.32,Sub,,0,0,0,,{\fad(80,80)}Between July seventh and December thirty-first,
+Dialogue: 0,0:02:53.34,0:02:56.94,Sub,,0,0,0,,{\fad(80,80)}United Nations forces suffered nearly 62,000 casualties.
+Dialogue: 2,0:02:37.03,0:02:42.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:02:37.03,0:02:42.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:37.03,0:02:42.78,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:02:37.03,0:02:42.78,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY MOBILE HOSPITAL FILM, 1951 · ARCHIVAL
+Dialogue: 0,0:02:58.86,0:03:01.53,Sub,,0,0,0,,{\fad(80,80)}Korea was mountainous, and its roads were poor and
+Dialogue: 0,0:03:01.55,0:03:02.02,Sub,,0,0,0,,{\fad(80,80)}insecure.
+Dialogue: 0,0:03:02.04,0:03:04.54,Sub,,0,0,0,,{\fad(80,80)}The Army history says that carrying the wounded
+Dialogue: 0,0:03:04.56,0:03:06.97,Sub,,0,0,0,,{\fad(80,80)}rearward by litter bearers or jeep ambulances
+Dialogue: 0,0:03:06.99,0:03:09.50,Sub,,0,0,0,,{\fad(80,80)}seriously aggravated a patient's condition, and
+Dialogue: 0,0:03:09.52,0:03:11.38,Sub,,0,0,0,,{\fad(80,80)}often produced fatal complications.
+Dialogue: 2,0:02:59.11,0:03:04.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:02:59.11,0:03:04.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:59.11,0:03:04.86,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:02:59.11,0:03:04.86,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:03:13.30,0:03:16.06,Sub,,0,0,0,,{\fad(80,80)}Lieutenant General Walton Walker, who commanded the
+Dialogue: 0,0:03:16.08,0:03:18.90,Sub,,0,0,0,,{\fad(80,80)}Eighth Army, wanted the mobile surgical hospitals as
+Dialogue: 0,0:03:18.92,0:03:20.60,Sub,,0,0,0,,{\fad(80,80)}close to the front as possible.
+Dialogue: 0,0:03:20.62,0:03:23.05,Sub,,0,0,0,,{\fad(80,80)}They stood from 5 to 40 kilometers behind it.
+Dialogue: 0,0:03:23.07,0:03:26.00,Sub,,0,0,0,,{\fad(80,80)}The question was how to get the wounded there in time.
+Dialogue: 2,0:03:13.55,0:03:19.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 309 0 l 309 132 l 0 132{\p0}
+Dialogue: 3,0:03:13.55,0:03:19.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:13.55,0:03:19.30,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}MAP
+Dialogue: 3,0:03:13.55,0:03:19.30,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA · MAP
+Dialogue: 0,0:03:27.92,0:03:30.35,Sub,,0,0,0,,{\fad(80,80)}The Air Force, the history says, pioneered
+Dialogue: 0,0:03:30.37,0:03:32.17,Sub,,0,0,0,,{\fad(80,80)}helicopter ambulances in Korea.
+Dialogue: 0,0:03:32.19,0:03:35.09,Sub,,0,0,0,,{\fad(80,80)}In July 1950, a helicopter detachment of the Third
+Dialogue: 0,0:03:35.11,0:03:38.07,Sub,,0,0,0,,{\fad(80,80)}Air Rescue Squadron began getting requests to bring
+Dialogue: 0,0:03:38.09,0:03:40.76,Sub,,0,0,0,,{\fad(80,80)}out forward Army casualties from places ground
+Dialogue: 0,0:03:40.78,0:03:42.22,Sub,,0,0,0,,{\fad(80,80)}vehicles could not reach.
+Dialogue: 2,0:03:28.17,0:03:33.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:03:28.17,0:03:33.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:28.17,0:03:33.92,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:03:28.17,0:03:33.92,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:03:44.14,0:03:47.14,Sub,,0,0,0,,{\fad(80,80)}On August third, Colonel Chauncey Dovell, the Eighth
+Dialogue: 0,0:03:47.16,0:03:49.75,Sub,,0,0,0,,{\fad(80,80)}Army Surgeon, tested an H-5 helicopter in the
+Dialogue: 0,0:03:49.77,0:03:52.18,Sub,,0,0,0,,{\fad(80,80)}courtyard of a teachers' college in Taegu.
+Dialogue: 0,0:03:52.20,0:03:54.27,Sub,,0,0,0,,{\fad(80,80)}A Stokes litter fit the compartment.
+Dialogue: 0,0:03:54.29,0:03:57.23,Sub,,0,0,0,,{\fad(80,80)}With two patients and Dovell aboard, the helicopter
+Dialogue: 0,0:03:57.25,0:04:00.19,Sub,,0,0,0,,{\fad(80,80)}lifted off, cleared the telephone poles, and landed
+Dialogue: 0,0:04:00.21,0:04:00.77,Sub,,0,0,0,,{\fad(80,80)}perfectly.
+Dialogue: 0,0:04:00.79,0:04:03.79,Sub,,0,0,0,,{\fad(80,80)}Dovell asked to see a long flight, so the pilot flew
+Dialogue: 0,0:04:03.81,0:04:06.28,Sub,,0,0,0,,{\fad(80,80)}them 100 kilometers to a hospital at Pusan.
+Dialogue: 2,0:03:44.39,0:03:50.14,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:03:44.39,0:03:50.14,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:44.39,0:03:50.14,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:03:44.39,0:03:50.14,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:04:08.20,0:04:10.97,Sub,,0,0,0,,{\fad(80,80)}A week later, on August tenth, Lieutenant General
+Dialogue: 0,0:04:10.99,0:04:13.66,Sub,,0,0,0,,{\fad(80,80)}Earle Partridge, the Fifth Air Force commander,
+Dialogue: 0,0:04:13.68,0:04:16.34,Sub,,0,0,0,,{\fad(80,80)}authorized Air Force helicopters for front-line
+Dialogue: 0,0:04:16.36,0:04:17.02,Sub,,0,0,0,,{\fad(80,80)}evacuations.
+Dialogue: 2,0:04:08.45,0:04:14.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:04:08.45,0:04:14.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:08.45,0:04:14.20,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:04:08.45,0:04:14.20,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:04:22.50,0:04:24.91,Sub,,0,0,0,,{\fad(80,80)}The Air Force carried the Army's front-line
+Dialogue: 0,0:04:24.93,0:04:27.01,Sub,,0,0,0,,{\fad(80,80)}casualties until the end of the year.
+Dialogue: 0,0:04:27.03,0:04:29.50,Sub,,0,0,0,,{\fad(80,80)}That gave the Army time to ship over its own
+Dialogue: 0,0:04:29.52,0:04:30.80,Sub,,0,0,0,,{\fad(80,80)}helicopter detachments.
+Dialogue: 0,0:04:30.82,0:04:33.69,Sub,,0,0,0,,{\fad(80,80)}Late in 1950, the Army deployed four detachments to
+Dialogue: 0,0:04:33.71,0:04:36.58,Sub,,0,0,0,,{\fad(80,80)}Korea, each authorized four H-13 Sioux helicopters.
+Dialogue: 2,0:04:22.75,0:04:28.50,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:04:22.75,0:04:28.50,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:22.75,0:04:28.50,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:04:22.75,0:04:28.50,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:04:38.50,0:04:40.82,Sub,,0,0,0,,{\fad(80,80)}These detachments had no medical personnel.
+Dialogue: 0,0:04:40.84,0:04:43.44,Sub,,0,0,0,,{\fad(80,80)}Each was attached to a mobile surgical hospital.
+Dialogue: 0,0:04:43.46,0:04:46.16,Sub,,0,0,0,,{\fad(80,80)}The crews drew their rations and quarters from the
+Dialogue: 0,0:04:46.18,0:04:48.72,Sub,,0,0,0,,{\fad(80,80)}MASH, and got aircraft parts from wherever they
+Dialogue: 0,0:04:48.74,0:04:49.54,Sub,,0,0,0,,{\fad(80,80)}could be found.
+Dialogue: 2,0:04:38.75,0:04:44.50,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:04:38.75,0:04:44.50,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:38.75,0:04:44.50,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:04:38.75,0:04:44.50,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY MOBILE HOSPITAL FILM, 1951 · ARCHIVAL
+Dialogue: 0,0:04:51.46,0:04:54.58,Sub,,0,0,0,,{\fad(80,80)}The Second Helicopter Detachment became operational
+Dialogue: 0,0:04:54.60,0:04:56.00,Sub,,0,0,0,,{\fad(80,80)}on January first, 1951.
+Dialogue: 0,0:04:56.02,0:04:57.23,Sub,,0,0,0,,{\fad(80,80)}The First never did.
+Dialogue: 0,0:04:57.25,0:05:00.80,Sub,,0,0,0,,{\fad(80,80)}Commanders transferred all of its aircraft to other units.
+Dialogue: 2,0:04:51.71,0:04:57.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 695 0 l 695 132 l 0 132{\p0}
+Dialogue: 3,0:04:51.71,0:04:57.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:51.71,0:04:57.46,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:04:51.71,0:04:57.46,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY H-19 TRAINING FILM, 1956
+Dialogue: 0,0:05:17.60,0:05:19.10,Sub,,0,0,0,,{\fad(80,80)}Getting a helicopter was slow.
+Dialogue: 0,0:05:19.12,0:05:21.63,Sub,,0,0,0,,{\fad(80,80)}A request started at a casualty collecting station
+Dialogue: 0,0:05:21.65,0:05:23.00,Sub,,0,0,0,,{\fad(80,80)}or a battalion aid station.
+Dialogue: 0,0:05:23.02,0:05:25.53,Sub,,0,0,0,,{\fad(80,80)}It went up to the division surgeon, then the corps
+Dialogue: 0,0:05:25.55,0:05:28.07,Sub,,0,0,0,,{\fad(80,80)}surgeon, then the Eighth Army Surgeon, who decided
+Dialogue: 0,0:05:28.09,0:05:29.33,Sub,,0,0,0,,{\fad(80,80)}if the mission was valid.
+Dialogue: 0,0:05:29.35,0:05:32.17,Sub,,0,0,0,,{\fad(80,80)}The history says this often delayed a mission for hours.
+Dialogue: 0,0:05:32.19,0:05:34.60,Sub,,0,0,0,,{\fad(80,80)}Sometimes the mission was cancelled, because the
+Dialogue: 0,0:05:34.62,0:05:35.92,Sub,,0,0,0,,{\fad(80,80)}casualty had already died.
+Dialogue: 2,0:05:17.85,0:05:23.60,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:05:17.85,0:05:23.60,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:17.85,0:05:23.60,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:05:17.85,0:05:23.60,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:05:37.84,0:05:38.43,Sub,,0,0,0,,{\fad(80,80)}Fixes came.
+Dialogue: 0,0:05:38.45,0:05:41.20,Sub,,0,0,0,,{\fad(80,80)}The Eighth Army Surgeon gave approval authority to
+Dialogue: 0,0:05:41.22,0:05:42.25,Sub,,0,0,0,,{\fad(80,80)}the corps surgeons.
+Dialogue: 0,0:05:42.27,0:05:45.03,Sub,,0,0,0,,{\fad(80,80)}And detachments began to place a single helicopter
+Dialogue: 0,0:05:45.05,0:05:48.02,Sub,,0,0,0,,{\fad(80,80)}on standby at clearing stations just behind the front.
+Dialogue: 2,0:05:38.09,0:05:43.84,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:05:38.09,0:05:43.84,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:38.09,0:05:43.84,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:05:38.09,0:05:43.84,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY MOBILE HOSPITAL FILM, 1951 · ARCHIVAL
+Dialogue: 0,0:05:49.94,0:05:51.63,Sub,,0,0,0,,{\fad(80,80)}But the aircraft had no radios.
+Dialogue: 0,0:05:51.65,0:05:54.28,Sub,,0,0,0,,{\fad(80,80)}Even the detachment headquarters had none in the
+Dialogue: 0,0:05:54.30,0:05:55.00,Sub,,0,0,0,,{\fad(80,80)}first months.
+Dialogue: 0,0:05:55.02,0:05:57.76,Sub,,0,0,0,,{\fad(80,80)}Pilots and soldiers on the ground had to use smoke
+Dialogue: 0,0:05:57.78,0:05:59.20,Sub,,0,0,0,,{\fad(80,80)}signals and hand gestures.
+Dialogue: 2,0:05:50.19,0:05:55.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:05:50.19,0:05:55.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:50.19,0:05:55.94,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:05:50.19,0:05:55.94,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:06:04.96,0:06:07.92,Sub,,0,0,0,,{\fad(80,80)}The H-13 had a large plexiglass bubble over the cockpit.
+Dialogue: 0,0:06:07.94,0:06:10.36,Sub,,0,0,0,,{\fad(80,80)}It could carry a pilot, one passenger, and two
+Dialogue: 0,0:06:10.38,0:06:11.90,Sub,,0,0,0,,{\fad(80,80)}patients on external litters.
+Dialogue: 0,0:06:11.92,0:06:14.67,Sub,,0,0,0,,{\fad(80,80)}The history says it simply had not been designed for
+Dialogue: 0,0:06:14.69,0:06:16.90,Sub,,0,0,0,,{\fad(80,80)}medical evacuation in mountainous terrain.
+Dialogue: 2,0:06:05.21,0:06:10.96,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:06:05.21,0:06:10.96,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:05.21,0:06:10.96,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:06:05.21,0:06:10.96,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:06:18.82,0:06:21.75,Sub,,0,0,0,,{\fad(80,80)}When the Second Detachment arrived, its helicopters
+Dialogue: 0,0:06:21.77,0:06:24.59,Sub,,0,0,0,,{\fad(80,80)}had no litter platforms, no attaching points, and
+Dialogue: 0,0:06:24.61,0:06:25.57,Sub,,0,0,0,,{\fad(80,80)}not even litters.
+Dialogue: 0,0:06:25.59,0:06:28.40,Sub,,0,0,0,,{\fad(80,80)}Captain Sebourn went to the Navy hospital ship in
+Dialogue: 0,0:06:28.42,0:06:29.21,Sub,,0,0,0,,{\fad(80,80)}Inchon Harbor.
+Dialogue: 0,0:06:29.23,0:06:31.24,Sub,,0,0,0,,{\fad(80,80)}The Navy gave him 8 Stokes litters.
+Dialogue: 2,0:06:19.07,0:06:24.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:06:19.07,0:06:24.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:19.07,0:06:24.82,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:06:19.07,0:06:24.82,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY SHIP FILM · ARCHIVAL
+Dialogue: 0,0:06:33.16,0:06:36.03,Sub,,0,0,0,,{\fad(80,80)}Lieutenant Joseph Bowler found heavy steel wire, and
+Dialogue: 0,0:06:36.05,0:06:38.58,Sub,,0,0,0,,{\fad(80,80)}a welder built a lid with a plexiglass window.
+Dialogue: 0,0:06:38.60,0:06:41.36,Sub,,0,0,0,,{\fad(80,80)}The whole thing was covered in aircraft fabric and
+Dialogue: 0,0:06:41.38,0:06:44.03,Sub,,0,0,0,,{\fad(80,80)}several coats of aircraft dope, a kind of paint,
+Dialogue: 0,0:06:44.05,0:06:46.91,Sub,,0,0,0,,{\fad(80,80)}painted again and again in the cold, sleet, and snow
+Dialogue: 0,0:06:46.93,0:06:48.08,Sub,,0,0,0,,{\fad(80,80)}of the Korean winter.
+Dialogue: 2,0:06:33.41,0:06:39.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 695 0 l 695 132 l 0 132{\p0}
+Dialogue: 3,0:06:33.41,0:06:39.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:33.41,0:06:39.16,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:06:33.41,0:06:39.16,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY H-19 TRAINING FILM, 1956
+Dialogue: 0,0:06:50.00,0:06:52.54,Sub,,0,0,0,,{\fad(80,80)}The crews also ducted warm air off the engine
+Dialogue: 0,0:06:52.56,0:06:54.08,Sub,,0,0,0,,{\fad(80,80)}manifolds into the litters.
+Dialogue: 0,0:06:54.10,0:06:56.81,Sub,,0,0,0,,{\fad(80,80)}In July 1951, Bell Aircraft sent a better mount.
+Dialogue: 0,0:06:56.83,0:06:59.21,Sub,,0,0,0,,{\fad(80,80)}But its covers were usually torn up by the
+Dialogue: 0,0:06:59.23,0:07:00.91,Sub,,0,0,0,,{\fad(80,80)}slipstream after just 30 days.
+Dialogue: 0,0:07:00.93,0:07:03.82,Sub,,0,0,0,,{\fad(80,80)}So the men of the detachments made their own covers
+Dialogue: 0,0:07:03.84,0:07:05.47,Sub,,0,0,0,,{\fad(80,80)}from pup tent shelter halves.
+Dialogue: 0,0:07:05.49,0:07:07.92,Sub,,0,0,0,,{\fad(80,80)}They used their own money and Korean labor.
+Dialogue: 2,0:06:50.25,0:06:56.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 695 0 l 695 132 l 0 132{\p0}
+Dialogue: 3,0:06:50.25,0:06:56.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:50.25,0:06:56.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:06:50.25,0:06:56.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY H-19 TRAINING FILM, 1956
+Dialogue: 0,0:07:09.84,0:07:12.59,Sub,,0,0,0,,{\fad(80,80)}With no medical corpsman aboard, pilots noticed that
+Dialogue: 0,0:07:12.61,0:07:15.46,Sub,,0,0,0,,{\fad(80,80)}many casualties needed transfusions before the flight.
+Dialogue: 0,0:07:15.48,0:07:17.96,Sub,,0,0,0,,{\fad(80,80)}Lieutenant Colonel James Brown, who commanded a
+Dialogue: 0,0:07:17.98,0:07:20.63,Sub,,0,0,0,,{\fad(80,80)}mobile surgical hospital, devised a method to give
+Dialogue: 0,0:07:20.65,0:07:23.39,Sub,,0,0,0,,{\fad(80,80)}them during the flight, with the bottle fixed inside
+Dialogue: 0,0:07:23.41,0:07:24.03,Sub,,0,0,0,,{\fad(80,80)}the cockpit.
+Dialogue: 0,0:07:24.05,0:07:26.64,Sub,,0,0,0,,{\fad(80,80)}Bell later built it into its D-model helicopters.
+Dialogue: 2,0:07:10.09,0:07:15.84,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:07:10.09,0:07:15.84,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:10.09,0:07:15.84,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:07:10.09,0:07:15.84,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:07:32.46,0:07:35.59,Sub,,0,0,0,,{\fad(80,80)}In February 1951, Lieutenant Colonel Carl Dubuy, who
+Dialogue: 0,0:07:35.61,0:07:38.19,Sub,,0,0,0,,{\fad(80,80)}commanded the First MASH, wrote procedures.
+Dialogue: 0,0:07:38.21,0:07:40.91,Sub,,0,0,0,,{\fad(80,80)}Ask for a helicopter only for serious wounds.
+Dialogue: 0,0:07:40.93,0:07:43.39,Sub,,0,0,0,,{\fad(80,80)}Mark the pickup site with colored panels.
+Dialogue: 0,0:07:43.41,0:07:46.42,Sub,,0,0,0,,{\fad(80,80)}Pick the lowest site around, to ease the strain on
+Dialogue: 0,0:07:46.44,0:07:48.05,Sub,,0,0,0,,{\fad(80,80)}the minimally powered H-13.
+Dialogue: 0,0:07:48.07,0:07:51.20,Sub,,0,0,0,,{\fad(80,80)}And never request a landing zone under hostile fire.
+Dialogue: 2,0:07:32.71,0:07:38.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:07:32.71,0:07:38.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:32.71,0:07:38.46,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:07:32.71,0:07:38.46,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:07:53.12,0:07:56.14,Sub,,0,0,0,,{\fad(80,80)}On June twenty-third, 1951, the Eighth Army Surgeon
+Dialogue: 0,0:07:56.16,0:07:57.27,Sub,,0,0,0,,{\fad(80,80)}issued a statement.
+Dialogue: 0,0:07:57.29,0:08:00.31,Sub,,0,0,0,,{\fad(80,80)}Helicopter evacuation was only for nontransportable
+Dialogue: 0,0:08:00.33,0:08:03.23,Sub,,0,0,0,,{\fad(80,80)}and critically ill or injured patients who needed
+Dialogue: 0,0:08:03.25,0:08:05.68,Sub,,0,0,0,,{\fad(80,80)}care not available at forward facilities.
+Dialogue: 0,0:08:05.70,0:08:08.24,Sub,,0,0,0,,{\fad(80,80)}It noticeably reduced unnecessary missions.
+Dialogue: 2,0:07:53.37,0:07:59.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 309 0 l 309 132 l 0 132{\p0}
+Dialogue: 3,0:07:53.37,0:07:59.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:53.37,0:07:59.12,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}MAP
+Dialogue: 3,0:07:53.37,0:07:59.12,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA · MAP
+Dialogue: 0,0:08:10.16,0:08:12.20,Sub,,0,0,0,,{\fad(80,80)}Rules could not remove the danger.
+Dialogue: 0,0:08:12.22,0:08:15.22,Sub,,0,0,0,,{\fad(80,80)}In September 1951, a pilot was sent to pick up two
+Dialogue: 0,0:08:15.24,0:08:17.34,Sub,,0,0,0,,{\fad(80,80)}wounded men from a Turkish brigade.
+Dialogue: 0,0:08:17.36,0:08:19.46,Sub,,0,0,0,,{\fad(80,80)}He could not communicate with them.
+Dialogue: 0,0:08:19.48,0:08:22.30,Sub,,0,0,0,,{\fad(80,80)}A Turkish observation plane led him to a wooded
+Dialogue: 0,0:08:22.32,0:08:23.08,Sub,,0,0,0,,{\fad(80,80)}mountain top.
+Dialogue: 0,0:08:23.10,0:08:25.02,Sub,,0,0,0,,{\fad(80,80)}The trees were too high to land.
+Dialogue: 2,0:08:10.41,0:08:16.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:08:10.41,0:08:16.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:10.41,0:08:16.16,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:08:10.41,0:08:16.16,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:08:26.94,0:08:30.16,Sub,,0,0,0,,{\fad(80,80)}As the pilot later recalled, he flew in close, until
+Dialogue: 0,0:08:30.18,0:08:32.53,Sub,,0,0,0,,{\fad(80,80)}the rotor blades brushed the treetops.
+Dialogue: 0,0:08:32.55,0:08:33.84,Sub,,0,0,0,,{\fad(80,80)}The Turks understood.
+Dialogue: 0,0:08:33.86,0:08:37.46,Sub,,0,0,0,,{\fad(80,80)}They chopped down enough trees for him to land on a ridge.
+Dialogue: 0,0:08:37.48,0:08:40.70,Sub,,0,0,0,,{\fad(80,80)}Chinese mortars began firing at him, but he got both
+Dialogue: 0,0:08:40.72,0:08:41.70,Sub,,0,0,0,,{\fad(80,80)}wounded men out.
+Dialogue: 2,0:08:27.19,0:08:32.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:08:27.19,0:08:32.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:27.19,0:08:32.94,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:08:27.19,0:08:32.94,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:08:43.62,0:08:45.85,Sub,,0,0,0,,{\fad(80,80)}Another time, in the Iron Triangle, a CBS
+Dialogue: 0,0:08:45.87,0:08:48.59,Sub,,0,0,0,,{\fad(80,80)}correspondent named Robert Pierpoint flew with the
+Dialogue: 0,0:08:48.61,0:08:50.18,Sub,,0,0,0,,{\fad(80,80)}Fourth Helicopter Detachment.
+Dialogue: 0,0:08:50.20,0:08:52.92,Sub,,0,0,0,,{\fad(80,80)}30 minutes after the call went out, the helicopter
+Dialogue: 0,0:08:52.94,0:08:55.38,Sub,,0,0,0,,{\fad(80,80)}landed on a paddy marked with colored panels.
+Dialogue: 0,0:08:55.40,0:08:57.96,Sub,,0,0,0,,{\fad(80,80)}A mortar round hit about 30 feet from the tail.
+Dialogue: 0,0:08:57.98,0:08:59.66,Sub,,0,0,0,,{\fad(80,80)}Everyone scrambled up the hill.
+Dialogue: 2,0:08:43.87,0:08:49.62,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:08:43.87,0:08:49.62,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:43.87,0:08:49.62,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:08:43.87,0:08:49.62,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:09:01.58,0:09:04.21,Sub,,0,0,0,,{\fad(80,80)}The company commander called artillery on the mortar
+Dialogue: 0,0:09:04.23,0:09:04.72,Sub,,0,0,0,,{\fad(80,80)}positions.
+Dialogue: 0,0:09:04.74,0:09:07.32,Sub,,0,0,0,,{\fad(80,80)}Then the casualties were loaded, and the pilot took
+Dialogue: 0,0:09:07.34,0:09:08.85,Sub,,0,0,0,,{\fad(80,80)}off in a smoke-filled cockpit.
+Dialogue: 0,0:09:08.87,0:09:11.40,Sub,,0,0,0,,{\fad(80,80)}They landed at the hospital at 2120 hours, reading
+Dialogue: 0,0:09:11.42,0:09:14.30,Sub,,0,0,0,,{\fad(80,80)}the instruments by a flashlight a soldier had given them.
+Dialogue: 2,0:09:01.83,0:09:07.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:09:01.83,0:09:07.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:01.83,0:09:07.58,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:09:01.83,0:09:07.58,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:09:16.22,0:09:18.67,Sub,,0,0,0,,{\fad(80,80)}The history says enemy ground resistance to air
+Dialogue: 0,0:09:18.69,0:09:21.29,Sub,,0,0,0,,{\fad(80,80)}ambulances never became a severe problem in Korea,
+Dialogue: 0,0:09:21.31,0:09:22.71,Sub,,0,0,0,,{\fad(80,80)}as it later did in Vietnam.
+Dialogue: 0,0:09:22.73,0:09:25.28,Sub,,0,0,0,,{\fad(80,80)}But many landing zones were within range of enemy
+Dialogue: 0,0:09:25.30,0:09:26.44,Sub,,0,0,0,,{\fad(80,80)}artillery and mortars.
+Dialogue: 2,0:09:16.47,0:09:22.22,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:09:16.47,0:09:22.22,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:16.47,0:09:22.22,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:09:16.47,0:09:22.22,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}KOREA-ERA MARINE AND ARMY FILM
+Dialogue: 0,0:09:31.90,0:09:35.20,Sub,,0,0,0,,{\fad(80,80)}The biggest problem was keeping the helicopters flying.
+Dialogue: 0,0:09:35.22,0:09:38.16,Sub,,0,0,0,,{\fad(80,80)}By late 1952, the 11 air ambulance helicopters in
+Dialogue: 0,0:09:38.18,0:09:41.30,Sub,,0,0,0,,{\fad(80,80)}Korea competed with about 635 other, nonmedical Army
+Dialogue: 0,0:09:41.32,0:09:44.43,Sub,,0,0,0,,{\fad(80,80)}helicopters for whatever resources American industry
+Dialogue: 0,0:09:44.45,0:09:45.28,Sub,,0,0,0,,{\fad(80,80)}could provide.
+Dialogue: 2,0:09:32.15,0:09:37.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 695 0 l 695 132 l 0 132{\p0}
+Dialogue: 3,0:09:32.15,0:09:37.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:32.15,0:09:37.90,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:09:32.15,0:09:37.90,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY H-19 TRAINING FILM, 1956
+Dialogue: 0,0:10:05.82,0:10:08.30,Sub,,0,0,0,,{\fad(80,80)}The H-13 also could not stay up long enough.
+Dialogue: 0,0:10:08.32,0:10:11.15,Sub,,0,0,0,,{\fad(80,80)}Its standard fuel could not keep it flying the two
+Dialogue: 0,0:10:11.17,0:10:13.88,Sub,,0,0,0,,{\fad(80,80)}hours or more that many evacuation flights took.
+Dialogue: 0,0:10:13.90,0:10:16.83,Sub,,0,0,0,,{\fad(80,80)}Pilots refueled at the pickup site, or carried extra
+Dialogue: 0,0:10:16.85,0:10:18.08,Sub,,0,0,0,,{\fad(80,80)}fuel in 5-gallon cans.
+Dialogue: 0,0:10:18.10,0:10:21.04,Sub,,0,0,0,,{\fad(80,80)}And its battery was too weak to guarantee a restart,
+Dialogue: 0,0:10:21.06,0:10:23.71,Sub,,0,0,0,,{\fad(80,80)}so pilots practiced hot refueling in the field.
+Dialogue: 0,0:10:23.73,0:10:26.61,Sub,,0,0,0,,{\fad(80,80)}The history calls it dangerous, but it seemed safer
+Dialogue: 0,0:10:26.63,0:10:29.40,Sub,,0,0,0,,{\fad(80,80)}than being unable to restart near the front line.
+Dialogue: 2,0:10:06.07,0:10:11.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 695 0 l 695 132 l 0 132{\p0}
+Dialogue: 3,0:10:06.07,0:10:11.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:06.07,0:10:11.82,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:10:06.07,0:10:11.82,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY H-19 TRAINING FILM, 1956
+Dialogue: 0,0:10:31.32,0:10:33.68,Sub,,0,0,0,,{\fad(80,80)}The H-13D helicopters the pilots flew had no
+Dialogue: 0,0:10:33.70,0:10:36.71,Sub,,0,0,0,,{\fad(80,80)}instrument lights and no gyroscopic attitude indicators.
+Dialogue: 0,0:10:36.73,0:10:39.15,Sub,,0,0,0,,{\fad(80,80)}So most evacuation missions flew in daylight.
+Dialogue: 0,0:10:39.17,0:10:41.69,Sub,,0,0,0,,{\fad(80,80)}In extreme emergencies, pilots finished a night
+Dialogue: 0,0:10:41.71,0:10:44.40,Sub,,0,0,0,,{\fad(80,80)}mission with a flashlight held between their legs.
+Dialogue: 0,0:10:44.42,0:10:47.16,Sub,,0,0,0,,{\fad(80,80)}The history says the flickering beam often produced
+Dialogue: 0,0:10:47.18,0:10:48.08,Sub,,0,0,0,,{\fad(80,80)}a blinding glare.
+Dialogue: 2,0:10:31.57,0:10:37.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:10:31.57,0:10:37.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:31.57,0:10:37.32,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:10:31.57,0:10:37.32,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1950s HELICOPTER FILM · ARCHIVAL
+Dialogue: 0,0:10:50.00,0:10:52.82,Sub,,0,0,0,,{\fad(80,80)}By the second year, helicopters were also routinely
+Dialogue: 0,0:10:52.84,0:10:55.82,Sub,,0,0,0,,{\fad(80,80)}carrying whole blood to the mobile surgical hospitals.
+Dialogue: 0,0:10:55.84,0:10:58.43,Sub,,0,0,0,,{\fad(80,80)}Carried by truck over rough roads, it tended to
+Dialogue: 0,0:10:58.45,0:10:59.49,Sub,,0,0,0,,{\fad(80,80)}break down or clot.
+Dialogue: 0,0:10:59.51,0:11:02.27,Sub,,0,0,0,,{\fad(80,80)}They flew some critical patients to airstrips, and
+Dialogue: 0,0:11:02.29,0:11:04.94,Sub,,0,0,0,,{\fad(80,80)}to the hospital ships Consolation and Jutlandia.
+Dialogue: 2,0:10:50.25,0:10:56.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 717 0 l 717 132 l 0 132{\p0}
+Dialogue: 3,0:10:50.25,0:10:56.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:50.25,0:10:56.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:10:50.25,0:10:56.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY SHIP FILM · ARCHIVAL
+Dialogue: 0,0:11:10.75,0:11:13.66,Sub,,0,0,0,,{\fad(80,80)}Korea convinced the Army that helicopter ambulances
+Dialogue: 0,0:11:13.68,0:11:15.61,Sub,,0,0,0,,{\fad(80,80)}deserved a permanent organization.
+Dialogue: 0,0:11:15.63,0:11:18.59,Sub,,0,0,0,,{\fad(80,80)}The Surgeon General wanted the detachments to belong
+Dialogue: 0,0:11:18.61,0:11:21.01,Sub,,0,0,0,,{\fad(80,80)}to the Medical Service, and wanted medical
+Dialogue: 0,0:11:21.03,0:11:23.93,Sub,,0,0,0,,{\fad(80,80)}personnel, not aviators from other branches, at the
+Dialogue: 0,0:11:23.95,0:11:24.45,Sub,,0,0,0,,{\fad(80,80)}controls.
+Dialogue: 2,0:11:11.00,0:11:16.75,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:11:11.00,0:11:16.75,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:11.00,0:11:16.75,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:11:11.00,0:11:16.75,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY MOBILE HOSPITAL FILM, 1951 · ARCHIVAL
+Dialogue: 0,0:11:26.37,0:11:29.03,Sub,,0,0,0,,{\fad(80,80)}On August twentieth, 1952, a new table of
+Dialogue: 0,0:11:29.05,0:11:32.36,Sub,,0,0,0,,{\fad(80,80)}organization created an air ambulance detachment of
+Dialogue: 0,0:11:32.38,0:11:35.43,Sub,,0,0,0,,{\fad(80,80)}7 officers, 21 enlisted men, and 5 helicopters.
+Dialogue: 0,0:11:35.45,0:11:38.63,Sub,,0,0,0,,{\fad(80,80)}The first such unit, the 53rd Medical Detachment,
+Dialogue: 0,0:11:38.65,0:11:41.63,Sub,,0,0,0,,{\fad(80,80)}was activated on October fifteenth at Fort Sam
+Dialogue: 0,0:11:41.65,0:11:42.61,Sub,,0,0,0,,{\fad(80,80)}Houston, Texas.
+Dialogue: 2,0:11:26.62,0:11:32.37,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:11:26.62,0:11:32.37,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:26.62,0:11:32.37,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:11:26.62,0:11:32.37,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1860s PHOTOS · 1909 · 1943 · 1918 · 1952 FILM
+Dialogue: 0,0:11:44.53,0:11:47.58,Sub,,0,0,0,,{\fad(80,80)}In November 1952, the Surgeon General's office set
+Dialogue: 0,0:11:47.60,0:11:49.30,Sub,,0,0,0,,{\fad(80,80)}up an Army Aviation Section.
+Dialogue: 0,0:11:49.32,0:11:52.44,Sub,,0,0,0,,{\fad(80,80)}On its advice, the Surgeon General recommended that
+Dialogue: 0,0:11:52.46,0:11:55.57,Sub,,0,0,0,,{\fad(80,80)}every aircraft the Army chose be considered for use
+Dialogue: 0,0:11:55.59,0:11:56.80,Sub,,0,0,0,,{\fad(80,80)}as an air ambulance.
+Dialogue: 0,0:11:56.82,0:11:59.63,Sub,,0,0,0,,{\fad(80,80)}Later, in 1955, a design competition for a new
+Dialogue: 0,0:11:59.65,0:12:02.64,Sub,,0,0,0,,{\fad(80,80)}utility helicopter was won by Bell's prototype of
+Dialogue: 0,0:12:02.66,0:12:04.36,Sub,,0,0,0,,{\fad(80,80)}the UH-1 Iroquois, the Huey.
+Dialogue: 0,0:12:04.38,0:12:07.43,Sub,,0,0,0,,{\fad(80,80)}It became the Army's standard ambulance helicopter
+Dialogue: 0,0:12:07.45,0:12:08.11,Sub,,0,0,0,,{\fad(80,80)}in Vietnam.
+Dialogue: 2,0:11:44.78,0:11:50.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:11:44.78,0:11:50.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:44.78,0:11:50.53,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT KOREA
+Dialogue: 3,0:11:44.78,0:11:50.53,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARCHIVAL HELICOPTER FILM · 1960s
+Dialogue: 0,0:12:10.03,0:12:13.23,Sub,,0,0,0,,{\fad(80,80)}The Army also trained its own medical pilots.
+Dialogue: 0,0:12:13.25,0:12:16.44,Sub,,0,0,0,,{\fad(80,80)}8 Medical Service Corps officers began flight
+Dialogue: 0,0:12:16.46,0:12:18.23,Sub,,0,0,0,,{\fad(80,80)}training in October 1952.
+Dialogue: 0,0:12:18.25,0:12:21.37,Sub,,0,0,0,,{\fad(80,80)}7 graduated on February twenty-eighth, 1953.
+Dialogue: 0,0:12:21.39,0:12:24.23,Sub,,0,0,0,,{\fad(80,80)}None flew in Korea before the armistice.
+Dialogue: 2,0:12:10.28,0:12:16.03,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 695 0 l 695 132 l 0 132{\p0}
+Dialogue: 3,0:12:10.28,0:12:16.03,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:10.28,0:12:16.03,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:12:10.28,0:12:16.03,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY H-19 TRAINING FILM, 1956
+Dialogue: 0,0:12:26.15,0:12:28.96,Sub,,0,0,0,,{\fad(80,80)}After the war, Lieutenant Colonel Spurgeon Neel
+Dialogue: 0,0:12:28.98,0:12:32.39,Sub,,0,0,0,,{\fad(80,80)}promoted air ambulances in medical and aviation journals.
+Dialogue: 0,0:12:32.41,0:12:35.09,Sub,,0,0,0,,{\fad(80,80)}He argued that, with better communications, a
+Dialogue: 0,0:12:35.11,0:12:38.10,Sub,,0,0,0,,{\fad(80,80)}well-equipped helicopter could land at or near the
+Dialogue: 0,0:12:38.12,0:12:39.19,Sub,,0,0,0,,{\fad(80,80)}place of wounding.
+Dialogue: 0,0:12:39.21,0:12:40.81,Sub,,0,0,0,,{\fad(80,80)}But the history is careful.
+Dialogue: 0,0:12:40.83,0:12:43.76,Sub,,0,0,0,,{\fad(80,80)}Korea, and the French war in Indochina, had given
+Dialogue: 0,0:12:43.78,0:12:45.56,Sub,,0,0,0,,{\fad(80,80)}only limited, imperfect tests.
+Dialogue: 0,0:12:45.58,0:12:48.45,Sub,,0,0,0,,{\fad(80,80)}The potential was obvious, but not fully proven.
+Dialogue: 2,0:12:26.40,0:12:32.15,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:12:26.40,0:12:32.15,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:26.40,0:12:32.15,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THIS EVENT
+Dialogue: 3,0:12:26.40,0:12:32.15,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY MOBILE HOSPITAL FILM, 1951 · ARCHIVAL
+Dialogue: 0,0:13:14.05,0:13:15.41,Sub,,0,0,0,,{\fad(80,80)}Next time on KEPT ALIVE:
+Dialogue: 0,0:13:15.43,0:13:18.18,Sub,,0,0,0,,{\fad(80,80)}another story of how medicine keeps people alive
+Dialogue: 0,0:13:18.20,0:13:19.05,Sub,,0,0,0,,{\fad(80,80)}under pressure.
+Dialogue: 2,0:13:14.30,0:13:19.47,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 760 0 l 760 132 l 0 132{\p0}
+Dialogue: 3,0:13:14.30,0:13:19.47,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:13:14.30,0:13:19.47,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT KOREA
+Dialogue: 3,0:13:14.30,0:13:19.47,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARCHIVAL HELICOPTER FILM · 1960s
+Dialogue: 5,0:13:23.38,0:13:27.58,Credit,,0,0,0,,{\fad(400,0)}Archival film and photographs (public domain): see description. Footage is illustrative and marked on screen; it does not show the specific events described. Source of facts: Dorland and Nanney, Dust Off: Army Aeromedical Evacuation in Vietnam (U.S. Army Center of Military History, 1982), Chapter I.\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel
