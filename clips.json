@@ -7611,5 +7611,105 @@
    11.2,
    14.6
   ]
+ },
+ "k20_open": {
+  "cuts": []
+ },
+ "k20_khe": {
+  "cuts": []
+ },
+ "k20_map": {
+  "cuts": []
+ },
+ "k20_cargo": {
+  "cuts": []
+ },
+ "k20_heli": {
+  "cuts": []
+ },
+ "k20_air": {
+  "cuts": []
+ },
+ "k20_fly": {
+  "cuts": []
+ },
+ "k20_end": {
+  "cuts": []
+ },
+ "k20_cambo": {
+  "cuts": []
+ },
+ "k20_pages": {
+  "cuts": []
+ },
+ "k20_laos": {
+  "cuts": []
+ },
+ "card_s31_week": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s31_m20": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s31_rivet": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s31_all": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s31_1969": {
+  "cuts": [],
+  "card": 1
+ },
+ "pg_s31_eight": {
+  "cuts": [],
+  "card": 1
+ },
+ "pg_s31_aug": {
+  "cuts": [],
+  "card": 1
+ },
+ "pg_s31_leaf": {
+  "cuts": [],
+  "card": 1
+ },
+ "pg_s31_sa7": {
+  "cuts": [],
+  "card": 1
+ },
+ "pg_s31_green": {
+  "cuts": [],
+  "card": 1
+ },
+ "s31_cav": {
+  "cuts": [
+   3.9,
+   8.8,
+   15.7,
+   20.6,
+   31.5,
+   35.4
+  ]
+ },
+ "s31_cavB": {
+  "cuts": [
+   5.9,
+   12.8,
+   20.7,
+   24.6
+  ]
+ },
+ "s31_log": {
+  "cuts": [
+   7.9,
+   15.8,
+   23.7,
+   32.6,
+   37.5
+  ]
  }
 }

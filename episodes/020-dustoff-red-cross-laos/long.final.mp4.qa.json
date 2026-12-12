@@ -1,0 +1,88 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/020-dustoff-red-cross-laos/long.final.mp4",
+ "type": "long",
+ "duration": 821.9,
+ "size": "1920x1080",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "thumbnail: no thumbnail for a long video"
+ ],
+ "checks": {
+  "format": {
+   "size": "1920x1080",
+   "duration": 821.9,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 821.88,
+   "lufs": -15.9,
+   "true_peak": -1.4,
+   "lra": 4.6,
+   "rms_db": {
+    "1": -19.853951,
+    "2": -19.853931,
+    "all": -19.853941
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 118.5,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -15.9,
+   "speech": -15.1,
+   "pauses": -32.0,
+   "voice_over_background_db": 14.9,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "bidir",
+   "frames": 822,
+   "gop_s": 6.08,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 250,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 107.0,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 10.49,
+   "change_0_to_3s": 17.38,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 822,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.109,
+   "repeat_share_sampled": 0.109,
+   "top_visual": 0.07,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": false,
+   "status": "WARN"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/020-dustoff-red-cross-laos/long.final.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/020-dustoff-red-cross-laos/long.final.mp4.qa.json",
+ "runtime_s": 51.2,
+ "checked": "2026-12-12T10:50:18+0500",
+ "file_size": 270539063
+}

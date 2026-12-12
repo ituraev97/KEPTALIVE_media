@@ -1,0 +1,77 @@
+{
+ "s1/vo": {
+  "lines": [
+   "A week or two: the longest an ordinary refrigerator's freezing compartment can keep fresh frozen plasma, the Army's history says.",
+   "Factor five, the most critical of all clotting factors, deteriorates slowly above minus twenty degrees Celsius.",
+   "The ideal freezer, the history says: a small one used by construction engineers to cool steel rivets.",
+   "After diligent searching, enough of these freezers were found for all hospitals in Vietnam.",
+   "By July nineteen sixty-nine, a newly designed four-cubic-foot freezer, similar to the engineers' freezer, was issued in Vietnam."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "The enemy fired eight heat-seeking missiles at white air ambulances between July nineteen seventy-two and January nineteen seventy-three.",
+   "In nineteen seventy-one, the Army had begun painting some air ambulances white.",
+   "Millions of leaflets were to be dropped, telling the enemy: you should not fire at them.",
+   "In April nineteen seventy-two, the SA-seven arrived. Most pilots could not fly low enough for the enemy to see the white or the red crosses.",
+   "The only protection against it, the history says, was a new paint that dried to a dull charcoal green."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s3/vo": {
+  "lines": [
+   "Laos, nineteen seventy-one: some seven hundred fifty medium-caliber antiaircraft machine guns along Route Nine and the Sepone valley, the Army's history says.",
+   "Many Dust Off crews flew every mission in pairs, so one crew could recover a downed teammate.",
+   "In the two-month operation, Dust Off and Medevac crews flew some fourteen hundred missions, evacuating forty-two hundred patients. Six crewmen were killed, fourteen wounded.",
+   "Ten air ambulances were destroyed, about one out of every ten of all aircraft lost in the operation.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ }
+}

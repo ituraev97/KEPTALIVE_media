@@ -1,0 +1,184 @@
+[
+ {
+  "key": "title_ef492c",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 20",
+   "title": "THE SAVE",
+   "sub": "DUST OFF AND THE <span style=\"color:#D63A2F\">RED CROSS</span>",
+   "size": 200
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_79e351",
+  "name": "chapter",
+  "opts": {
+   "case": "THE GENEVA CONVENTIONS",
+   "n": "I",
+   "t": "THE RULE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_51599e",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY CENTER OF MILITARY HISTORY \u00b7 1982",
+   "title": "THE POLICY BECAME UNREALISTIC",
+   "tsize": 64,
+   "body": "International custom and the Geneva Conventions dictated that an ambulance not carry arms or ammunition and not engage in combat. But in Vietnam the frequent enemy fire at air ambulances marked with red crosses made this policy unrealistic.",
+   "source": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_5db26d",
+  "name": "chapter",
+  "opts": {
+   "case": "1964 \u2013 1967",
+   "n": "II",
+   "t": "THE TARGET"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_8b5165",
+  "name": "stat",
+  "opts": {
+   "a": "AT LEAST ONCE",
+   "b": "HOW OFTEN A FULL ONE-YEAR-TOUR AIR AMBULANCE PILOT COULD EXPECT HIS AIRCRAFT TO BE HIT \u00b7 ONCE THE 1965 BUILDUP BEGAN",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c1f706",
+  "name": "chapter",
+  "opts": {
+   "case": "MAY 24, 1970",
+   "n": "III",
+   "t": "CAMBODIA"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_fe5316",
+  "name": "stat",
+  "opts": {
+   "a": "9 SILVER STARS \u00b7 1 MEDAL OF HONOR",
+   "b": "AWARDED FOR THE RESCUE OF A DOWNED AIR AMBULANCE CREW \u00b7 NEAR KATUM, MAY 24-25, 1970",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_6346d4",
+  "name": "chapter",
+  "opts": {
+   "case": "FEBRUARY \u2013 APRIL 1971",
+   "n": "IV",
+   "t": "LAOS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_249c31",
+  "name": "chapter",
+  "opts": {
+   "case": "FIRE BASE RANGER NORTH \u00b7 FEBRUARY 1971",
+   "n": "V",
+   "t": "PAPA WHISKEY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_e0f460",
+  "name": "stat",
+  "opts": {
+   "a": "17 HOURS ON THE RADIO",
+   "b": "PAPA WHISKEY \u00b7 FIRE BASE RANGER NORTH, LAOS \u00b7 MEDAL OF HONOR PRESENTED JULY 5, 2022",
+   "c": "SOURCES: DORLAND & NANNEY, DUST OFF (1982); CONGRESSIONAL MEDAL OF HONOR SOCIETY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_88caad",
+  "name": "stat",
+  "opts": {
+   "a": "10 AIR AMBULANCES DESTROYED",
+   "b": "ABOUT 1 IN 10 AIRCRAFT LOST IN THE OPERATION \u00b7 ~1,400 MISSIONS \u00b7 4,200 PATIENTS \u00b7 6 CREWMEN KILLED, 14 WOUNDED",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_8e4e97",
+  "name": "chapter",
+  "opts": {
+   "case": "AUGUST 1971 \u2013 JANUARY 1973",
+   "n": "VI",
+   "t": "THE WHITE HELICOPTER"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_c8dcb8",
+  "name": "stat",
+  "opts": {
+   "a": "2.5X",
+   "b": "AIR AMBULANCE COMBAT LOSS RATE VS. ALL ARMY HELICOPTERS \u00b7 JAN 1970 \u2013 APR 1971",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_8451e8",
+  "name": "chapter",
+  "opts": {
+   "case": "THE ARMY'S COUNT",
+   "n": "VII",
+   "t": "THE COST"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_149e65",
+  "name": "stat",
+  "opts": {
+   "a": "3.3X",
+   "b": "AIR AMBULANCE LOSS RATE TO HOSTILE FIRE VS. ALL OTHER HELICOPTER MISSIONS \u00b7 1.5X VS. NONMEDICAL COMBAT MISSIONS",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_d2a210",
+  "name": "stat",
+  "opts": {
+   "a": "850,000 TO 900,000",
+   "b": "PEOPLE MOVED BY ARMY AIR AMBULANCES \u00b7 MAY 1962 \u2013 MARCH 1973 \u00b7 INCLUDING VIETNAMESE CIVILIANS AND MILITARY",
+   "c": "SOURCE: DORLAND & NANNEY, DUST OFF (U.S. ARMY CMH, 1982)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_021c21",
+  "name": "chapter",
+  "opts": {
+   "case": "1972 \u2013 1973",
+   "n": "VIII",
+   "t": "THE LAST FLIGHT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

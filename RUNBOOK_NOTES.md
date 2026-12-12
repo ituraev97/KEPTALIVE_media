@@ -78,3 +78,9 @@
 - x264 crf18 of grainy archival film = 550+ MB for 13 min: use `-crf 23 -maxrate 3800k -bufsize 8000k` (295 MB). loudnorm+alimiter one-pass still left TP +0.1 dBTP: re-mux audio with `-af volume=-1.8dB,alimiter=limit=0.8:level=disabled` (video copy) -> -14.4 LUFS, TP -1.1, qa_gate PASS.
 - Packaging gate (pack ka019-pk1): score 4/10, title with numbers not in the description rejected; best = concrete scene title. Sent with packaging_ack.
 - Periscope Film items hosted on archive.org carry a burned-in timecode in the bottom 13% of 4:3 frames (crop with bias 0).
+
+## 2026-12-12 (KEPT ALIVE run, 020 FINISH + s031 + 021 START)
+- Whole run via subagents: footage composites (11 k20 clips, ~33 min), Shorts scripts, two independent fact-checks (s031: 0 fact errors; 021: 20 MUST-FIX incl. attribution/hedging), apply-pass by the checker. 020 build_ep 14 min, finish 10 min, x264 crf23 intermediate + alimiter -1.8 dB -> -15.9 LUFS, qa_gate PASS (voice 118 Hz, mix 14.9 dB, variety 0.109); motion_check 55 (16 GFX-DRIFT, rest archival JUMPs, expected).
+- Thumbs for composite-only footage: extract frames from /home/claude/clips/k20_*.mp4 into img/; thumb3 `pos` on the cover crops hard - first try cut the helicopter, use pos 30% 50%.
+- Shorts 3 template mix: number-card / page-scan / footage-led; shorts.py GAP=0.55; relay voice 21 min for 3 Shorts; fetched with `tts_client fetch ka031 /tmp/w31` and copied s<N>/vo/raw_0k.wav to vo/s<N>/l_0(k-1).wav.
+- Fact-check traps (021): 'ten months' is the history's phrase (9 mo 8 d real); a claim from one consultant must not read as 'the surgeons reported'; a 'no plan approved' line belongs to a dated report; Foreword is by the 1964 Surgeon General, not the author.
