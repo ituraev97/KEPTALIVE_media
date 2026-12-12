@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-11)
+# FIX FIRST — automatic health check of this channel (2026-12-12)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -270,21 +270,3 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "keptalive" (keptalive (LibriVox PD reader, male ~116 Hz, grave)). Send --voice keptalive with every tts_client request. Kokoro is retired. Do not use any other channel's voice.
-
-## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
-views | minutes | channel (subs, channel age) | title | id
-- 2,145,991 | 20 min | True Survival Stories (11,800 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
-- 1,845,744 | 8 min | Alborz Family (7,620 subs, 5 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
-- 1,165,549 | 13 min | Wild Survival 4K (1,370 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
-- 728,202 | 558 min | The Do Not List (375 subs, 1 mo) | True Stories That Sound Impossible |  Story Marathon (Prerecorded Replay) | BhOjM5orpmk
-- 641,738 | 16 min | Pulso Animal (1,160 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
-- 427,524 | 23 min | Filmica  (31,100 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
-- 369,689 | 19 min | Filmafia  (5,080 subs, 6 mo) | Jab Ek Chhoti Si Galti Ne Use Jungle Mein Akela Chhod Diya ( JUNGLE Movie Explained | a10IwafVqjU
-- 315,480 | 20 min | YogiFlix (3,220 subs, 3 mo) | 20 Feet Baraf Ke Neeche Dab Gayi Car, Andar Phans Gaye Pati Patni | Centigrade 2020 Movie Explained | tzhuDnpldEI
-- 315,159 | 21 min | Atlas One (11,200 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
-- 307,753 | 39 min | MS Documentary Stories  (1,040 subs, 1 mo) | This Movie Will Haunt Your Dreams! | No One Can Escape This Island! | Horror Thriller Film | S4lMQDH66kI
-- 302,234 | 12 min | Wild Pulse Films (927 subs, 1 mo) | A Wolf Grabbed a Baby Bison — But Its Mother Fought Back | Ify-7wMvYKw
-- 238,526 | 39 min | Pumky (4,550 subs, 2 mo) | Nuclear Apocalypse: Bunker Survival 1 Year (Full Movie) | _STig8hw7Jo
-- 965,392 | 192 min | Unreal Planet Earth (57,100 subs, 26 mo) | SOUTHERN OCEAN | What Really Survives in the World's Wildest Ocean? | Full Documentary | gXahAtuaDWM
-- 672,287 | 50 min | Pure WW2 (81,100 subs, 20 mo) | Pervitin: The Drug Behind the Blitzkrieg I Pure WW2 | 7ScHEFcPOfc
-- 600,042 | 22 min | TELLUS | Documentales  (1,780 subs, 70 mo) | Cómo sobrevivió 8 años en una isla desierta | Historia real de supervivencia | E9SuwJ64ufQ
