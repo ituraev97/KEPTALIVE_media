@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-12)
+# FIX FIRST — automatic health check of this channel (2026-12-13)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -270,3 +270,21 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## Voice
 - This channel's voice: Chatterbox Turbo, relay voice "keptalive" (keptalive (LibriVox PD reader, male ~116 Hz, grave)). Send --voice keptalive with every tts_client request. Kokoro is retired. Do not use any other channel's voice.
+
+## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
+views | minutes | channel (subs, channel age) | title | id
+- 2,171,677 | 20 min | True Survival Stories (12,000 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
+- 1,880,635 | 8 min | Alborz Family (7,750 subs, 6 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
+- 1,166,472 | 13 min | Wild Survival 4K (1,380 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
+- 746,370 | 35 min | Ruangcerita21 (38,400 subs, 1 mo) | POV: Terjebak di Sekolah Saat Kiamat Zombie | FULL MOVIE Spin-off (Part 1–12 + Ending) | Atx9c-Mx9mc
+- 653,257 | 16 min | Pulso Animal (1,190 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
+- 453,564 | 23 min | Filmica  (31,200 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
+- 379,841 | 21 min | Atlas One (11,500 subs, 5 mo) | He Survived 8 Years on an Island With No Fresh Water: True Survival Story | AWFpXWedmhQ
+- 335,078 | 21 min | Atlas One (11,500 subs, 5 mo) | 117 Days Lost at Sea on a Tiny Raft: A Couple's True Survival Story | lick2EtfHXo
+- 319,827 | 39 min | MS Documentary Stories  (1,090 subs, 1 mo) | This Movie Will Haunt Your Dreams! | No One Can Escape This Island! | Horror Thriller Film | S4lMQDH66kI
+- 317,211 | 20 min | YogiFlix (3,270 subs, 3 mo) | 20 Feet Baraf Ke Neeche Dab Gayi Car, Andar Phans Gaye Pati Patni | Centigrade 2020 Movie Explained | tzhuDnpldEI
+- 309,791 | 12 min | Wild Pulse Films (1,060 subs, 1 mo) | A Wolf Grabbed a Baby Bison — But Its Mother Fought Back | Ify-7wMvYKw
+- 275,702 | 9 min | Wild Pulse Films (1,060 subs, 1 mo) | A Wolf Grabbed a Baby Moose — But Its Mother Fought Back | YLILxQ0lcsg
+- 262,160 | 39 min | Pumky (4,710 subs, 2 mo) | Nuclear Apocalypse: Bunker Survival 1 Year (Full Movie) | _STig8hw7Jo
+- 2,613,603 | 18 min | Summary - Camping - Survival (68,900 subs, 28 mo) | 100-Year-Old Afghan Husband & Wife Struggle to Survive Winter | The Last Firewood | DMd08HgVXxs
+- 701,854 | 50 min | Pure WW2 (81,300 subs, 20 mo) | Pervitin: The Drug Behind the Blitzkrieg I Pure WW2 | 7ScHEFcPOfc
