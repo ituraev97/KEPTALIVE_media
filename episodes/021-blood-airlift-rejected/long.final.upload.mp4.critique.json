@@ -1,0 +1,17 @@
+{
+ "file": "episodes/021-blood-airlift-rejected/long.final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "громкость -15.8 LUFS (цель −14)"
+ ],
+ "frame0_mean": 59.65581597222222,
+ "frame0_std": 29.108752487573224,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.8,
+ "true_peak": -1.2,
+ "lra": 4.7,
+ "low_energy_share": 0.248
+}

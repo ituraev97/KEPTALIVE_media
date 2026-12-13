@@ -1,0 +1,352 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:02.69,Sub,,0,0,0,,{\fad(80,80)}August twenty-first, 1944.
+Dialogue: 0,0:00:02.71,0:00:05.84,Sub,,0,0,0,,{\fad(80,80)}258 bottles of blood are flown out of the United
+Dialogue: 0,0:00:05.86,0:00:08.99,Sub,,0,0,0,,{\fad(80,80)}States, bound for the armies fighting in France.
+Dialogue: 0,0:00:09.01,0:00:11.94,Sub,,0,0,0,,{\fad(80,80)}Six days later, on August twenty-seventh, the
+Dialogue: 0,0:00:11.96,0:00:13.32,Sub,,0,0,0,,{\fad(80,80)}bottles reach France.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE ATLANTIC AIRLIFT OR THE FIRST SHIPMENT
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SOUTHERN FRANCE, AUGUST 1944 FILM (U.S. NAVY) · ARCHIVAL
+Dialogue: 0,0:00:15.24,0:00:18.26,Sub,,0,0,0,,{\fad(80,80)}It is the first shipment of an airlift that will
+Dialogue: 0,0:00:18.28,0:00:21.50,Sub,,0,0,0,,{\fad(80,80)}carry 201,105 pints of blood across the Atlantic in
+Dialogue: 0,0:00:21.52,0:00:22.64,Sub,,0,0,0,,{\fad(80,80)}under nine months.
+Dialogue: 0,0:00:22.66,0:00:25.93,Sub,,0,0,0,,{\fad(80,80)}And the Army's own history says that the plan behind
+Dialogue: 0,0:00:25.95,0:00:29.23,Sub,,0,0,0,,{\fad(80,80)}it, essentially the same plan, had been rejected out
+Dialogue: 0,0:00:29.25,0:00:32.78,Sub,,0,0,0,,{\fad(80,80)}of hand, in the history's words, only ten months before.
+Dialogue: 2,0:00:15.49,0:00:21.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:00:15.49,0:00:21.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:15.49,0:00:21.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD FLIGHTS
+Dialogue: 3,0:00:15.49,0:00:21.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM, 1945 · ARCHIVAL
+Dialogue: 0,0:00:50.42,0:00:53.49,Sub,,0,0,0,,{\fad(80,80)}Through the first years of the war, America's blood
+Dialogue: 0,0:00:53.51,0:00:55.12,Sub,,0,0,0,,{\fad(80,80)}effort was a plasma effort.
+Dialogue: 0,0:00:55.14,0:00:58.15,Sub,,0,0,0,,{\fad(80,80)}Of the more than 13 million pints of blood the Red
+Dialogue: 0,0:00:58.17,0:01:01.30,Sub,,0,0,0,,{\fad(80,80)}Cross collected in World War Two, about 10.3 million
+Dialogue: 0,0:01:01.32,0:01:03.00,Sub,,0,0,0,,{\fad(80,80)}were made into dried plasma.
+Dialogue: 2,0:00:50.67,0:00:56.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1210 0 l 1210 132 l 0 132{\p0}
+Dialogue: 3,0:00:50.67,0:00:56.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:50.67,0:00:56.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE AIRLIFT
+Dialogue: 3,0:00:50.67,0:00:56.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS, 1943 · RED CROSS BLOOD DONORS · ARCHIVAL
+Dialogue: 0,0:01:04.92,0:01:07.74,Sub,,0,0,0,,{\fad(80,80)}But by the middle of 1943, Army and civilian
+Dialogue: 0,0:01:07.76,0:01:10.18,Sub,,0,0,0,,{\fad(80,80)}researchers had developed four things.
+Dialogue: 0,0:01:10.20,0:01:11.67,Sub,,0,0,0,,{\fad(80,80)}A set of grouping sera.
+Dialogue: 0,0:01:11.69,0:01:13.54,Sub,,0,0,0,,{\fad(80,80)}A disposable transfusion set.
+Dialogue: 0,0:01:13.56,0:01:15.08,Sub,,0,0,0,,{\fad(80,80)}A preservative solution.
+Dialogue: 0,0:01:15.10,0:01:18.31,Sub,,0,0,0,,{\fad(80,80)}And a refrigerator that could keep blood for up to
+Dialogue: 0,0:01:18.33,0:01:18.82,Sub,,0,0,0,,{\fad(80,80)}21 days.
+Dialogue: 0,0:01:18.84,0:01:21.98,Sub,,0,0,0,,{\fad(80,80)}With these, they could propose shipping equipment
+Dialogue: 0,0:01:22.00,0:01:25.20,Sub,,0,0,0,,{\fad(80,80)}overseas and training theater personnel to collect
+Dialogue: 0,0:01:25.22,0:01:26.62,Sub,,0,0,0,,{\fad(80,80)}and store whole blood.
+Dialogue: 2,0:01:05.17,0:01:10.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:01:05.17,0:01:10.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:05.17,0:01:10.92,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:01:05.17,0:01:10.92,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY MEDICAL DEPARTMENT HISTORY, 1964 · PAGE SCAN
+Dialogue: 0,0:01:28.54,0:01:31.41,Sub,,0,0,0,,{\fad(80,80)}On October fifth, 1943, a medical officer in the
+Dialogue: 0,0:01:31.43,0:01:34.41,Sub,,0,0,0,,{\fad(80,80)}Surgeon General's office, Douglas Kendrick, then a
+Dialogue: 0,0:01:34.43,0:01:36.76,Sub,,0,0,0,,{\fad(80,80)}lieutenant colonel, wrote a memorandum.
+Dialogue: 0,0:01:36.78,0:01:39.52,Sub,,0,0,0,,{\fad(80,80)}Later, as a general, he would write the Army's
+Dialogue: 0,0:01:39.54,0:01:42.47,Sub,,0,0,0,,{\fad(80,80)}official history of the blood program, so this is
+Dialogue: 0,0:01:42.49,0:01:43.43,Sub,,0,0,0,,{\fad(80,80)}his own account.
+Dialogue: 0,0:01:43.45,0:01:46.38,Sub,,0,0,0,,{\fad(80,80)}His memo said whole blood was essential overseas.
+Dialogue: 2,0:01:28.79,0:01:34.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1403 0 l 1403 132 l 0 132{\p0}
+Dialogue: 3,0:01:28.79,0:01:34.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:28.79,0:01:34.54,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:01:28.79,0:01:34.54,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY, JUNE 1944 (U.S. COAST GUARD / NAVY FILMS) · ARCHIVAL
+Dialogue: 0,0:01:48.30,0:01:50.85,Sub,,0,0,0,,{\fad(80,80)}Plasma, he wrote, could raise the blood pressure
+Dialogue: 0,0:01:50.87,0:01:51.87,Sub,,0,0,0,,{\fad(80,80)}after a hemorrhage.
+Dialogue: 0,0:01:51.89,0:01:54.76,Sub,,0,0,0,,{\fad(80,80)}But it could not prepare a casualty for major surgery.
+Dialogue: 0,0:01:54.78,0:01:57.01,Sub,,0,0,0,,{\fad(80,80)}In forward hospitals, surgeons were seeing
+Dialogue: 0,0:01:57.03,0:01:59.69,Sub,,0,0,0,,{\fad(80,80)}casualties whose red cell counts had fallen as low
+Dialogue: 0,0:01:59.71,0:02:02.32,Sub,,0,0,0,,{\fad(80,80)}as 1.5 million to 2 million per cubic millimeter.
+Dialogue: 2,0:01:48.55,0:01:54.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:01:48.55,0:01:54.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:48.55,0:01:54.30,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SETTING UP
+Dialogue: 3,0:01:48.55,0:01:54.30,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}128TH EVACUATION HOSPITAL, FRANCE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:02:30.76,0:02:33.61,Sub,,0,0,0,,{\fad(80,80)}On November seventeenth, a National Research Council
+Dialogue: 0,0:02:33.63,0:02:36.59,Sub,,0,0,0,,{\fad(80,80)}subcommittee on blood substitutes passed a resolution.
+Dialogue: 0,0:02:36.61,0:02:39.25,Sub,,0,0,0,,{\fad(80,80)}It recommended that the Surgeon General consider
+Dialogue: 0,0:02:39.27,0:02:41.40,Sub,,0,0,0,,{\fad(80,80)}flying whole blood to certain theaters.
+Dialogue: 0,0:02:41.42,0:02:44.27,Sub,,0,0,0,,{\fad(80,80)}Four days earlier, on November thirteenth, a summary
+Dialogue: 0,0:02:44.29,0:02:47.09,Sub,,0,0,0,,{\fad(80,80)}of General Rankin's memorandum on the plan had been
+Dialogue: 0,0:02:47.11,0:02:49.68,Sub,,0,0,0,,{\fad(80,80)}carried by hand to the Surgeon General himself,
+Dialogue: 0,0:02:49.70,0:02:51.12,Sub,,0,0,0,,{\fad(80,80)}Major General Norman Kirk.
+Dialogue: 2,0:02:31.01,0:02:36.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:02:31.01,0:02:36.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:31.01,0:02:36.76,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:02:31.01,0:02:36.76,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY MEDICAL DEPARTMENT HISTORY, 1964 · PAGE SCAN
+Dialogue: 0,0:03:13.28,0:03:16.62,Sub,,0,0,0,,{\fad(80,80)}A second conference on December sixteenth went no better.
+Dialogue: 0,0:03:16.64,0:03:19.10,Sub,,0,0,0,,{\fad(80,80)}The history says Kirk was equally adamant.
+Dialogue: 0,0:03:19.12,0:03:21.81,Sub,,0,0,0,,{\fad(80,80)}It adds that the plan rejected out of hand was
+Dialogue: 0,0:03:21.84,0:03:24.71,Sub,,0,0,0,,{\fad(80,80)}essentially the same plan by which blood was sent
+Dialogue: 0,0:03:24.73,0:03:27.42,Sub,,0,0,0,,{\fad(80,80)}overseas, in its words, only ten months later.
+Dialogue: 2,0:03:13.53,0:03:19.28,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1403 0 l 1403 132 l 0 132{\p0}
+Dialogue: 3,0:03:13.53,0:03:19.28,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:13.53,0:03:19.28,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:03:13.53,0:03:19.28,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY, JUNE 1944 (U.S. COAST GUARD / NAVY FILMS) · ARCHIVAL
+Dialogue: 0,0:03:29.34,0:03:31.48,Sub,,0,0,0,,{\fad(80,80)}The history offers probable reasons.
+Dialogue: 0,0:03:31.50,0:03:34.54,Sub,,0,0,0,,{\fad(80,80)}Kirk shared a still-general opinion that plasma was
+Dialogue: 0,0:03:34.56,0:03:36.64,Sub,,0,0,0,,{\fad(80,80)}a satisfactory resuscitation fluid.
+Dialogue: 0,0:03:36.66,0:03:39.58,Sub,,0,0,0,,{\fad(80,80)}And, it says, he had undoubtedly been directed by
+Dialogue: 0,0:03:39.60,0:03:42.46,Sub,,0,0,0,,{\fad(80,80)}higher authority to limit the tonnage of medical
+Dialogue: 0,0:03:42.48,0:03:43.84,Sub,,0,0,0,,{\fad(80,80)}supplies sent overseas.
+Dialogue: 2,0:03:29.59,0:03:35.34,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 953 0 l 953 132 l 0 132{\p0}
+Dialogue: 3,0:03:29.59,0:03:35.34,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:29.59,0:03:35.34,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:03:29.59,0:03:35.34,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}LST AND LCI LOADING, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:03:45.76,0:03:47.04,Sub,,0,0,0,,{\fad(80,80)}It was not only his no.
+Dialogue: 0,0:03:47.06,0:03:49.59,Sub,,0,0,0,,{\fad(80,80)}In Europe, the theater's chief surgeon, Major
+Dialogue: 0,0:03:49.61,0:03:52.43,Sub,,0,0,0,,{\fad(80,80)}General Paul Hawley, had already been told that no
+Dialogue: 0,0:03:52.45,0:03:55.43,Sub,,0,0,0,,{\fad(80,80)}whole blood could be expected from the United States.
+Dialogue: 0,0:03:55.45,0:03:58.15,Sub,,0,0,0,,{\fad(80,80)}A radiogram from the Adjutant General said so on
+Dialogue: 0,0:03:58.17,0:03:59.23,Sub,,0,0,0,,{\fad(80,80)}April eighth, 1943.
+Dialogue: 0,0:03:59.25,0:04:02.12,Sub,,0,0,0,,{\fad(80,80)}Hawley later wrote to the history's editor that the
+Dialogue: 0,0:04:02.14,0:04:04.84,Sub,,0,0,0,,{\fad(80,80)}Surgeon General had told him flatly he would not
+Dialogue: 0,0:04:04.86,0:04:06.54,Sub,,0,0,0,,{\fad(80,80)}approve flying blood overseas.
+Dialogue: 2,0:03:46.01,0:03:51.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 931 0 l 931 132 l 0 132{\p0}
+Dialogue: 3,0:03:46.01,0:03:51.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:46.01,0:03:51.76,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:03:46.01,0:03:51.76,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY ANCHORAGE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:04:08.46,0:04:11.38,Sub,,0,0,0,,{\fad(80,80)}So the theater planned to bleed its own troops.
+Dialogue: 0,0:04:11.40,0:04:14.56,Sub,,0,0,0,,{\fad(80,80)}A European Theater Blood Bank was set up in England
+Dialogue: 0,0:04:14.58,0:04:16.44,Sub,,0,0,0,,{\fad(80,80)}at the 152nd Station Hospital.
+Dialogue: 2,0:04:08.71,0:04:14.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:04:08.71,0:04:14.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:08.71,0:04:14.46,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SETTING UP
+Dialogue: 3,0:04:08.71,0:04:14.46,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}128TH EVACUATION HOSPITAL, FRANCE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:04:18.36,0:04:19.85,Sub,,0,0,0,,{\fad(80,80)}Kendrick tried once more.
+Dialogue: 0,0:04:19.87,0:04:22.74,Sub,,0,0,0,,{\fad(80,80)}On April seventeenth, 1944, with the invasion of
+Dialogue: 0,0:04:22.76,0:04:25.75,Sub,,0,0,0,,{\fad(80,80)}France obviously near, he sent another memorandum.
+Dialogue: 0,0:04:25.77,0:04:28.70,Sub,,0,0,0,,{\fad(80,80)}A Surgery Division report of July first said that
+Dialogue: 0,0:04:28.72,0:04:31.71,Sub,,0,0,0,,{\fad(80,80)}all the equipment had been available by D-day, yet
+Dialogue: 0,0:04:31.73,0:04:34.54,Sub,,0,0,0,,{\fad(80,80)}as of June thirtieth no plan had been approved.
+Dialogue: 2,0:04:18.61,0:04:24.36,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:04:18.61,0:04:24.36,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:18.61,0:04:24.36,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:04:18.61,0:04:24.36,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY MEDICAL DEPARTMENT HISTORY, 1964 · PAGE SCAN
+Dialogue: 0,0:04:54.10,0:04:56.90,Sub,,0,0,0,,{\fad(80,80)}Blood went to the Continent on D-day and in the
+Dialogue: 0,0:04:56.92,0:04:59.97,Sub,,0,0,0,,{\fad(80,80)}first days through the European Theater Blood Bank.
+Dialogue: 0,0:04:59.99,0:05:02.79,Sub,,0,0,0,,{\fad(80,80)}Until June twenty-fourth, the bank supplied the
+Dialogue: 0,0:05:02.81,0:05:04.71,Sub,,0,0,0,,{\fad(80,80)}First Army with 250 pints a day.
+Dialogue: 0,0:05:04.73,0:05:07.24,Sub,,0,0,0,,{\fad(80,80)}On that date, another 250 pints a day were
+Dialogue: 0,0:05:07.26,0:05:10.48,Sub,,0,0,0,,{\fad(80,80)}requested, and the request used the word imperatively.
+Dialogue: 2,0:04:54.35,0:05:00.10,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1403 0 l 1403 132 l 0 132{\p0}
+Dialogue: 3,0:04:54.35,0:05:00.10,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:54.35,0:05:00.10,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:04:54.35,0:05:00.10,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY, JUNE 1944 (U.S. COAST GUARD / NAVY FILMS) · ARCHIVAL
+Dialogue: 0,0:05:12.40,0:05:14.90,Sub,,0,0,0,,{\fad(80,80)}Colonel Cutler, the theater's senior surgical
+Dialogue: 0,0:05:14.92,0:05:17.70,Sub,,0,0,0,,{\fad(80,80)}consultant, wrote in his diary that the tremendous
+Dialogue: 0,0:05:17.72,0:05:20.10,Sub,,0,0,0,,{\fad(80,80)}demand completely justified the blood bank.
+Dialogue: 0,0:05:20.12,0:05:22.96,Sub,,0,0,0,,{\fad(80,80)}Almost all landing ships and hospital carriers gave
+Dialogue: 0,0:05:22.98,0:05:25.53,Sub,,0,0,0,,{\fad(80,80)}up their blood on the far shore, or used it on
+Dialogue: 0,0:05:25.55,0:05:27.10,Sub,,0,0,0,,{\fad(80,80)}casualties on the trip back.
+Dialogue: 2,0:05:12.65,0:05:18.40,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 931 0 l 931 132 l 0 132{\p0}
+Dialogue: 3,0:05:12.65,0:05:18.40,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:12.65,0:05:18.40,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:05:12.65,0:05:18.40,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY ANCHORAGE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:05:52.64,0:05:55.34,Sub,,0,0,0,,{\fad(80,80)}On July twelfth, the blood bank was supplying 500
+Dialogue: 0,0:05:55.36,0:05:58.00,Sub,,0,0,0,,{\fad(80,80)}pints a day to the Continent, using its panel of
+Dialogue: 0,0:05:58.02,0:05:59.33,Sub,,0,0,0,,{\fad(80,80)}donors to full capacity.
+Dialogue: 0,0:05:59.35,0:06:02.11,Sub,,0,0,0,,{\fad(80,80)}The most optimistic estimate of that panel's limit
+Dialogue: 0,0:06:02.13,0:06:03.22,Sub,,0,0,0,,{\fad(80,80)}was 700 pints a day.
+Dialogue: 0,0:06:03.24,0:06:05.82,Sub,,0,0,0,,{\fad(80,80)}A colonel on the theater staff recommended that
+Dialogue: 0,0:06:05.84,0:06:08.65,Sub,,0,0,0,,{\fad(80,80)}plans be laid to obtain whole blood from the United
+Dialogue: 0,0:06:08.67,0:06:09.04,Sub,,0,0,0,,{\fad(80,80)}States.
+Dialogue: 2,0:05:52.89,0:05:58.64,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:05:52.89,0:05:58.64,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:52.89,0:05:58.64,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SETTING UP
+Dialogue: 3,0:05:52.89,0:05:58.64,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}128TH EVACUATION HOSPITAL, FRANCE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:06:10.96,0:06:13.36,Sub,,0,0,0,,{\fad(80,80)}After the breakthrough at Saint-Lo on July
+Dialogue: 0,0:06:13.38,0:06:16.13,Sub,,0,0,0,,{\fad(80,80)}twenty-fourth, daily allocations of the blood on
+Dialogue: 0,0:06:16.15,0:06:18.15,Sub,,0,0,0,,{\fad(80,80)}hand were made to First Army units.
+Dialogue: 0,0:06:18.17,0:06:20.75,Sub,,0,0,0,,{\fad(80,80)}On July twenty-eighth, the theater's surgical
+Dialogue: 0,0:06:20.77,0:06:23.75,Sub,,0,0,0,,{\fad(80,80)}consultant, Colonel Zollinger, wrote that needs were
+Dialogue: 0,0:06:23.77,0:06:26.63,Sub,,0,0,0,,{\fad(80,80)}nearer one pint of blood for every pint of plasma.
+Dialogue: 0,0:06:26.65,0:06:28.88,Sub,,0,0,0,,{\fad(80,80)}The theater manual had said one to two.
+Dialogue: 2,0:06:11.21,0:06:16.96,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1403 0 l 1403 132 l 0 132{\p0}
+Dialogue: 3,0:06:11.21,0:06:16.96,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:11.21,0:06:16.96,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:06:11.21,0:06:16.96,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY, JUNE 1944 (U.S. COAST GUARD / NAVY FILMS) · ARCHIVAL
+Dialogue: 0,0:06:51.40,0:06:52.99,Sub,,0,0,0,,{\fad(80,80)}General Hawley did not wait.
+Dialogue: 0,0:06:53.01,0:06:55.87,Sub,,0,0,0,,{\fad(80,80)}His radiogram of August second said that blood was
+Dialogue: 0,0:06:55.88,0:06:58.68,Sub,,0,0,0,,{\fad(80,80)}necessary and was saving lives, and that all were
+Dialogue: 0,0:06:58.70,0:06:59.60,Sub,,0,0,0,,{\fad(80,80)}convinced of it.
+Dialogue: 0,0:06:59.62,0:07:02.42,Sub,,0,0,0,,{\fad(80,80)}He asked for a daily air shipment of 1,000 pints.
+Dialogue: 0,0:07:02.44,0:07:05.41,Sub,,0,0,0,,{\fad(80,80)}And he sent three officers home to arrange it, among
+Dialogue: 0,0:07:05.43,0:07:08.11,Sub,,0,0,0,,{\fad(80,80)}them Colonel Cutler and the blood bank's chief,
+Dialogue: 0,0:07:08.13,0:07:08.86,Sub,,0,0,0,,{\fad(80,80)}Major Hardin.
+Dialogue: 2,0:06:51.65,0:06:57.40,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:06:51.65,0:06:57.40,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:51.65,0:06:57.40,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:06:51.65,0:06:57.40,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY MEDICAL DEPARTMENT HISTORY, 1964 · PAGE SCAN
+Dialogue: 0,0:07:10.78,0:07:12.66,Sub,,0,0,0,,{\fad(80,80)}Hawley had his own doubts at first.
+Dialogue: 0,0:07:12.68,0:07:15.43,Sub,,0,0,0,,{\fad(80,80)}He feared the blood would be too old by the time it
+Dialogue: 0,0:07:15.45,0:07:15.86,Sub,,0,0,0,,{\fad(80,80)}arrived.
+Dialogue: 0,0:07:15.88,0:07:18.25,Sub,,0,0,0,,{\fad(80,80)}After a meeting with his consultants on July
+Dialogue: 0,0:07:18.27,0:07:21.18,Sub,,0,0,0,,{\fad(80,80)}twenty-eighth, he was convinced the plan was feasible.
+Dialogue: 0,0:07:21.20,0:07:22.65,Sub,,0,0,0,,{\fad(80,80)}His own words, as recorded:
+Dialogue: 0,0:07:22.67,0:07:25.47,Sub,,0,0,0,,{\fad(80,80)}The Surgeon General is definitely opposed to it, but
+Dialogue: 0,0:07:25.49,0:07:27.26,Sub,,0,0,0,,{\fad(80,80)}I am willing to put it up to him.
+Dialogue: 2,0:07:11.03,0:07:16.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 931 0 l 931 132 l 0 132{\p0}
+Dialogue: 3,0:07:11.03,0:07:16.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:11.03,0:07:16.78,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:07:11.03,0:07:16.78,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY ANCHORAGE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:07:32.76,0:07:35.34,Sub,,0,0,0,,{\fad(80,80)}On August eleventh, General Kirk answered.
+Dialogue: 0,0:07:35.36,0:07:38.30,Sub,,0,0,0,,{\fad(80,80)}After consulting three of his generals, he wrote
+Dialogue: 0,0:07:38.32,0:07:41.52,Sub,,0,0,0,,{\fad(80,80)}that within ten days his office could begin shipping
+Dialogue: 0,0:07:41.54,0:07:42.51,Sub,,0,0,0,,{\fad(80,80)}500 pints a day.
+Dialogue: 0,0:07:42.53,0:07:44.61,Sub,,0,0,0,,{\fad(80,80)}Two days later came the radiogram:
+Dialogue: 0,0:07:44.63,0:07:47.76,Sub,,0,0,0,,{\fad(80,80)}268 pints a day for the first week, starting August
+Dialogue: 0,0:07:47.78,0:07:51.10,Sub,,0,0,0,,{\fad(80,80)}twenty-first, rising to 600 as blood became available.
+Dialogue: 0,0:07:51.12,0:07:53.08,Sub,,0,0,0,,{\fad(80,80)}Without refrigeration in flight.
+Dialogue: 2,0:07:33.01,0:07:38.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:07:33.01,0:07:38.76,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:33.01,0:07:38.76,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD FLIGHTS
+Dialogue: 3,0:07:33.01,0:07:38.76,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM, 1945 · ARCHIVAL
+Dialogue: 0,0:07:55.00,0:07:55.96,Sub,,0,0,0,,{\fad(80,80)}Why the change?
+Dialogue: 0,0:07:55.98,0:07:59.10,Sub,,0,0,0,,{\fad(80,80)}The history says it followed Kirk's visit to the
+Dialogue: 0,0:07:59.12,0:08:02.51,Sub,,0,0,0,,{\fad(80,80)}Mediterranean theater in the first week of July, and
+Dialogue: 0,0:08:02.53,0:08:05.84,Sub,,0,0,0,,{\fad(80,80)}that he was influenced there, one may speculate, by
+Dialogue: 0,0:08:05.86,0:08:06.63,Sub,,0,0,0,,{\fad(80,80)}what he saw.
+Dialogue: 0,0:08:06.65,0:08:09.77,Sub,,0,0,0,,{\fad(80,80)}At the theater blood bank, he was told that from
+Dialogue: 0,0:08:09.79,0:08:13.04,Sub,,0,0,0,,{\fad(80,80)}late February to July sixth, 16,574 units had been
+Dialogue: 0,0:08:13.06,0:08:14.81,Sub,,0,0,0,,{\fad(80,80)}supplied to the Fifth Army.
+Dialogue: 0,0:08:14.83,0:08:16.97,Sub,,0,0,0,,{\fad(80,80)}Over 9 tons of fresh human blood.
+Dialogue: 2,0:07:55.25,0:08:01.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:07:55.25,0:08:01.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:55.25,0:08:01.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SOUTHERN FRANCE, AUG 1944 · NOT ITALY OR ANZIO
+Dialogue: 3,0:07:55.25,0:08:01.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SOUTHERN FRANCE, AUGUST 1944 FILM (U.S. NAVY) · ARCHIVAL
+Dialogue: 0,0:08:18.89,0:08:21.87,Sub,,0,0,0,,{\fad(80,80)}At Anzio, 200 pints had been brought in on the day
+Dialogue: 0,0:08:21.89,0:08:24.81,Sub,,0,0,0,,{\fad(80,80)}of the landings, January twenty-second, 1944, and
+Dialogue: 0,0:08:24.83,0:08:26.61,Sub,,0,0,0,,{\fad(80,80)}used up by the twenty-seventh.
+Dialogue: 0,0:08:26.63,0:08:29.73,Sub,,0,0,0,,{\fad(80,80)}After that, about 100 pints a day arrived, mostly by
+Dialogue: 0,0:08:29.75,0:08:30.51,Sub,,0,0,0,,{\fad(80,80)}landing ship.
+Dialogue: 0,0:08:30.53,0:08:33.39,Sub,,0,0,0,,{\fad(80,80)}To the history, that was the very thing, locally
+Dialogue: 0,0:08:33.41,0:08:36.39,Sub,,0,0,0,,{\fad(80,80)}collected blood moved forward, that his own second
+Dialogue: 0,0:08:36.41,0:08:38.19,Sub,,0,0,0,,{\fad(80,80)}reason had called impractical.
+Dialogue: 2,0:08:19.14,0:08:24.89,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:08:19.14,0:08:24.89,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:19.14,0:08:24.89,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SOUTHERN FRANCE, AUG 1944 · NOT ITALY OR ANZIO
+Dialogue: 3,0:08:19.14,0:08:24.89,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SOUTHERN FRANCE, AUGUST 1944 FILM (U.S. NAVY) · ARCHIVAL
+Dialogue: 0,0:08:40.11,0:08:42.64,Sub,,0,0,0,,{\fad(80,80)}At the close of a conference on August tenth, the
+Dialogue: 0,0:08:42.66,0:08:44.98,Sub,,0,0,0,,{\fad(80,80)}Surgeon General is recorded as saying that if
+Dialogue: 0,0:08:45.00,0:08:47.48,Sub,,0,0,0,,{\fad(80,80)}operating surgeons in Europe wanted whole blood,
+Dialogue: 0,0:08:47.50,0:08:49.04,Sub,,0,0,0,,{\fad(80,80)}they should certainly have it.
+Dialogue: 0,0:08:49.06,0:08:51.70,Sub,,0,0,0,,{\fad(80,80)}At another on August fifteenth, Colonel Cutler said
+Dialogue: 0,0:08:51.72,0:08:53.94,Sub,,0,0,0,,{\fad(80,80)}he was concerned about flying blood without
+Dialogue: 0,0:08:53.96,0:08:56.38,Sub,,0,0,0,,{\fad(80,80)}refrigeration, and he took exception to the new
+Dialogue: 0,0:08:56.40,0:08:57.06,Sub,,0,0,0,,{\fad(80,80)}preservative.
+Dialogue: 0,0:08:57.08,0:08:59.51,Sub,,0,0,0,,{\fad(80,80)}This was no time, he said, to experiment on the
+Dialogue: 0,0:08:59.53,0:09:00.39,Sub,,0,0,0,,{\fad(80,80)}American soldier.
+Dialogue: 2,0:08:40.36,0:08:46.11,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:08:40.36,0:08:46.11,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:40.36,0:08:46.11,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:08:40.36,0:08:46.11,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY MEDICAL DEPARTMENT HISTORY, 1964 · PAGE SCAN
+Dialogue: 0,0:09:02.31,0:09:03.30,Sub,,0,0,0,,{\fad(80,80)}The Army checked.
+Dialogue: 0,0:09:03.32,0:09:06.34,Sub,,0,0,0,,{\fad(80,80)}Blood had been flown to Prestwick, Scotland, and to
+Dialogue: 0,0:09:06.36,0:09:07.95,Sub,,0,0,0,,{\fad(80,80)}San Francisco without harm.
+Dialogue: 0,0:09:07.97,0:09:10.87,Sub,,0,0,0,,{\fad(80,80)}In flight, its temperature changed no more than 6
+Dialogue: 0,0:09:10.89,0:09:12.00,Sub,,0,0,0,,{\fad(80,80)}degrees Fahrenheit.
+Dialogue: 0,0:09:12.02,0:09:15.10,Sub,,0,0,0,,{\fad(80,80)}It would be drawn at Red Cross centers, group O only
+Dialogue: 0,0:09:15.12,0:09:18.08,Sub,,0,0,0,,{\fad(80,80)}wherever possible, packed six bottles to a carton,
+Dialogue: 0,0:09:18.10,0:09:19.03,Sub,,0,0,0,,{\fad(80,80)}and sent by air.
+Dialogue: 2,0:09:02.56,0:09:08.31,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:09:02.56,0:09:08.31,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:02.56,0:09:08.31,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD FLIGHTS
+Dialogue: 3,0:09:02.56,0:09:08.31,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM, 1945 · ARCHIVAL
+Dialogue: 0,0:09:20.95,0:09:22.84,Sub,,0,0,0,,{\fad(80,80)}The bottles themselves were a problem.
+Dialogue: 0,0:09:22.86,0:09:25.46,Sub,,0,0,0,,{\fad(80,80)}Bottles big enough to hold the preservative were not
+Dialogue: 0,0:09:25.48,0:09:26.17,Sub,,0,0,0,,{\fad(80,80)}in production.
+Dialogue: 0,0:09:26.19,0:09:28.69,Sub,,0,0,0,,{\fad(80,80)}The manufacturers built them in a crash operation,
+Dialogue: 0,0:09:28.71,0:09:30.15,Sub,,0,0,0,,{\fad(80,80)}when they sensed the urgency.
+Dialogue: 2,0:09:21.20,0:09:26.95,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 953 0 l 953 132 l 0 132{\p0}
+Dialogue: 3,0:09:21.20,0:09:26.95,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:21.20,0:09:26.95,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:09:21.20,0:09:26.95,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}LST AND LCI LOADING, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:09:35.27,0:09:37.89,Sub,,0,0,0,,{\fad(80,80)}On August twenty-first, 258 bottles were flown to
+Dialogue: 0,0:09:37.91,0:09:38.43,Sub,,0,0,0,,{\fad(80,80)}Prestwick.
+Dialogue: 0,0:09:38.45,0:09:41.17,Sub,,0,0,0,,{\fad(80,80)}A refrigerated truck carried them to Salisbury, the
+Dialogue: 0,0:09:41.19,0:09:43.33,Sub,,0,0,0,,{\fad(80,80)}base of the European Theater Blood Bank.
+Dialogue: 0,0:09:43.35,0:09:45.91,Sub,,0,0,0,,{\fad(80,80)}From there they were flown to France, where they
+Dialogue: 0,0:09:45.93,0:09:47.69,Sub,,0,0,0,,{\fad(80,80)}arrived on August twenty-seventh.
+Dialogue: 2,0:09:35.52,0:09:41.27,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:09:35.52,0:09:41.27,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:35.52,0:09:41.27,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD FLIGHTS
+Dialogue: 3,0:09:35.52,0:09:41.27,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM, 1945 · ARCHIVAL
+Dialogue: 0,0:09:49.61,0:09:52.15,Sub,,0,0,0,,{\fad(80,80)}Colonel Cutler flew in to Prestwick on August
+Dialogue: 0,0:09:52.17,0:09:54.53,Sub,,0,0,0,,{\fad(80,80)}twenty-fifth, with 350 pints on the plane.
+Dialogue: 0,0:09:54.55,0:09:57.38,Sub,,0,0,0,,{\fad(80,80)}The blood was still cool at the end of the flight.
+Dialogue: 0,0:09:57.40,0:10:00.22,Sub,,0,0,0,,{\fad(80,80)}But the giving sets, the tubing and filters needed
+Dialogue: 0,0:10:00.24,0:10:02.21,Sub,,0,0,0,,{\fad(80,80)}to transfuse it, were not on board.
+Dialogue: 0,0:10:02.23,0:10:04.82,Sub,,0,0,0,,{\fad(80,80)}The next day a radiogram went back to New York
+Dialogue: 0,0:10:04.84,0:10:06.47,Sub,,0,0,0,,{\fad(80,80)}saying the sets had not come.
+Dialogue: 2,0:09:49.86,0:09:55.61,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:09:49.86,0:09:55.61,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:49.86,0:09:55.61,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD FLIGHTS
+Dialogue: 3,0:09:49.86,0:09:55.61,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM, 1945 · ARCHIVAL
+Dialogue: 0,0:10:57.38,0:11:00.02,Sub,,0,0,0,,{\fad(80,80)}The chief lesson in Europe, the history says, was
+Dialogue: 0,0:11:00.04,0:11:02.79,Sub,,0,0,0,,{\fad(80,80)}not the value of whole blood for badly wounded men.
+Dialogue: 0,0:11:02.81,0:11:05.94,Sub,,0,0,0,,{\fad(80,80)}It was that blood could now be used in liberal quantities.
+Dialogue: 0,0:11:05.96,0:11:09.09,Sub,,0,0,0,,{\fad(80,80)}Surgeons were used to a trickle, kept for the worst cases.
+Dialogue: 0,0:11:09.11,0:11:11.85,Sub,,0,0,0,,{\fad(80,80)}It was hard to persuade them that now they only had
+Dialogue: 0,0:11:11.87,0:11:12.23,Sub,,0,0,0,,{\fad(80,80)}to ask.
+Dialogue: 0,0:11:12.25,0:11:15.06,Sub,,0,0,0,,{\fad(80,80)}In the last months of the war, the ratio of units of
+Dialogue: 0,0:11:15.08,0:11:17.50,Sub,,0,0,0,,{\fad(80,80)}blood to wounded men was close to one to one.
+Dialogue: 2,0:10:57.63,0:11:03.38,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:10:57.63,0:11:03.38,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:57.63,0:11:03.38,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SETTING UP
+Dialogue: 3,0:10:57.63,0:11:03.38,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}128TH EVACUATION HOSPITAL, FRANCE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:11:19.42,0:11:22.31,Sub,,0,0,0,,{\fad(80,80)}On January twenty-fourth, 1945, General Hawley wrote
+Dialogue: 0,0:11:22.33,0:11:24.99,Sub,,0,0,0,,{\fad(80,80)}to General Kirk that the whole blood setup, from
+Dialogue: 0,0:11:25.01,0:11:27.56,Sub,,0,0,0,,{\fad(80,80)}supply to the patient, was one of the happiest
+Dialogue: 0,0:11:27.58,0:11:29.02,Sub,,0,0,0,,{\fad(80,80)}situations in the theater.
+Dialogue: 0,0:11:29.04,0:11:32.26,Sub,,0,0,0,,{\fad(80,80)}And that Kirk's office had played the dominant role in it.
+Dialogue: 2,0:11:19.67,0:11:25.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 931 0 l 931 132 l 0 132{\p0}
+Dialogue: 3,0:11:19.67,0:11:25.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:19.67,0:11:25.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:11:19.67,0:11:25.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY ANCHORAGE, JUNE 1944 · ARCHIVAL
+Dialogue: 0,0:11:34.18,0:11:36.68,Sub,,0,0,0,,{\fad(80,80)}The history's foreword, written by the Army's
+Dialogue: 0,0:11:36.70,0:11:39.38,Sub,,0,0,0,,{\fad(80,80)}Surgeon General in 1964, says that if any single
+Dialogue: 0,0:11:39.40,0:11:41.79,Sub,,0,0,0,,{\fad(80,80)}medical program can be credited with saving
+Dialogue: 0,0:11:41.81,0:11:44.59,Sub,,0,0,0,,{\fad(80,80)}countless lives in World War Two and Korea, it was
+Dialogue: 0,0:11:44.61,0:11:46.95,Sub,,0,0,0,,{\fad(80,80)}the prompt and liberal use of whole blood.
+Dialogue: 0,0:11:46.97,0:11:49.42,Sub,,0,0,0,,{\fad(80,80)}It also calls the implementation regrettably
+Dialogue: 0,0:11:49.44,0:11:52.22,Sub,,0,0,0,,{\fad(80,80)}delayed, and warns against assigning full blame to
+Dialogue: 0,0:11:52.24,0:11:53.23,Sub,,0,0,0,,{\fad(80,80)}any single action.
+Dialogue: 0,0:11:53.25,0:11:55.36,Sub,,0,0,0,,{\fad(80,80)}It does not count what the delay cost.
+Dialogue: 2,0:11:34.43,0:11:40.18,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:11:34.43,0:11:40.18,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:34.43,0:11:40.18,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:11:34.43,0:11:40.18,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY MEDICAL DEPARTMENT HISTORY, 1964 · PAGE SCAN
+Dialogue: 0,0:11:57.28,0:12:00.19,Sub,,0,0,0,,{\fad(80,80)}And after the war, the program was allowed to lapse.
+Dialogue: 0,0:12:00.21,0:12:02.89,Sub,,0,0,0,,{\fad(80,80)}When Korea began less than five years later, the
+Dialogue: 0,0:12:02.91,0:12:05.59,Sub,,0,0,0,,{\fad(80,80)}United States had a plan for whole blood, and no
+Dialogue: 0,0:12:05.61,0:12:07.22,Sub,,0,0,0,,{\fad(80,80)}arrangements to carry it out.
+Dialogue: 2,0:11:57.53,0:12:03.28,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1403 0 l 1403 132 l 0 132{\p0}
+Dialogue: 3,0:11:57.53,0:12:03.28,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:57.53,0:12:03.28,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BLOOD
+Dialogue: 3,0:11:57.53,0:12:03.28,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NORMANDY, JUNE 1944 (U.S. COAST GUARD / NAVY FILMS) · ARCHIVAL
+Dialogue: 0,0:12:09.14,0:12:10.58,Sub,,0,0,0,,{\fad(80,80)}This has been KEPT ALIVE:
+Dialogue: 0,0:12:10.60,0:12:12.86,Sub,,0,0,0,,{\fad(80,80)}more stories from Army medical history.
+Dialogue: 2,0:12:09.39,0:12:13.28,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:12:09.39,0:12:13.28,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:09.39,0:12:13.28,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE ATLANTIC AIRLIFT
+Dialogue: 3,0:12:09.39,0:12:13.28,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SOUTHERN FRANCE, AUGUST 1944 FILM (U.S. NAVY) · ARCHIVAL
+Dialogue: 5,0:12:17.35,0:12:21.55,Credit,,0,0,0,,{\fad(400,0)}Archival film and page scans (public domain, U.S. National Archives / U.S. Navy / U.S. Coast Guard / U.S. Army Air Forces via the Internet Archive): see description. Footage is illustrative and marked on screen; it does not show the specific events described. Source of facts: Kendrick, Blood Program in World War II (Medical Department, United States Army, Office of The Surgeon General, 1964).\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel

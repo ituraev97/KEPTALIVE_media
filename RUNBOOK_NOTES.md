@@ -84,3 +84,9 @@
 - Thumbs for composite-only footage: extract frames from /home/claude/clips/k20_*.mp4 into img/; thumb3 `pos` on the cover crops hard - first try cut the helicopter, use pos 30% 50%.
 - Shorts 3 template mix: number-card / page-scan / footage-led; shorts.py GAP=0.55; relay voice 21 min for 3 Shorts; fetched with `tts_client fetch ka031 /tmp/w31` and copied s<N>/vo/raw_0k.wav to vo/s<N>/l_0(k-1).wav.
 - Fact-check traps (021): 'ten months' is the history's phrase (9 mo 8 d real); a claim from one consultant must not read as 'the surgeons reported'; a 'no plan approved' line belongs to a dated report; Foreword is by the 1964 Surgeon General, not the author.
+
+## 2026-12-13 (KEPT ALIVE run, 021 FINISH + s032 + 022 START)
+- Subagents often have NO Agent tool: the orchestrator must launch the independent fact-checks itself (022 check: 19 wording edits; s032 audited AFTER upload found 3 MUST-FIX: B title "53% of Hits" -> "of Ships Hit", C description "nearest" -> "only", D title "201,105 Units ... in WWII" -> "to Europe"). Order the voice only after the real check; the relay has no metadata-edit, so titles must then be fixed in Studio by hand.
+- 021: finalize PASS only with --no-finish (film finish raised repeat 0.042 -> 0.227); frozen gate trips on static bg behind stat cards; variety_check appends to the ledger even on FAIL; waitfor limit <= 90 s; NPC Navy mp4 timecodes at y 270-315 (crop top 262-280); packaging gate rejects dark faceless archival thumbs: budget one pack round at START, then packaging_ack.
+- s032: use framerate=fps=30 (blend) for 24p/29p sources; hidden film seams -> add motion_check times to the composite's cuts in clips.json; qa_gate picture 0%/variety 12% = soft film; Kendrick p.136 = leaf n168 (+32), not +25.
+- 022 START: AFMS "Odyssey" page has garbled dates; head counts 25-31 differ: attribute; empty spoken text lines are dropped from the voice spec.

@@ -1,0 +1,73 @@
+# Sources — EP 22 THE SAVE: the nurses who flew the wounded (written 2026-12-13; every page below was opened in this run; independent fact-check: see factcheck.md)
+Official pages were fetched with `tools/cinema/web_client.py get ka022-src /home/claude/src22` (VIA jina/direct/wayback, copies in /home/claude/src22, not committed) and/or WebFetch. archive.org djvu texts downloaded to /tmp/w22. Printed page numbers below are from the page markers in the djvu text (OCR only: the sums of the table in Craven & Cate p.208 were checked: 5,507+3,260 = 8,767; 38,320+47,060+31,771 = 117,151; 76,230+50,182+86,407 = 212,819).
+
+## A. Books / official histories (US government works, public domain)
+- **[N]** James S. Nanney, *Army Air Forces Medical Services in World War II* (Air Force History and Museums Program, 1998). https://archive.org/details/AAFMedicalServicesInWWII (text https://archive.org/download/AAFMedicalServicesInWWII/AAFMedicalServicesInWWII_djvu.txt). Section "Aeromedical Evacuation", pp. 10-15.
+- **[CC]** Wesley F. Craven and James L. Cate (eds.), *The Army Air Forces in World War II, vol. 7: Services Around the World* (1958; reprint 1983). https://archive.org/details/DTIC_ADA440397 (text https://archive.org/download/DTIC_ADA440397/DTIC_ADA440397_djvu.txt). "Air Evacuation" pp. 206-212; "Army Nurse Corps" pp. 537-538.
+
+## B. Air Force / government web pages
+- **[AFMS-Ott]** Air Force Medical Service, "This Month in AFMS History: Lt. Elsie Ott and the first official aeromedical evacuation flight". https://www.airforcemedicine.af.mil/News/Display/Article/1419096/this-month-in-afms-history-lt-elsie-ott-and-the-first-official-aeromedical-evac/ (opened via relay VIA jina + WebFetch)
+- **[USAFM-Ott]** National Museum of the U.S. Air Force fact sheet "2nd Lt. Elsie S. Ott". https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196422/2nd-lt-elsie-s-ott/ (relay)
+- **[AFMS-Odyssey]** Air Force Medical Service, "Odyssey to freedom: Remembering a daring escape from behind enemy lines". https://www.airforcemedicine.af.mil/News/Display/Article/582964/odyssey (relay + WebFetch). CAUTION: the page prints "January 9, 1945" and "November 15" for events of 1944/other months; it is internally inconsistent: use its sequence, not those dates.
+- **[AF-Nurses]** af.mil, "Flight nurses revolutionize military medical care" (courtesy Air Force Museum). https://www.af.mil/News/Article-Display/Article/109558 (relay)
+- **[VA-Ott]** VA News, "Elsie S. Ott and the birth of aeromedical evacuation". https://news.va.gov/?p=150370 (relay; background only, nothing in the script depends on it alone)
+
+## C. First-hand accounts and a journalist
+- **[Jensen]** Agnes Jensen's own account, PBS "The Perilous Fight", © 2003 KCTS. https://www.pbs.org/perilousfight/battlefield/the_secret_war/letters/ (relay). Single-source claims in the script are worded "Jensen wrote".
+- **[Hayes]** Cate Lineberry, "Q&A: Last Survivor of a Dramatic World War II Rescue" (Harold Hayes), National Geographic, 23 May 2013. https://www.nationalgeographic.com/history/article/130523-world-war-ii-veteran-nazi-crash-survive-albania-secret-rescue (relay). Single-source claims worded "Hayes said".
+- **[JHU]** Johns Hopkins Magazine, "Action heroes" (review of Lineberry's *The Secret Rescue*, 2013). https://hub.jhu.edu/magazine/2013/summer/cate-lineberry-secret-rescue/ (relay VIA wayback, FETCHED_FROM https://web.archive.org/web/20260122041530/https://hub.jhu.edu/magazine/2013/summer/cate-lineberry-secret-rescue/). Used for "about two hours" planned flight.
+- Opened, NOT used for facts (conflicting numbers, secondary): ww2days.com/?p=61794 (29 people, 800 miles, rescue dates), Wikipedia-type summaries.
+
+## D. Claim -> source table (spoken lines, in script order)
+| # | Claim in script | Source | Exact basis |
+|---|---|---|---|
+| 1 | 8 Nov 1943, transport from Sicily to Bari; about two hours | JHU; Jensen ("8 Nov 1943 ... Catania, Sicily ... to Bari"); AFMS-Odyssey ("November 8") | JHU: "heading about two hours east to Bari". Jensen later says "harrowing five hour flight" (flight time before crash; not stated in script) |
+| 2 | 13 flight nurses aboard | Jensen ("12 other flight nurses"); Hayes ("13 nurses"); N p.13 ("thirteen flight nurses and seventeen medical technicians") | Total aboard NOT stated in script: sources disagree (Hayes 30 incl. 4 crew, N 13+17 techs, AFMS-Odyssey 26, JHU 25) |
+| 3 | Sent to bring back sick and wounded | Jensen ("to evacuate sick and wounded soldiers"); Hayes | |
+| 4 | Storm, faulty compass, dead radio; field fired on plane; pilot into clouds; crash-landed in Albanian hills | AFMS-Odyssey ("Storms, fog, faulty compass, a loss of radio communications"; "someone on the ground shot at the plane"; "stay[ed] in the clouds"; "hills of Albania"); Jensen ("the radio quit"); Hayes ("someone started shooting at us") | |
+| 5 | Albania held by the Germans | N p.13 "German-held Albania"; Jensen "German occupied Albania" | |
+| 6 | Everyone survived the landing | AFMS-Odyssey "Amazingly everyone survived the crash although the crew chief ... was badly injured" | |
+| 7 | Jensen: 62 days dodging patrols, rain/sleet/snow, food and lodging; dysentery, boils, hepatitis, lice | Jensen | "For the next 62 days ... dodged enemy patrols ... in rain, sleet, snow, or sunshine ... always in search of food and lodging ... constantly plagued with dysentery, boils, hepatitis, and body lice" |
+| 8 | The Air Force Museum counts 1,176,048 patients air evacuated, 46 died en route (attributed to the Museum in the script; Nanney p.15 gives another tally, 1.34 million air evacuations, and CC counts legs, so the script never calls them the same count) | AF-Nurses (courtesy Air Force Museum) | "of the 1,176,048 patients air evacuated throughout the war, only 46 died en route" (JHU repeats "losing only 46 patients in flight" for the squadrons) |
+| 9 | Per AFMS (attributed in the script): Surgeon General skeptical of planes' role in evacuating patients to the US (1942) | AFMS-Ott | "The Surgeon General of the Army and his Chief of Transportation were skeptical that airplanes could play a significant role in evacuating patients to the U.S." |
+| 10 | Ott: 16 Jan 1943 orders, Karachi, 24 hours, 29 years old, barely a year of service, 5 patients to Walter Reed | AFMS-Ott | |
+| 11 | Never flown; no flight surgeon screened; no instructions/supplies; dressings and medicines from the ward; helper = staff sergeant who had been a patient | AFMS-Ott; USAFM-Ott ("had never flown ... no air evacuation training") | |
+| 12 | Patients: 2 litter, paralysed legs; 3 ambulatory: early active tuberculosis, psychiatric illness (manic depression, "considered non-violent for the trip"; script says "judged non-violent for the trip"), glaucoma | AFMS-Ott | |
+| 13 | Route and dates: DC-3 17 Jan; Saudi Arabia, Khartoum, Maduguri; Accra evening 20 Jan; C-87 Liberator, mattresses in aisle; four more stops; Morrison Field FL 23 Jan; Bolling Field 24 Jan | AFMS-Ott | "Accra, in West Africa" is geography (Accra is not in the source text) |
+| 14 | Vendors charged for meals; Ott paid for those without money; arranged flights at Accra and West Palm Beach; ~11,000 miles in less than a week | AFMS-Ott | |
+| 15 | Quote of an Army Air Corps officer | AFMS-Ott | "The future success and development of air evacuation rested in the hands of Lt Ott during those seven days ... Had she failed it would be difficult to regain the lost confidence of all concerned." (script paraphrases) |
+| 16 | AFMS says first Air Medal ever awarded to a woman in Army history (attributed in the script; USAFM and VA agree); asked for air evacuation duty; trip would normally take 3 months by ship and ground | AFMS-Ott ("first Air Medal ever awarded to a woman in the history of the U.S. Army"; "Ott requested assignment to air evacuation duty"); USAFM-Ott ("normally taken three months by ship and ground transportation") | |
+| 17 | Flight nurse training at Bowman Field from Nov 1942; first class graduated 18 Feb 1943; Geraldine Dishroon honor graduate, first wings | N p.9 ("starting in November 1942"); CC p.538 ("18 February 1943"); AF-Nurses | |
+| 18 | 8-week course; loading/unloading, parachute drill, gas mask drill, crash procedure, simulated bombing and strafing, crawling under live machine-gun fire, survival in all climates, swimming and rescue fully clad | CC p.537-538 | "eight-week course"; "wormed their way along the ground under a barrage of live machine-gun bullets"; "swimming and rescue work fully clad" |
+| 19 | "The Air Force says": planes carried cargo, no Red Cross, vulnerable; nurses/technicians were volunteers (the script no longer says the training was "for" this: af.mil gives the training purpose as "to prepare for any emergency") | AF-Nurses | |
+| 20 | About 500 Army nurses, 31 squadrons | AF-Nurses | |
+| 21 | Mid-Jan 1943 Tunisia: few hospitals/roads/railways; ambulance 12-15 h to Constantine; hospital train 20-24 h; air 1 h | N p.10-11 | |
+| 22 | C-47 workhorse; kit (plasma, oxygen, morphine, heaters, first-aid medicine, bandages); usually 18 litter patients; crew technicians + flight nurses | N p.11 | |
+| 23 | By 29 May 1943 Twelfth Air Force airlifted 15,000 patients from Tunisia, one death in flight | N p.11 | |
+| 24 | Sicily: air evacuation began four days after 10 July; two-hour flights to North Africa; 4,755 patients by air from the US sector, about half litter; ships also carried many because some commanders/doctors still had concerns | N p.11-12 | |
+| 25 | Air Surgeon Grant: 1943 Mediterranean ~61,000 patients, about half litter, one died in flight; Anzio patients under anesthesia, "no deaths or ill effects in flight, thanks to expert nursing care" | N p.12 | Grant quoted; first name not given in N (not used) |
+| 26 | Flights put many nurses at risk; Nov 1943 group of 13 flight nurses + 17 technicians went down in bad weather in German-held Albania | N p.12-13 | |
+| 27 | 807th newly formed, Catania; 1,651 patients in first three weeks; grounded 3 days; commander sent more medics than ever; to collect patients at Bari and Grottaglie | AFMS-Odyssey; Hayes ("rain had prevented any of us from leaving Catania for the previous three days") | |
+| 28 | Took the plane's one gun, destroyed secret coding equipment; partisan leader Hasan Gina led them away | AFMS-Odyssey | |
+| 29 | Hayes, 21; villagers sheltered and fed them; Germans would likely have killed villagers if caught | Hayes | |
+| 30 | Army did not know where they were / families only knew they were missing; nobody knew where to search | Hayes; AFMS-Odyssey | |
+| 31 | AFMS puts the trek at about 650 miles ("for the next two months ... walked most of the 650 miles"); Jensen over 800; blizzard (Mt Ostrovice); enlisted men in light field jackets; nurses' shoes wore out fastest | AFMS-Odyssey; Jensen ("walked over 800 miles"); Hayes ("our shoes were wearing out quickly ... particularly those of the nurses") | |
+| 32 | Within a month British agents learned of them and guided them; Jensen: AAF dispatched an OSS officer; she met "Capt. Lloyd Smith" (script attributes to Jensen) | Jensen ("After one month we made contact with a British SAS Group ... OSS officer"); AFMS-Odyssey ("About three weeks") | |
+| 33 | 28 Dec failed air rescue; British officer would not signal because German troops in a nearby town; 31 P-38s, a Wellington, two C-47s circled | Jensen; AFMS-Odyssey | |
+| 34 | 6 Jan met Capt Smith; hiked non-stop through coastal mountains; British launch after midnight; reached Bari "exactly two months late" | Jensen | |
+| 35 | Three nurses separated at Berat, left behind; the three reached safety in March (script: "they reached safety in March"; AFMS: 19 March joined Smith, "two days later the last of the group"; ww2days.com says the last 3 on 21 March 1944); account names no one who died | AFMS-Odyssey ("March 19", "two days later"; year garbled on the page) | Absence of deaths: AFMS-Odyssey names none; Hayes is "the only living member" (2013) |
+| 36 | Military forbade discussing it even with family | Hayes/Lineberry intro | "forbidden by the military from discussing the details of the events with anyone, even their family members" |
+| 37 | ATC patients (CC table = all ATC evacuations incl. domestic, so the script does not call them "long-distance"): 1943 8,767; 1944 117,151; 1945 212,819; one patient may be counted up to 3 times | CC p.208 table + footnote | |
+| 38 | First invasion casualties to return home by the North Atlantic airway left Prestwick 22 June 1944 (CC wording; script: "fly home across the North Atlantic"), landed Mitchel Field two days later; Bulge: patients flew to Mitchel Field 3 days after wounded | CC p.210; N p.15 | Prestwick "Scotland" = geography |
+| 39 | ATC team: "ordinarily" 1-2 flight nurses + technician; replaced at stops else carry on; patients reluctant to call for care | CC p.210-211 | |
+| 40 | Aleda Lutz 196 missions, 3,500+ men, crash Nov 1944 killed all aboard; 17 flight nurses died in war | AF-Nurses | The page's place text ("near Lyons, Italy") is garbled: not used |
+| 41 | Eisenhower quote and "as important as sulfa drugs, penicillin, plasma, whole blood" | N p.15 | "He told the press, 'We evacuated almost everyone from our forward hospitals by air, and it has unquestionably saved hundreds of lives, thousands of lives.'" |
+| 42 | Faster arrival at definitive care reduced deaths and speeded recovery | N p.15 | |
+| 43 | Sept 1949 Sec. of Defense Louis Johnson: aeromedical evacuation now preferred means in peace and war | N p.15 | |
+| 44 | Ott: flight nurse training, 803rd Medical Air Evacuation Squadron in India, left Army 1946 as captain | AFMS-Ott | |
+| 45 | On-screen: 31 squadrons / ~500 nurses; 1 HOUR vs 12-15 h / 20-24 h; 15,000 : 1; 46 of 1,176,048; ATC 3-year cards; Ott timeline | rows 20, 21, 23, 8, 37, 13 | |
+
+## E. Footage (see footage_plan.md; every film is public domain, licence verified through the archive.org metadata API 2026-12-13)
+NPC-8916, NPC-8940, NPC-11498, NPC-2656a, ARC-38954, ARC-38969, ARC-38950, ARC-39000, NPC-1498b, NPC-1912, NPC-4932 (U.S. National Archives / U.S. Navy Photographic Center / United News, via archive.org). None shows the events narrated; every use is labelled ILLUSTRATIVE.
+
+## F. Independent fact-check (2026-12-13): see factcheck_independent.md. Digits re-read on Nanney PDF page images (pp.11, 13: 15,000; 12-15 h / 20-24 h / 1 h; thirteen + seventeen) and CC p.208 (sums). Nanney is called "the Air Force's history of Army Air Forces medicine" in the script, never "the Army Air Forces history" (that reads as Craven & Cate).

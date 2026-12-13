@@ -1,0 +1,105 @@
+{
+ "s1/vo": {
+  "lines": [
+   "In November nineteen forty-one, the Red Cross was collecting about twelve hundred blood donations a week, the Army's history says.",
+   "In December, after Pearl Harbor, weekly donations rose to forty-six hundred.",
+   "By the end of April, they exceeded fifty thousand. By September nineteen forty-three, one hundred thousand.",
+   "From January to July nineteen forty-four, donations averaged one hundred ten thousand, nine hundred twenty-three pints a week.",
+   "On the forty-eight-hour working week then in effect, the history says, that was about one pint every two seconds."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "Hoist missions were only seven point six percent of one platoon's missions in May nineteen seventy. They accounted for fifty-three percent of its ships hit by enemy fire.",
+   "That platoon was the First Cavalry's air ambulance platoon, supporting the attack into Cambodia.",
+   "That month it flew one thousand forty-two missions and evacuated sixteen hundred patients.",
+   "The dense jungle and forests along the border meant eighty hoist missions, for one hundred eighty-two patients.",
+   "In May four ships were destroyed and eleven damaged, the history says. Ten crewmen were wounded and one killed."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s3/vo": {
+  "lines": [
+   "Seven of twenty-five. On February first, nineteen sixty-eight, the Army's Forty-fifth Medical Company, an air ambulance company, was down to seven flyable aircraft of its twenty-five.",
+   "Tet's main attacks had begun the day before.",
+   "Both it and the Fifty-seventh Detachment, at Long Binh, needed a hospital for South Vietnamese army patients. The only one with open beds was at Vung Tau, sixty-five kilometers away.",
+   "So the Forty-fourth Medical Brigade gave the Forty-fifth two aircraft from another group.",
+   "By the time the fighting subsided, twenty-two of the Forty-fifth's aircraft had been damaged, the Army's history says."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ },
+ "s4/vo": {
+  "lines": [
+   "Two hundred one thousand, one hundred five units of blood: what the Army's final report counted for its whole airlift to Europe.",
+   "On November thirteenth, nineteen forty-three, the Army's Surgeon General rejected a proposal for whole blood overseas, at once, the history says.",
+   "His first reason: plasma was adequate.",
+   "The history says that plan was essentially the one used only ten months later.",
+   "The first shipment, two hundred fifty-eight bottles, left August twenty-first and reached France on August twenty-seventh.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav",
+   "raw_06.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.0,
+  "speed": 1.0
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "s1": {
+  "run": "keptalive-s032-s1",
+  "videoId": "yO42elgqP_0",
+  "publishAt": "2026-12-15T15:00:00Z",
+  "long_video": "9T0_JW5BxOc"
+ },
+ "s2": {
+  "run": "keptalive-s032-s2",
+  "videoId": "64cH23kEZIE",
+  "publishAt": "2026-12-16T15:00:00Z",
+  "long_video": "w0zi8ssaG2M"
+ },
+ "s3": {
+  "run": "keptalive-s032-s3",
+  "videoId": "z4-rKiI1mUw",
+  "publishAt": "2026-12-16T23:00:00Z",
+  "long_video": "w0zi8ssaG2M"
+ },
+ "s4": {
+  "run": "keptalive-s032-s4",
+  "videoId": "uVm7VKng4Nk",
+  "publishAt": "2026-12-17T23:00:00Z",
+  "long_run": "keptalive-021-long",
+  "state": "uploaded"
+ }
+}

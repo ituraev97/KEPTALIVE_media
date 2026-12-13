@@ -1,0 +1,59 @@
+{
+ "A": {
+  "left": {
+   "img": "img/a2.jpg",
+   "cover": true,
+   "pos": "72% 30%",
+   "chip": "SOUTHERN FRANCE, AUG 1944 \u00b7 NOT THE ATLANTIC FLIGHT"
+  },
+  "right": {
+   "number": "258",
+   "label": "BOTTLES \u00b7 FIRST FLIGHT"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "REJECTED AT ONCE",
+  "line2": "FLOWN 9 MONTHS LATER",
+  "line2color": "red",
+  "size1": 96,
+  "size2": 88
+ },
+ "B": {
+  "left": {
+   "q": [
+    "WHO SAID",
+    "NO TO",
+    "BLOOD",
+    "FLIGHTS?"
+   ]
+  },
+  "right": {
+   "img": "img/b.jpg",
+   "cover": true,
+   "pos": "50% 30%",
+   "chip": "ARMY HISTORY, 1964 \u00b7 PAGE SCAN"
+  },
+  "split": 0.5,
+  "tag": "TRUE STORY"
+ },
+ "C": {
+  "left": {
+   "img": "img/c2.jpg",
+   "cover": true,
+   "pos": "62% 30%",
+   "chip": "NORMANDY, JUNE 1944 \u00b7 ILLUSTRATIVE"
+  },
+  "right": {
+   "number": "~1,000",
+   "label": "PINTS A DAY \u00b7 JULY 1944"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "NORMANDY, 1944",
+  "line2": "SHORT OF BLOOD",
+  "line2color": "yellow",
+  "size1": 96,
+  "size2": 100,
+  "chip": "NORMANDY, JUNE 1944 FILM \u00b7 ILLUSTRATIVE"
+ }
+}

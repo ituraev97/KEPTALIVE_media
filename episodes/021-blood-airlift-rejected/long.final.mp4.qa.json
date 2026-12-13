@@ -1,0 +1,88 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/021-blood-airlift-rejected/long.final.mp4",
+ "type": "long",
+ "duration": 741.53,
+ "size": "1920x1080",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "1920x1080",
+   "duration": 741.53,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 741.5,
+   "lufs": -15.8,
+   "true_peak": -1.2,
+   "lra": 4.7,
+   "rms_db": {
+    "1": -19.765529,
+    "2": -19.765499,
+    "all": -19.765514
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 117.6,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -15.8,
+   "speech": -15.0,
+   "pauses": -31.2,
+   "voice_over_background_db": 14.2,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "bidir",
+   "frames": 742,
+   "gop_s": 5.53,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 250,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 59.5,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 9.53,
+   "change_0_to_3s": 17.87,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 742,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.034,
+   "repeat_share_sampled": 0.034,
+   "top_visual": 0.03,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": true,
+   "size": "1280x720",
+   "bytes": 173782,
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/021-blood-airlift-rejected/long.final.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/021-blood-airlift-rejected/long.final.mp4.qa.json",
+ "runtime_s": 35.7,
+ "checked": "2026-12-13T11:57:12+0500",
+ "file_size": 216483600
+}

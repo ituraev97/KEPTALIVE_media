@@ -1,0 +1,164 @@
+[
+ {
+  "key": "title_ead535",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 21",
+   "title": "THE SAVE",
+   "sub": "THE BLOOD AIRLIFT THE ARMY <span style=\"color:#D63A2F\">REJECTED</span>",
+   "size": 190
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_611001",
+  "name": "chapter",
+  "opts": {
+   "case": "OCTOBER 1943",
+   "n": "I",
+   "t": "THE PLAN"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_b931b1",
+  "name": "stat",
+  "opts": {
+   "a": "18 PINTS",
+   "b": "BLOOD ESTIMATED NEEDED PER 100 WOUNDED \u00b7 COL. EDWARD CHURCHILL, MEDITERRANEAN SURGICAL CONSULTANT, AS CITED IN 1943",
+   "c": "SOURCE: KENDRICK, BLOOD PROGRAM IN WORLD WAR II (U.S. ARMY, 1964)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c1e729",
+  "name": "chapter",
+  "opts": {
+   "case": "NOVEMBER \u2013 DECEMBER 1943",
+   "n": "II",
+   "t": "THE NO"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_5146ba",
+  "name": "doc",
+  "opts": {
+   "header": "U.S. ARMY MEDICAL DEPARTMENT HISTORY \u00b7 1964 \u00b7 EVENT OF 13 NOV 1943",
+   "title": "THE SURGEON GENERAL REJECTED THE PROPOSAL AT ONCE",
+   "tsize": 58,
+   "body": "1. Plasma was adequate for the resuscitation of wounded men. 2. It was impractical to make locally collected blood available farther forward than general hospitals. 3. Shipping space was too scarce to warrant sending disposable transfusion equipment overseas.",
+   "source": "SOURCE: KENDRICK, BLOOD PROGRAM IN WORLD WAR II (U.S. ARMY, 1964)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_0028b9",
+  "name": "stat",
+  "opts": {
+   "a": "JUNE 5, 1944",
+   "b": "REQUESTED READINESS DATE OF KENDRICK'S PACIFIC MISSION \u00b7 THE DAY BEFORE D-DAY IN EUROPE",
+   "c": "SOURCE: KENDRICK, BLOOD PROGRAM IN WORLD WAR II (U.S. ARMY, 1964)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_6f4cb1",
+  "name": "chapter",
+  "opts": {
+   "case": "JUNE \u2013 JULY 1944",
+   "n": "III",
+   "t": "NORMANDY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_e58b4c",
+  "name": "stat",
+  "opts": {
+   "a": "24,939",
+   "b": "CASUALTIES AMONG INVASION TROOPS THROUGH JUNE 25, 1944 \u00b7 CUTLER: 'LESS THAN 1,000 A DAY' \u00b7 HIS ESTIMATE FOR FIRST ARMY: 400 PINTS A DAY, IF BLOOD WAS USED CAREFULLY",
+   "c": "SOURCE: KENDRICK, BLOOD PROGRAM IN WORLD WAR II (U.S. ARMY, 1964)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_414213",
+  "name": "chapter",
+  "opts": {
+   "case": "JULY 1944",
+   "n": "IV",
+   "t": "THE SHORTAGE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_ea9116",
+  "name": "stat",
+  "opts": {
+   "a": "ABOUT 1,000 PINTS A DAY",
+   "b": "DEMAND, JULY 31, 1944 \u00b7 UK DONOR PANEL ABOUT 400 + AIR FORCES ABOUT 250 \u00b7 DEFICIT: MORE THAN 300 A DAY",
+   "c": "SOURCE: KENDRICK, BLOOD PROGRAM IN WORLD WAR II (U.S. ARMY, 1964)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_15de0f",
+  "name": "chapter",
+  "opts": {
+   "case": "AUGUST 1944",
+   "n": "V",
+   "t": "THE REVERSAL"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_af67b5",
+  "name": "chapter",
+  "opts": {
+   "case": "AUGUST 21, 1944",
+   "n": "VI",
+   "t": "THE FLIGHT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_898ef2",
+  "name": "stat",
+  "opts": {
+   "a": "7,230 PINTS",
+   "b": "THE PEAK WEEK OF THE AIRLIFT \u00b7 WEEK ENDING MARCH 3, 1945 \u00b7 FIRST WEEK, AUG 1944: 1,627",
+   "c": "SOURCE: KENDRICK, BLOOD PROGRAM IN WORLD WAR II (U.S. ARMY, 1964)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_ae7820",
+  "name": "stat",
+  "opts": {
+   "a": "201,105 PINTS",
+   "b": "FLOWN ACROSS THE ATLANTIC TO EUROPE \u00b7 AUG 21, 1944 \u2013 MAY 10, 1945 \u00b7 ARMY WHOLE BLOOD PROCUREMENT SERVICE (RED CROSS HISTORY: 205,907)",
+   "c": "SOURCE: KENDRICK, BLOOD PROGRAM IN WORLD WAR II (U.S. ARMY, 1964)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_31f9b7",
+  "name": "chapter",
+  "opts": {
+   "case": "1944 \u2013 1945",
+   "n": "VII",
+   "t": "THE LESSON"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]
