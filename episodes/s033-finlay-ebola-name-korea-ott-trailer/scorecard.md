@@ -2,7 +2,7 @@
 Candidates (5): A Finlay 1881 -> Havana; B Ebola name; C Korea 11 helicopters/17,700; D EP22 trailer (Ott + 15,000:1 + 46 of 1,176,048); E Vietnam "avoidable deaths" - DROPPED (no primary page found; dashboard: stats without hero lose; Neel already used s022/s027); Korea "outside the helicopter" dropped (already published, 460 views).
 | id | slot | template | hook | H | P | F | C | Tot |
 |s1|Thu 12-17 10:00 ET|NUMBER-CARD (cards + Navy/Army/LoC film)|1881: MOSQUITOES CARRY YELLOW FEVER [HAVANA ANSWERED: SILENCE]|3 (year + famous name Finlay in spoken line; hook text has no name)|2 (462 -> 12 -> none)|2 (Finlay, 15-mosquitoes family sibling)|1|8|
-|s2|Fri 12-18 10:00 ET|DOCUMENT insert + Congo 1960 film|EBOLA IS NAMED AFTER A RIVER [60 KM FROM THE OUTBREAK]|4 (famous name + paradox + number)|2|1 (Ebola 1976 covered twice, naming new)|1|8|
+|s2|Fri 12-18 10:00 ET|DOCUMENT insert + Congo 1960 film|EBOLA IS NAMED AFTER A RIVER [60 KM FROM YAMBUKU]|4 (famous name + paradox + number)|2|1 (Ebola 1976 covered twice, naming new)|1|8|
 |s3|Fri 12-18 18:00 ET|FOOTAGE-LED (Korea 1951 Army film)|11 HELICOPTERS [17,700 CASUALTIES, KOREA]|3|2 (cancelled because already died)|1 (019 same chapter, new numbers)|1|7|
 |s4|Sat 12-19 18:00 ET|TRAILER, number-card-led|NEVER FLOWN. 5 PATIENTS. [11,000 MILES, 1943]|3|3 (46 died of 1,176,048)|1|1|8|
 Template/opening check: Thu s1 cards (021 trailer same evening is footage+pages); Fri s2 document vs s3 footage; Sat s4 cards vs Fri footage. Openings: "Eighteen eighty-one", "Ebola is named", "Eleven aircraft", "Second Lieutenant Elsie Ott". Title repeat check vs 12-13 schedule: none. Risks: s3 lowest (7), no named hero (add none: facts only from p.11/13).
