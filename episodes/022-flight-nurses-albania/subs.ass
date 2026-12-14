@@ -1,0 +1,371 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:02.32,Sub,,0,0,0,,{\fad(80,80)}November eighth, 1943.
+Dialogue: 0,0:00:02.34,0:00:05.49,Sub,,0,0,0,,{\fad(80,80)}A transport plane takes off from Sicily for Bari, on
+Dialogue: 0,0:00:05.51,0:00:07.98,Sub,,0,0,0,,{\fad(80,80)}Italy's east coast, about two hours away.
+Dialogue: 0,0:00:08.00,0:00:10.66,Sub,,0,0,0,,{\fad(80,80)}On board are 13 flight nurses, their medical
+Dialogue: 0,0:00:10.68,0:00:12.67,Sub,,0,0,0,,{\fad(80,80)}technicians, and the flight crew.
+Dialogue: 0,0:00:12.69,0:00:16.02,Sub,,0,0,0,,{\fad(80,80)}They are going to bring sick and wounded soldiers back.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 0,0:00:17.94,0:00:19.15,Sub,,0,0,0,,{\fad(80,80)}They never reach Bari.
+Dialogue: 0,0:00:19.17,0:00:22.06,Sub,,0,0,0,,{\fad(80,80)}A storm, a faulty compass and a dead radio carry the
+Dialogue: 0,0:00:22.08,0:00:23.74,Sub,,0,0,0,,{\fad(80,80)}plane across the Adriatic Sea.
+Dialogue: 0,0:00:23.76,0:00:26.60,Sub,,0,0,0,,{\fad(80,80)}When the crew spots a landing field, someone on the
+Dialogue: 0,0:00:26.62,0:00:27.61,Sub,,0,0,0,,{\fad(80,80)}ground opens fire.
+Dialogue: 0,0:00:27.63,0:00:30.41,Sub,,0,0,0,,{\fad(80,80)}The pilot climbs back into the clouds, and finally
+Dialogue: 0,0:00:30.43,0:00:33.60,Sub,,0,0,0,,{\fad(80,80)}crash-lands in the hills of Albania, held by the Germans.
+Dialogue: 2,0:00:18.19,0:00:23.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:00:18.19,0:00:23.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:18.19,0:00:23.94,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:00:18.19,0:00:23.94,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 0,0:00:35.52,0:00:37.44,Sub,,0,0,0,,{\fad(80,80)}Everyone survives the landing.
+Dialogue: 0,0:00:37.46,0:00:38.99,Sub,,0,0,0,,{\fad(80,80)}Then the walking begins.
+Dialogue: 0,0:00:39.01,0:00:42.17,Sub,,0,0,0,,{\fad(80,80)}One of the nurses, Agnes Jensen, later wrote that
+Dialogue: 0,0:00:42.19,0:00:45.40,Sub,,0,0,0,,{\fad(80,80)}she and her colleagues spent 62 days dodging enemy
+Dialogue: 0,0:00:45.42,0:00:48.77,Sub,,0,0,0,,{\fad(80,80)}patrols on mountain trails, in rain, sleet and snow,
+Dialogue: 0,0:00:48.79,0:00:51.68,Sub,,0,0,0,,{\fad(80,80)}always looking for food and a place to sleep.
+Dialogue: 0,0:00:51.70,0:00:54.98,Sub,,0,0,0,,{\fad(80,80)}Dysentery, boils, hepatitis and lice followed them.
+Dialogue: 2,0:00:35.77,0:00:41.52,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:00:35.77,0:00:41.52,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:35.77,0:00:41.52,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:00:35.77,0:00:41.52,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS NEWSREELS, 1943-44 · LANDSCAPES · ARCHIVAL
+Dialogue: 0,0:01:31.71,0:01:33.28,Sub,,0,0,0,,{\fad(80,80)}January sixteenth, 1943.
+Dialogue: 0,0:01:33.30,0:01:35.41,Sub,,0,0,0,,{\fad(80,80)}Karachi, in what was then India.
+Dialogue: 0,0:01:35.43,0:01:38.53,Sub,,0,0,0,,{\fad(80,80)}Second Lieutenant Elsie Ott, a 29-year-old Army
+Dialogue: 0,0:01:38.55,0:01:41.91,Sub,,0,0,0,,{\fad(80,80)}nurse with barely a year in uniform, gets orders to
+Dialogue: 0,0:01:41.93,0:01:44.83,Sub,,0,0,0,,{\fad(80,80)}leave for the United States within 24 hours.
+Dialogue: 0,0:01:44.85,0:01:47.95,Sub,,0,0,0,,{\fad(80,80)}She is to escort five seriously ill patients to
+Dialogue: 0,0:01:47.97,0:01:50.47,Sub,,0,0,0,,{\fad(80,80)}Walter Reed Hospital, near Washington.
+Dialogue: 2,0:01:31.96,0:01:37.71,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:01:31.96,0:01:37.71,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:31.96,0:01:37.71,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ELSIE OTT'S FLIGHT
+Dialogue: 3,0:01:31.96,0:01:37.71,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILMS, 1943 AND 1945 · AIRCRAFT · ARCHIVAL
+Dialogue: 0,0:01:52.39,0:01:55.10,Sub,,0,0,0,,{\fad(80,80)}The Air Force Medical Service describes what she had
+Dialogue: 0,0:01:55.12,0:01:55.78,Sub,,0,0,0,,{\fad(80,80)}to work with.
+Dialogue: 0,0:01:55.80,0:01:57.20,Sub,,0,0,0,,{\fad(80,80)}Ott had never flown before.
+Dialogue: 0,0:01:57.22,0:01:59.51,Sub,,0,0,0,,{\fad(80,80)}No flight surgeon had screened the patients.
+Dialogue: 0,0:01:59.53,0:02:01.92,Sub,,0,0,0,,{\fad(80,80)}She had no special instructions and no medical
+Dialogue: 0,0:02:01.94,0:02:04.29,Sub,,0,0,0,,{\fad(80,80)}supplies, so she gathered a few dressings and
+Dialogue: 0,0:02:04.31,0:02:06.02,Sub,,0,0,0,,{\fad(80,80)}medicines from the hospital ward.
+Dialogue: 0,0:02:06.04,0:02:08.75,Sub,,0,0,0,,{\fad(80,80)}Her one helper was a staff sergeant who had recently
+Dialogue: 0,0:02:08.77,0:02:10.27,Sub,,0,0,0,,{\fad(80,80)}been a patient there himself.
+Dialogue: 2,0:01:52.64,0:01:58.39,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1060 0 l 1060 132 l 0 132{\p0}
+Dialogue: 3,0:01:52.64,0:01:58.39,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:52.64,0:01:58.39,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:01:52.64,0:01:58.39,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, OKINAWA, APRIL 1945 · ARCHIVAL
+Dialogue: 0,0:02:54.61,0:02:57.55,Sub,,0,0,0,,{\fad(80,80)}Along the way, locals charged her patients for meals.
+Dialogue: 0,0:02:57.57,0:02:59.57,Sub,,0,0,0,,{\fad(80,80)}Ott paid for those who had no money.
+Dialogue: 0,0:02:59.59,0:03:02.25,Sub,,0,0,0,,{\fad(80,80)}At Accra and at West Palm Beach she arranged the
+Dialogue: 0,0:03:02.27,0:03:04.15,Sub,,0,0,0,,{\fad(80,80)}next leg of air transport herself.
+Dialogue: 0,0:03:04.17,0:03:06.84,Sub,,0,0,0,,{\fad(80,80)}The Air Force Medical Service says she moved her
+Dialogue: 0,0:03:06.86,0:03:09.52,Sub,,0,0,0,,{\fad(80,80)}patients about 11,000 miles in less than a week,
+Dialogue: 0,0:03:09.54,0:03:11.31,Sub,,0,0,0,,{\fad(80,80)}nearly halfway around the world.
+Dialogue: 2,0:02:54.86,0:03:00.61,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:02:54.86,0:03:00.61,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:54.86,0:03:00.61,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:02:54.86,0:03:00.61,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL
+Dialogue: 0,0:03:13.23,0:03:15.88,Sub,,0,0,0,,{\fad(80,80)}An Army Air Corps officer put it this way, in words
+Dialogue: 0,0:03:15.90,0:03:17.81,Sub,,0,0,0,,{\fad(80,80)}the Air Force Medical Service quotes:
+Dialogue: 0,0:03:17.83,0:03:20.53,Sub,,0,0,0,,{\fad(80,80)}the future success and development of air evacuation
+Dialogue: 0,0:03:20.55,0:03:23.14,Sub,,0,0,0,,{\fad(80,80)}rested in the hands of Lieutenant Ott during those
+Dialogue: 0,0:03:23.16,0:03:23.72,Sub,,0,0,0,,{\fad(80,80)}seven days.
+Dialogue: 0,0:03:23.74,0:03:26.38,Sub,,0,0,0,,{\fad(80,80)}Had she failed, it would be difficult to regain the
+Dialogue: 0,0:03:26.40,0:03:28.11,Sub,,0,0,0,,{\fad(80,80)}lost confidence of all concerned.
+Dialogue: 2,0:03:13.48,0:03:19.23,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1146 0 l 1146 132 l 0 132{\p0}
+Dialogue: 3,0:03:13.48,0:03:19.23,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:13.48,0:03:19.23,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT · QUOTE AS PRINTED THERE
+Dialogue: 3,0:03:13.48,0:03:19.23,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. AIR FORCE MEDICAL SERVICE ARTICLE · PAGE SCAN
+Dialogue: 0,0:03:30.03,0:03:32.62,Sub,,0,0,0,,{\fad(80,80)}The Air Force Medical Service says she received the
+Dialogue: 0,0:03:32.64,0:03:34.98,Sub,,0,0,0,,{\fad(80,80)}first Air Medal ever awarded to a woman in the
+Dialogue: 0,0:03:35.00,0:03:36.26,Sub,,0,0,0,,{\fad(80,80)}history of the U.S. Army.
+Dialogue: 0,0:03:36.28,0:03:38.21,Sub,,0,0,0,,{\fad(80,80)}And she asked for air evacuation duty.
+Dialogue: 0,0:03:38.23,0:03:40.72,Sub,,0,0,0,,{\fad(80,80)}The Air Force Museum says the trip would normally
+Dialogue: 0,0:03:40.74,0:03:43.18,Sub,,0,0,0,,{\fad(80,80)}have taken about three months by ship and ground
+Dialogue: 0,0:03:43.20,0:03:43.95,Sub,,0,0,0,,{\fad(80,80)}transportation.
+Dialogue: 2,0:03:30.28,0:03:36.03,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:03:30.28,0:03:36.03,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:30.28,0:03:36.03,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:03:30.28,0:03:36.03,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 0,0:03:49.53,0:03:52.37,Sub,,0,0,0,,{\fad(80,80)}The Army Air Forces had already started training
+Dialogue: 0,0:03:52.39,0:03:55.18,Sub,,0,0,0,,{\fad(80,80)}flight nurses at Bowman Field, near Louisville,
+Dialogue: 0,0:03:55.20,0:03:56.79,Sub,,0,0,0,,{\fad(80,80)}Kentucky, in November 1942.
+Dialogue: 0,0:03:56.81,0:04:00.07,Sub,,0,0,0,,{\fad(80,80)}The first class graduated on February eighteenth, 1943.
+Dialogue: 0,0:04:00.09,0:04:03.17,Sub,,0,0,0,,{\fad(80,80)}Its honor graduate, Geraldine Dishroon, received the
+Dialogue: 0,0:04:03.19,0:04:05.85,Sub,,0,0,0,,{\fad(80,80)}first wings ever presented to a flight nurse.
+Dialogue: 2,0:03:49.78,0:03:55.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:03:49.78,0:03:55.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:49.78,0:03:55.53,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BOWMAN FIELD
+Dialogue: 3,0:03:49.78,0:03:55.53,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILMS, 1943 AND 1945 · AIRCRAFT · ARCHIVAL
+Dialogue: 0,0:04:07.77,0:04:10.83,Sub,,0,0,0,,{\fad(80,80)}The Army's history of its air forces describes an
+Dialogue: 0,0:04:10.85,0:04:11.71,Sub,,0,0,0,,{\fad(80,80)}8-week course.
+Dialogue: 0,0:04:11.73,0:04:13.59,Sub,,0,0,0,,{\fad(80,80)}Loading and unloading a plane.
+Dialogue: 0,0:04:13.61,0:04:14.60,Sub,,0,0,0,,{\fad(80,80)}Parachute drill.
+Dialogue: 0,0:04:14.62,0:04:15.54,Sub,,0,0,0,,{\fad(80,80)}Gas mask drill.
+Dialogue: 0,0:04:15.56,0:04:16.54,Sub,,0,0,0,,{\fad(80,80)}Crash procedure.
+Dialogue: 0,0:04:16.56,0:04:19.81,Sub,,0,0,0,,{\fad(80,80)}Simulated bombing and strafing attacks, and crawling
+Dialogue: 0,0:04:19.83,0:04:22.63,Sub,,0,0,0,,{\fad(80,80)}along the ground under live machine-gun fire.
+Dialogue: 0,0:04:22.65,0:04:24.77,Sub,,0,0,0,,{\fad(80,80)}Survival in every kind of climate.
+Dialogue: 0,0:04:24.79,0:04:27.47,Sub,,0,0,0,,{\fad(80,80)}And swimming and rescue work fully clothed.
+Dialogue: 2,0:04:08.02,0:04:13.77,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:04:08.02,0:04:13.77,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:08.02,0:04:13.77,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:04:08.02,0:04:13.77,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. AIR FORCE / ARMY AIR FORCES HISTORY · PAGE SCAN
+Dialogue: 0,0:04:29.39,0:04:30.36,Sub,,0,0,0,,{\fad(80,80)}The risk was real.
+Dialogue: 0,0:04:30.38,0:04:32.89,Sub,,0,0,0,,{\fad(80,80)}The Air Force says the planes that carried the
+Dialogue: 0,0:04:32.91,0:04:35.36,Sub,,0,0,0,,{\fad(80,80)}wounded also carried cargo, so they could not
+Dialogue: 0,0:04:35.38,0:04:36.57,Sub,,0,0,0,,{\fad(80,80)}display the Red Cross.
+Dialogue: 0,0:04:36.59,0:04:39.37,Sub,,0,0,0,,{\fad(80,80)}With nothing to show they were not combat aircraft,
+Dialogue: 0,0:04:39.39,0:04:41.24,Sub,,0,0,0,,{\fad(80,80)}these flights were open to attack.
+Dialogue: 0,0:04:41.26,0:04:43.55,Sub,,0,0,0,,{\fad(80,80)}For that reason, flight nurses and medical
+Dialogue: 0,0:04:43.57,0:04:45.09,Sub,,0,0,0,,{\fad(80,80)}technicians were volunteers.
+Dialogue: 2,0:04:29.64,0:04:35.39,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:04:29.64,0:04:35.39,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:29.64,0:04:35.39,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:04:29.64,0:04:35.39,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL
+Dialogue: 0,0:05:00.05,0:05:03.09,Sub,,0,0,0,,{\fad(80,80)}In mid-January 1943, American forces pushed into
+Dialogue: 0,0:05:03.11,0:05:06.22,Sub,,0,0,0,,{\fad(80,80)}southern Tunisia, where there were few hospitals,
+Dialogue: 0,0:05:06.24,0:05:07.36,Sub,,0,0,0,,{\fad(80,80)}roads or railways.
+Dialogue: 0,0:05:07.38,0:05:10.61,Sub,,0,0,0,,{\fad(80,80)}The Air Force's history of Army Air Forces medicine
+Dialogue: 0,0:05:10.63,0:05:11.95,Sub,,0,0,0,,{\fad(80,80)}gives the arithmetic.
+Dialogue: 0,0:05:11.97,0:05:15.14,Sub,,0,0,0,,{\fad(80,80)}A motor ambulance took 12 to 15 hours to reach the
+Dialogue: 0,0:05:15.16,0:05:17.82,Sub,,0,0,0,,{\fad(80,80)}nearest hospital, in Constantine, Algeria.
+Dialogue: 0,0:05:17.84,0:05:20.18,Sub,,0,0,0,,{\fad(80,80)}A hospital train took 20 to 24 hours.
+Dialogue: 0,0:05:20.20,0:05:21.71,Sub,,0,0,0,,{\fad(80,80)}An airplane took 1 hour.
+Dialogue: 2,0:05:00.30,0:05:06.05,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:05:00.30,0:05:06.05,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:00.30,0:05:06.05,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:05:00.30,0:05:06.05,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS, 1943 · TUNISIA CAMPAIGN · ARCHIVAL
+Dialogue: 0,0:05:23.63,0:05:25.89,Sub,,0,0,0,,{\fad(80,80)}The workhorse was the C-47 transport.
+Dialogue: 0,0:05:25.91,0:05:28.90,Sub,,0,0,0,,{\fad(80,80)}Most carried an evacuation kit with blood plasma,
+Dialogue: 0,0:05:28.92,0:05:31.67,Sub,,0,0,0,,{\fad(80,80)}oxygen, morphine, portable heaters, first-aid
+Dialogue: 0,0:05:31.69,0:05:33.03,Sub,,0,0,0,,{\fad(80,80)}medicine and bandages.
+Dialogue: 0,0:05:33.05,0:05:36.10,Sub,,0,0,0,,{\fad(80,80)}A C-47 usually carried 18 litter patients, and the
+Dialogue: 0,0:05:36.12,0:05:39.55,Sub,,0,0,0,,{\fad(80,80)}standard crew was medical technicians and flight nurses.
+Dialogue: 2,0:05:23.88,0:05:29.63,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:05:23.88,0:05:29.63,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:23.88,0:05:29.63,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:05:23.88,0:05:29.63,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS, 1943 · TUNISIA CAMPAIGN · ARCHIVAL
+Dialogue: 0,0:05:51.53,0:05:54.15,Sub,,0,0,0,,{\fad(80,80)}In July, during the invasion of Sicily, air
+Dialogue: 0,0:05:54.17,0:05:57.17,Sub,,0,0,0,,{\fad(80,80)}evacuation began four days after the landings, on
+Dialogue: 0,0:05:57.19,0:05:59.20,Sub,,0,0,0,,{\fad(80,80)}two-hour flights to North Africa.
+Dialogue: 0,0:05:59.22,0:06:02.27,Sub,,0,0,0,,{\fad(80,80)}By the end of the campaign, aircraft had flown out
+Dialogue: 0,0:06:02.29,0:06:05.41,Sub,,0,0,0,,{\fad(80,80)}4,755 patients from the American sector, about half
+Dialogue: 0,0:06:05.43,0:06:06.58,Sub,,0,0,0,,{\fad(80,80)}of them on litters.
+Dialogue: 0,0:06:06.60,0:06:09.72,Sub,,0,0,0,,{\fad(80,80)}But ships carried many casualties too, because, the
+Dialogue: 0,0:06:09.74,0:06:12.67,Sub,,0,0,0,,{\fad(80,80)}history says, a number of commanders and doctors
+Dialogue: 0,0:06:12.69,0:06:16.05,Sub,,0,0,0,,{\fad(80,80)}still had concerns about the safety of flying patients.
+Dialogue: 2,0:05:51.78,0:05:57.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:05:51.78,0:05:57.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:51.78,0:05:57.53,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:05:51.78,0:05:57.53,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SICILY, 1943 FILMS (UNITED NEWS / U.S. NAVY) · ARCHIVAL
+Dialogue: 0,0:06:17.97,0:06:20.75,Sub,,0,0,0,,{\fad(80,80)}The Army Air Forces' Air Surgeon, General Grant,
+Dialogue: 0,0:06:20.77,0:06:23.77,Sub,,0,0,0,,{\fad(80,80)}wrote that in 1943 cargo and troop carrier planes in
+Dialogue: 0,0:06:23.79,0:06:26.68,Sub,,0,0,0,,{\fad(80,80)}the Mediterranean evacuated about 61,000 patients,
+Dialogue: 0,0:06:26.70,0:06:29.65,Sub,,0,0,0,,{\fad(80,80)}about half of them on litters, and only one patient
+Dialogue: 0,0:06:29.67,0:06:30.53,Sub,,0,0,0,,{\fad(80,80)}died in flight.
+Dialogue: 0,0:06:30.55,0:06:33.32,Sub,,0,0,0,,{\fad(80,80)}He added that seriously wounded men, still under
+Dialogue: 0,0:06:33.34,0:06:36.12,Sub,,0,0,0,,{\fad(80,80)}surgical anesthesia, were flown out of the Anzio
+Dialogue: 0,0:06:36.14,0:06:38.80,Sub,,0,0,0,,{\fad(80,80)}beachhead with, in his words, no deaths or ill
+Dialogue: 0,0:06:38.82,0:06:41.65,Sub,,0,0,0,,{\fad(80,80)}effects in flight, thanks to expert nursing care.
+Dialogue: 2,0:06:18.22,0:06:23.97,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:06:18.22,0:06:23.97,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:18.22,0:06:23.97,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:06:18.22,0:06:23.97,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL
+Dialogue: 0,0:06:43.57,0:06:45.87,Sub,,0,0,0,,{\fad(80,80)}None of it was risk free for the crews.
+Dialogue: 0,0:06:45.89,0:06:48.73,Sub,,0,0,0,,{\fad(80,80)}The history says the flights put many nurses and
+Dialogue: 0,0:06:48.75,0:06:52.13,Sub,,0,0,0,,{\fad(80,80)}other medical personnel at great risk of death or injury.
+Dialogue: 0,0:06:52.15,0:06:54.93,Sub,,0,0,0,,{\fad(80,80)}In November 1943, it says, a group of 13 flight
+Dialogue: 0,0:06:54.95,0:06:57.79,Sub,,0,0,0,,{\fad(80,80)}nurses and 17 medical technicians in a transport
+Dialogue: 0,0:06:57.81,0:07:01.01,Sub,,0,0,0,,{\fad(80,80)}plane went down in bad weather in German-held Albania.
+Dialogue: 2,0:06:43.82,0:06:49.57,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:06:43.82,0:06:49.57,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:43.82,0:06:49.57,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:06:43.82,0:06:49.57,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SICILY, 1943 FILMS (UNITED NEWS / U.S. NAVY) · ARCHIVAL
+Dialogue: 0,0:07:06.07,0:07:09.19,Sub,,0,0,0,,{\fad(80,80)}The plane belonged to the newly formed 807th Medical
+Dialogue: 0,0:07:09.21,0:07:12.45,Sub,,0,0,0,,{\fad(80,80)}Air Evacuation Transport Squadron, at Catania, Sicily.
+Dialogue: 0,0:07:12.47,0:07:15.60,Sub,,0,0,0,,{\fad(80,80)}In its first three weeks of flying, the squadron had
+Dialogue: 0,0:07:15.62,0:07:16.87,Sub,,0,0,0,,{\fad(80,80)}moved 1,651 patients.
+Dialogue: 0,0:07:16.89,0:07:19.95,Sub,,0,0,0,,{\fad(80,80)}On November eighth, after bad weather had kept them
+Dialogue: 0,0:07:19.97,0:07:22.97,Sub,,0,0,0,,{\fad(80,80)}on the ground for 3 days, the squadron's commander
+Dialogue: 0,0:07:22.99,0:07:26.05,Sub,,0,0,0,,{\fad(80,80)}sent more medics on one flight than ever before, to
+Dialogue: 0,0:07:26.07,0:07:28.95,Sub,,0,0,0,,{\fad(80,80)}collect patients waiting at Bari and Grottaglie.
+Dialogue: 2,0:07:06.32,0:07:12.07,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:07:06.32,0:07:12.07,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:06.32,0:07:12.07,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:07:06.32,0:07:12.07,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 0,0:07:30.87,0:07:33.53,Sub,,0,0,0,,{\fad(80,80)}After the crash, the group left the plane with what
+Dialogue: 0,0:07:33.55,0:07:36.15,Sub,,0,0,0,,{\fad(80,80)}it could carry, including the plane's one gun, and
+Dialogue: 0,0:07:36.17,0:07:38.14,Sub,,0,0,0,,{\fad(80,80)}destroyed its secret coding equipment.
+Dialogue: 0,0:07:38.16,0:07:40.72,Sub,,0,0,0,,{\fad(80,80)}An Albanian partisan leader, Hasan Gina, led them
+Dialogue: 0,0:07:40.74,0:07:42.40,Sub,,0,0,0,,{\fad(80,80)}away before the Germans arrived.
+Dialogue: 0,0:07:42.42,0:07:45.07,Sub,,0,0,0,,{\fad(80,80)}Medic Harold Hayes, twenty-one that November, later
+Dialogue: 0,0:07:45.09,0:07:47.80,Sub,,0,0,0,,{\fad(80,80)}said that villagers sheltered and fed them, and that
+Dialogue: 0,0:07:47.82,0:07:50.53,Sub,,0,0,0,,{\fad(80,80)}the Germans would likely have killed those villagers
+Dialogue: 0,0:07:50.55,0:07:51.79,Sub,,0,0,0,,{\fad(80,80)}if they had been caught.
+Dialogue: 2,0:07:31.12,0:07:36.87,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:07:31.12,0:07:36.87,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:31.12,0:07:36.87,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:07:31.12,0:07:36.87,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS NEWSREELS, 1943-44 · LANDSCAPES · ARCHIVAL
+Dialogue: 0,0:07:53.71,0:07:55.68,Sub,,0,0,0,,{\fad(80,80)}The Army did not know where they were.
+Dialogue: 0,0:07:55.70,0:07:58.40,Sub,,0,0,0,,{\fad(80,80)}Hayes said the military and their families knew only
+Dialogue: 0,0:07:58.42,0:07:59.61,Sub,,0,0,0,,{\fad(80,80)}that they were missing.
+Dialogue: 0,0:07:59.63,0:08:02.23,Sub,,0,0,0,,{\fad(80,80)}The Air Force account says the plane never reached
+Dialogue: 0,0:08:02.25,0:08:04.79,Sub,,0,0,0,,{\fad(80,80)}its destination, and nobody had any idea where to
+Dialogue: 0,0:08:04.81,0:08:05.63,Sub,,0,0,0,,{\fad(80,80)}begin searching.
+Dialogue: 2,0:07:53.96,0:07:59.71,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:07:53.96,0:07:59.71,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:53.96,0:07:59.71,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:07:53.96,0:07:59.71,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL
+Dialogue: 0,0:08:07.55,0:08:08.28,Sub,,0,0,0,,{\fad(80,80)}They walked.
+Dialogue: 0,0:08:08.30,0:08:11.26,Sub,,0,0,0,,{\fad(80,80)}The Air Force account puts the trek at about 650
+Dialogue: 0,0:08:11.28,0:08:14.36,Sub,,0,0,0,,{\fad(80,80)}miles over 2 months; Jensen counted more than 800.
+Dialogue: 0,0:08:14.38,0:08:16.66,Sub,,0,0,0,,{\fad(80,80)}They crossed mountains in a blizzard.
+Dialogue: 0,0:08:16.68,0:08:19.58,Sub,,0,0,0,,{\fad(80,80)}The enlisted men wore only light field jackets.
+Dialogue: 0,0:08:19.60,0:08:22.69,Sub,,0,0,0,,{\fad(80,80)}Hayes remembered that the shoes of the nurses wore
+Dialogue: 0,0:08:22.71,0:08:23.93,Sub,,0,0,0,,{\fad(80,80)}out especially fast.
+Dialogue: 2,0:08:07.80,0:08:13.55,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:08:07.80,0:08:13.55,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:07.80,0:08:13.55,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:08:07.80,0:08:13.55,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS NEWSREELS, 1943-44 · LANDSCAPES · ARCHIVAL
+Dialogue: 0,0:08:25.85,0:08:28.55,Sub,,0,0,0,,{\fad(80,80)}Within a month, British agents learned of them and
+Dialogue: 0,0:08:28.57,0:08:29.96,Sub,,0,0,0,,{\fad(80,80)}led them toward the coast.
+Dialogue: 0,0:08:29.98,0:08:32.62,Sub,,0,0,0,,{\fad(80,80)}Jensen wrote that the Army Air Forces sent an OSS
+Dialogue: 0,0:08:32.64,0:08:35.39,Sub,,0,0,0,,{\fad(80,80)}officer, Captain Lloyd Smith, to try to reach them.
+Dialogue: 2,0:08:26.10,0:08:31.85,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:08:26.10,0:08:31.85,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:26.10,0:08:31.85,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:08:26.10,0:08:31.85,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL
+Dialogue: 0,0:08:37.31,0:08:40.00,Sub,,0,0,0,,{\fad(80,80)}Then, on December twenty-eighth, they watched a
+Dialogue: 0,0:08:40.02,0:08:40.69,Sub,,0,0,0,,{\fad(80,80)}rescue fail.
+Dialogue: 0,0:08:40.71,0:08:43.58,Sub,,0,0,0,,{\fad(80,80)}Jensen wrote that an attempt to rescue them by air
+Dialogue: 0,0:08:43.60,0:08:44.96,Sub,,0,0,0,,{\fad(80,80)}ended in disappointment:
+Dialogue: 0,0:08:44.98,0:08:47.84,Sub,,0,0,0,,{\fad(80,80)}the young British officer decided it was too risky
+Dialogue: 0,0:08:47.86,0:08:50.78,Sub,,0,0,0,,{\fad(80,80)}to signal the planes to land, because German troops
+Dialogue: 0,0:08:50.80,0:08:53.03,Sub,,0,0,0,,{\fad(80,80)}had occupied a nearby town days before.
+Dialogue: 0,0:08:53.05,0:08:55.68,Sub,,0,0,0,,{\fad(80,80)}The Air Force account says 31 P-38 fighters, a
+Dialogue: 0,0:08:55.70,0:08:58.63,Sub,,0,0,0,,{\fad(80,80)}British Wellington and two C-47s circled the field.
+Dialogue: 0,0:08:58.65,0:09:00.99,Sub,,0,0,0,,{\fad(80,80)}The group could only watch them fly away.
+Dialogue: 2,0:08:37.56,0:08:43.31,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:08:37.56,0:08:43.31,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:37.56,0:08:43.31,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:08:37.56,0:08:43.31,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS, 1943 · TUNISIA CAMPAIGN · ARCHIVAL
+Dialogue: 0,0:09:02.91,0:09:05.24,Sub,,0,0,0,,{\fad(80,80)}On January sixth, they met Captain Smith.
+Dialogue: 0,0:09:05.26,0:09:08.00,Sub,,0,0,0,,{\fad(80,80)}With his help, Jensen wrote, they hiked non-stop
+Dialogue: 0,0:09:08.02,0:09:10.52,Sub,,0,0,0,,{\fad(80,80)}through heavily patrolled coastal mountains.
+Dialogue: 0,0:09:10.54,0:09:13.45,Sub,,0,0,0,,{\fad(80,80)}A British launch picked them up after midnight, and
+Dialogue: 0,0:09:13.47,0:09:16.61,Sub,,0,0,0,,{\fad(80,80)}they reached Bari, in her words, exactly 2 months late.
+Dialogue: 2,0:09:03.16,0:09:08.91,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1231 0 l 1231 132 l 0 132{\p0}
+Dialogue: 3,0:09:03.16,0:09:08.91,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:03.16,0:09:08.91,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:09:03.16,0:09:08.91,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS NEWSREELS, 1943-44 · LANDSCAPES · ARCHIVAL
+Dialogue: 0,0:09:18.53,0:09:20.92,Sub,,0,0,0,,{\fad(80,80)}Three of the nurses had been separated from the
+Dialogue: 0,0:09:20.94,0:09:23.58,Sub,,0,0,0,,{\fad(80,80)}group during an attack on the town of Berat and were
+Dialogue: 0,0:09:23.60,0:09:24.20,Sub,,0,0,0,,{\fad(80,80)}left behind.
+Dialogue: 0,0:09:24.22,0:09:26.66,Sub,,0,0,0,,{\fad(80,80)}According to the Air Force account, they reached
+Dialogue: 0,0:09:26.68,0:09:27.48,Sub,,0,0,0,,{\fad(80,80)}safety in March.
+Dialogue: 0,0:09:27.50,0:09:29.22,Sub,,0,0,0,,{\fad(80,80)}The account names no one who died.
+Dialogue: 0,0:09:29.24,0:09:31.79,Sub,,0,0,0,,{\fad(80,80)}Lineberry, who wrote a book about the flight, says
+Dialogue: 0,0:09:31.81,0:09:34.35,Sub,,0,0,0,,{\fad(80,80)}that the military forbade them from discussing it,
+Dialogue: 0,0:09:34.37,0:09:35.63,Sub,,0,0,0,,{\fad(80,80)}even with their families.
+Dialogue: 2,0:09:18.78,0:09:24.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:09:18.78,0:09:24.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:18.78,0:09:24.53,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT ALBANIA
+Dialogue: 3,0:09:18.78,0:09:24.53,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL
+Dialogue: 0,0:10:08.41,0:10:11.23,Sub,,0,0,0,,{\fad(80,80)}After D-Day, the first invasion casualties to fly
+Dialogue: 0,0:10:11.25,0:10:13.89,Sub,,0,0,0,,{\fad(80,80)}home across the North Atlantic left Prestwick,
+Dialogue: 0,0:10:13.91,0:10:16.91,Sub,,0,0,0,,{\fad(80,80)}Scotland, on June twenty-second, 1944, and landed at
+Dialogue: 0,0:10:16.93,0:10:19.22,Sub,,0,0,0,,{\fad(80,80)}Mitchel Field, New York, two days later.
+Dialogue: 0,0:10:19.24,0:10:21.89,Sub,,0,0,0,,{\fad(80,80)}In the winter of the Battle of the Bulge, when
+Dialogue: 0,0:10:21.91,0:10:24.90,Sub,,0,0,0,,{\fad(80,80)}European hospitals filled up, patients flew directly
+Dialogue: 0,0:10:24.92,0:10:27.97,Sub,,0,0,0,,{\fad(80,80)}to Mitchel Field just 3 days after they were wounded.
+Dialogue: 2,0:10:08.66,0:10:14.41,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:10:08.66,0:10:14.41,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:08.66,0:10:14.41,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:10:08.66,0:10:14.41,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SICILY, 1943 FILMS (UNITED NEWS / U.S. NAVY) · ARCHIVAL
+Dialogue: 0,0:10:29.89,0:10:32.82,Sub,,0,0,0,,{\fad(80,80)}The Air Transport Command's historians described the work.
+Dialogue: 0,0:10:32.84,0:10:35.32,Sub,,0,0,0,,{\fad(80,80)}One or two flight nurses and a medical technician
+Dialogue: 0,0:10:35.34,0:10:36.95,Sub,,0,0,0,,{\fad(80,80)}ordinarily flew with each plane.
+Dialogue: 0,0:10:36.97,0:10:39.29,Sub,,0,0,0,,{\fad(80,80)}At a stop in a long flight, the team was often
+Dialogue: 0,0:10:39.31,0:10:41.84,Sub,,0,0,0,,{\fad(80,80)}replaced by another, but when it was not relieved,
+Dialogue: 0,0:10:41.86,0:10:44.38,Sub,,0,0,0,,{\fad(80,80)}however weary, it had to carry on for another leg.
+Dialogue: 0,0:10:44.40,0:10:46.88,Sub,,0,0,0,,{\fad(80,80)}Patients, they wrote, were generally reluctant to
+Dialogue: 0,0:10:46.90,0:10:49.42,Sub,,0,0,0,,{\fad(80,80)}call for care, so the attendants had to watch them
+Dialogue: 0,0:10:49.44,0:10:49.83,Sub,,0,0,0,,{\fad(80,80)}closely.
+Dialogue: 2,0:10:30.14,0:10:35.89,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:10:30.14,0:10:35.89,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:30.14,0:10:35.89,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}DOCUMENT
+Dialogue: 3,0:10:30.14,0:10:35.89,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. AIR FORCE / ARMY AIR FORCES HISTORY · PAGE SCAN
+Dialogue: 0,0:10:51.75,0:10:53.74,Sub,,0,0,0,,{\fad(80,80)}Not every flight ended safely.
+Dialogue: 0,0:10:53.76,0:10:57.01,Sub,,0,0,0,,{\fad(80,80)}First Lieutenant Aleda Lutz flew 196 missions and
+Dialogue: 0,0:10:57.03,0:10:59.02,Sub,,0,0,0,,{\fad(80,80)}evacuated more than 3,500 men.
+Dialogue: 0,0:10:59.04,0:11:02.02,Sub,,0,0,0,,{\fad(80,80)}In November 1944, her plane crashed during an
+Dialogue: 0,0:11:02.04,0:11:05.36,Sub,,0,0,0,,{\fad(80,80)}evacuation flight, and everyone aboard was killed.
+Dialogue: 0,0:11:05.38,0:11:08.84,Sub,,0,0,0,,{\fad(80,80)}Seventeen flight nurses lost their lives in the war,
+Dialogue: 0,0:11:08.86,0:11:10.11,Sub,,0,0,0,,{\fad(80,80)}the Air Force says.
+Dialogue: 2,0:10:52.00,0:10:57.75,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:10:52.00,0:10:57.75,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:52.00,0:10:57.75,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:10:52.00,0:10:57.75,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 0,0:11:15.42,0:11:18.05,Sub,,0,0,0,,{\fad(80,80)}General Dwight Eisenhower, who commanded the
+Dialogue: 0,0:11:18.07,0:11:21.06,Sub,,0,0,0,,{\fad(80,80)}European theater, told the press that we evacuated
+Dialogue: 0,0:11:21.08,0:11:24.06,Sub,,0,0,0,,{\fad(80,80)}almost everyone from our forward hospitals by air,
+Dialogue: 0,0:11:24.08,0:11:27.07,Sub,,0,0,0,,{\fad(80,80)}and it has unquestionably saved hundreds of lives,
+Dialogue: 0,0:11:27.09,0:11:28.22,Sub,,0,0,0,,{\fad(80,80)}thousands of lives.
+Dialogue: 0,0:11:28.24,0:11:31.10,Sub,,0,0,0,,{\fad(80,80)}That Air Force history reports that he rated air
+Dialogue: 0,0:11:31.12,0:11:34.23,Sub,,0,0,0,,{\fad(80,80)}evacuation alongside sulfa drugs, penicillin, plasma
+Dialogue: 0,0:11:34.25,0:11:35.19,Sub,,0,0,0,,{\fad(80,80)}and whole blood.
+Dialogue: 0,0:11:35.21,0:11:37.12,Sub,,0,0,0,,{\fad(80,80)}That is a judgment, not a count.
+Dialogue: 2,0:11:15.67,0:11:21.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:11:15.67,0:11:21.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:15.67,0:11:21.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:11:15.67,0:11:21.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 0,0:12:02.12,0:12:04.71,Sub,,0,0,0,,{\fad(80,80)}In September 1949, Secretary of Defense Louis
+Dialogue: 0,0:12:04.73,0:12:07.56,Sub,,0,0,0,,{\fad(80,80)}Johnson announced that aeromedical evacuation was
+Dialogue: 0,0:12:07.58,0:12:10.58,Sub,,0,0,0,,{\fad(80,80)}now the preferred means of transporting the sick and
+Dialogue: 0,0:12:10.60,0:12:12.50,Sub,,0,0,0,,{\fad(80,80)}wounded, in peacetime and in war.
+Dialogue: 2,0:12:02.37,0:12:08.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:12:02.37,0:12:08.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:02.37,0:12:08.12,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT DESCRIBED
+Dialogue: 3,0:12:02.37,0:12:08.12,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL
+Dialogue: 0,0:12:14.42,0:12:17.50,Sub,,0,0,0,,{\fad(80,80)}Elsie Ott went on to flight nurse training at Bowman
+Dialogue: 0,0:12:17.52,0:12:20.60,Sub,,0,0,0,,{\fad(80,80)}Field, and then back to India with the 803rd Medical
+Dialogue: 0,0:12:20.62,0:12:22.03,Sub,,0,0,0,,{\fad(80,80)}Air Evacuation Squadron.
+Dialogue: 0,0:12:22.05,0:12:24.36,Sub,,0,0,0,,{\fad(80,80)}She left the Army in 1946 as a captain.
+Dialogue: 2,0:12:14.67,0:12:20.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:12:14.67,0:12:20.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:14.67,0:12:20.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:12:14.67,0:12:20.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 0,0:12:26.28,0:12:27.81,Sub,,0,0,0,,{\fad(80,80)}Next time on KEPT ALIVE:
+Dialogue: 0,0:12:27.83,0:12:30.66,Sub,,0,0,0,,{\fad(80,80)}the Navy's answer at sea in the Pacific, the
+Dialogue: 0,0:12:30.68,0:12:31.56,Sub,,0,0,0,,{\fad(80,80)}hospital ship.
+Dialogue: 2,0:12:26.53,0:12:31.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1060 0 l 1060 132 l 0 132{\p0}
+Dialogue: 3,0:12:26.53,0:12:31.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:26.53,0:12:31.98,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:12:26.53,0:12:31.98,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, OKINAWA, APRIL 1945 · ARCHIVAL
+Dialogue: 0,0:12:33.48,0:12:35.03,Sub,,0,0,0,,{\fad(80,80)}This has been KEPT ALIVE:
+Dialogue: 0,0:12:35.05,0:12:37.48,Sub,,0,0,0,,{\fad(80,80)}more stories from Army medical history.
+Dialogue: 2,0:12:33.73,0:12:37.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1081 0 l 1081 132 l 0 132{\p0}
+Dialogue: 3,0:12:33.73,0:12:37.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:33.73,0:12:37.90,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED
+Dialogue: 3,0:12:33.73,0:12:37.90,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL
+Dialogue: 5,0:12:41.87,0:12:46.07,Credit,,0,0,0,,{\fad(400,0)}Archival film and page scans (public domain, U.S. National Archives / U.S. Navy / U.S. Army Air Forces via the Internet Archive): see description. Footage is illustrative and marked on screen; it does not show the specific events described. Sources of facts: U.S. Air Force Medical Service and Air Force Museum articles; Nanney, Army Air Forces Medical Services in World War II (1998); Craven and Cate, The Army Air Forces in World War II, vol. 7.\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel

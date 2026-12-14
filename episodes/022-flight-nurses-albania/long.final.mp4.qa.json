@@ -1,0 +1,88 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/022-flight-nurses-albania/long.final.mp4",
+ "type": "long",
+ "duration": 766.07,
+ "size": "1920x1080",
+ "verdict": "PASS",
+ "fails": [],
+ "warns": [],
+ "checks": {
+  "format": {
+   "size": "1920x1080",
+   "duration": 766.07,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 766.04,
+   "lufs": -15.9,
+   "true_peak": -2.8,
+   "lra": 4.5,
+   "rms_db": {
+    "1": -19.767409,
+    "2": -19.767429,
+    "all": -19.767419
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 115.9,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -15.9,
+   "speech": -15.0,
+   "pauses": -30.9,
+   "voice_over_background_db": 13.9,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "bidir",
+   "frames": 766,
+   "gop_s": 5.87,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 250,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 59.5,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 38.32,
+   "change_0_to_3s": 40.23,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 766,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.033,
+   "repeat_share_sampled": 0.033,
+   "top_visual": 0.022,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": true,
+   "size": "1280x720",
+   "bytes": 127053,
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/022-flight-nurses-albania/long.final.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/022-flight-nurses-albania/long.final.mp4.qa.json",
+ "runtime_s": 60.6,
+ "checked": "2026-12-14T12:39:18+0500",
+ "file_size": 222198476
+}

@@ -1,0 +1,192 @@
+[
+ {
+  "key": "title_189eb3",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 22",
+   "title": "THE SAVE",
+   "sub": "THE NURSES WHO <span style=\"color:#D63A2F\">FLEW</span> THE WOUNDED",
+   "size": 190
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_83963e",
+  "name": "chapter",
+  "opts": {
+   "case": "JANUARY 1943",
+   "n": "I",
+   "t": "THE FIRST FLIGHT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_f60fe8",
+  "name": "stat",
+  "opts": {
+   "a": "5 PATIENTS",
+   "b": "ONE ESCORT NURSE \u00b7 NO AIR EVACUATION TRAINING \u00b7 KARACHI TO WASHINGTON, JANUARY 1943",
+   "c": "SOURCE: AIR FORCE MEDICAL SERVICE HISTORY ARTICLES; U.S. AIR FORCE MUSEUM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "timeline_d150cf",
+  "name": "timeline",
+  "opts": {
+   "kicker": "JANUARY 1943 \u00b7 KARACHI TO WASHINGTON",
+   "title": "ELSIE OTT'S FLIGHT",
+   "events": [
+    {
+     "y": "JAN 16",
+     "t": "Orders in Karachi"
+    },
+    {
+     "y": "JAN 17",
+     "t": "DC-3 leaves Karachi"
+    },
+    {
+     "y": "JAN 20",
+     "t": "Reaches Accra, then a C-87"
+    },
+    {
+     "y": "JAN 23",
+     "t": "Morrison Field, Florida"
+    },
+    {
+     "y": "JAN 24",
+     "t": "Bolling Field, Washington"
+    }
+   ],
+   "active": 4,
+   "footer": "SOURCE: AIR FORCE MEDICAL SERVICE HISTORY ARTICLES; U.S. AIR FORCE MUSEUM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c0528c",
+  "name": "chapter",
+  "opts": {
+   "case": "NOVEMBER 1942 \u2013 FEBRUARY 1943",
+   "n": "II",
+   "t": "THE SCHOOL"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_d85b12",
+  "name": "stat",
+  "opts": {
+   "a": "31",
+   "b": "MEDICAL AIR EVACUATION TRANSPORT SQUADRONS \u00b7 ABOUT 500 ARMY FLIGHT NURSES",
+   "c": "SOURCE: AIR FORCE MEDICAL SERVICE HISTORY ARTICLES; U.S. AIR FORCE MUSEUM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_e29bf8",
+  "name": "chapter",
+  "opts": {
+   "case": "TUNISIA AND SICILY \u00b7 1943",
+   "n": "III",
+   "t": "THE PROOF"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_2fc1df",
+  "name": "stat",
+  "opts": {
+   "a": "1 HOUR",
+   "b": "BY AIR TO CONSTANTINE, ALGERIA \u00b7 AMBULANCE 12\u201315 HOURS \u00b7 HOSPITAL TRAIN 20\u201324 HOURS \u00b7 TUNISIA, 1943",
+   "c": "SOURCE: NANNEY, ARMY AIR FORCES MEDICAL SERVICES IN WORLD WAR II (U.S. AIR FORCE, 1998)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_86df99",
+  "name": "stat",
+  "opts": {
+   "a": "15,000 : 1",
+   "b": "PATIENTS FLOWN FROM TUNISIA BY MAY 29, 1943 : DEATHS IN FLIGHT \u00b7 TWELFTH AIR FORCE",
+   "c": "SOURCE: NANNEY, ARMY AIR FORCES MEDICAL SERVICES IN WORLD WAR II (U.S. AIR FORCE, 1998)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_f9964a",
+  "name": "chapter",
+  "opts": {
+   "case": "ALBANIA \u00b7 NOVEMBER 1943 \u2013 MARCH 1944",
+   "n": "IV",
+   "t": "THE WALK"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_a0c04f",
+  "name": "chapter",
+  "opts": {
+   "case": "1943 \u2013 1945",
+   "n": "V",
+   "t": "THE NUMBERS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "cards3_015166",
+  "name": "cards3",
+  "opts": {
+   "kicker": "PATIENTS EVACUATED BY THE AIR TRANSPORT COMMAND \u00b7 A PATIENT COULD BE COUNTED UP TO 3 TIMES",
+   "title": "THREE YEARS",
+   "cards": [
+    {
+     "h": "8,767",
+     "t": "1943",
+     "size": 100
+    },
+    {
+     "h": "117,151",
+     "t": "1944",
+     "size": 100
+    },
+    {
+     "h": "212,819",
+     "t": "1945",
+     "size": 100
+    }
+   ],
+   "footer": "SOURCE: CRAVEN AND CATE, THE ARMY AIR FORCES IN WORLD WAR II, VOL. 7 (1958), P. 208"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_d955e2",
+  "name": "chapter",
+  "opts": {
+   "case": "THE VERDICT",
+   "n": "VI",
+   "t": "WHAT IT PROVED"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_e8754a",
+  "name": "stat",
+  "opts": {
+   "a": "46",
+   "b": "DIED EN ROUTE OUT OF 1,176,048 PATIENTS AIR EVACUATED IN WORLD WAR II \u00b7 U.S. AIR FORCE MUSEUM COUNT",
+   "c": "SOURCE: AIR FORCE MEDICAL SERVICE HISTORY ARTICLES; U.S. AIR FORCE MUSEUM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

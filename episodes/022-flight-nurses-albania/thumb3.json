@@ -1,0 +1,58 @@
+{
+ "A": {
+  "left": {
+   "img": "img/a.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "NEWSREEL, 1944 \u00b7 NOT ALBANIA"
+  },
+  "right": {
+   "number": "62",
+   "label": "DAYS \u00b7 JENSEN'S COUNT"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "FLIGHT NURSES",
+  "line2": "LOST IN ALBANIA",
+  "line2color": "red",
+  "size1": 96,
+  "size2": 92
+ },
+ "B": {
+  "left": {
+   "q": [
+    "SHE HAD",
+    "NEVER",
+    "FLOWN",
+    "BEFORE"
+   ]
+  },
+  "right": {
+   "img": "img/b.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "AFMS ARTICLE \u00b7 TEXT"
+  },
+  "split": 0.5,
+  "tag": "TRUE STORY"
+ },
+ "C": {
+  "left": {
+   "img": "img/c.png",
+   "cover": true,
+   "pos": "35% 50%",
+   "chip": "IWO JIMA 1945 \u00b7 ILLUSTRATIVE"
+  },
+  "right": {
+   "number": "15,000",
+   "label": "PATIENTS FLOWN \u00b7 TUNISIA 1943"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "ONLY 1 DIED",
+  "line2": "IN FLIGHT",
+  "line2color": "yellow",
+  "size1": 96,
+  "size2": 100
+ }
+}

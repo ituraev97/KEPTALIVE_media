@@ -44,7 +44,7 @@ LINES = [
  ("A DC-3 left Karachi early on January seventeenth. It stopped in Saudi Arabia, in Khartoum and in Maduguri, and reached Accra, in West Africa, on the evening of January twentieth. There the group changed to a C-87 Liberator, with mattresses laid in the aisle for the two litter patients. Four more stops. Morrison Field, Florida, on January twenty-third. Bolling Field, in Washington, on the twenty-fourth.",
   [G("timeline", kicker="JANUARY 1943 · KARACHI TO WASHINGTON", title="ELSIE OTT'S FLIGHT", events=[dict(y="JAN 16", t="Orders in Karachi"), dict(y="JAN 17", t="DC-3 leaves Karachi"), dict(y="JAN 20", t="Reaches Accra, then a C-87"), dict(y="JAN 23", t="Morrison Field, Florida"), dict(y="JAN 24", t="Bolling Field, Washington")], active=4, footer=SRC_AFMS)], dict(kind="drive")),
  ("Along the way, locals charged her patients for meals. Ott paid for those who had no money. At Accra and at West Palm Beach she arranged the next leg of air transport herself. The Air Force Medical Service says she moved her patients about eleven thousand miles in less than a week, nearly halfway around the world.",
-  [C("k22_iwo", 40.0)], dict(kind="normal")),
+  [C("k22_naples", 0.2)], dict(kind="normal")),
  ("An Army Air Corps officer put it this way, in words the Air Force Medical Service quotes: the future success and development of air evacuation rested in the hands of Lieutenant Ott during those seven days. Had she failed, it would be difficult to regain the lost confidence of all concerned.",
   [C("k22_pages", 0.2)], dict(kind="slow", tag=("U.S. AIR FORCE MEDICAL SERVICE ARTICLE · PAGE SCAN", "DOCUMENT · QUOTE AS PRINTED THERE"))),
  ("The Air Force Medical Service says she received the first Air Medal ever awarded to a woman in the history of the U.S. Army. And she asked for air evacuation duty. The Air Force Museum says the trip would normally have taken about three months by ship and ground transportation.",
@@ -54,11 +54,11 @@ LINES = [
  ("Next, the school.",
   [G("chapter", case="NOVEMBER 1942 – FEBRUARY 1943", n="II", t="THE SCHOOL")], dict(gap=1.0, kind="calm")),
  ("The Army Air Forces had already started training flight nurses at Bowman Field, near Louisville, Kentucky, in November nineteen forty-two. The first class graduated on February eighteenth, nineteen forty-three. Its honor graduate, Geraldine Dishroon, received the first wings ever presented to a flight nurse.",
-  [C("k22_nurse", 12.0)], dict(kind="normal", tag=("U.S. NAVY FILM, 1943 · FLIGHT NURSES · ARCHIVAL", "ILLUSTRATIVE · NOT BOWMAN FIELD"))),
+  [C("k22_nurse", 12.0)], dict(kind="normal", tag=("U.S. NAVY FILMS, 1943 AND 1945 · AIRCRAFT · ARCHIVAL", "ILLUSTRATIVE · NOT BOWMAN FIELD"))),
  ("The Army's history of its air forces describes an eight-week course. Loading and unloading a plane. Parachute drill. Gas mask drill. Crash procedure. Simulated bombing and strafing attacks, and crawling along the ground under live machine-gun fire. Survival in every kind of climate. And swimming and rescue work fully clothed.",
   [C("k22_pages", 20.2)], dict(kind="normal")),
  ("The risk was real. The Air Force says the planes that carried the wounded also carried cargo, so they could not display the Red Cross. With nothing to show they were not combat aircraft, these flights were open to attack. For that reason, flight nurses and medical technicians were volunteers.",
-  [C("k22_iwo", 100.0)], dict(kind="tense")),
+  [C("k22_naples", 0.2)], dict(kind="tense")),
  ("By the end of the war, about five hundred Army nurses served in thirty-one medical air evacuation transport squadrons around the world.",
   [G("stat", a="31", b="MEDICAL AIR EVACUATION TRANSPORT SQUADRONS · ABOUT 500 ARMY FLIGHT NURSES", c=SRC_AFMS)], dict(kind="drive")),
 
@@ -86,17 +86,17 @@ LINES = [
  ("After the crash, the group left the plane with what it could carry, including the plane's one gun, and destroyed its secret coding equipment. An Albanian partisan leader, Hasan Gina, led them away before the Germans arrived. Medic Harold Hayes, twenty-one that November, later said that villagers sheltered and fed them, and that the Germans would likely have killed those villagers if they had been caught.",
   [C("k22_alps", 250.0)], dict(kind="tense")),
  ("The Army did not know where they were. Hayes said the military and their families knew only that they were missing. The Air Force account says the plane never reached its destination, and nobody had any idea where to begin searching.",
-  [C("k22_alps", 280.0)], dict(kind="normal")),
+  [C("k22_naples", 0.2)], dict(kind="normal", tag=("NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL", "ILLUSTRATIVE · NOT ALBANIA"))),
  ("They walked. The Air Force account puts the trek at about six hundred fifty miles over two months; Jensen counted more than eight hundred. They crossed mountains in a blizzard. The enlisted men wore only light field jackets. Hayes remembered that the shoes of the nurses wore out especially fast.",
   [C("k22_alps", 212.0)], dict(kind="tense")),
  ("Within a month, British agents learned of them and led them toward the coast. Jensen wrote that the Army Air Forces sent an OSS officer, Captain Lloyd Smith, to try to reach them.",
-  [C("k22_alps", 255.0)], dict(kind="normal")),
+  [C("k22_naples", 0.2)], dict(kind="normal", tag=("NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL", "ILLUSTRATIVE · NOT ALBANIA"))),
  ("Then, on December twenty-eighth, they watched a rescue fail. Jensen wrote that an attempt to rescue them by air ended in disappointment: the young British officer decided it was too risky to signal the planes to land, because German troops had occupied a nearby town days before. The Air Force account says thirty-one P-38 fighters, a British Wellington and two C-47s circled the field. The group could only watch them fly away.",
   [C("k22_tunisia", 175.0)], dict(kind="tense", tag=("UNITED NEWS, 1943 · TUNISIA CAMPAIGN · ARCHIVAL", "ILLUSTRATIVE · NOT ALBANIA"))),
  ("On January sixth, they met Captain Smith. With his help, Jensen wrote, they hiked non-stop through heavily patrolled coastal mountains. A British launch picked them up after midnight, and they reached Bari, in her words, exactly two months late.",
   [C("k22_alps", 262.0)], dict(kind="normal")),
  ("Three of the nurses had been separated from the group during an attack on the town of Berat and were left behind. According to the Air Force account, they reached safety in March. The account names no one who died. Lineberry, who wrote a book about the flight, says that the military forbade them from discussing it, even with their families.",
-  [C("k22_sicily", 36.0)], dict(kind="normal", tag=("SICILY, 1943 FILMS (UNITED NEWS / U.S. NAVY) · ARCHIVAL", "ILLUSTRATIVE · NOT ALBANIA"))),
+  [C("k22_naples", 0.2)], dict(kind="normal", tag=("NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL", "ILLUSTRATIVE · NOT ALBANIA"))),
 
  # ---------------- V. THE NUMBERS ----------------
  ("Now, the numbers.",
@@ -104,7 +104,7 @@ LINES = [
  ("The evacuations flown by the Army Air Forces' Air Transport Command were still few in nineteen forty-three. Its history gives the count of patients evacuated: eight thousand, seven hundred sixty-seven in nineteen forty-three. A hundred seventeen thousand, one hundred fifty-one in nineteen forty-four. Two hundred twelve thousand, eight hundred nineteen in nineteen forty-five. A single patient could be counted up to three times, once for each leg of the trip.",
   [G("cards3", kicker="PATIENTS EVACUATED BY THE AIR TRANSPORT COMMAND · A PATIENT COULD BE COUNTED UP TO 3 TIMES", title="THREE YEARS", cards=[dict(h="8,767", t="1943", size=100), dict(h="117,151", t="1944", size=100), dict(h="212,819", t="1945", size=100)], footer=SRC_CC)], dict(kind="drive")),
  ("After D-Day, the first invasion casualties to fly home across the North Atlantic left Prestwick, Scotland, on June twenty-second, nineteen forty-four, and landed at Mitchel Field, New York, two days later. In the winter of the Battle of the Bulge, when European hospitals filled up, patients flew directly to Mitchel Field just three days after they were wounded.",
-  [C("k22_iwo", 450.0)], dict(kind="normal")),
+  [C("k22_sicily", 0.2)], dict(kind="normal")),
  ("The Air Transport Command's historians described the work. One or two flight nurses and a medical technician ordinarily flew with each plane. At a stop in a long flight, the team was often replaced by another, but when it was not relieved, however weary, it had to carry on for another leg. Patients, they wrote, were generally reluctant to call for care, so the attendants had to watch them closely.",
   [C("k22_pages", 60.2)], dict(kind="normal")),
  ("Not every flight ended safely. First Lieutenant Aleda Lutz flew one hundred ninety-six missions and evacuated more than thirty-five hundred men. In November nineteen forty-four, her plane crashed during an evacuation flight, and everyone aboard was killed. Seventeen flight nurses lost their lives in the war, the Air Force says.",
@@ -114,11 +114,11 @@ LINES = [
  ("What did it prove?",
   [G("chapter", case="THE VERDICT", n="VI", t="WHAT IT PROVED")], dict(gap=1.0, kind="calm")),
  ("General Dwight Eisenhower, who commanded the European theater, told the press that we evacuated almost everyone from our forward hospitals by air, and it has unquestionably saved hundreds of lives, thousands of lives. That Air Force history reports that he rated air evacuation alongside sulfa drugs, penicillin, plasma and whole blood. That is a judgment, not a count.",
-  [C("k22_c54", 132.0)], dict(kind="normal")),
+  [C("k22_r4d", 0.2)], dict(kind="normal")),
  ("The Museum's count is this. Out of one million, one hundred seventy-six thousand, forty-eight patients, forty-six died on the way. That number measures how safe the flights were. It does not say how many patients would have died on a slower road, train or ship. The history's own conclusion is that faster arrival at definitive medical care reduced deaths and speeded recovery.",
   [G("stat", a="46", b="DIED EN ROUTE OUT OF 1,176,048 PATIENTS AIR EVACUATED IN WORLD WAR II · U.S. AIR FORCE MUSEUM COUNT", c=SRC_AFMS)], dict(kind="drive")),
  ("In September nineteen forty-nine, Secretary of Defense Louis Johnson announced that aeromedical evacuation was now the preferred means of transporting the sick and wounded, in peacetime and in war.",
-  [C("k22_iwo", 20.0)], dict(kind="normal")),
+  [C("k22_naples", 0.2)], dict(kind="normal")),
  ("Elsie Ott went on to flight nurse training at Bowman Field, and then back to India with the Eight Hundred Third Medical Air Evacuation Squadron. She left the Army in nineteen forty-six as a captain.",
   [C("k22_r4d", 480.0)], dict(kind="slow")),
  ("Next time on KEPT ALIVE: the Navy's answer at sea in the Pacific, the hospital ship.",
@@ -166,10 +166,10 @@ _TAG = {
  "r4d": ("U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL", "ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED"),
  "iwo": ("U.S. NAVY FILM, IWO JIMA, MARCH 1945 · ARCHIVAL", "ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED"),
  "c54": ("U.S. NAVY FILM, OKINAWA, APRIL 1945 · ARCHIVAL", "ILLUSTRATIVE · NOT THE FLIGHTS DESCRIBED"),
- "nurse": ("U.S. NAVY FILM, 1943 · FLIGHT NURSES · ARCHIVAL", "ILLUSTRATIVE · NOT ELSIE OTT'S FLIGHT"),
+ "nurse": ("U.S. NAVY FILMS, 1943 AND 1945 · AIRCRAFT · ARCHIVAL", "ILLUSTRATIVE · NOT ELSIE OTT'S FLIGHT"),
  "tunisia": ("UNITED NEWS, 1943 · TUNISIA CAMPAIGN · ARCHIVAL", "ILLUSTRATIVE · NOT THE EVENT DESCRIBED"),
  "sicily": ("SICILY, 1943 FILMS (UNITED NEWS / U.S. NAVY) · ARCHIVAL", "ILLUSTRATIVE · NOT THE EVENT DESCRIBED"),
- "alps": ("ITALY, WINTER 1944 NEWSREEL · ARCHIVAL", "ILLUSTRATIVE · NOT ALBANIA"),
+ "alps": ("UNITED NEWS NEWSREELS, 1943-44 · LANDSCAPES · ARCHIVAL", "ILLUSTRATIVE · NOT ALBANIA"),
  "naples": ("NAPLES, OCTOBER 1943 (U.S. NAVY FILM) · ARCHIVAL", "ILLUSTRATIVE · NOT THE EVENT DESCRIBED"),
  "pages": ("U.S. AIR FORCE / ARMY AIR FORCES HISTORY · PAGE SCAN", "DOCUMENT"),
 }
@@ -178,15 +178,20 @@ for _i, (_t, _s, _o) in enumerate(LINES):
         if _sh[0].startswith("k22_"):
             LINES[_i] = (_t, _s, dict(_o, tag=_o.get('tag') or _TAG[_sh[0][4:]])); break
 
-# ---- moving background under cards (frozen-picture gate)
-_BGS = [("k22_r4d", 340.0), ("k22_iwo", 450.0), ("k22_tunisia", 250.0), ("k22_r4d", 400.0), ("k22_alps", 250.0), ("k22_sicily", 372.0), ("k22_c54", 126.0), ("k22_r4d", 480.0), ("k22_iwo", 60.0), ("k22_tunisia", 300.0), ("k22_alps", 210.0), ("k22_r4d", 296.0)]
-_n = 0
+# ---- footage starts + moving background under cards (frozen-picture gate): sequential allocation from make_clips.py (k22_offsets.json)
+import json as _json
+_OFF = _json.load(open("/home/claude/keptalive_media/episodes/022-flight-nurses-albania/k22_offsets.json"))
+_BYLINE = {}
+for _k, _v in _OFF.items():
+    _c, _l = _k.split("|"); _BYLINE.setdefault(_l, []).append((_c, _v))
 for _i, (_t, _s, _o) in enumerate(LINES):
     _new = []
     for _sh in _s:
         if _sh[0].startswith("g:"):
-            _c, _a = _BGS[_n % len(_BGS)]; _n += 1
+            _c, _a = _BYLINE.get(f"{_i}g", _BYLINE.get(str(_i)))[-1]
             _sh = (_sh[0], _sh[1], dict(_sh[2], bg=(_c, _a)))
+        elif _sh[0].startswith("k22_"):
+            _sh = (_sh[0], {10: 0.2, 14: 25.2, 36: 50.2}[_i] if _sh[0] == "k22_pages" else _OFF[f"{_sh[0]}|{_i}"], _sh[2])
         _new.append(_sh)
     LINES[_i] = (_t, _new, _o)
 

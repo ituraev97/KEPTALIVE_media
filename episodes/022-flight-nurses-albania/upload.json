@@ -1,0 +1,15 @@
+{
+ "run": "keptalive-022-long",
+ "videoId": "bxVkHR0INHY",
+ "url": "https://youtu.be/bxVkHR0INHY",
+ "publishAt": "2026-12-19T18:00:00Z",
+ "title": "62 Days Lost in Albania: The Nurses Who Flew the Wounded",
+ "thumbnail": "thumb_A.jpg (steps: thumbnail ok, captions skipped, playlist skipped, comment skipped)",
+ "qa": "PASS (relay) / qa_gate PASS, finalize PASS (--no-finish)",
+ "packaging": "REJECT 4/10 at upload (pack ka022-pk1 scored 5/10 REJECT; packaging_ack)",
+ "titles_B_C": [
+  "A Nurse Who Had Never Flown Escorted 5 Patients 11,000 Miles",
+  "Army Air Evacuation, 1943: 15,000 Patients Flown, 1 Died in Flight"
+ ],
+ "thumbs": "A: 62 DAYS / LOST IN ALBANIA (uploaded), B: SHE HAD NEVER FLOWN BEFORE + AFMS article text, C: 15,000 PATIENTS FLOWN / ONLY 1 DIED IN FLIGHT"
+}

@@ -1,0 +1,17 @@
+{
+ "file": "episodes/022-flight-nurses-albania/long.final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "громкость -15.9 LUFS (цель −14)"
+ ],
+ "frame0_mean": 60.52039930555556,
+ "frame0_std": 56.610891060343775,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.9,
+ "true_peak": -2.8,
+ "lra": 4.5,
+ "low_energy_share": 0.241
+}
