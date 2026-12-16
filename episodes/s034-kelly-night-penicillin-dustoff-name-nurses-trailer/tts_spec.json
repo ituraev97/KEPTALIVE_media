@@ -1,0 +1,102 @@
+{
+ "s1/vo": {
+  "tempo": 1.0,
+  "speed": 1.0,
+  "lines": [
+   "Seven hundred twenty kilometers: Major Charles Kelly's night circuit, flown almost every night in nineteen sixty-four.",
+   "Many nights, his crew carried ten to fifteen patients who otherwise would have waited until daylight.",
+   "In March, seventy-four hours of that flying evacuated nearly a fourth of the month's evacuees, the Army history says.",
+   "A round hit his fuel drain valve. The tower asked if he needed anything else. Yes, Kelly said: bring me some ice cream.",
+   "The engine quit just after landing, tanks empty. The base commander handed him a quart."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s2/vo": {
+  "tempo": 1.0,
+  "speed": 1.0,
+  "lines": [
+   "Penicillin was so precious in Oxford in nineteen forty-one that patients' urine went back to the lab by bicycle.",
+   "Lady Florey was often the courier. Leftover penicillin was extracted, to be injected again.",
+   "Why? Two thousand liters of culture fluid, Oxford's history of science museum says, were needed to make enough penicillin for one case of sepsis.",
+   "One early specimen, dated June twenty-fifth, nineteen forty-one, was recovered from patients' urine.",
+   "Wartime Britain could not make it on the scale needed, so Florey and Heatley moved production across the Atlantic that year."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s3/vo": {
+  "tempo": 1.0,
+  "speed": 1.0,
+  "lines": [
+   "Dust Off began as an unused word on a call-word list from a Navy office.",
+   "For a year, the Army's first air ambulance detachment in Vietnam had no call sign, just Army and a tail number. Army twelve-three-four-five.",
+   "In nineteen sixty-three, Major Lloyd Spencer picked Dust Off from the unused call words.",
+   "By the end of June nineteen sixty-two, the unit had evacuated only twelve American and fourteen South Vietnamese personnel.",
+   "On September tenth, nineteen sixty-three, it evacuated one hundred ninety-seven Vietnamese from the Delta in one day."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s4/vo": {
+  "tempo": 1.0,
+  "speed": 1.0,
+  "lines": [
+   "The National WWII Museum says all seventy-seven American military nurses taken prisoner in the Philippines survived.",
+   "April twenty-ninth, nineteen forty-two: two PBY planes leave Corregidor, carrying twenty nurses between them.",
+   "One reaches Australia. The other is damaged landing on a Mindanao lake, and everyone aboard is captured.",
+   "February twenty-third, nineteen forty-five, Los Ba\u00f1os camp. Paratroopers drop. Navy nurse Margaret Nash runs to one and asks: Do you have any food?",
+   "She had been in Japanese custody since early nineteen forty-two. Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ }
+}

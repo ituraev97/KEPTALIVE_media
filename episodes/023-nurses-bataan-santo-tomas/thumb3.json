@@ -1,0 +1,57 @@
+{
+ "A": {
+  "left": {
+   "img": "img/a.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1945 NAVY FILM \u00b7 EX-POW NURSES"
+  },
+  "right": {
+   "number": "77",
+   "label": "NURSES CAPTURED"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "ALL OF THEM",
+  "line2": "SURVIVED",
+  "line2color": "red",
+  "size1": 96,
+  "size2": 100
+ },
+ "B": {
+  "left": {
+   "q": [
+    "TWO PLANES.",
+    "ONE REACHED",
+    "AUSTRALIA"
+   ]
+  },
+  "right": {
+   "img": "img/b.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1942 NEWSREEL \u00b7 NOT THE PBYS"
+  },
+  "split": 0.5,
+  "tag": "TRUE STORY"
+ },
+ "C": {
+  "left": {
+   "img": "img/c.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1945 ARMY FILM \u00b7 LOS BA\u00d1OS RESCUE"
+  },
+  "right": {
+   "number": "2,100",
+   "label": "PRISONERS \u00b7 LOS BA\u00d1OS"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "A BABY ON THE BEACH",
+  "line2": "UNDER FIRE",
+  "line2color": "yellow",
+  "size1": 90,
+  "size2": 100
+ }
+}

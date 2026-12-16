@@ -1,0 +1,145 @@
+[
+ {
+  "key": "title_a7cef1",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 23",
+   "title": "THE SAVE",
+   "sub": "THE NURSES OF <span style=\"color:#D63A2F\">BATAAN</span> AND CORREGIDOR",
+   "size": 190
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_fb92f3",
+  "name": "chapter",
+  "opts": {
+   "case": "DECEMBER 1941",
+   "n": "I",
+   "t": "THE FIRST DAY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_07fcf3",
+  "name": "chapter",
+  "opts": {
+   "case": "DECEMBER 1941 \u2013 APRIL 1942",
+   "n": "II",
+   "t": "BATAAN"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_f38013",
+  "name": "stat",
+  "opts": {
+   "a": "NEARLY 3,000 EACH",
+   "b": "PATIENTS IN EACH OF BATAAN'S TWO FIELD HOSPITALS BY THE END OF FEBRUARY 1942 \u00b7 MALARIA ADMISSIONS REACHED 500 OR MORE A DAY BY MARCH 1",
+   "c": "SOURCE: MANNING, PARAMETERS (U.S. ARMY WAR COLLEGE), 1992"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c5e8a5",
+  "name": "chapter",
+  "opts": {
+   "case": "APRIL \u2013 MAY 1942",
+   "n": "III",
+   "t": "CORREGIDOR"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_2b2d4d",
+  "name": "stat",
+  "opts": {
+   "a": "20 SEATS",
+   "b": "NURSES BOARDED TWO PBYS AT CORREGIDOR, APRIL 29, 1942 \u00b7 ONE PLANE REACHED AUSTRALIA, THE OTHER WAS DAMAGED LANDING ON LAKE LANAO",
+   "c": "SOURCE: MANNING, PARAMETERS (U.S. ARMY WAR COLLEGE), 1992"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "timeline_efc7c4",
+  "name": "timeline",
+  "opts": {
+   "kicker": "APRIL \u2013 MAY 1942 \u00b7 CORREGIDOR",
+   "title": "THE WAY OUT",
+   "events": [
+    {
+     "y": "APR 29",
+     "t": "Two PBYs: 10 nurses each"
+    },
+    {
+     "y": "AFTER",
+     "t": "One PBY reaches Australia; one is captured"
+    },
+    {
+     "y": "MAY 3",
+     "t": "Submarine USS Spearfish: 25 passengers"
+    },
+    {
+     "y": "MAY 6",
+     "t": "Corregidor surrenders"
+    },
+    {
+     "y": "JULY",
+     "t": "Army nurses to Santo Tomas"
+    }
+   ],
+   "active": 3,
+   "footer": "SOURCE: U.S. ARMY CENTER OF MILITARY HISTORY, THE ARMY NURSE CORPS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_e091b7",
+  "name": "chapter",
+  "opts": {
+   "case": "1942 \u2013 1945",
+   "n": "IV",
+   "t": "THE CAMPS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_dabd22",
+  "name": "chapter",
+  "opts": {
+   "case": "FEBRUARY 1945",
+   "n": "V",
+   "t": "THE RESCUES"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_546dde",
+  "name": "chapter",
+  "opts": {
+   "case": "THE COUNT",
+   "n": "VI",
+   "t": "HOW THEY LIVED"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_d6020e",
+  "name": "stat",
+  "opts": {
+   "a": "ALL 77",
+   "b": "AMERICAN MILITARY NURSES TAKEN PRISONER IN THE PHILIPPINES SURVIVED \u00b7 NATIONAL WWII MUSEUM COUNT (ARMY AND NAVY)",
+   "c": "SOURCE: THE NATIONAL WWII MUSEUM"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

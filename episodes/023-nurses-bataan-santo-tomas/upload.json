@@ -1,0 +1,14 @@
+{
+ "run": "keptalive-023-long",
+ "videoId": "6oSaiBEjYYY",
+ "url": "https://youtu.be/6oSaiBEjYYY",
+ "publishAt": "2026-12-21T18:00:00Z",
+ "title": "77 Nurses Were Captured in the Philippines. All 77 Survived",
+ "thumbnail": "thumb_A.jpg (first version; label typo 'NWWII' fixed in thumb_A.jpg locally: re-upload in Studio)",
+ "qa": "PASS (relay) / qa_gate PASS, finalize PASS (--no-finish)",
+ "packaging": "REJECT 5/10 (pack ka023-pk1 4/10; packaging_ack)",
+ "titles_B_C": [
+  "Two Planes Left Corregidor With 20 Nurses. Only One Reached Australia",
+  "A Nurse Covered a 3-Day-Old Baby on a Beach Under Fire, 1945"
+ ]
+}

@@ -1,0 +1,20 @@
+# Independent fact-check, EP 24 (2026-12-16)
+Re-opened: ADB Fairley (WebFetch live), MJA 2011, AWM F07251 + blog, PMVI Vol. VI (NLM OCR copy), NAVMED 142, MSMR 2026; extra: Howie-Willis, JMVH 25(2) 2017 (jmvh.org PDF), Army.gov.au Milne Bay PDF. Not opened: Walker official history PDF (AWM RCDIG1070218), the F07251 film.
+
+## MUST-FIX found and applied
+1. Rank: sources conflict for 1943 (ADB: colonel 1940, temporary brigadier Feb 1944; MJA "Colonel (later Brigadier)"; PMVI "Brigadier ... 1943"; Howie-Willis: brigadier from Apr 1942). "Colonel" removed from line 0.
+2. 2,496: Howie-Willis (JMVH 2017) shows it is an ANNUALISED weekly peak (48 admissions/1,000/week x 52) at Gona-Buna-Sanananda, late Jan 1943, not 2,496 cases per 1,000 men. Line 1, stat card, timeline now say "per 1,000 per year (annual rate)", "Papuan campaign" (not "early"), and attribute the figures to the Dictionary. ADB is secondary; 740 and 26 are found ONLY in the ADB (Walker not read): UNVERIFIABLE elsewhere, kept as "the Dictionary says". The old "cases per thousand men" wording dropped.
+3. Causation: "a daily tablet and one order ... took an army from the first number to the last" -> "numbers that fell alongside them"; "results were dramatic" -> "the Dictionary calls the results dramatic, and the rates fell alongside the order"; timeline title "THE ORDER THAT CHANGED THE RATE" -> "THE ORDER AND THE RATE"; PMVI "followed" -> "paralleled" (its own word). Timeline year "1942-43" (not in ADB) -> "PAPUA".
+4. Volunteer counts differ: ADB several hundred (1943-45), AWM-F about 700 "passed through" and were deliberately infected, Howie-Willis 1,189 subjects. Line 0 now attributes "about seven hundred" to the War Memorial; the later line says the Dictionary counts several hundred and "counts differ by source". Title B changed to "Several Hundred Volunteers ..." (64 chars); thumbnail 2 text "700" -> "HUNDREDS".
+5. Title A (61) now carries "a Year" and "Australian Army"; title C (61) drops quote marks (Russell's 1963 recollection, not a recorded quote).
+6. Medical-advice wording: "whether a daily tablet can stop malaria" -> "could hold off"; Fairley results line now past tense "In the trials ... held off ... cleared" with card note "HISTORY, NOT ADVICE". No dose anywhere (0.1 g never used).
+7. Smaller: MacArthur line says "Russell's recollection" ("later" removed from "planners estimated": MSMR gives no date); Milne Bay/Efate rates labelled "among U.S. forces" (PMVI preface); "English warned" -> "reported" (MJA); committee line reordered so it does not imply the committee came after the May quote (ADB: early 1943); "500,000 Army hospital admissions" (scope); cold-open lab footage now carries an explicit chip "NOT CAIRNS, NOT AUSTRALIA".
+
+## Checked OK
+Mackerras vs Fairley (ADB: unit directed by Fairley, supervising from Melbourne; MJA: first experiments under Mackerras: both stated with attribution); 23 Jun 1943 (AWM-F); 1,184/6,500, 33->82 per 1,000 per WEEK (MJA, weekly kept separate from annual); 25,000 (AWM blog); >100,000, 3,334, >10 relapses, 6 months, 1:3-5 divisions, Americal hospitals ~half (MSMR); 85% Bataan, 50% man-made breeding, MALARIA DISCIPLINE (NAVMED); MacArthur and Cantlie quotes, 159/68 units, ~350/2,500, Circular 223 (21 Sep 1943), 500,000, DDT, sieve (PMVI); Java 120 tons, 1972 stone, 1968 medal, Mountbatten (ADB); Heysen, six-week trials, Aitape-Wewak, demobilisation (MJA). Cantlie "unfit to command" line is a paraphrase, not a quote. Word count 1,812 spoken (about 12 min plus 38 gaps, cards: about 13.5 min). EP 23 / hospital-ship teaser consistent. Chips: every film line has a chip; Malaria1944/Health films never stand on Pacific claims unchipped.
+
+## Unverifiable / open
+- 740 and 26 outside ADB; Walker (Clinical Problems of War) PDF not read.
+- Cantlie's commander is not shown to be Australian (line sits in the order section; narration says "a British account").
+- Backgrounds behind stat/timeline cards (_BGS) are untagged archive film; harmless but chip them if the build shows a place name.
+- MacArthur quote is Russell's memory printed in 1963; OCR "J" read as "I".

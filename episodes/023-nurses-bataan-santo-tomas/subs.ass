@@ -1,0 +1,369 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:02.23,Sub,,0,0,0,,{\fad(80,80)}February 23rd, 1945.
+Dialogue: 0,0:00:02.25,0:00:05.42,Sub,,0,0,0,,{\fad(80,80)}Los Baños, a prison camp on the island of Luzon, in
+Dialogue: 0,0:00:05.44,0:00:08.17,Sub,,0,0,0,,{\fad(80,80)}the Philippines, deep behind Japanese lines.
+Dialogue: 0,0:00:08.19,0:00:11.29,Sub,,0,0,0,,{\fad(80,80)}Around seven in the morning, American paratroopers
+Dialogue: 0,0:00:11.31,0:00:12.36,Sub,,0,0,0,,{\fad(80,80)}drop on the camp.
+Dialogue: 0,0:00:12.38,0:00:14.98,Sub,,0,0,0,,{\fad(80,80)}Navy nurse Margaret Nash hears gunfire and
+Dialogue: 0,0:00:15.00,0:00:17.98,Sub,,0,0,0,,{\fad(80,80)}explosions, and does not realize it is a rescue.
+Dialogue: 0,0:00:18.00,0:00:21.04,Sub,,0,0,0,,{\fad(80,80)}When she sees a paratrooper land, she runs to him
+Dialogue: 0,0:00:21.06,0:00:22.42,Sub,,0,0,0,,{\fad(80,80)}and asks one question.
+Dialogue: 0,0:00:22.44,0:00:23.73,Sub,,0,0,0,,{\fad(80,80)}Do you have any food?
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1338 0 l 1338 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ARCHIVAL · AFTERMATH, NOT THE PARATROOPER DROP · NO NURSES IDENTIFIED
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM OF THE LOS BAÑOS RESCUE, FEB 1945
+Dialogue: 0,0:00:25.65,0:00:28.76,Sub,,0,0,0,,{\fad(80,80)}Her chief nurse, Lieutenant Commander Laura Cobb,
+Dialogue: 0,0:00:28.78,0:00:32.08,Sub,,0,0,0,,{\fad(80,80)}tells two of the nurses to look after the camp's two
+Dialogue: 0,0:00:32.10,0:00:32.97,Sub,,0,0,0,,{\fad(80,80)}newborn girls.
+Dialogue: 0,0:00:32.99,0:00:35.40,Sub,,0,0,0,,{\fad(80,80)}Protect the babies with all your life.
+Dialogue: 0,0:00:35.42,0:00:38.20,Sub,,0,0,0,,{\fad(80,80)}The group travels to a beach two miles away.
+Dialogue: 0,0:00:38.22,0:00:41.27,Sub,,0,0,0,,{\fad(80,80)}There, Japanese gunners open fire, and Nash lies
+Dialogue: 0,0:00:41.29,0:00:44.46,Sub,,0,0,0,,{\fad(80,80)}down on the sand over the baby in her care, a girl
+Dialogue: 0,0:00:44.48,0:00:45.48,Sub,,0,0,0,,{\fad(80,80)}just 3 days old.
+Dialogue: 0,0:00:45.50,0:00:48.80,Sub,,0,0,0,,{\fad(80,80)}The National WWII Museum counts 77 American military
+Dialogue: 0,0:00:48.82,0:00:51.99,Sub,,0,0,0,,{\fad(80,80)}nurses taken prisoner in the Philippines, and says
+Dialogue: 0,0:00:52.01,0:00:53.33,Sub,,0,0,0,,{\fad(80,80)}that all 77 survived.
+Dialogue: 2,0:00:25.90,0:00:31.65,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1338 0 l 1338 132 l 0 132{\p0}
+Dialogue: 3,0:00:25.90,0:00:31.65,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:25.90,0:00:31.65,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ARCHIVAL · AFTERMATH, NOT THE PARATROOPER DROP · NO NURSES IDENTIFIED
+Dialogue: 3,0:00:25.90,0:00:31.65,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM OF THE LOS BAÑOS RESCUE, FEB 1945
+Dialogue: 0,0:01:18.58,0:01:19.90,Sub,,0,0,0,,{\fad(80,80)}December eighth, 1941.
+Dialogue: 0,0:01:19.92,0:01:23.07,Sub,,0,0,0,,{\fad(80,80)}Japanese bombers hit the American bases near Manila.
+Dialogue: 0,0:01:23.09,0:01:26.17,Sub,,0,0,0,,{\fad(80,80)}At the Navy hospital at Cañacao, the wounded arrive
+Dialogue: 0,0:01:26.19,0:01:26.96,Sub,,0,0,0,,{\fad(80,80)}within hours.
+Dialogue: 0,0:01:26.98,0:01:30.13,Sub,,0,0,0,,{\fad(80,80)}The hospital runs out of beds, then cots, then floor
+Dialogue: 0,0:01:30.15,0:01:32.93,Sub,,0,0,0,,{\fad(80,80)}space, and patients are laid out on the lawns.
+Dialogue: 0,0:01:32.95,0:01:35.85,Sub,,0,0,0,,{\fad(80,80)}When the raids come closer, nurses and orderlies
+Dialogue: 0,0:01:35.87,0:01:38.78,Sub,,0,0,0,,{\fad(80,80)}carry as many as they can down to the basements.
+Dialogue: 0,0:01:38.80,0:01:41.94,Sub,,0,0,0,,{\fad(80,80)}The next day, the staff moves the patients again, to
+Dialogue: 0,0:01:41.96,0:01:44.44,Sub,,0,0,0,,{\fad(80,80)}the Army's Sternberg Hospital, in Manila.
+Dialogue: 2,0:01:18.83,0:01:24.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1017 0 l 1017 132 l 0 132{\p0}
+Dialogue: 3,0:01:18.83,0:01:24.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:18.83,0:01:24.58,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1941-42
+Dialogue: 3,0:01:18.83,0:01:24.58,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}MANILA, 1945 NEWSREEL / ARMY FILM · ARCHIVAL
+Dialogue: 0,0:01:46.36,0:01:49.41,Sub,,0,0,0,,{\fad(80,80)}At Sternberg Hospital, First Lieutenant Josie Nesbit
+Dialogue: 0,0:01:49.43,0:01:50.95,Sub,,0,0,0,,{\fad(80,80)}is the acting chief nurse.
+Dialogue: 0,0:01:50.97,0:01:54.37,Sub,,0,0,0,,{\fad(80,80)}The Army has about 100 military nurses in the Manila area.
+Dialogue: 0,0:01:54.39,0:01:57.62,Sub,,0,0,0,,{\fad(80,80)}At the end of December, American troops give up Manila.
+Dialogue: 0,0:01:57.64,0:02:00.63,Sub,,0,0,0,,{\fad(80,80)}General Douglas MacArthur declares it an open city,
+Dialogue: 0,0:02:00.65,0:02:03.65,Sub,,0,0,0,,{\fad(80,80)}and the Army's history says he orders the nurses to
+Dialogue: 0,0:02:03.67,0:02:04.30,Sub,,0,0,0,,{\fad(80,80)}Corregidor.
+Dialogue: 0,0:02:04.32,0:02:07.37,Sub,,0,0,0,,{\fad(80,80)}The 11 Navy nurses never receive orders to evacuate.
+Dialogue: 0,0:02:07.39,0:02:10.26,Sub,,0,0,0,,{\fad(80,80)}They stay with their patients, and in January the
+Dialogue: 0,0:02:10.28,0:02:11.74,Sub,,0,0,0,,{\fad(80,80)}Japanese Army marches in.
+Dialogue: 2,0:01:46.61,0:01:52.36,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1017 0 l 1017 132 l 0 132{\p0}
+Dialogue: 3,0:01:46.61,0:01:52.36,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:46.61,0:01:52.36,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1941-42
+Dialogue: 3,0:01:46.61,0:01:52.36,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}MANILA, 1945 NEWSREEL / ARMY FILM · ARCHIVAL
+Dialogue: 0,0:02:17.06,0:02:20.55,Sub,,0,0,0,,{\fad(80,80)}From Corregidor, 45 American nurses go to the Bataan
+Dialogue: 0,0:02:20.57,0:02:23.39,Sub,,0,0,0,,{\fad(80,80)}Peninsula to open two emergency hospitals.
+Dialogue: 0,0:02:23.41,0:02:26.90,Sub,,0,0,0,,{\fad(80,80)}On Christmas Eve, 24 Army nurses and one Navy nurse,
+Dialogue: 0,0:02:26.92,0:02:29.94,Sub,,0,0,0,,{\fad(80,80)}Lieutenant Ann Bernatitus, reach Hospital No.
+Dialogue: 0,0:02:29.96,0:02:32.98,Sub,,0,0,0,,{\fad(80,80)}1, near Limay, along with 25 Filipino nurses.
+Dialogue: 0,0:02:33.00,0:02:36.22,Sub,,0,0,0,,{\fad(80,80)}Next day, 20 more Army nurses go to Hospital No.
+Dialogue: 0,0:02:36.24,0:02:37.43,Sub,,0,0,0,,{\fad(80,80)}2, near Lamao. No.
+Dialogue: 0,0:02:37.45,0:02:40.67,Sub,,0,0,0,,{\fad(80,80)}2 is mostly open air, spread over three acres of
+Dialogue: 0,0:02:40.69,0:02:42.70,Sub,,0,0,0,,{\fad(80,80)}jungle, under a roof of trees.
+Dialogue: 2,0:02:17.31,0:02:23.06,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:02:17.31,0:02:23.06,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:17.31,0:02:23.06,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BATAAN, NOT 1941-42
+Dialogue: 3,0:02:17.31,0:02:23.06,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:03:05.40,0:03:08.39,Sub,,0,0,0,,{\fad(80,80)}The counts for the end of March differ by source.
+Dialogue: 0,0:03:08.41,0:03:11.39,Sub,,0,0,0,,{\fad(80,80)}One Army summary says hospitals built for about a
+Dialogue: 0,0:03:11.41,0:03:14.09,Sub,,0,0,0,,{\fad(80,80)}thousand patients held more than 5,000 each.
+Dialogue: 0,0:03:14.11,0:03:17.10,Sub,,0,0,0,,{\fad(80,80)}Parameters says 7,000 patients in all, plus 4,000
+Dialogue: 0,0:03:17.12,0:03:19.00,Sub,,0,0,0,,{\fad(80,80)}more in a provisional hospital.
+Dialogue: 0,0:03:19.02,0:03:21.39,Sub,,0,0,0,,{\fad(80,80)}Supplies shrink while the numbers rise.
+Dialogue: 0,0:03:21.41,0:03:24.52,Sub,,0,0,0,,{\fad(80,80)}Malaria and dysentery spread among patients who are
+Dialogue: 0,0:03:24.54,0:03:25.32,Sub,,0,0,0,,{\fad(80,80)}already weak.
+Dialogue: 2,0:03:05.65,0:03:11.40,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:03:05.65,0:03:11.40,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:05.65,0:03:11.40,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:03:05.65,0:03:11.40,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:03:27.24,0:03:29.79,Sub,,0,0,0,,{\fad(80,80)}On March thirtieth, Parameters says, Japanese
+Dialogue: 0,0:03:29.81,0:03:31.45,Sub,,0,0,0,,{\fad(80,80)}aircraft bomb Hospital No. 1.
+Dialogue: 0,0:03:31.47,0:03:34.19,Sub,,0,0,0,,{\fad(80,80)}The Army's summary dates it March 29th, and says
+Dialogue: 0,0:03:34.21,0:03:37.17,Sub,,0,0,0,,{\fad(80,80)}more than a hundred patients were killed or wounded.
+Dialogue: 0,0:03:37.19,0:03:39.40,Sub,,0,0,0,,{\fad(80,80)}Japan later claimed it was an accident.
+Dialogue: 0,0:03:39.42,0:03:40.54,Sub,,0,0,0,,{\fad(80,80)}The nurses carry on.
+Dialogue: 2,0:03:27.49,0:03:33.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:03:27.49,0:03:33.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:27.49,0:03:33.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:03:27.49,0:03:33.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:03:42.46,0:03:45.31,Sub,,0,0,0,,{\fad(80,80)}As Bataan collapses, Parameters says, an officer
+Dialogue: 0,0:03:45.33,0:03:48.42,Sub,,0,0,0,,{\fad(80,80)}tells Josie Nesbit that only the American nurses are
+Dialogue: 0,0:03:48.44,0:03:50.57,Sub,,0,0,0,,{\fad(80,80)}being evacuated from Hospital No. 1.
+Dialogue: 0,0:03:50.59,0:03:53.50,Sub,,0,0,0,,{\fad(80,80)}She answers that if the Filipino nurses stay, she
+Dialogue: 0,0:03:53.52,0:03:54.10,Sub,,0,0,0,,{\fad(80,80)}stays too.
+Dialogue: 0,0:03:54.12,0:03:56.85,Sub,,0,0,0,,{\fad(80,80)}In the end, American and Filipino nurses leave
+Dialogue: 0,0:03:56.87,0:03:58.76,Sub,,0,0,0,,{\fad(80,80)}together, on a bus to Mariveles.
+Dialogue: 2,0:03:42.71,0:03:48.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:03:42.71,0:03:48.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:42.71,0:03:48.46,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:03:42.71,0:03:48.46,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:04:04.16,0:04:07.06,Sub,,0,0,0,,{\fad(80,80)}Just before Bataan falls, around April ninth, the
+Dialogue: 0,0:04:07.08,0:04:10.28,Sub,,0,0,0,,{\fad(80,80)}nurses are moved to the island fortress of Corregidor.
+Dialogue: 0,0:04:10.30,0:04:12.73,Sub,,0,0,0,,{\fad(80,80)}Its hospital is a tunnel, Malinta Tunnel.
+Dialogue: 0,0:04:12.75,0:04:16.01,Sub,,0,0,0,,{\fad(80,80)}It starts at five hundred beds and grows to a thousand.
+Dialogue: 0,0:04:16.03,0:04:19.11,Sub,,0,0,0,,{\fad(80,80)}Bombs send shock waves through the rock and fill the
+Dialogue: 0,0:04:19.13,0:04:19.94,Sub,,0,0,0,,{\fad(80,80)}air with dust.
+Dialogue: 0,0:04:19.96,0:04:23.34,Sub,,0,0,0,,{\fad(80,80)}One nurse the Army quotes calls the place pretty ghastly.
+Dialogue: 0,0:04:23.36,0:04:26.32,Sub,,0,0,0,,{\fad(80,80)}The nurses never know when the lights will go out.
+Dialogue: 2,0:04:04.41,0:04:10.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:04:04.41,0:04:10.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:04.41,0:04:10.16,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:04:04.41,0:04:10.16,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:04:28.24,0:04:31.10,Sub,,0,0,0,,{\fad(80,80)}April 29th is the Japanese emperor's birthday, and
+Dialogue: 0,0:04:31.12,0:04:33.80,Sub,,0,0,0,,{\fad(80,80)}Morton's official Army history says the air and
+Dialogue: 0,0:04:33.82,0:04:36.68,Sub,,0,0,0,,{\fad(80,80)}artillery attacks on Corregidor reach their height
+Dialogue: 0,0:04:36.70,0:04:37.19,Sub,,0,0,0,,{\fad(80,80)}that day.
+Dialogue: 0,0:04:37.21,0:04:39.90,Sub,,0,0,0,,{\fad(80,80)}That evening, 20 nurses are told to be ready to
+Dialogue: 0,0:04:39.92,0:04:41.11,Sub,,0,0,0,,{\fad(80,80)}leave by nine-thirty.
+Dialogue: 0,0:04:41.13,0:04:44.04,Sub,,0,0,0,,{\fad(80,80)}Parameters says two PBY flying boats take off, each
+Dialogue: 0,0:04:44.06,0:04:46.80,Sub,,0,0,0,,{\fad(80,80)}carrying 10 nurses and fifteen other passengers.
+Dialogue: 2,0:04:28.49,0:04:34.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:04:28.49,0:04:34.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:28.49,0:04:34.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE PBYS, NOT CORREGIDOR
+Dialogue: 3,0:04:28.49,0:04:34.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS, JUNE 1942 · U.S. NAVY · ARCHIVAL
+Dialogue: 0,0:04:48.72,0:04:51.73,Sub,,0,0,0,,{\fad(80,80)}Morton adds that, the same night, two Navy PBYs flew
+Dialogue: 0,0:04:51.75,0:04:54.30,Sub,,0,0,0,,{\fad(80,80)}in from Australia with some medicine and 740
+Dialogue: 0,0:04:54.32,0:04:55.29,Sub,,0,0,0,,{\fad(80,80)}mechanical fuses.
+Dialogue: 0,0:04:55.31,0:04:58.14,Sub,,0,0,0,,{\fad(80,80)}An empty gesture, he writes, for a garrison under
+Dialogue: 0,0:04:58.16,0:05:00.24,Sub,,0,0,0,,{\fad(80,80)}the heaviest bombardment of the war.
+Dialogue: 2,0:04:48.97,0:04:54.72,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:04:48.97,0:04:54.72,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:48.97,0:04:54.72,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:04:48.97,0:04:54.72,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:05:17.78,0:05:20.85,Sub,,0,0,0,,{\fad(80,80)}Four days later, on May third, the submarine USS
+Dialogue: 0,0:05:20.87,0:05:24.06,Sub,,0,0,0,,{\fad(80,80)}Spearfish stops outside the mine channel for about
+Dialogue: 0,0:05:24.08,0:05:24.57,Sub,,0,0,0,,{\fad(80,80)}an hour.
+Dialogue: 0,0:05:24.59,0:05:27.79,Sub,,0,0,0,,{\fad(80,80)}Morton says it takes 25 passengers, all that could
+Dialogue: 0,0:05:27.81,0:05:28.69,Sub,,0,0,0,,{\fad(80,80)}be crowded in.
+Dialogue: 0,0:05:28.71,0:05:31.96,Sub,,0,0,0,,{\fad(80,80)}A passenger's own account, published in 1950, lists
+Dialogue: 0,0:05:31.98,0:05:35.43,Sub,,0,0,0,,{\fad(80,80)}11 Army nurses, one Navy nurse and one civilian woman.
+Dialogue: 0,0:05:35.45,0:05:37.11,Sub,,0,0,0,,{\fad(80,80)}The Army histories differ:
+Dialogue: 0,0:05:37.13,0:05:40.32,Sub,,0,0,0,,{\fad(80,80)}ten Army nurses, 11 Army nurses, or about thirteen
+Dialogue: 0,0:05:40.34,0:05:41.22,Sub,,0,0,0,,{\fad(80,80)}nurses in all.
+Dialogue: 0,0:05:41.24,0:05:43.34,Sub,,0,0,0,,{\fad(80,80)}The Navy nurse is Ann Bernatitus.
+Dialogue: 2,0:05:18.03,0:05:23.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:05:18.03,0:05:23.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:18.03,0:05:23.78,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:05:18.03,0:05:23.78,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:05:45.26,0:05:47.17,Sub,,0,0,0,,{\fad(80,80)}That passenger, Captain T. C.
+Dialogue: 0,0:05:47.19,0:05:50.64,Sub,,0,0,0,,{\fad(80,80)}Parker, writes that the Spearfish had to dive almost
+Dialogue: 0,0:05:50.66,0:05:53.70,Sub,,0,0,0,,{\fad(80,80)}at once, to evade Japanese patrol vessels, and
+Dialogue: 0,0:05:53.72,0:05:55.44,Sub,,0,0,0,,{\fad(80,80)}stayed under for 22 hours.
+Dialogue: 0,0:05:55.46,0:05:58.64,Sub,,0,0,0,,{\fad(80,80)}The crew greeted the women with hot coffee and a
+Dialogue: 0,0:05:58.66,0:06:00.50,Sub,,0,0,0,,{\fad(80,80)}single-layer chocolate cake.
+Dialogue: 0,0:06:00.52,0:06:03.70,Sub,,0,0,0,,{\fad(80,80)}The voyage took 17 days and covered 3,000 miles.
+Dialogue: 2,0:05:45.51,0:05:51.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:05:45.51,0:05:51.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:45.51,0:05:51.26,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:05:45.51,0:05:51.26,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:06:29.08,0:06:32.03,Sub,,0,0,0,,{\fad(80,80)}In July, the Army nurses are taken to Santo Tomas, a
+Dialogue: 0,0:06:32.05,0:06:34.43,Sub,,0,0,0,,{\fad(80,80)}university campus in Manila turned into an
+Dialogue: 0,0:06:34.45,0:06:35.34,Sub,,0,0,0,,{\fad(80,80)}internment camp.
+Dialogue: 0,0:06:35.36,0:06:38.02,Sub,,0,0,0,,{\fad(80,80)}The 11 Navy nurses have been there since March.
+Dialogue: 0,0:06:38.04,0:06:40.82,Sub,,0,0,0,,{\fad(80,80)}The Japanese classed the nurses as civilians, the
+Dialogue: 0,0:06:40.84,0:06:43.67,Sub,,0,0,0,,{\fad(80,80)}Navy history says, and the Parameters article says
+Dialogue: 0,0:06:43.69,0:06:44.87,Sub,,0,0,0,,{\fad(80,80)}as Red Cross workers.
+Dialogue: 0,0:06:44.89,0:06:47.61,Sub,,0,0,0,,{\fad(80,80)}That put them in an internment camp instead of a
+Dialogue: 0,0:06:47.63,0:06:48.53,Sub,,0,0,0,,{\fad(80,80)}military prison.
+Dialogue: 0,0:06:48.55,0:06:51.38,Sub,,0,0,0,,{\fad(80,80)}The Navy history quotes two historians who say the
+Dialogue: 0,0:06:51.40,0:06:54.29,Sub,,0,0,0,,{\fad(80,80)}nurses were, at least at first, more fortunate than
+Dialogue: 0,0:06:54.31,0:06:55.32,Sub,,0,0,0,,{\fad(80,80)}military captives.
+Dialogue: 2,0:06:29.33,0:06:35.08,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:06:29.33,0:06:35.08,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:29.33,0:06:35.08,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE NURSES' ROUTINE
+Dialogue: 3,0:06:29.33,0:06:35.08,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SANTO TOMAS / MANILA, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:06:57.24,0:07:00.22,Sub,,0,0,0,,{\fad(80,80)}Their senior nurse is Captain Maude Davison, 57 at
+Dialogue: 0,0:07:00.24,0:07:02.86,Sub,,0,0,0,,{\fad(80,80)}capture, with decades of service behind her,
+Dialogue: 0,0:07:02.88,0:07:04.31,Sub,,0,0,0,,{\fad(80,80)}including World War One.
+Dialogue: 0,0:07:04.33,0:07:07.25,Sub,,0,0,0,,{\fad(80,80)}Second in command is Lieutenant Josie Nesbit, 47.
+Dialogue: 0,0:07:07.27,0:07:10.25,Sub,,0,0,0,,{\fad(80,80)}The National WWII Museum says the Army Nurse Corps
+Dialogue: 0,0:07:10.27,0:07:13.67,Sub,,0,0,0,,{\fad(80,80)}leadership is largely credited with the group's survival.
+Dialogue: 0,0:07:13.69,0:07:16.80,Sub,,0,0,0,,{\fad(80,80)}The nurses keep a regular schedule, four-hour shifts
+Dialogue: 0,0:07:16.82,0:07:19.80,Sub,,0,0,0,,{\fad(80,80)}every day, which the museum says gave them purpose
+Dialogue: 0,0:07:19.82,0:07:21.24,Sub,,0,0,0,,{\fad(80,80)}and a reason to survive.
+Dialogue: 2,0:06:57.49,0:07:03.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:06:57.49,0:07:03.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:57.49,0:07:03.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE NURSES' ROUTINE
+Dialogue: 3,0:06:57.49,0:07:03.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SANTO TOMAS / MANILA, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:07:23.16,0:07:24.50,Sub,,0,0,0,,{\fad(80,80)}An internee doctor, Dr.
+Dialogue: 0,0:07:24.52,0:07:27.41,Sub,,0,0,0,,{\fad(80,80)}Charles Leach, and a group of interned nurses had
+Dialogue: 0,0:07:27.43,0:07:30.43,Sub,,0,0,0,,{\fad(80,80)}set up a makeshift hospital at Santo Tomas, and the
+Dialogue: 0,0:07:30.45,0:07:31.74,Sub,,0,0,0,,{\fad(80,80)}Navy nurses joined it.
+Dialogue: 0,0:07:31.76,0:07:34.58,Sub,,0,0,0,,{\fad(80,80)}In an overcrowded camp, disease spreads quickly.
+Dialogue: 0,0:07:34.60,0:07:37.31,Sub,,0,0,0,,{\fad(80,80)}The Navy history says that in one short period
+Dialogue: 0,0:07:37.33,0:07:40.34,Sub,,0,0,0,,{\fad(80,80)}nearly every child in camp caught measles, whooping
+Dialogue: 0,0:07:40.36,0:07:41.23,Sub,,0,0,0,,{\fad(80,80)}cough, or both.
+Dialogue: 0,0:07:41.25,0:07:44.25,Sub,,0,0,0,,{\fad(80,80)}The museum says the nurses also ran a public health
+Dialogue: 0,0:07:44.27,0:07:46.80,Sub,,0,0,0,,{\fad(80,80)}campaign in the most unsanitary conditions.
+Dialogue: 2,0:07:23.41,0:07:29.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:07:23.41,0:07:29.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:23.41,0:07:29.16,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE NURSES' ROUTINE
+Dialogue: 3,0:07:23.41,0:07:29.16,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SANTO TOMAS / MANILA, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:07:48.72,0:07:52.13,Sub,,0,0,0,,{\fad(80,80)}In May 1943, the Japanese move part of the camp to
+Dialogue: 0,0:07:52.15,0:07:53.84,Sub,,0,0,0,,{\fad(80,80)}Los Baños, 40 miles away.
+Dialogue: 0,0:07:53.86,0:07:57.48,Sub,,0,0,0,,{\fad(80,80)}Laura Cobb and her ten Navy nurses go with Dr. Leach.
+Dialogue: 0,0:07:57.50,0:08:00.91,Sub,,0,0,0,,{\fad(80,80)}There, with other internees, they fit out a 25-bed
+Dialogue: 0,0:08:00.93,0:08:01.59,Sub,,0,0,0,,{\fad(80,80)}infirmary.
+Dialogue: 0,0:08:01.61,0:08:03.58,Sub,,0,0,0,,{\fad(80,80)}Roofing sheets become basins.
+Dialogue: 0,0:08:03.60,0:08:04.95,Sub,,0,0,0,,{\fad(80,80)}Cans become bedpans.
+Dialogue: 0,0:08:04.97,0:08:08.45,Sub,,0,0,0,,{\fad(80,80)}The Navy history says they distilled medicines from
+Dialogue: 0,0:08:08.47,0:08:11.81,Sub,,0,0,0,,{\fad(80,80)}herbs, flowers and roots on the grounds, and even
+Dialogue: 0,0:08:11.83,0:08:15.10,Sub,,0,0,0,,{\fad(80,80)}made a cough remedy from onions and fruit sugar.
+Dialogue: 2,0:07:48.97,0:07:54.72,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:07:48.97,0:07:54.72,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:48.97,0:07:54.72,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE NURSES' ROUTINE
+Dialogue: 3,0:07:48.97,0:07:54.72,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SANTO TOMAS / MANILA, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:08:17.02,0:08:19.82,Sub,,0,0,0,,{\fad(80,80)}By 1944, people at Los Baños are starving.
+Dialogue: 0,0:08:19.84,0:08:23.30,Sub,,0,0,0,,{\fad(80,80)}By 1945, the ration is 500 grams of low-grade rice a
+Dialogue: 0,0:08:23.32,0:08:25.11,Sub,,0,0,0,,{\fad(80,80)}day, the Navy history says.
+Dialogue: 0,0:08:25.13,0:08:26.99,Sub,,0,0,0,,{\fad(80,80)}The nurses are starving too.
+Dialogue: 0,0:08:27.01,0:08:29.80,Sub,,0,0,0,,{\fad(80,80)}They keep working, right up to the rescue.
+Dialogue: 0,0:08:29.82,0:08:33.16,Sub,,0,0,0,,{\fad(80,80)}A historian the Navy cites says women in captivity
+Dialogue: 0,0:08:33.18,0:08:36.24,Sub,,0,0,0,,{\fad(80,80)}used work to keep themselves and others alive.
+Dialogue: 2,0:08:17.27,0:08:23.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 974 0 l 974 132 l 0 132{\p0}
+Dialogue: 3,0:08:17.27,0:08:23.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:17.27,0:08:23.02,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE NURSES' ROUTINE
+Dialogue: 3,0:08:17.27,0:08:23.02,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}SANTO TOMAS / MANILA, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:08:41.86,0:08:43.10,Sub,,0,0,0,,{\fad(80,80)}February third, 1945.
+Dialogue: 0,0:08:43.12,0:08:45.25,Sub,,0,0,0,,{\fad(80,80)}The Parameters article says the U.S.
+Dialogue: 0,0:08:45.27,0:08:48.00,Sub,,0,0,0,,{\fad(80,80)}Eighth Cavalry Regiment enters Santo Tomas and
+Dialogue: 0,0:08:48.02,0:08:50.09,Sub,,0,0,0,,{\fad(80,80)}liberates the prisoners held there.
+Dialogue: 0,0:08:50.11,0:08:52.84,Sub,,0,0,0,,{\fad(80,80)}Nine days later, on February twelfth, the Army
+Dialogue: 0,0:08:52.86,0:08:55.77,Sub,,0,0,0,,{\fad(80,80)}nurses, in new uniforms to replace their worn-out
+Dialogue: 0,0:08:55.79,0:08:59.12,Sub,,0,0,0,,{\fad(80,80)}clothes, climb into trucks to leave Manila, headed home.
+Dialogue: 2,0:08:42.11,0:08:47.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1017 0 l 1017 132 l 0 132{\p0}
+Dialogue: 3,0:08:42.11,0:08:47.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:42.11,0:08:47.86,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1941-42
+Dialogue: 3,0:08:42.11,0:08:47.86,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}MANILA, 1945 NEWSREEL / ARMY FILM · ARCHIVAL
+Dialogue: 0,0:09:01.04,0:09:03.46,Sub,,0,0,0,,{\fad(80,80)}Los Baños is still behind enemy lines.
+Dialogue: 0,0:09:03.48,0:09:06.87,Sub,,0,0,0,,{\fad(80,80)}About three weeks later comes the raid we began with.
+Dialogue: 0,0:09:06.89,0:09:09.90,Sub,,0,0,0,,{\fad(80,80)}The Navy history says paratroopers, an infantry
+Dialogue: 0,0:09:09.92,0:09:13.12,Sub,,0,0,0,,{\fad(80,80)}battalion and Filipino guerrillas free about 2,100
+Dialogue: 0,0:09:13.14,0:09:16.20,Sub,,0,0,0,,{\fad(80,80)}prisoners, and 54 amphibious tractors carry them
+Dialogue: 0,0:09:16.22,0:09:17.11,Sub,,0,0,0,,{\fad(80,80)}toward safety.
+Dialogue: 0,0:09:17.13,0:09:20.13,Sub,,0,0,0,,{\fad(80,80)}The nurses stay at their posts, even treating a
+Dialogue: 0,0:09:20.15,0:09:22.96,Sub,,0,0,0,,{\fad(80,80)}wounded paratrooper, until it is time to go.
+Dialogue: 2,0:09:01.29,0:09:07.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1338 0 l 1338 132 l 0 132{\p0}
+Dialogue: 3,0:09:01.29,0:09:07.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:01.29,0:09:07.04,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ARCHIVAL · AFTERMATH, NOT THE PARATROOPER DROP · NO NURSES IDENTIFIED
+Dialogue: 3,0:09:01.29,0:09:07.04,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM OF THE LOS BAÑOS RESCUE, FEB 1945
+Dialogue: 0,0:09:24.88,0:09:27.71,Sub,,0,0,0,,{\fad(80,80)}On Nash's tractor, confusion sends the vehicle off
+Dialogue: 0,0:09:27.73,0:09:29.30,Sub,,0,0,0,,{\fad(80,80)}before the doors are closed.
+Dialogue: 0,0:09:29.32,0:09:30.21,Sub,,0,0,0,,{\fad(80,80)}Water rushes in.
+Dialogue: 0,0:09:30.23,0:09:33.00,Sub,,0,0,0,,{\fad(80,80)}We held the babies over our heads, she remembers,
+Dialogue: 0,0:09:33.02,0:09:35.91,Sub,,0,0,0,,{\fad(80,80)}wondering after all this if we were going to drown.
+Dialogue: 0,0:09:35.93,0:09:38.24,Sub,,0,0,0,,{\fad(80,80)}Someone gets the doors shut just in time.
+Dialogue: 0,0:09:38.26,0:09:41.32,Sub,,0,0,0,,{\fad(80,80)}Within an hour or so, the tractors outrun the gunfire.
+Dialogue: 2,0:09:25.13,0:09:30.88,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1338 0 l 1338 132 l 0 132{\p0}
+Dialogue: 3,0:09:25.13,0:09:30.88,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:25.13,0:09:30.88,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ARCHIVAL · AFTERMATH, NOT THE PARATROOPER DROP · NO NURSES IDENTIFIED
+Dialogue: 3,0:09:25.13,0:09:30.88,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM OF THE LOS BAÑOS RESCUE, FEB 1945
+Dialogue: 0,0:09:43.24,0:09:43.86,Sub,,0,0,0,,{\fad(80,80)}At the U.S.
+Dialogue: 0,0:09:43.88,0:09:46.70,Sub,,0,0,0,,{\fad(80,80)}Army camp, a doctor tells Nash the baby will need
+Dialogue: 0,0:09:46.72,0:09:47.34,Sub,,0,0,0,,{\fad(80,80)}penicillin.
+Dialogue: 0,0:09:47.36,0:09:48.61,Sub,,0,0,0,,{\fad(80,80)}What's that, she asks.
+Dialogue: 0,0:09:48.63,0:09:51.57,Sub,,0,0,0,,{\fad(80,80)}In prison, she had missed the news of the new drug.
+Dialogue: 0,0:09:51.59,0:09:54.29,Sub,,0,0,0,,{\fad(80,80)}Then she eats a bit of lunch, her first meal in
+Dialogue: 0,0:09:54.31,0:09:57.25,Sub,,0,0,0,,{\fad(80,80)}months, and joins the other Navy nurses for 10 days
+Dialogue: 0,0:09:57.27,0:10:00.09,Sub,,0,0,0,,{\fad(80,80)}of tending wounded soldiers from the battle still
+Dialogue: 0,0:10:00.11,0:10:00.90,Sub,,0,0,0,,{\fad(80,80)}raging nearby.
+Dialogue: 2,0:09:43.49,0:09:49.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1338 0 l 1338 132 l 0 132{\p0}
+Dialogue: 3,0:09:43.49,0:09:49.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:43.49,0:09:49.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ARCHIVAL · AFTERMATH, NOT THE PARATROOPER DROP · NO NURSES IDENTIFIED
+Dialogue: 3,0:09:43.49,0:09:49.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM OF THE LOS BAÑOS RESCUE, FEB 1945
+Dialogue: 0,0:10:24.24,0:10:24.65,Sub,,0,0,0,,{\fad(80,80)}So how?
+Dialogue: 0,0:10:24.67,0:10:26.30,Sub,,0,0,0,,{\fad(80,80)}No source gives one answer.
+Dialogue: 0,0:10:26.32,0:10:28.75,Sub,,0,0,0,,{\fad(80,80)}But the sources name things that helped.
+Dialogue: 0,0:10:28.77,0:10:31.68,Sub,,0,0,0,,{\fad(80,80)}The Japanese classed the nurses as civilians, so
+Dialogue: 0,0:10:31.70,0:10:33.52,Sub,,0,0,0,,{\fad(80,80)}they went to internment camps.
+Dialogue: 0,0:10:33.54,0:10:36.21,Sub,,0,0,0,,{\fad(80,80)}The museum credits their leaders, and a work
+Dialogue: 0,0:10:36.23,0:10:38.53,Sub,,0,0,0,,{\fad(80,80)}schedule that gave the days a purpose.
+Dialogue: 0,0:10:38.55,0:10:41.53,Sub,,0,0,0,,{\fad(80,80)}And the Navy history's historian says work itself
+Dialogue: 0,0:10:41.55,0:10:43.79,Sub,,0,0,0,,{\fad(80,80)}helped women in captivity stay alive.
+Dialogue: 0,0:10:43.81,0:10:45.87,Sub,,0,0,0,,{\fad(80,80)}None of these is proof of a cause.
+Dialogue: 2,0:10:24.49,0:10:30.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1060 0 l 1060 132 l 0 132{\p0}
+Dialogue: 3,0:10:24.49,0:10:30.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:24.49,0:10:30.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NARA DESCRIPTION OF THE FILM
+Dialogue: 3,0:10:24.49,0:10:30.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · EX-POW NURSES, HONOLULU, 1945
+Dialogue: 0,0:10:47.79,0:10:50.72,Sub,,0,0,0,,{\fad(80,80)}The Navy nurses flew into San Francisco on March
+Dialogue: 0,0:10:50.74,0:10:51.46,Sub,,0,0,0,,{\fad(80,80)}tenth, 1945.
+Dialogue: 0,0:10:51.48,0:10:54.53,Sub,,0,0,0,,{\fad(80,80)}Margaret Nash says the tables held all the food in
+Dialogue: 0,0:10:54.55,0:10:56.74,Sub,,0,0,0,,{\fad(80,80)}the world, but she could not eat it.
+Dialogue: 0,0:10:56.76,0:10:59.69,Sub,,0,0,0,,{\fad(80,80)}She was swollen with beriberi, and doctors found
+Dialogue: 0,0:10:59.71,0:11:00.49,Sub,,0,0,0,,{\fad(80,80)}tuberculosis.
+Dialogue: 0,0:11:00.51,0:11:02.27,Sub,,0,0,0,,{\fad(80,80)}It took her years to recover.
+Dialogue: 2,0:10:48.04,0:10:53.79,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1060 0 l 1060 132 l 0 132{\p0}
+Dialogue: 3,0:10:48.04,0:10:53.79,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:48.04,0:10:53.79,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NARA DESCRIPTION OF THE FILM · ARCHIVAL
+Dialogue: 3,0:10:48.04,0:10:53.79,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · EX-POW NURSES, HONOLULU, 1945
+Dialogue: 0,0:11:04.19,0:11:06.95,Sub,,0,0,0,,{\fad(80,80)}The museum says that after liberation the nurses got
+Dialogue: 0,0:11:06.97,0:11:09.73,Sub,,0,0,0,,{\fad(80,80)}little recognition as military prisoners of war, and
+Dialogue: 0,0:11:09.75,0:11:12.09,Sub,,0,0,0,,{\fad(80,80)}that most of them said they had done nothing
+Dialogue: 0,0:11:12.11,0:11:12.84,Sub,,0,0,0,,{\fad(80,80)}extraordinary.
+Dialogue: 0,0:11:12.86,0:11:15.35,Sub,,0,0,0,,{\fad(80,80)}I don't consider myself a hero, said Lieutenant
+Dialogue: 0,0:11:15.37,0:11:16.58,Sub,,0,0,0,,{\fad(80,80)}Colonel Madeline Ullom.
+Dialogue: 0,0:11:16.60,0:11:17.33,Sub,,0,0,0,,{\fad(80,80)}None of us do.
+Dialogue: 0,0:11:17.35,0:11:19.90,Sub,,0,0,0,,{\fad(80,80)}Maude Davison received the Distinguished Service
+Dialogue: 0,0:11:19.92,0:11:22.41,Sub,,0,0,0,,{\fad(80,80)}Medal in two thousand and one, after her death.
+Dialogue: 2,0:11:04.44,0:11:10.19,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1060 0 l 1060 132 l 0 132{\p0}
+Dialogue: 3,0:11:04.44,0:11:10.19,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:04.44,0:11:10.19,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NARA DESCRIPTION OF THE FILM · ARCHIVAL
+Dialogue: 3,0:11:04.44,0:11:10.19,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · EX-POW NURSES, HONOLULU, 1945
+Dialogue: 0,0:11:24.33,0:11:27.71,Sub,,0,0,0,,{\fad(80,80)}Ann Bernatitus, who got out by submarine, was back
+Dialogue: 0,0:11:27.73,0:11:31.24,Sub,,0,0,0,,{\fad(80,80)}in the Pacific in 1945, aboard the hospital ship USS
+Dialogue: 0,0:11:31.26,0:11:34.57,Sub,,0,0,0,,{\fad(80,80)}Relief, as chief of its nursing service, and took
+Dialogue: 0,0:11:34.59,0:11:36.54,Sub,,0,0,0,,{\fad(80,80)}part in the Okinawa invasion.
+Dialogue: 0,0:11:36.56,0:11:38.85,Sub,,0,0,0,,{\fad(80,80)}She served in the Navy until 1959.
+Dialogue: 2,0:11:24.58,0:11:30.33,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:11:24.58,0:11:30.33,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:24.58,0:11:30.33,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE USS RELIEF
+Dialogue: 3,0:11:24.58,0:11:30.33,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS, JUNE 1942 · U.S. NAVY · ARCHIVAL
+Dialogue: 0,0:11:40.77,0:11:41.64,Sub,,0,0,0,,{\fad(80,80)}One more name.
+Dialogue: 0,0:11:41.66,0:11:44.74,Sub,,0,0,0,,{\fad(80,80)}Helen Hennessey, an Army nurse, served on Bataan,
+Dialogue: 0,0:11:44.76,0:11:48.29,Sub,,0,0,0,,{\fad(80,80)}was captured on Corregidor, and was held at Santo Tomas.
+Dialogue: 0,0:11:48.31,0:11:51.39,Sub,,0,0,0,,{\fad(80,80)}She stayed in uniform, trained as a flight nurse,
+Dialogue: 0,0:11:51.41,0:11:54.36,Sub,,0,0,0,,{\fad(80,80)}and flew in Japan in the late nineteen forties.
+Dialogue: 0,0:11:54.38,0:11:57.40,Sub,,0,0,0,,{\fad(80,80)}When she retired, on January 31st, 1967, the Air
+Dialogue: 0,0:11:57.42,0:12:00.19,Sub,,0,0,0,,{\fad(80,80)}Force Medical Service says, she was the last
+Dialogue: 0,0:12:00.21,0:12:03.29,Sub,,0,0,0,,{\fad(80,80)}active-duty Air Force nurse who had served at the
+Dialogue: 0,0:12:03.31,0:12:04.37,Sub,,0,0,0,,{\fad(80,80)}Battle of Bataan.
+Dialogue: 2,0:11:41.02,0:11:46.77,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1060 0 l 1060 132 l 0 132{\p0}
+Dialogue: 3,0:11:41.02,0:11:46.77,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:41.02,0:11:46.77,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}NARA DESCRIPTION OF THE FILM · ARCHIVAL
+Dialogue: 3,0:11:41.02,0:11:46.77,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · EX-POW NURSES, HONOLULU, 1945
+Dialogue: 0,0:12:06.29,0:12:07.98,Sub,,0,0,0,,{\fad(80,80)}Next time on KEPT ALIVE:
+Dialogue: 0,0:12:08.00,0:12:11.11,Sub,,0,0,0,,{\fad(80,80)}the Navy's answer at sea, the hospital ship.
+Dialogue: 2,0:12:06.54,0:12:11.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:12:06.54,0:12:11.53,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:06.54,0:12:11.53,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT 1942
+Dialogue: 3,0:12:06.54,0:12:11.53,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}CORREGIDOR / MANILA BAY, 1945 FILM · ARCHIVAL
+Dialogue: 0,0:12:13.03,0:12:14.49,Sub,,0,0,0,,{\fad(80,80)}This has been KEPT ALIVE:
+Dialogue: 0,0:12:14.51,0:12:16.81,Sub,,0,0,0,,{\fad(80,80)}more stories from Army medical history.
+Dialogue: 2,0:12:13.28,0:12:17.23,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1338 0 l 1338 132 l 0 132{\p0}
+Dialogue: 3,0:12:13.28,0:12:17.23,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:13.28,0:12:17.23,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ARCHIVAL · AFTERMATH, NOT THE PARATROOPER DROP · NO NURSES IDENTIFIED
+Dialogue: 3,0:12:13.28,0:12:17.23,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES FILM OF THE LOS BAÑOS RESCUE, FEB 1945
+Dialogue: 5,0:12:21.10,0:12:25.30,Credit,,0,0,0,,{\fad(400,0)}Archival film (public domain, U.S. National Archives / U.S. Navy / U.S. Army Air Forces / United News via the Internet Archive): see description. Footage is illustrative and marked on screen; only the Los Baños film shows the 1945 rescue itself. Sources of facts: Naval History and Heritage Command; National WWII Museum; U.S. Army Center of Military History; Manning, Parameters (1992); Morton, The Fall of the Philippines; Air Force Medical Service History Office.\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel

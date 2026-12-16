@@ -1,0 +1,107 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/s034-kelly-night-penicillin-dustoff-name-nurses-trailer/shorts/s2.mp4",
+ "type": "short",
+ "duration": 34.97,
+ "size": "1080x1920",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "text: 89% of frames show >= 3 separate text blocks (title + subtitle + caption stacked?) - keep ONE caption line, never the same words twice"
+ ],
+ "checks": {
+  "format": {
+   "size": "1080x1920",
+   "duration": 34.97,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 34.93,
+   "lufs": -14.2,
+   "true_peak": -1.5,
+   "lra": 3.1,
+   "rms_db": {
+    "1": -18.415034,
+    "2": -18.41502,
+    "all": -18.415027
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 120.3,
+   "limit_hz": 180,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -14.2,
+   "speech": -13.7,
+   "pauses": -41.5,
+   "voice_over_background_db": 25.8,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "2fps",
+   "frames": 70,
+   "gop_s": 8.33,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 629,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 77.8,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 11.03,
+   "change_0_to_3s": 11.31,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 35,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.057,
+   "repeat_share_sampled": 0.057,
+   "top_visual": 0.086,
+   "status": "PASS"
+  },
+  "picture": {
+   "picture_share": 0.615,
+   "moving_block_share": 0.583,
+   "hard_edges_rows": [
+    380,
+    1560
+   ],
+   "hard_edges_cols": [],
+   "rows_profile": "......+#################..+...",
+   "status": "PASS"
+  },
+  "text": {
+   "frames": 70,
+   "median_blocks": 3.0,
+   "max_blocks": 5,
+   "share_frames_ge3": 0.886,
+   "method": "heuristic (no OCR)",
+   "status": "WARN"
+  },
+  "thumbnail": {
+   "skipped": "Short",
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/s034-kelly-night-penicillin-dustoff-name-nurses-trailer/s2.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/s034-kelly-night-penicillin-dustoff-name-nurses-trailer/s2.qa.json",
+ "runtime_s": 10.3,
+ "checked": "2026-12-16T12:23:52+0500",
+ "file_size": 25517840
+}
