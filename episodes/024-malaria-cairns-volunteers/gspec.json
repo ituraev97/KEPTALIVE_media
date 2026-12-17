@@ -1,0 +1,165 @@
+[
+ {
+  "key": "stat_b53130",
+  "name": "stat",
+  "opts": {
+   "a": "2,496 \u2192 26",
+   "b": "AUSTRALIAN ARMY MALARIA RATE, PER 1,000 PER YEAR (ANNUAL RATE): PAPUAN CAMPAIGN \u2192 NOVEMBER 1944 (740 IN DECEMBER 1943)",
+   "c": "SOURCE: AUSTRALIAN DICTIONARY OF BIOGRAPHY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "title_7da352",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 24",
+   "title": "THE CAIRNS VOLUNTEERS",
+   "sub": "MALARIA IN THE <span style=\"color:#D63A2F\">PACIFIC</span> WAR",
+   "size": 150
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_1f9baf",
+  "name": "chapter",
+  "opts": {
+   "case": "MAY 1943",
+   "n": "I",
+   "t": "THE THIRD DIVISION"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_256381",
+  "name": "stat",
+  "opts": {
+   "a": "4,000 PER 1,000",
+   "b": "U.S. ARMY HISTORY: MALARIA RATE AT MILNE BAY, NEW GUINEA, LATE 1942 \u00b7 2,700 PER 1,000 ON EFATE IN THE SECOND MONTH OF OCCUPATION",
+   "c": "SOURCE: U.S. ARMY, PREVENTIVE MEDICINE IN WWII, VOL. VI"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_e7324a",
+  "name": "chapter",
+  "opts": {
+   "case": "1942 \u2013 1943",
+   "n": "II",
+   "t": "NO QUININE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_574a16",
+  "name": "chapter",
+  "opts": {
+   "case": "JUNE 1943",
+   "n": "III",
+   "t": "CAIRNS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_49fb39",
+  "name": "stat",
+  "opts": {
+   "a": "1 TABLET A DAY",
+   "b": "AS REPORTED BY FAIRLEY, JUNE 1944: IN THE TRIALS, DAILY ATEBRIN HELD OFF VIVAX MALARIA AND CLEARED FALCIPARUM MALARIA \u00b7 VIVAX RETURNED WHEN TREATMENT STOPPED \u00b7 HISTORY, NOT ADVICE",
+   "c": "SOURCE: AUSTRALIAN DICTIONARY OF BIOGRAPHY \u00b7 MJA 2011"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_332c68",
+  "name": "chapter",
+  "opts": {
+   "case": "1943 \u2013 1944",
+   "n": "IV",
+   "t": "WHO IS RESPONSIBLE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "timeline_315892",
+  "name": "timeline",
+  "opts": {
+   "kicker": "AUSTRALIAN ARMY \u00b7 MALARIA PER 1,000 MEN PER YEAR",
+   "title": "THE ORDER AND THE RATE",
+   "events": [
+    {
+     "y": "PAPUA",
+     "t": "Papuan campaign peak: 2,496 a year"
+    },
+    {
+     "y": "JUN 1943",
+     "t": "Cairns research unit set up"
+    },
+    {
+     "y": "DEC 1943",
+     "t": "Rate: 740"
+    },
+    {
+     "y": "JUN 1944",
+     "t": "Fairley reports the results"
+    },
+    {
+     "y": "NOV 1944",
+     "t": "Rate: 26"
+    }
+   ],
+   "active": 4,
+   "footer": "SOURCE: AUSTRALIAN DICTIONARY OF BIOGRAPHY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_f7daaf",
+  "name": "chapter",
+  "opts": {
+   "case": "1943 \u2013 1945",
+   "n": "V",
+   "t": "THE AMERICAN ARMY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_b04891",
+  "name": "stat",
+  "opts": {
+   "a": "159 + 68",
+   "b": "U.S. ARMY MALARIA CONTROL UNITS AND SURVEY UNITS SERVED OVERSEAS \u00b7 ABOUT 350 OFFICERS AND 2,500 ENLISTED MEN \u00b7 RATES FELL AFTER THE 1943 PEAK",
+   "c": "SOURCE: U.S. ARMY, PREVENTIVE MEDICINE IN WWII, VOL. VI"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_27d21c",
+  "name": "stat",
+  "opts": {
+   "a": "500,000",
+   "b": "HOSPITAL ADMISSIONS FOR MALARIA IN THE U.S. ARMY IN WORLD WAR II \u00b7 THE ARMY HISTORY'S FOREWORD",
+   "c": "SOURCE: U.S. ARMY, PREVENTIVE MEDICINE IN WWII, VOL. VI"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_1f49a6",
+  "name": "chapter",
+  "opts": {
+   "case": "THE COST",
+   "n": "VI",
+   "t": "WHAT IT LEFT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

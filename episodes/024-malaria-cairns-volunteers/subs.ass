@@ -1,0 +1,323 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:03.25,Sub,,0,0,0,,{\fad(80,80)}Cairns, Queensland, Australia, 1943.
+Dialogue: 0,0:00:03.27,0:00:06.33,Sub,,0,0,0,,{\fad(80,80)}Neil Hamilton Fairley, an Australian Army doctor,
+Dialogue: 0,0:00:06.35,0:00:07.97,Sub,,0,0,0,,{\fad(80,80)}asks soldiers for a favor.
+Dialogue: 0,0:00:07.99,0:00:11.05,Sub,,0,0,0,,{\fad(80,80)}Let infected mosquitoes bite you, so that doctors
+Dialogue: 0,0:00:11.07,0:00:14.01,Sub,,0,0,0,,{\fad(80,80)}can learn whether a daily tablet could hold off
+Dialogue: 0,0:00:14.03,0:00:15.08,Sub,,0,0,0,,{\fad(80,80)}malaria in a war.
+Dialogue: 0,0:00:15.10,0:00:16.97,Sub,,0,0,0,,{\fad(80,80)}He explains the dangers first.
+Dialogue: 0,0:00:16.99,0:00:20.24,Sub,,0,0,0,,{\fad(80,80)}About seven hundred men, the Australian War Memorial
+Dialogue: 0,0:00:20.26,0:00:22.82,Sub,,0,0,0,,{\fad(80,80)}says, pass through his unit in two years.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT CAIRNS, NOT AUSTRALIA
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:00:59.58,0:01:00.08,Sub,,0,0,0,,{\fad(80,80)}May 1943.
+Dialogue: 0,0:01:00.10,0:01:02.54,Sub,,0,0,0,,{\fad(80,80)}General Douglas MacArthur tells Dr. Paul F.
+Dialogue: 0,0:01:02.56,0:01:05.18,Sub,,0,0,0,,{\fad(80,80)}Russell, a malaria expert who later writes the
+Dialogue: 0,0:01:05.20,0:01:07.88,Sub,,0,0,0,,{\fad(80,80)}opening chapter of the Army's official history:
+Dialogue: 0,0:01:07.90,0:01:10.40,Sub,,0,0,0,,{\fad(80,80)}Doctor, this will be a long war if for every
+Dialogue: 0,0:01:10.42,0:01:13.32,Sub,,0,0,0,,{\fad(80,80)}division I have facing the enemy, I must count on a
+Dialogue: 0,0:01:13.34,0:01:16.02,Sub,,0,0,0,,{\fad(80,80)}second division in hospital with malaria, and a
+Dialogue: 0,0:01:16.04,0:01:17.63,Sub,,0,0,0,,{\fad(80,80)}third division convalescing.
+Dialogue: 0,0:01:17.65,0:01:20.55,Sub,,0,0,0,,{\fad(80,80)}The Army's history prints Russell's recollection of
+Dialogue: 0,0:01:20.57,0:01:21.12,Sub,,0,0,0,,{\fad(80,80)}the quote.
+Dialogue: 0,0:01:21.14,0:01:23.65,Sub,,0,0,0,,{\fad(80,80)}Military planners estimated that keeping one
+Dialogue: 0,0:01:23.67,0:01:26.40,Sub,,0,0,0,,{\fad(80,80)}division in contact with the enemy took at least
+Dialogue: 0,0:01:26.42,0:01:28.58,Sub,,0,0,0,,{\fad(80,80)}three, maybe five, because of malaria.
+Dialogue: 2,0:00:59.83,0:01:05.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:00:59.83,0:01:05.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:59.83,0:01:05.58,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:00:59.83,0:01:05.58,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 0,0:01:58.58,0:02:01.84,Sub,,0,0,0,,{\fad(80,80)}In Papua, the Medical Journal of Australia says, an
+Dialogue: 0,0:02:01.86,0:02:04.23,Sub,,0,0,0,,{\fad(80,80)}epidemic breaks out by November 1942.
+Dialogue: 0,0:02:04.25,0:02:07.45,Sub,,0,0,0,,{\fad(80,80)}The weekly rate climbs from 33 men per 1,000 to 82
+Dialogue: 0,0:02:07.47,0:02:08.86,Sub,,0,0,0,,{\fad(80,80)}per 1,000 by December.
+Dialogue: 0,0:02:08.88,0:02:12.28,Sub,,0,0,0,,{\fad(80,80)}Irregular supplies of quinine are part of the reason.
+Dialogue: 0,0:02:12.30,0:02:15.30,Sub,,0,0,0,,{\fad(80,80)}Port Moresby had looked like a dry coast, so at
+Dialogue: 0,0:02:15.32,0:02:17.62,Sub,,0,0,0,,{\fad(80,80)}first the danger was underestimated.
+Dialogue: 2,0:01:58.83,0:02:04.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:01:58.83,0:02:04.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:58.83,0:02:04.58,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:01:58.83,0:02:04.58,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 0,0:02:19.54,0:02:22.94,Sub,,0,0,0,,{\fad(80,80)}By June 1943, the Australian War Memorial says, an
+Dialogue: 0,0:02:22.96,0:02:26.50,Sub,,0,0,0,,{\fad(80,80)}estimated 25,000 Australians in Papua and New Guinea
+Dialogue: 0,0:02:26.52,0:02:27.87,Sub,,0,0,0,,{\fad(80,80)}have caught malaria.
+Dialogue: 0,0:02:27.89,0:02:31.23,Sub,,0,0,0,,{\fad(80,80)}In 1943 alone, a military health journal reports,
+Dialogue: 0,0:02:31.25,0:02:34.65,Sub,,0,0,0,,{\fad(80,80)}over 100,000 malaria cases are recorded among U.S.
+Dialogue: 0,0:02:34.67,0:02:37.53,Sub,,0,0,0,,{\fad(80,80)}forces in the South and Southwest Pacific.
+Dialogue: 0,0:02:37.55,0:02:38.97,Sub,,0,0,0,,{\fad(80,80)}Deaths were very low.
+Dialogue: 0,0:02:38.99,0:02:41.98,Sub,,0,0,0,,{\fad(80,80)}The problem was bodies that could not fight.
+Dialogue: 2,0:02:19.79,0:02:25.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:02:19.79,0:02:25.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:19.79,0:02:25.54,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:02:19.79,0:02:25.54,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 0,0:02:43.90,0:02:46.60,Sub,,0,0,0,,{\fad(80,80)}On Guadalcanal, three field hospitals of the
+Dialogue: 0,0:02:46.62,0:02:49.82,Sub,,0,0,0,,{\fad(80,80)}Americal Division count their patients from November
+Dialogue: 0,0:02:49.84,0:02:51.18,Sub,,0,0,0,,{\fad(80,80)}1942 to February 1943.
+Dialogue: 0,0:02:51.20,0:02:54.09,Sub,,0,0,0,,{\fad(80,80)}Malaria is about half of all the disease cases.
+Dialogue: 0,0:02:54.11,0:02:57.18,Sub,,0,0,0,,{\fad(80,80)}A Navy manual from the South Pacific adds a number
+Dialogue: 0,0:02:57.20,0:02:58.66,Sub,,0,0,0,,{\fad(80,80)}from earlier, on Bataan.
+Dialogue: 0,0:02:58.68,0:03:01.57,Sub,,0,0,0,,{\fad(80,80)}It estimates that 85 percent of American forces
+Dialogue: 0,0:03:01.59,0:03:03.18,Sub,,0,0,0,,{\fad(80,80)}there had become infected.
+Dialogue: 2,0:02:44.15,0:02:49.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1146 0 l 1146 132 l 0 132{\p0}
+Dialogue: 3,0:02:44.15,0:02:49.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:44.15,0:02:49.90,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:02:44.15,0:02:49.90,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / MARINE FILM · SOLOMON ISLANDS, 1942-43
+Dialogue: 0,0:03:05.10,0:03:07.88,Sub,,0,0,0,,{\fad(80,80)}And the Army's own history admits that some of it
+Dialogue: 0,0:03:07.90,0:03:08.62,Sub,,0,0,0,,{\fad(80,80)}was man-made.
+Dialogue: 0,0:03:08.64,0:03:11.48,Sub,,0,0,0,,{\fad(80,80)}On Guadalcanal, the Navy manual says, over half of
+Dialogue: 0,0:03:11.50,0:03:14.28,Sub,,0,0,0,,{\fad(80,80)}the malaria mosquito breeding in the rainy season
+Dialogue: 0,0:03:14.30,0:03:16.40,Sub,,0,0,0,,{\fad(80,80)}took place in pools that people made:
+Dialogue: 0,0:03:16.42,0:03:19.31,Sub,,0,0,0,,{\fad(80,80)}truck ruts, blocked streams, borrow pits, abandoned
+Dialogue: 0,0:03:19.33,0:03:20.80,Sub,,0,0,0,,{\fad(80,80)}foxholes and bomb craters.
+Dialogue: 2,0:03:05.35,0:03:11.10,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1146 0 l 1146 132 l 0 132{\p0}
+Dialogue: 3,0:03:05.35,0:03:11.10,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:05.35,0:03:11.10,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:03:05.35,0:03:11.10,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / MARINE FILM · SOLOMON ISLANDS, 1942-43
+Dialogue: 0,0:03:26.56,0:03:28.29,Sub,,0,0,0,,{\fad(80,80)}Quinine was the old remedy.
+Dialogue: 0,0:03:28.31,0:03:31.47,Sub,,0,0,0,,{\fad(80,80)}February 1942, Fairley is in Java, and manages to
+Dialogue: 0,0:03:31.49,0:03:32.70,Sub,,0,0,0,,{\fad(80,80)}buy 120 tons of it.
+Dialogue: 0,0:03:32.72,0:03:34.52,Sub,,0,0,0,,{\fad(80,80)}It is loaded onto two ships.
+Dialogue: 0,0:03:34.54,0:03:36.20,Sub,,0,0,0,,{\fad(80,80)}Neither reaches Australia.
+Dialogue: 0,0:03:36.22,0:03:39.51,Sub,,0,0,0,,{\fad(80,80)}Fairley himself escapes on one of the last ships to
+Dialogue: 0,0:03:39.53,0:03:40.87,Sub,,0,0,0,,{\fad(80,80)}get through. The U.S.
+Dialogue: 0,0:03:40.89,0:03:43.86,Sub,,0,0,0,,{\fad(80,80)}Army history says the Allies were cut off from
+Dialogue: 0,0:03:43.88,0:03:46.32,Sub,,0,0,0,,{\fad(80,80)}Indonesia, the main source of quinine.
+Dialogue: 2,0:03:26.81,0:03:32.56,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:03:26.81,0:03:32.56,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:26.81,0:03:32.56,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:03:26.81,0:03:32.56,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 0,0:03:48.24,0:03:50.94,Sub,,0,0,0,,{\fad(80,80)}Early in 1943, the Dictionary says, MacArthur sets
+Dialogue: 0,0:03:50.96,0:03:53.40,Sub,,0,0,0,,{\fad(80,80)}up a combined committee on tropical medicine,
+Dialogue: 0,0:03:53.42,0:03:56.07,Sub,,0,0,0,,{\fad(80,80)}hygiene and sanitation, at Fairley's urging, with
+Dialogue: 0,0:03:56.09,0:03:57.37,Sub,,0,0,0,,{\fad(80,80)}Fairley as its chairman.
+Dialogue: 0,0:03:57.39,0:04:00.15,Sub,,0,0,0,,{\fad(80,80)}The same general who worries about a third division
+Dialogue: 0,0:04:00.17,0:04:02.77,Sub,,0,0,0,,{\fad(80,80)}had earlier that year listened to the doctor who
+Dialogue: 0,0:04:02.79,0:04:03.64,Sub,,0,0,0,,{\fad(80,80)}might shrink it.
+Dialogue: 2,0:03:48.49,0:03:54.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:03:48.49,0:03:54.24,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:48.49,0:03:54.24,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:03:48.49,0:03:54.24,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 0,0:04:05.56,0:04:08.34,Sub,,0,0,0,,{\fad(80,80)}So Fairley travels to London and Washington, to
+Dialogue: 0,0:04:08.36,0:04:11.03,Sub,,0,0,0,,{\fad(80,80)}press for a second drug, atebrin, also called
+Dialogue: 0,0:04:11.05,0:04:13.65,Sub,,0,0,0,,{\fad(80,80)}Atabrine, which the Army history says German
+Dialogue: 0,0:04:13.67,0:04:15.02,Sub,,0,0,0,,{\fad(80,80)}chemists had developed.
+Dialogue: 0,0:04:15.04,0:04:18.01,Sub,,0,0,0,,{\fad(80,80)}Allied chemists solved its manufacture, and it was
+Dialogue: 0,0:04:18.03,0:04:19.50,Sub,,0,0,0,,{\fad(80,80)}soon in large production.
+Dialogue: 0,0:04:19.52,0:04:22.60,Sub,,0,0,0,,{\fad(80,80)}But there was, the Army history says, some confusion
+Dialogue: 0,0:04:22.62,0:04:25.58,Sub,,0,0,0,,{\fad(80,80)}about whether it could be used to prevent malaria,
+Dialogue: 0,0:04:25.60,0:04:26.95,Sub,,0,0,0,,{\fad(80,80)}instead of treating it.
+Dialogue: 0,0:04:26.97,0:04:29.04,Sub,,0,0,0,,{\fad(80,80)}Until the experiments in Australia.
+Dialogue: 2,0:04:05.81,0:04:11.56,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:04:05.81,0:04:11.56,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:05.81,0:04:11.56,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE PACIFIC
+Dialogue: 3,0:04:05.81,0:04:11.56,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:04:34.42,0:04:35.84,Sub,,0,0,0,,{\fad(80,80)}The 23rd of June, 1943.
+Dialogue: 0,0:04:35.86,0:04:38.60,Sub,,0,0,0,,{\fad(80,80)}The Australian War Memorial's record says an
+Dialogue: 0,0:04:38.62,0:04:41.80,Sub,,0,0,0,,{\fad(80,80)}experimental group for research into malaria is set
+Dialogue: 0,0:04:41.82,0:04:44.87,Sub,,0,0,0,,{\fad(80,80)}up at the 5th Australian Camp Hospital in Cairns.
+Dialogue: 0,0:04:44.89,0:04:48.39,Sub,,0,0,0,,{\fad(80,80)}Its name is the Land Headquarters Medical Research Unit.
+Dialogue: 0,0:04:48.41,0:04:51.46,Sub,,0,0,0,,{\fad(80,80)}Its single goal, the Dictionary says, is to study
+Dialogue: 0,0:04:51.48,0:04:54.66,Sub,,0,0,0,,{\fad(80,80)}how malaria works and how to prevent it with drugs,
+Dialogue: 0,0:04:54.68,0:04:56.10,Sub,,0,0,0,,{\fad(80,80)}using human volunteers.
+Dialogue: 2,0:04:34.67,0:04:40.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:04:34.67,0:04:40.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:34.67,0:04:40.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT CAIRNS, NOT AUSTRALIA
+Dialogue: 3,0:04:34.67,0:04:40.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:04:58.02,0:05:00.86,Sub,,0,0,0,,{\fad(80,80)}The Dictionary names Fairley as the unit's director.
+Dialogue: 0,0:05:00.88,0:05:03.45,Sub,,0,0,0,,{\fad(80,80)}The Medical Journal of Australia says the first
+Dialogue: 0,0:05:03.47,0:05:06.31,Sub,,0,0,0,,{\fad(80,80)}experiments were directed by its entomologist, Major
+Dialogue: 0,0:05:06.33,0:05:07.41,Sub,,0,0,0,,{\fad(80,80)}Josephine Mackerras.
+Dialogue: 0,0:05:07.43,0:05:10.27,Sub,,0,0,0,,{\fad(80,80)}Mosquito pupae are collected in New Guinea and flown
+Dialogue: 0,0:05:10.29,0:05:13.25,Sub,,0,0,0,,{\fad(80,80)}to Cairns, where they grow up in special laboratories.
+Dialogue: 0,0:05:13.27,0:05:16.00,Sub,,0,0,0,,{\fad(80,80)}Soldiers who carry the parasite are exposed to the
+Dialogue: 0,0:05:16.02,0:05:16.94,Sub,,0,0,0,,{\fad(80,80)}adult mosquitoes.
+Dialogue: 0,0:05:16.96,0:05:19.47,Sub,,0,0,0,,{\fad(80,80)}Then the mosquitoes are used to infect healthy
+Dialogue: 0,0:05:19.49,0:05:22.16,Sub,,0,0,0,,{\fad(80,80)}volunteers from across Australia, while they take
+Dialogue: 0,0:05:22.18,0:05:22.66,Sub,,0,0,0,,{\fad(80,80)}the drug.
+Dialogue: 2,0:04:58.27,0:05:04.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:04:58.27,0:05:04.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:58.27,0:05:04.02,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT CAIRNS, NOT AUSTRALIA
+Dialogue: 3,0:04:58.27,0:05:04.02,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:05:24.58,0:05:27.34,Sub,,0,0,0,,{\fad(80,80)}Then the drug is tested where it matters.
+Dialogue: 0,0:05:27.36,0:05:29.58,Sub,,0,0,0,,{\fad(80,80)}Long marches with full equipment.
+Dialogue: 0,0:05:29.60,0:05:31.34,Sub,,0,0,0,,{\fad(80,80)}Extremes of heat and cold.
+Dialogue: 0,0:05:31.36,0:05:33.79,Sub,,0,0,0,,{\fad(80,80)}Little food and water, and no sleep.
+Dialogue: 0,0:05:33.81,0:05:37.04,Sub,,0,0,0,,{\fad(80,80)}The Dictionary says the findings have never been
+Dialogue: 0,0:05:37.06,0:05:37.79,Sub,,0,0,0,,{\fad(80,80)}challenged.
+Dialogue: 0,0:05:37.81,0:05:41.04,Sub,,0,0,0,,{\fad(80,80)}The Dictionary counts several hundred volunteers
+Dialogue: 0,0:05:41.06,0:05:43.89,Sub,,0,0,0,,{\fad(80,80)}infected from 1943 to 1945, and none died.
+Dialogue: 0,0:05:43.91,0:05:45.52,Sub,,0,0,0,,{\fad(80,80)}Counts differ by source.
+Dialogue: 2,0:05:24.83,0:05:30.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 824 0 l 824 132 l 0 132{\p0}
+Dialogue: 3,0:05:24.83,0:05:30.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:24.83,0:05:30.58,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE AUSTRALIAN TRIALS
+Dialogue: 3,0:05:24.83,0:05:30.58,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}ARMY FILM, NEW GEORGIA JUNGLE, 1943
+Dialogue: 0,0:06:11.47,0:06:14.18,Sub,,0,0,0,,{\fad(80,80)}The sources I read name Fairley and Mackerras.
+Dialogue: 0,0:06:14.20,0:06:16.07,Sub,,0,0,0,,{\fad(80,80)}They do not name the volunteers.
+Dialogue: 0,0:06:16.09,0:06:18.86,Sub,,0,0,0,,{\fad(80,80)}Another source, the artist Nora Heysen, painted
+Dialogue: 0,0:06:18.88,0:06:21.70,Sub,,0,0,0,,{\fad(80,80)}portraits of some of them, because their courage
+Dialogue: 0,0:06:21.72,0:06:22.53,Sub,,0,0,0,,{\fad(80,80)}impressed her.
+Dialogue: 0,0:06:22.55,0:06:25.62,Sub,,0,0,0,,{\fad(80,80)}The Medical Journal of Australia says the trials ran
+Dialogue: 0,0:06:25.64,0:06:26.09,Sub,,0,0,0,,{\fad(80,80)}6 weeks.
+Dialogue: 2,0:06:11.72,0:06:17.47,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:06:11.72,0:06:17.47,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:11.72,0:06:17.47,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT CAIRNS, NOT THE VOLUNTEERS
+Dialogue: 3,0:06:11.72,0:06:17.47,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:06:31.21,0:06:33.37,Sub,,0,0,0,,{\fad(80,80)}Knowing the drug works is not enough.
+Dialogue: 0,0:06:33.39,0:06:35.49,Sub,,0,0,0,,{\fad(80,80)}A soldier has to take it, every day.
+Dialogue: 0,0:06:35.51,0:06:38.43,Sub,,0,0,0,,{\fad(80,80)}The Australian army's answer, the Dictionary says,
+Dialogue: 0,0:06:38.45,0:06:39.14,Sub,,0,0,0,,{\fad(80,80)}is an order.
+Dialogue: 0,0:06:39.16,0:06:41.97,Sub,,0,0,0,,{\fad(80,80)}The proper dose must be taken regularly, and the
+Dialogue: 0,0:06:41.99,0:06:45.03,Sub,,0,0,0,,{\fad(80,80)}responsibility belongs to the unit commander, not to
+Dialogue: 0,0:06:45.05,0:06:46.21,Sub,,0,0,0,,{\fad(80,80)}the medical officer.
+Dialogue: 2,0:06:31.46,0:06:37.21,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:06:31.46,0:06:37.21,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:31.46,0:06:37.21,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:06:31.46,0:06:37.21,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 0,0:06:48.13,0:06:48.56,Sub,,0,0,0,,{\fad(80,80)}The U.S.
+Dialogue: 0,0:06:48.58,0:06:51.62,Sub,,0,0,0,,{\fad(80,80)}Army history quotes a British account of one commander.
+Dialogue: 0,0:06:51.64,0:06:54.41,Sub,,0,0,0,,{\fad(80,80)}You doctors think you can prevent malaria, but you
+Dialogue: 0,0:06:54.43,0:06:55.24,Sub,,0,0,0,,{\fad(80,80)}can't, he said.
+Dialogue: 0,0:06:55.26,0:06:56.58,Sub,,0,0,0,,{\fad(80,80)}I can, and I'm going to.
+Dialogue: 0,0:06:56.60,0:06:59.20,Sub,,0,0,0,,{\fad(80,80)}That declaration, the history says, was a vital
+Dialogue: 0,0:06:59.22,0:06:59.98,Sub,,0,0,0,,{\fad(80,80)}turning point.
+Dialogue: 0,0:06:60.00,0:07:02.77,Sub,,0,0,0,,{\fad(80,80)}And it quotes Sir Neil Cantlie, the British Army's
+Dialogue: 0,0:07:02.79,0:07:05.66,Sub,,0,0,0,,{\fad(80,80)}director general of medical services, on the change.
+Dialogue: 0,0:07:05.68,0:07:08.17,Sub,,0,0,0,,{\fad(80,80)}For the first time, a combat officer could be
+Dialogue: 0,0:07:08.19,0:07:11.07,Sub,,0,0,0,,{\fad(80,80)}considered unfit to command because his men had been
+Dialogue: 0,0:07:11.09,0:07:12.63,Sub,,0,0,0,,{\fad(80,80)}made ineffective by disease.
+Dialogue: 2,0:06:48.38,0:06:54.13,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1146 0 l 1146 132 l 0 132{\p0}
+Dialogue: 3,0:06:48.38,0:06:54.13,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:48.38,0:06:54.13,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:06:48.38,0:06:54.13,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / MARINE FILM · SOLOMON ISLANDS, 1942-43
+Dialogue: 0,0:07:14.55,0:07:17.28,Sub,,0,0,0,,{\fad(80,80)}Not everyone was ready to rely on tablets alone.
+Dialogue: 0,0:07:17.30,0:07:20.09,Sub,,0,0,0,,{\fad(80,80)}At that same conference in June 1944, the journal
+Dialogue: 0,0:07:20.11,0:07:22.78,Sub,,0,0,0,,{\fad(80,80)}says, Major James English of the 1st Australian
+Dialogue: 0,0:07:22.80,0:07:25.53,Sub,,0,0,0,,{\fad(80,80)}Corps reported that field malariologists worried
+Dialogue: 0,0:07:25.55,0:07:27.36,Sub,,0,0,0,,{\fad(80,80)}about total reliance on atebrin.
+Dialogue: 0,0:07:27.38,0:07:30.22,Sub,,0,0,0,,{\fad(80,80)}Supplies on a battlefield are irregular, and tests
+Dialogue: 0,0:07:30.24,0:07:33.49,Sub,,0,0,0,,{\fad(80,80)}had shown the vivax form returned when treatment stopped.
+Dialogue: 2,0:07:14.80,0:07:20.55,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:07:14.80,0:07:20.55,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:14.80,0:07:20.55,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE PACIFIC
+Dialogue: 3,0:07:14.80,0:07:20.55,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:08:06.37,0:08:08.41,Sub,,0,0,0,,{\fad(80,80)}On September 21st, 1943, the U.S.
+Dialogue: 0,0:08:08.43,0:08:11.34,Sub,,0,0,0,,{\fad(80,80)}War Department orders an anti-malaria detail in
+Dialogue: 0,0:08:11.36,0:08:12.83,Sub,,0,0,0,,{\fad(80,80)}every company-size unit.
+Dialogue: 0,0:08:12.85,0:08:15.33,Sub,,0,0,0,,{\fad(80,80)}At least two enlisted men, one of them a
+Dialogue: 0,0:08:15.35,0:08:18.38,Sub,,0,0,0,,{\fad(80,80)}noncommissioned officer, trained to mend nets and
+Dialogue: 0,0:08:18.40,0:08:21.56,Sub,,0,0,0,,{\fad(80,80)}screens, oil puddles, ditch, and kill mosquitoes by
+Dialogue: 0,0:08:21.58,0:08:22.50,Sub,,0,0,0,,{\fad(80,80)}hand and spray.
+Dialogue: 0,0:08:22.52,0:08:25.74,Sub,,0,0,0,,{\fad(80,80)}The Army history says the commander's responsibility
+Dialogue: 0,0:08:25.76,0:08:27.67,Sub,,0,0,0,,{\fad(80,80)}was repeated in the same order.
+Dialogue: 2,0:08:06.62,0:08:12.37,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:08:06.62,0:08:12.37,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:06.62,0:08:12.37,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE PACIFIC, NOT THE ARMY
+Dialogue: 3,0:08:06.62,0:08:12.37,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:08:51.83,0:08:53.02,Sub,,0,0,0,,{\fad(80,80)}Two new weapons help.
+Dialogue: 0,0:08:53.04,0:08:55.66,Sub,,0,0,0,,{\fad(80,80)}The Army's surgeon general writes that DDT was
+Dialogue: 0,0:08:55.68,0:08:58.19,Sub,,0,0,0,,{\fad(80,80)}produced in large quantities and used in all
+Dialogue: 0,0:08:58.21,0:09:00.14,Sub,,0,0,0,,{\fad(80,80)}theaters with outstanding success.
+Dialogue: 0,0:09:00.16,0:09:03.13,Sub,,0,0,0,,{\fad(80,80)}And the Army Air Forces provided planes and crews to
+Dialogue: 0,0:09:03.15,0:09:04.97,Sub,,0,0,0,,{\fad(80,80)}spray large areas of ground. Dr.
+Dialogue: 0,0:09:04.99,0:09:07.96,Sub,,0,0,0,,{\fad(80,80)}Russell writes that the greatest advances of the war
+Dialogue: 0,0:09:07.98,0:09:10.95,Sub,,0,0,0,,{\fad(80,80)}in the study of malaria were the synthetic drugs and
+Dialogue: 0,0:09:10.97,0:09:12.67,Sub,,0,0,0,,{\fad(80,80)}the long-lasting insecticides.
+Dialogue: 2,0:08:52.08,0:08:57.83,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:08:52.08,0:08:57.83,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:52.08,0:08:57.83,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE PACIFIC · NOT THE ARMY
+Dialogue: 3,0:08:52.08,0:08:57.83,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:09:14.59,0:09:17.34,Sub,,0,0,0,,{\fad(80,80)}The Navy manual for officers in the South Pacific
+Dialogue: 0,0:09:17.36,0:09:19.21,Sub,,0,0,0,,{\fad(80,80)}sums up the defense in two words:
+Dialogue: 0,0:09:19.23,0:09:20.29,Sub,,0,0,0,,{\fad(80,80)}malaria discipline.
+Dialogue: 0,0:09:20.31,0:09:22.89,Sub,,0,0,0,,{\fad(80,80)}In active jungle combat, it says, there are no
+Dialogue: 0,0:09:22.91,0:09:24.37,Sub,,0,0,0,,{\fad(80,80)}mosquito control programs.
+Dialogue: 0,0:09:24.39,0:09:27.31,Sub,,0,0,0,,{\fad(80,80)}Then prevention is a matter of how well each officer
+Dialogue: 0,0:09:27.33,0:09:30.03,Sub,,0,0,0,,{\fad(80,80)}knows what he can do to protect his men, and how
+Dialogue: 0,0:09:30.05,0:09:32.80,Sub,,0,0,0,,{\fad(80,80)}well each man uses his clothes, his repellent and
+Dialogue: 0,0:09:32.82,0:09:33.37,Sub,,0,0,0,,{\fad(80,80)}his spray.
+Dialogue: 2,0:09:14.84,0:09:20.59,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1188 0 l 1188 132 l 0 132{\p0}
+Dialogue: 3,0:09:14.84,0:09:20.59,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:14.84,0:09:20.59,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE PACIFIC, NOT THE ARMY
+Dialogue: 3,0:09:14.84,0:09:20.59,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1944 U.S. PUBLIC HEALTH SERVICE FILM · UNITED STATES
+Dialogue: 0,0:09:59.87,0:10:01.71,Sub,,0,0,0,,{\fad(80,80)}The tablets did not end malaria.
+Dialogue: 0,0:10:01.73,0:10:04.57,Sub,,0,0,0,,{\fad(80,80)}The vivax form could relapse, even months after a
+Dialogue: 0,0:10:04.59,0:10:07.36,Sub,,0,0,0,,{\fad(80,80)}soldier left the jungle, and the military health
+Dialogue: 0,0:10:07.38,0:10:10.33,Sub,,0,0,0,,{\fad(80,80)}journal says many men at Guadalcanal and New Guinea
+Dialogue: 0,0:10:10.35,0:10:11.85,Sub,,0,0,0,,{\fad(80,80)}had more than 10 relapses.
+Dialogue: 0,0:10:11.87,0:10:14.76,Sub,,0,0,0,,{\fad(80,80)}Divisions pulled out of the Solomons or New Guinea
+Dialogue: 0,0:10:14.78,0:10:17.14,Sub,,0,0,0,,{\fad(80,80)}were of little use for at least 6 months.
+Dialogue: 0,0:10:17.16,0:10:19.47,Sub,,0,0,0,,{\fad(80,80)}The hard part was not treating the sick.
+Dialogue: 0,0:10:19.49,0:10:20.93,Sub,,0,0,0,,{\fad(80,80)}It was getting them back.
+Dialogue: 2,0:10:00.12,0:10:05.87,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1146 0 l 1146 132 l 0 132{\p0}
+Dialogue: 3,0:10:00.12,0:10:05.87,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:00.12,0:10:05.87,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:10:00.12,0:10:05.87,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / MARINE FILM · SOLOMON ISLANDS, 1942-43
+Dialogue: 0,0:10:22.85,0:10:25.51,Sub,,0,0,0,,{\fad(80,80)}The Cairns tests were not the last word, either.
+Dialogue: 0,0:10:25.53,0:10:28.42,Sub,,0,0,0,,{\fad(80,80)}The Medical Journal of Australia reports an outbreak
+Dialogue: 0,0:10:28.44,0:10:31.32,Sub,,0,0,0,,{\fad(80,80)}among Australians at Aitape and Wewak, and calls its
+Dialogue: 0,0:10:31.34,0:10:33.89,Sub,,0,0,0,,{\fad(80,80)}investigation one of the first studies of drug
+Dialogue: 0,0:10:33.91,0:10:35.07,Sub,,0,0,0,,{\fad(80,80)}resistance in humans.
+Dialogue: 0,0:10:35.09,0:10:37.80,Sub,,0,0,0,,{\fad(80,80)}By the end of the war the Australian antimalarial
+Dialogue: 0,0:10:37.82,0:10:40.43,Sub,,0,0,0,,{\fad(80,80)}units were disbanded, and DDT and new drugs had
+Dialogue: 0,0:10:40.45,0:10:41.77,Sub,,0,0,0,,{\fad(80,80)}changed malaria control.
+Dialogue: 2,0:10:23.10,0:10:28.85,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:10:23.10,0:10:28.85,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:23.10,0:10:28.85,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:10:23.10,0:10:28.85,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 0,0:10:43.69,0:10:45.73,Sub,,0,0,0,,{\fad(80,80)}The Army history ends on a warning.
+Dialogue: 0,0:10:45.75,0:10:48.78,Sub,,0,0,0,,{\fad(80,80)}Effective malaria control, it says, will fail unless
+Dialogue: 0,0:10:48.80,0:10:51.60,Sub,,0,0,0,,{\fad(80,80)}commanders at every level are malaria conscious.
+Dialogue: 0,0:10:51.62,0:10:53.66,Sub,,0,0,0,,{\fad(80,80)}And it adds that memory is a sieve:
+Dialogue: 0,0:10:53.68,0:10:57.01,Sub,,0,0,0,,{\fad(80,80)}the lessons of one war are rarely remembered in the next.
+Dialogue: 0,0:10:57.03,0:11:00.01,Sub,,0,0,0,,{\fad(80,80)}A military health journal warned in two thousand 26
+Dialogue: 0,0:11:00.03,0:11:02.95,Sub,,0,0,0,,{\fad(80,80)}that future medical officers could face situations
+Dialogue: 0,0:11:02.97,0:11:04.77,Sub,,0,0,0,,{\fad(80,80)}like the South Pacific in 1943.
+Dialogue: 2,0:10:43.94,0:10:49.69,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 724 0 l 724 132 l 0 132{\p0}
+Dialogue: 3,0:10:43.94,0:10:49.69,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:43.94,0:10:49.69,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · TRAINING FILM, VIETNAM ERA
+Dialogue: 3,0:10:43.94,0:10:49.69,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 U.S. ARMY FILM · NOT WWII
+Dialogue: 0,0:11:06.69,0:11:08.66,Sub,,0,0,0,,{\fad(80,80)}Neil Fairley lived until 1966.
+Dialogue: 0,0:11:08.68,0:11:12.06,Sub,,0,0,0,,{\fad(80,80)}A memorial stone to the work of the Cairns unit was
+Dialogue: 0,0:11:12.08,0:11:15.12,Sub,,0,0,0,,{\fad(80,80)}unveiled in 1972, near the site of the wartime
+Dialogue: 0,0:11:15.14,0:11:15.98,Sub,,0,0,0,,{\fad(80,80)}laboratories.
+Dialogue: 0,0:11:16.00,0:11:19.37,Sub,,0,0,0,,{\fad(80,80)}In 1968, two Royal Colleges of Physicians created a
+Dialogue: 0,0:11:19.39,0:11:20.57,Sub,,0,0,0,,{\fad(80,80)}medal in his name.
+Dialogue: 0,0:11:20.59,0:11:23.83,Sub,,0,0,0,,{\fad(80,80)}As for the volunteers, they did something simple.
+Dialogue: 0,0:11:23.85,0:11:24.89,Sub,,0,0,0,,{\fad(80,80)}They went first.
+Dialogue: 2,0:11:06.94,0:11:12.69,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 724 0 l 724 132 l 0 132{\p0}
+Dialogue: 3,0:11:06.94,0:11:12.69,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:06.94,0:11:12.69,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · TRAINING FILM, VIETNAM ERA
+Dialogue: 3,0:11:06.94,0:11:12.69,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1967 U.S. ARMY FILM · NOT WWII
+Dialogue: 0,0:11:26.81,0:11:28.60,Sub,,0,0,0,,{\fad(80,80)}Next time on KEPT ALIVE:
+Dialogue: 0,0:11:28.62,0:11:31.91,Sub,,0,0,0,,{\fad(80,80)}the Navy's answer at sea, the hospital ship.
+Dialogue: 2,0:11:27.06,0:11:32.33,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1146 0 l 1146 132 l 0 132{\p0}
+Dialogue: 3,0:11:27.06,0:11:32.33,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:27.06,0:11:32.33,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:11:27.06,0:11:32.33,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / MARINE FILM · SOLOMON ISLANDS, 1942-43
+Dialogue: 0,0:11:33.83,0:11:35.34,Sub,,0,0,0,,{\fad(80,80)}This has been KEPT ALIVE:
+Dialogue: 0,0:11:35.36,0:11:37.73,Sub,,0,0,0,,{\fad(80,80)}more stories from Army medical history.
+Dialogue: 2,0:11:34.08,0:11:38.15,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:11:34.08,0:11:38.15,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:34.08,0:11:38.15,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:11:34.08,0:11:38.15,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}UNITED NEWS / ARMY FILM, 1942-43 · NEW GUINEA / SOLOMONS
+Dialogue: 5,0:11:42.14,0:11:46.34,Credit,,0,0,0,,{\fad(400,0)}Archival film (public domain, U.S. National Archives / U.S. Navy / U.S. Army / U.S. Public Health Service / United News via the Internet Archive): see description. Footage is illustrative and marked on screen; no film of Cairns or of the volunteers is shown. Sources of facts: Australian Dictionary of Biography; Australian War Memorial; Medical Journal of Australia (2011); U.S. Army, Preventive Medicine in World War II, Vol. VI (1963); U.S. Navy, NAVMED 142 (1944); Military Health System MSMR (2026).\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel

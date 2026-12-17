@@ -1,0 +1,16 @@
+{
+ "run": "keptalive-024-long2",
+ "videoId": "S2qJmsJHSas",
+ "url": "https://youtu.be/S2qJmsJHSas",
+ "publishAt": "2026-12-23T18:00:00Z",
+ "title": "Neil Fairley Asked Soldiers to Catch Malaria on Purpose",
+ "thumbnail": "thumb_B.jpg (mosquito + INFECTED ON PURPOSE. WHY?)",
+ "qa": "finalize PASS (--no-finish), qa_gate WARN(no thumb at check time only); -15.2 LUFS; voice ~119 Hz; motion_check 17 (3 archival JUMP verified by eye, 14 GFX-DRIFT expected)",
+ "packaging": "REJECT 4/10 twice (run keptalive-024-long failed before upload; long2 sent with packaging_ack)",
+ "titles_alt": [
+  "Several Hundred Volunteers Were Infected With Malaria on Purpose",
+  "Australian Army Malaria Rate: 2,496 per 1,000 a Year. Then 26",
+  "MacArthur's Worry: A Second Division in Hospital With Malaria"
+ ],
+ "thumbs": "thumb_A (2,496/26 mosquito), thumb_C (159 units) for Test & Compare"
+}

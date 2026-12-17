@@ -1,0 +1,17 @@
+{
+ "file": "long.final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "громкость -15.2 LUFS (цель −14)"
+ ],
+ "frame0_mean": 31.64105902777778,
+ "frame0_std": 17.156071718057337,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.2,
+ "true_peak": -1.8,
+ "lra": 4.5,
+ "low_energy_share": 0.251
+}

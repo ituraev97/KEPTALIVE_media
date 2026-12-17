@@ -1,0 +1,57 @@
+{
+ "A": {
+  "left": {
+   "img": "img/a.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1944 U.S. HEALTH FILM \u00b7 ILLUSTRATIVE"
+  },
+  "right": {
+   "number": "2,496",
+   "label": "MALARIA PER 1,000/YEAR"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "AUSTRALIAN ARMY",
+  "line2": "THEN 26",
+  "line2color": "red",
+  "size1": 96,
+  "size2": 100
+ },
+ "B": {
+  "left": {
+   "q": [
+    "INFECTED",
+    "ON PURPOSE.",
+    "WHY?"
+   ]
+  },
+  "right": {
+   "img": "img/b.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1944 U.S. HEALTH FILM \u00b7 ILLUSTRATIVE"
+  },
+  "split": 0.5,
+  "tag": "TRUE STORY"
+ },
+ "C": {
+  "left": {
+   "img": "img/c.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1943 NEWSREEL \u00b7 ILLUSTRATIVE"
+  },
+  "right": {
+   "number": "159",
+   "label": "ARMY MALARIA CONTROL UNITS"
+  },
+  "split": 0.5,
+  "tag": "WWII",
+  "line1": "MACARTHUR'S WORRY",
+  "line2": "MALARIA",
+  "line2color": "yellow",
+  "size1": 90,
+  "size2": 100
+ }
+}

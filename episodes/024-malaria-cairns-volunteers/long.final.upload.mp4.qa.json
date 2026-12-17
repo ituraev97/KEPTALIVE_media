@@ -1,0 +1,87 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/024-malaria-cairns-volunteers/long.final.upload.mp4",
+ "type": "long",
+ "duration": 706.33,
+ "size": "2560x1440",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "thumbnail: no thumbnail for a long video"
+ ],
+ "checks": {
+  "format": {
+   "size": "2560x1440",
+   "duration": 706.33,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 706.28,
+   "lufs": -15.2,
+   "true_peak": -1.8,
+   "lra": 4.5,
+   "rms_db": {
+    "1": -19.180766,
+    "2": -19.180762,
+    "all": -19.180764
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 118.5,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -15.2,
+   "speech": -14.5,
+   "pauses": -31.4,
+   "voice_over_background_db": 14.9,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "keyframes",
+   "frames": 400,
+   "gop_s": 2.0,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 492,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 32.7,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 5.38,
+   "change_0_to_3s": 14.99,
+   "status": "PASS"
+  },
+  "variety": {
+   "source": "variety_check.py (1 fps, full video)",
+   "repeat_share": 0.016,
+   "top_visual": 0.026,
+   "cross_share": 0.006,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": false,
+   "status": "WARN"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/024-malaria-cairns-volunteers/long.final.upload.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/024-malaria-cairns-volunteers/long.final.upload.mp4.qa.json",
+ "runtime_s": 29.1,
+ "checked": "2026-12-17T11:52:18+0500",
+ "file_size": 435856549
+}

@@ -1,0 +1,102 @@
+{
+ "s1/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "For sixty hours, the Army's history says, only a few aircraft could reach Hill eight seventy-five.",
+   "Dak To, November nineteen sixty-seven. Lieutenant Colonel Byron Howlett has four Air Force fighters and four gunships cover his approach to one small landing zone.",
+   "He lands, loads casualties, and leaves with five seriously injured soldiers. His helicopter takes a hit in the rotor head.",
+   "After Howlett leaves, Major William Hill tries the same landing zone. Fourteen hits. He aborts.",
+   "The next day, the area secured, Dust Off evacuates one hundred sixty casualties."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s2/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Fourteen thousand five hundred fifty-six blood donations: that was Blood for Britain by January nineteen forty-one.",
+   "Over five thousand liters of plasma solution went to England, the National Library of Medicine says.",
+   "Dr. Charles Drew became its medical supervisor. He standardized the collection and records, and had one lab check the batches for bacteria.",
+   "In February nineteen forty-one he helped run a Red Cross pilot that introduced mobile collection units, later called bloodmobiles.",
+   "People called him the father of the blood bank. He never claimed the title himself."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s3/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "The Army's medical museum says a newspaper story on a new Asian flu made Maurice Hilleman declare: This is the pandemic. It's here.",
+   "He gets a virus sample from Navy doctors in Japan.",
+   "He sends it to six American vaccine makers. The vaccine has to be ready in about four months.",
+   "By September nineteen fifty-seven, an estimated forty million doses are available, says the Army's medical museum.",
+   "The CDC's estimate for the pandemic: one point one million deaths worldwide, one hundred sixteen thousand in the United States."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s4/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Cairns, Queensland, nineteen forty-three. Australian Army doctor Neil Hamilton Fairley asks soldiers to volunteer to be infected with malaria.",
+   "About seven hundred volunteers pass through the unit he directed, the Australian War Memorial says. All are deliberately infected.",
+   "Several hundred were infected without a single death, says the Australian Dictionary of Biography. The test: could a daily tablet hold off malaria?",
+   "The Dictionary says the army's malaria rate early in the Papuan campaign was as high as two thousand four hundred ninety-six per thousand a year. By November nineteen forty-four: twenty-six.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ }
+}
