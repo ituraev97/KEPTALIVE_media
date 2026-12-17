@@ -80,3 +80,5 @@ Every topic = war or outbreak/disaster + a life on a clock + a protagonist. Foot
 
 - [x] 2026-12-16 023 THE SAVE — FINISHED, relay keptalive-023-long, publish 2026-12-21T18:00Z (Mon 13:00 ET) — "77 Nurses Were Captured in the Philippines. All 77 Survived" (episodes/023-nurses-bataan-santo-tomas; B/C titles in titles.md)
 - [x] 2026-12-17 024 THE SAVE — FINISHED+UPLOADED (S2qJmsJHSas, publish 2026-12-23 13:00 ET, 11:46) — was PREPARED (START run 2026-12-16; independent fact-check applied; voice ka024v ordered): malaria in the WWII Pacific, the Cairns volunteers (episodes/024-malaria-cairns-volunteers; FINISH next run, publish next free 13:00 ET after Dec 21). NOTE: 023's last spoken line promises 'the hospital ship' next; 024 is malaria, and 024 ends by naming the hospital ship.
+
+- [ ] 2026-12-17 025 THE SAVE — PREPARED (START run 2026-12-17; independent fact-check applied; voice ka025v ordered): USS Solace at Pearl Harbor 7 Dec 1941 and her war (episodes/025-solace-pearl-harbor-hospital-ship; FINISH next run; footage illustrative only)
