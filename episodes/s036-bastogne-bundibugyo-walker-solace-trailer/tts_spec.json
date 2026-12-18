@@ -1,0 +1,99 @@
+{
+ "s1/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Near Bastogne, December nineteenth, nineteen forty-four. Enemy troops overrun the 101st Airborne's clearing station. The Army report counts one hundred forty-three medical men lost, all but one captured.",
+   "Christmas Day, six-thirty p.m.: a Piper Cub flies in penicillin. The same day, Major Howard Serrel, a Third Army surgeon, is flown in too. Fifteen surgical procedures in thirty-six hours.",
+   "Next day, a glider brings a team of five more Third Army doctors.",
+   "By the time a road opened on December twenty-seventh, the makeshift hospital and one aid station had cared for nine hundred forty-three American and one hundred twenty-five German casualties."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s2/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Before two thousand seven, scientists knew four Ebola virus species. Then samples from western Uganda showed a fifth.",
+   "Bundibugyo District, November two thousand seven. After reports of a mysterious illness, diagnostic samples reach the CDC in Atlanta.",
+   "Large outbreaks of the Zaire species had killed about eighty to ninety percent of patients. Of forty-three patients confirmed from samples taken while they were ill, seventeen died: about forty percent.",
+   "The researchers caution that the lower figure may reflect which cases were detected.",
+   "In May twenty twenty-six, the Democratic Republic of the Congo and Uganda declared new Bundibugyo outbreaks, the CDC reports."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s3/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Nineteen seventeen. A board takes back nine hundred eleven Medals of Honor. One belongs to Dr. Mary Walker, a Civil War contract surgeon.",
+   "Captured in April eighteen sixty-four, she was held four months as a prisoner of war. President Andrew Johnson awarded her the medal in November eighteen sixty-five.",
+   "The board called the award unwarranted, because she was a civilian employee, not a member of the armed forces.",
+   "She kept wearing the medal for the rest of her life.",
+   "The Army's records credit President Carter with restoring it on June tenth, nineteen seventy-seven, and list her as the only woman to receive it."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm",
+   "calm"
+  ]
+ },
+ "s4/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Pearl Harbor, December seventh, nineteen forty-one. The hospital ship Solace sends two motor launches to the burning battleship Arizona.",
+   "The ship's report says the rescue parties board the Arizona while her crew is abandoning ship. They bring off burned and injured men, some very close to the flames.",
+   "Later, the report says, an explosion on the West Virginia sends men into the water, and one boat picks up over three dozen. The surface is covered with flames.",
+   "And the Solace herself, by her own report, was not attacked.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm",
+   "calm"
+  ]
+ }
+}

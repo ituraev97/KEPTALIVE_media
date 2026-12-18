@@ -1,0 +1,17 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/025-solace-pearl-harbor-hospital-ship/long.final.upload.mp4",
+ "fail": [],
+ "warn": [
+  "громкость -15.2 LUFS (цель −14)"
+ ],
+ "frame0_mean": 167.23003472222223,
+ "frame0_std": 46.39283537685911,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -15.2,
+ "true_peak": -1.6,
+ "lra": 4.3,
+ "low_energy_share": 0.246
+}

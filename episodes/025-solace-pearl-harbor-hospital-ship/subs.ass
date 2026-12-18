@@ -1,0 +1,290 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:03.38,Sub,,0,0,0,,{\fad(80,80)}Pearl Harbor, Sunday, December 7th, 1941.
+Dialogue: 0,0:00:03.40,0:00:06.24,Sub,,0,0,0,,{\fad(80,80)}Before the first patient reaches her gangway, the
+Dialogue: 0,0:00:06.26,0:00:08.99,Sub,,0,0,0,,{\fad(80,80)}hospital ship Solace sends two of her own motor
+Dialogue: 0,0:00:09.01,0:00:11.73,Sub,,0,0,0,,{\fad(80,80)}launches toward the burning battleship Arizona.
+Dialogue: 0,0:00:11.75,0:00:14.60,Sub,,0,0,0,,{\fad(80,80)}The ship's report says the rescue parties boarded
+Dialogue: 0,0:00:14.62,0:00:17.58,Sub,,0,0,0,,{\fad(80,80)}the Arizona while her crew was abandoning ship, and
+Dialogue: 0,0:00:17.60,0:00:20.32,Sub,,0,0,0,,{\fad(80,80)}brought off burned and injured men found on her
+Dialogue: 0,0:00:20.34,0:00:22.89,Sub,,0,0,0,,{\fad(80,80)}deck, some of them very close to the flames.
+Dialogue: 0,0:00:22.91,0:00:25.70,Sub,,0,0,0,,{\fad(80,80)}And one man, swimming in water that was on fire.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 995 0 l 995 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}THE ATTACK · THE SOLACE IS NOT SHOWN
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, DEC. 7, 1941
+Dialogue: 0,0:01:00.82,0:01:03.56,Sub,,0,0,0,,{\fad(80,80)}The Solace was built as a passenger liner, the
+Dialogue: 0,0:01:03.58,0:01:06.99,Sub,,0,0,0,,{\fad(80,80)}Iroquois, for the coastal run between New York and Miami.
+Dialogue: 0,0:01:07.01,0:01:09.15,Sub,,0,0,0,,{\fad(80,80)}The Navy took her over in July 1940.
+Dialogue: 0,0:01:09.17,0:01:12.10,Sub,,0,0,0,,{\fad(80,80)}She was commissioned as a hospital ship on August
+Dialogue: 0,0:01:12.12,0:01:15.16,Sub,,0,0,0,,{\fad(80,80)}9th, 1941, Captain Benjamin Perlman in command, and
+Dialogue: 0,0:01:15.18,0:01:17.39,Sub,,0,0,0,,{\fad(80,80)}reached Pearl Harbor on October 27th.
+Dialogue: 0,0:01:17.41,0:01:20.45,Sub,,0,0,0,,{\fad(80,80)}By December she serves as a floating dispensary for
+Dialogue: 0,0:01:20.47,0:01:23.88,Sub,,0,0,0,,{\fad(80,80)}the Pacific Fleet, anchored just north of Battleship Row.
+Dialogue: 2,0:01:01.07,0:01:06.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 837 0 l 837 132 l 0 132{\p0}
+Dialogue: 3,0:01:01.07,0:01:06.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:01.07,0:01:06.82,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}AFTER THE ATTACK · ILLUSTRATIVE · NOT THE SOLACE
+Dialogue: 3,0:01:01.07,0:01:06.82,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:01:25.80,0:01:27.69,Sub,,0,0,0,,{\fad(80,80)}Saturday, December 6th, is quiet.
+Dialogue: 0,0:01:27.71,0:01:30.70,Sub,,0,0,0,,{\fad(80,80)}The ship discharges three patients and takes in six.
+Dialogue: 0,0:01:30.72,0:01:33.48,Sub,,0,0,0,,{\fad(80,80)}Sunday morning, a group of her doctors is eating
+Dialogue: 0,0:01:33.50,0:01:36.78,Sub,,0,0,0,,{\fad(80,80)}breakfast in the wardroom when explosions shake the ship.
+Dialogue: 0,0:01:36.80,0:01:39.50,Sub,,0,0,0,,{\fad(80,80)}Their first thought is an earthquake, then Navy
+Dialogue: 0,0:01:39.52,0:01:41.01,Sub,,0,0,0,,{\fad(80,80)}planes at target practice.
+Dialogue: 0,0:01:41.03,0:01:43.50,Sub,,0,0,0,,{\fad(80,80)}Then they hear gunfire, and go out on deck.
+Dialogue: 2,0:01:26.05,0:01:31.80,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 837 0 l 837 132 l 0 132{\p0}
+Dialogue: 3,0:01:26.05,0:01:31.80,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:26.05,0:01:31.80,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}AFTER THE ATTACK · ILLUSTRATIVE · NOT THE SOLACE
+Dialogue: 3,0:01:26.05,0:01:31.80,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:01:45.42,0:01:48.12,Sub,,0,0,0,,{\fad(80,80)}On deck that morning, with a movie camera, is
+Dialogue: 0,0:01:48.14,0:01:51.20,Sub,,0,0,0,,{\fad(80,80)}Captain Erik Hakkanson, the ship's chief of medical
+Dialogue: 0,0:01:51.22,0:01:51.75,Sub,,0,0,0,,{\fad(80,80)}services.
+Dialogue: 0,0:01:51.77,0:01:54.83,Sub,,0,0,0,,{\fad(80,80)}Shortly after eight, the Navy's history of the ship
+Dialogue: 0,0:01:54.85,0:01:57.61,Sub,,0,0,0,,{\fad(80,80)}says, he films the Arizona, and the spray from
+Dialogue: 0,0:01:57.63,0:02:00.03,Sub,,0,0,0,,{\fad(80,80)}near-misses of bombs falling around her.
+Dialogue: 0,0:02:00.05,0:02:02.93,Sub,,0,0,0,,{\fad(80,80)}Then the battleship's forward magazines explode.
+Dialogue: 0,0:02:02.95,0:02:05.83,Sub,,0,0,0,,{\fad(80,80)}Whoever survived that blast, and was burned, was
+Dialogue: 0,0:02:05.85,0:02:07.34,Sub,,0,0,0,,{\fad(80,80)}about to need the Solace.
+Dialogue: 2,0:01:45.67,0:01:51.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 995 0 l 995 132 l 0 132{\p0}
+Dialogue: 3,0:01:45.67,0:01:51.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:45.67,0:01:51.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}THE ATTACK · THE SOLACE IS NOT SHOWN
+Dialogue: 3,0:01:45.67,0:01:51.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, DEC. 7, 1941
+Dialogue: 0,0:02:12.68,0:02:15.39,Sub,,0,0,0,,{\fad(80,80)}The officer of the deck, Lieutenant junior grade
+Dialogue: 0,0:02:15.41,0:02:18.46,Sub,,0,0,0,,{\fad(80,80)}Raynham Townshend, calls the ship to general quarters.
+Dialogue: 0,0:02:18.48,0:02:21.07,Sub,,0,0,0,,{\fad(80,80)}He sends her two motor launches to the burning
+Dialogue: 0,0:02:21.09,0:02:21.98,Sub,,0,0,0,,{\fad(80,80)}Arizona at once.
+Dialogue: 0,0:02:22.00,0:02:24.60,Sub,,0,0,0,,{\fad(80,80)}Coxswains Gallos and Saccavino have the boats.
+Dialogue: 0,0:02:24.62,0:02:27.10,Sub,,0,0,0,,{\fad(80,80)}Stretcher parties go with them, led by Chief
+Dialogue: 0,0:02:27.12,0:02:29.94,Sub,,0,0,0,,{\fad(80,80)}Pharmacist's Mate Joseph Cunningham and Acting Pay
+Dialogue: 0,0:02:29.96,0:02:30.97,Sub,,0,0,0,,{\fad(80,80)}Clerk John Keefer.
+Dialogue: 0,0:02:30.99,0:02:33.69,Sub,,0,0,0,,{\fad(80,80)}The Navy's history says they climb aboard as the
+Dialogue: 0,0:02:33.71,0:02:36.48,Sub,,0,0,0,,{\fad(80,80)}battleship's crew abandons her, move close to the
+Dialogue: 0,0:02:36.50,0:02:39.38,Sub,,0,0,0,,{\fad(80,80)}flames, and bring off every survivor they can find.
+Dialogue: 2,0:02:12.93,0:02:18.68,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 853 0 l 853 132 l 0 132{\p0}
+Dialogue: 3,0:02:12.93,0:02:18.68,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:12.93,0:02:18.68,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7
+Dialogue: 3,0:02:12.93,0:02:18.68,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:02:41.30,0:02:42.57,Sub,,0,0,0,,{\fad(80,80)}The boats do not stop.
+Dialogue: 0,0:02:42.59,0:02:45.49,Sub,,0,0,0,,{\fad(80,80)}After unloading at the Solace, one makes two trips
+Dialogue: 0,0:02:45.51,0:02:47.37,Sub,,0,0,0,,{\fad(80,80)}to the battleship West Virginia.
+Dialogue: 0,0:02:47.39,0:02:50.41,Sub,,0,0,0,,{\fad(80,80)}The other goes back to the stern of the Arizona, and
+Dialogue: 0,0:02:50.43,0:02:53.51,Sub,,0,0,0,,{\fad(80,80)}rescues more men, then goes to the West Virginia too.
+Dialogue: 0,0:02:53.53,0:02:56.56,Sub,,0,0,0,,{\fad(80,80)}On its fourth trip, the ship's report says, there is
+Dialogue: 0,0:02:56.58,0:02:59.60,Sub,,0,0,0,,{\fad(80,80)}an explosion on the West Virginia, and many men jump
+Dialogue: 0,0:02:59.62,0:03:00.48,Sub,,0,0,0,,{\fad(80,80)}into the water.
+Dialogue: 0,0:03:00.50,0:03:02.53,Sub,,0,0,0,,{\fad(80,80)}The surface is covered with flames.
+Dialogue: 0,0:03:02.55,0:03:04.34,Sub,,0,0,0,,{\fad(80,80)}The boat picks up over 3 dozen.
+Dialogue: 2,0:02:41.55,0:02:47.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 853 0 l 853 132 l 0 132{\p0}
+Dialogue: 3,0:02:41.55,0:02:47.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:41.55,0:02:47.30,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7
+Dialogue: 3,0:02:41.55,0:02:47.30,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:03:06.26,0:03:09.17,Sub,,0,0,0,,{\fad(80,80)}The boat's engineer, Fireman Second Class Ley, jumps
+Dialogue: 0,0:03:09.19,0:03:10.47,Sub,,0,0,0,,{\fad(80,80)}in to rescue an ensign.
+Dialogue: 0,0:03:10.49,0:03:13.23,Sub,,0,0,0,,{\fad(80,80)}The coxswain has to go into the water himself, to
+Dialogue: 0,0:03:13.25,0:03:15.14,Sub,,0,0,0,,{\fad(80,80)}put out his own smoldering jumper.
+Dialogue: 0,0:03:15.16,0:03:17.90,Sub,,0,0,0,,{\fad(80,80)}After a quick change of clothes, the boat takes a
+Dialogue: 0,0:03:17.92,0:03:20.78,Sub,,0,0,0,,{\fad(80,80)}salvage party to the battleship Oklahoma, and stays
+Dialogue: 0,0:03:20.80,0:03:22.30,Sub,,0,0,0,,{\fad(80,80)}there until about midnight.
+Dialogue: 2,0:03:06.51,0:03:12.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 853 0 l 853 132 l 0 132{\p0}
+Dialogue: 3,0:03:06.51,0:03:12.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:06.51,0:03:12.26,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7
+Dialogue: 3,0:03:06.51,0:03:12.26,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:03:43.46,0:03:46.67,Sub,,0,0,0,,{\fad(80,80)}At 8:20, the first boatloads of casualties reach the ship.
+Dialogue: 0,0:03:46.69,0:03:49.40,Sub,,0,0,0,,{\fad(80,80)}The Navy's history says each man is tagged on the
+Dialogue: 0,0:03:49.42,0:03:52.07,Sub,,0,0,0,,{\fad(80,80)}quarterdeck, given morphine, and sent to a ward.
+Dialogue: 0,0:03:52.09,0:03:55.13,Sub,,0,0,0,,{\fad(80,80)}Sailors from the deck divisions help the medical staff.
+Dialogue: 0,0:03:55.15,0:03:57.81,Sub,,0,0,0,,{\fad(80,80)}The crew had already moved bed patients into the
+Dialogue: 0,0:03:57.83,0:04:00.65,Sub,,0,0,0,,{\fad(80,80)}upper beds to free the lower ones, and put together
+Dialogue: 0,0:04:00.67,0:04:02.26,Sub,,0,0,0,,{\fad(80,80)}an emergency ward of 50 beds.
+Dialogue: 0,0:04:02.28,0:04:05.04,Sub,,0,0,0,,{\fad(80,80)}By the Navy history's count, twenty-three patients
+Dialogue: 0,0:04:05.06,0:04:07.16,Sub,,0,0,0,,{\fad(80,80)}were cared for in that emergency ward.
+Dialogue: 2,0:03:43.71,0:03:49.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:03:43.71,0:03:49.46,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:43.71,0:03:49.46,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941
+Dialogue: 3,0:03:43.71,0:03:49.46,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · A HOSPITAL SHIP AT ANCHOR OFF IWO JIMA
+Dialogue: 0,0:04:09.08,0:04:10.83,Sub,,0,0,0,,{\fad(80,80)}Most of the wounded are burned.
+Dialogue: 0,0:04:10.85,0:04:13.58,Sub,,0,0,0,,{\fad(80,80)}Fuel oil is burning on the harbor, and the bombs
+Dialogue: 0,0:04:13.60,0:04:14.72,Sub,,0,0,0,,{\fad(80,80)}gave off flash heat.
+Dialogue: 0,0:04:14.74,0:04:17.41,Sub,,0,0,0,,{\fad(80,80)}The Navy's medical history says some men across
+Dialogue: 0,0:04:17.43,0:04:20.39,Sub,,0,0,0,,{\fad(80,80)}Pearl Harbor had burns over as much as 80 percent of
+Dialogue: 0,0:04:20.41,0:04:23.36,Sub,,0,0,0,,{\fad(80,80)}the body, and that doctors noted clothing protected:
+Dialogue: 0,0:04:23.38,0:04:26.28,Sub,,0,0,0,,{\fad(80,80)}men in undershirts had no burns on the chest, while
+Dialogue: 0,0:04:26.30,0:04:29.08,Sub,,0,0,0,,{\fad(80,80)}men fully dressed were usually burned only on the
+Dialogue: 0,0:04:29.10,0:04:29.94,Sub,,0,0,0,,{\fad(80,80)}face and hands.
+Dialogue: 2,0:04:09.33,0:04:15.08,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1063 0 l 1063 132 l 0 132{\p0}
+Dialogue: 3,0:04:09.33,0:04:15.08,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:09.33,0:04:15.08,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941
+Dialogue: 3,0:04:09.33,0:04:15.08,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · IWO JIMA AREA
+Dialogue: 0,0:04:31.86,0:04:34.66,Sub,,0,0,0,,{\fad(80,80)}On the Solace, the history says, dressings soaked in
+Dialogue: 0,0:04:34.68,0:04:37.38,Sub,,0,0,0,,{\fad(80,80)}a tannic acid solution were placed on the burns, a
+Dialogue: 0,0:04:37.40,0:04:38.84,Sub,,0,0,0,,{\fad(80,80)}common burn treatment then.
+Dialogue: 0,0:04:38.86,0:04:41.99,Sub,,0,0,0,,{\fad(80,80)}Sterile precautions were generally not attempted that day.
+Dialogue: 0,0:04:42.01,0:04:44.76,Sub,,0,0,0,,{\fad(80,80)}Around nine o'clock the ship slips her moorings and
+Dialogue: 0,0:04:44.78,0:04:47.42,Sub,,0,0,0,,{\fad(80,80)}shifts across the harbor to a clearer berth, away
+Dialogue: 0,0:04:47.44,0:04:48.66,Sub,,0,0,0,,{\fad(80,80)}from the burning ships.
+Dialogue: 0,0:04:48.68,0:04:51.32,Sub,,0,0,0,,{\fad(80,80)}The captain, the executive officer and the senior
+Dialogue: 0,0:04:51.34,0:04:52.79,Sub,,0,0,0,,{\fad(80,80)}medical officer are ashore.
+Dialogue: 0,0:04:52.81,0:04:55.56,Sub,,0,0,0,,{\fad(80,80)}Lieutenant junior grade Richard Bates takes command
+Dialogue: 0,0:04:55.58,0:04:58.00,Sub,,0,0,0,,{\fad(80,80)}until they return, about a quarter to eleven.
+Dialogue: 2,0:04:32.11,0:04:37.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1063 0 l 1063 132 l 0 132{\p0}
+Dialogue: 3,0:04:32.11,0:04:37.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:32.11,0:04:37.86,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941
+Dialogue: 3,0:04:32.11,0:04:37.86,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · IWO JIMA AREA
+Dialogue: 0,0:04:59.92,0:05:00.94,Sub,,0,0,0,,{\fad(80,80)}Help comes aboard.
+Dialogue: 0,0:05:00.96,0:05:03.60,Sub,,0,0,0,,{\fad(80,80)}About six medical officers from other ships, a
+Dialogue: 0,0:05:03.62,0:05:06.61,Sub,,0,0,0,,{\fad(80,80)}Public Health Service doctor, volunteer nurses, five
+Dialogue: 0,0:05:06.63,0:05:09.50,Sub,,0,0,0,,{\fad(80,80)}on the first day and eleven on the second, and two
+Dialogue: 0,0:05:09.52,0:05:10.60,Sub,,0,0,0,,{\fad(80,80)}Catholic chaplains.
+Dialogue: 0,0:05:10.62,0:05:13.55,Sub,,0,0,0,,{\fad(80,80)}Ann Danyo Willgrube, an operating room nurse on the
+Dialogue: 0,0:05:13.57,0:05:15.69,Sub,,0,0,0,,{\fad(80,80)}Solace, later wrote in a 1981 letter:
+Dialogue: 0,0:05:15.71,0:05:18.58,Sub,,0,0,0,,{\fad(80,80)}we never had disaster drills, yet when we realized
+Dialogue: 0,0:05:18.60,0:05:21.53,Sub,,0,0,0,,{\fad(80,80)}that we were actually at war, every person on board
+Dialogue: 0,0:05:21.55,0:05:24.42,Sub,,0,0,0,,{\fad(80,80)}that ship seemed to know instinctively what to do.
+Dialogue: 2,0:05:00.17,0:05:05.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 837 0 l 837 132 l 0 132{\p0}
+Dialogue: 3,0:05:00.17,0:05:05.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:00.17,0:05:05.92,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}AFTER THE ATTACK · ILLUSTRATIVE · NOT THE SOLACE
+Dialogue: 3,0:05:00.17,0:05:05.92,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:05:26.34,0:05:29.07,Sub,,0,0,0,,{\fad(80,80)}Jim Underwood, then a nineteen-year-old hospital
+Dialogue: 0,0:05:29.09,0:05:31.99,Sub,,0,0,0,,{\fad(80,80)}corpsman, remembered that his battle station was at
+Dialogue: 0,0:05:32.01,0:05:32.68,Sub,,0,0,0,,{\fad(80,80)}the gangway.
+Dialogue: 0,0:05:32.70,0:05:35.37,Sub,,0,0,0,,{\fad(80,80)}Casualties came up by stretcher or on their own
+Dialogue: 0,0:05:35.39,0:05:37.72,Sub,,0,0,0,,{\fad(80,80)}feet, many from the boats of other ships.
+Dialogue: 0,0:05:37.74,0:05:40.70,Sub,,0,0,0,,{\fad(80,80)}His job was to attach an identification tag and tell
+Dialogue: 0,0:05:40.72,0:05:42.37,Sub,,0,0,0,,{\fad(80,80)}each man which ward to go to.
+Dialogue: 0,0:05:42.39,0:05:45.12,Sub,,0,0,0,,{\fad(80,80)}About 70 percent of the casualties, he recalled,
+Dialogue: 0,0:05:45.14,0:05:45.75,Sub,,0,0,0,,{\fad(80,80)}were burns.
+Dialogue: 0,0:05:45.77,0:05:48.44,Sub,,0,0,0,,{\fad(80,80)}And the crew did not get to bed for three days.
+Dialogue: 2,0:05:26.59,0:05:32.34,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 837 0 l 837 132 l 0 132{\p0}
+Dialogue: 3,0:05:26.59,0:05:32.34,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:26.59,0:05:32.34,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}AFTER THE ATTACK · ILLUSTRATIVE · NOT THE SOLACE
+Dialogue: 3,0:05:26.59,0:05:32.34,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:06:28.93,0:06:31.76,Sub,,0,0,0,,{\fad(80,80)}The Navy's historian writes that it was the first
+Dialogue: 0,0:06:31.78,0:06:32.40,Sub,,0,0,0,,{\fad(80,80)}time a U.S.
+Dialogue: 0,0:06:32.42,0:06:35.48,Sub,,0,0,0,,{\fad(80,80)}Navy hospital ship operated in the midst of a battle.
+Dialogue: 0,0:06:35.50,0:06:38.27,Sub,,0,0,0,,{\fad(80,80)}The Solace was not damaged, and none of her crew
+Dialogue: 0,0:06:38.29,0:06:41.24,Sub,,0,0,0,,{\fad(80,80)}were killed or injured, though one of her boats was
+Dialogue: 0,0:06:41.26,0:06:42.75,Sub,,0,0,0,,{\fad(80,80)}scorched near the Arizona.
+Dialogue: 0,0:06:42.77,0:06:45.60,Sub,,0,0,0,,{\fad(80,80)}She received the Navy Unit Commendation, the only
+Dialogue: 0,0:06:45.62,0:06:48.51,Sub,,0,0,0,,{\fad(80,80)}ship of her type so honored, her Navy ship history
+Dialogue: 0,0:06:48.53,0:06:51.53,Sub,,0,0,0,,{\fad(80,80)}says, and, the Navy medicine historian writes, 26 of
+Dialogue: 0,0:06:51.55,0:06:54.73,Sub,,0,0,0,,{\fad(80,80)}her people were later cited for their actions that day.
+Dialogue: 2,0:06:29.18,0:06:34.93,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 837 0 l 837 132 l 0 132{\p0}
+Dialogue: 3,0:06:29.18,0:06:34.93,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:29.18,0:06:34.93,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}AFTER THE ATTACK · ILLUSTRATIVE · NOT THE SOLACE
+Dialogue: 3,0:06:29.18,0:06:34.93,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PEARL HARBOR, 1942
+Dialogue: 0,0:07:39.91,0:07:43.07,Sub,,0,0,0,,{\fad(80,80)}In March 1942, the Solace is sent to the South Pacific.
+Dialogue: 0,0:07:43.09,0:07:46.02,Sub,,0,0,0,,{\fad(80,80)}On April 25th, the heavy cruiser Portland loses her
+Dialogue: 0,0:07:46.04,0:07:49.02,Sub,,0,0,0,,{\fad(80,80)}commanding officer to an injury, and Captain Perlman
+Dialogue: 0,0:07:49.04,0:07:50.53,Sub,,0,0,0,,{\fad(80,80)}is ordered to relieve him.
+Dialogue: 0,0:07:50.55,0:07:53.30,Sub,,0,0,0,,{\fad(80,80)}In the Battle of the Coral Sea that follows, the
+Dialogue: 0,0:07:53.32,0:07:56.08,Sub,,0,0,0,,{\fad(80,80)}Navy's history says, Perlman handles the warship
+Dialogue: 0,0:07:56.10,0:07:57.41,Sub,,0,0,0,,{\fad(80,80)}with exceptional skill.
+Dialogue: 0,0:07:57.43,0:07:59.95,Sub,,0,0,0,,{\fad(80,80)}On May 16th he returns to the hospital ship.
+Dialogue: 2,0:07:40.16,0:07:45.91,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:07:40.16,0:07:45.91,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:40.16,0:07:45.91,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:07:40.16,0:07:45.91,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PACIFIC, 1942-45
+Dialogue: 0,0:08:01.87,0:08:04.82,Sub,,0,0,0,,{\fad(80,80)}Through much of 1942, she shuttles between New
+Dialogue: 0,0:08:04.84,0:08:08.05,Sub,,0,0,0,,{\fad(80,80)}Zealand, Australia, New Caledonia, Espiritu Santo,
+Dialogue: 0,0:08:08.07,0:08:11.34,Sub,,0,0,0,,{\fad(80,80)}Efate and Fiji, caring for fleet casualties and for
+Dialogue: 0,0:08:11.36,0:08:13.66,Sub,,0,0,0,,{\fad(80,80)}men wounded in the island campaigns.
+Dialogue: 0,0:08:13.68,0:08:16.95,Sub,,0,0,0,,{\fad(80,80)}Patients who cannot return to duty soon are sent on
+Dialogue: 0,0:08:16.97,0:08:18.82,Sub,,0,0,0,,{\fad(80,80)}to hospitals for longer care.
+Dialogue: 0,0:08:18.84,0:08:20.44,Sub,,0,0,0,,{\fad(80,80)}It is not glamorous work.
+Dialogue: 0,0:08:20.46,0:08:23.73,Sub,,0,0,0,,{\fad(80,80)}It is the work of a hospital that happens to float.
+Dialogue: 2,0:08:02.12,0:08:07.87,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:08:02.12,0:08:07.87,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:02.12,0:08:07.87,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:08:02.12,0:08:07.87,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PACIFIC, 1942-45
+Dialogue: 0,0:08:25.65,0:08:28.96,Sub,,0,0,0,,{\fad(80,80)}November 1943, she picks up casualties from Tarawa.
+Dialogue: 0,0:08:28.98,0:08:31.83,Sub,,0,0,0,,{\fad(80,80)}February 1944, at Eniwetok, she takes on 391
+Dialogue: 0,0:08:31.85,0:08:34.96,Sub,,0,0,0,,{\fad(80,80)}casualties, 125 of them brought by landing craft
+Dialogue: 0,0:08:34.98,0:08:36.66,Sub,,0,0,0,,{\fad(80,80)}directly from the beaches.
+Dialogue: 0,0:08:36.68,0:08:39.92,Sub,,0,0,0,,{\fad(80,80)}In June, she anchors off Saipan while the shore is
+Dialogue: 0,0:08:39.94,0:08:41.48,Sub,,0,0,0,,{\fad(80,80)}still under bombardment.
+Dialogue: 0,0:08:41.50,0:08:44.75,Sub,,0,0,0,,{\fad(80,80)}When she leaves two days later, every bed is full,
+Dialogue: 0,0:08:44.77,0:08:48.01,Sub,,0,0,0,,{\fad(80,80)}there are patients in the crew's quarters, and the
+Dialogue: 0,0:08:48.03,0:08:49.77,Sub,,0,0,0,,{\fad(80,80)}ship is caring for 584 men.
+Dialogue: 2,0:08:25.90,0:08:31.65,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 781 0 l 781 132 l 0 132{\p0}
+Dialogue: 3,0:08:25.90,0:08:31.65,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:25.90,0:08:31.65,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:08:25.90,0:08:31.65,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · PACIFIC, 1942-45
+Dialogue: 0,0:08:51.69,0:08:53.26,Sub,,0,0,0,,{\fad(80,80)}September, off Peleliu.
+Dialogue: 0,0:08:53.28,0:08:56.79,Sub,,0,0,0,,{\fad(80,80)}She anchors 2,000 yards from the beach, and all the
+Dialogue: 0,0:08:56.81,0:08:59.62,Sub,,0,0,0,,{\fad(80,80)}stretcher cases, 542, are put aboard her.
+Dialogue: 0,0:08:59.64,0:09:01.63,Sub,,0,0,0,,{\fad(80,80)}Then February 1945, Iwo Jima.
+Dialogue: 0,0:09:01.65,0:09:04.95,Sub,,0,0,0,,{\fad(80,80)}She anchors within 2,000 yards of the shore, but
+Dialogue: 0,0:09:04.97,0:09:08.40,Sub,,0,0,0,,{\fad(80,80)}enemy shells land within 100 yards of her, and she
+Dialogue: 0,0:09:08.42,0:09:10.06,Sub,,0,0,0,,{\fad(80,80)}has to move farther out.
+Dialogue: 0,0:09:10.08,0:09:13.52,Sub,,0,0,0,,{\fad(80,80)}The first wounded come aboard within 45 minutes of
+Dialogue: 0,0:09:13.54,0:09:14.35,Sub,,0,0,0,,{\fad(80,80)}her arrival.
+Dialogue: 2,0:08:51.94,0:08:57.69,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 853 0 l 853 132 l 0 132{\p0}
+Dialogue: 3,0:08:51.94,0:08:57.69,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:51.94,0:08:57.69,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · THE SHIP IN FRAME IS NOT CONFIRMED
+Dialogue: 3,0:08:51.94,0:08:57.69,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · IWO JIMA AREA
+Dialogue: 0,0:09:40.73,0:09:43.96,Sub,,0,0,0,,{\fad(80,80)}A hospital ship's protection was a paint scheme.
+Dialogue: 0,0:09:43.98,0:09:47.34,Sub,,0,0,0,,{\fad(80,80)}The Navy's photograph caption for another hospital
+Dialogue: 0,0:09:47.36,0:09:49.51,Sub,,0,0,0,,{\fad(80,80)}ship, the Comfort, describes it:
+Dialogue: 0,0:09:49.53,0:09:52.89,Sub,,0,0,0,,{\fad(80,80)}white hull, a five-foot green band, red crosses as
+Dialogue: 0,0:09:52.91,0:09:54.31,Sub,,0,0,0,,{\fad(80,80)}large as practicable.
+Dialogue: 0,0:09:54.33,0:09:55.87,Sub,,0,0,0,,{\fad(80,80)}It did not always hold.
+Dialogue: 0,0:09:55.89,0:09:59.39,Sub,,0,0,0,,{\fad(80,80)}Off Okinawa, on April 28th, 1945, a Japanese suicide
+Dialogue: 0,0:09:59.41,0:10:01.14,Sub,,0,0,0,,{\fad(80,80)}plane crashed the Comfort.
+Dialogue: 0,0:10:01.16,0:10:04.66,Sub,,0,0,0,,{\fad(80,80)}The Navy's ship history says 28 persons were killed,
+Dialogue: 0,0:10:04.68,0:10:07.37,Sub,,0,0,0,,{\fad(80,80)}six of them nurses, and 48 were wounded.
+Dialogue: 2,0:09:40.98,0:09:46.73,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 910 0 l 910 132 l 0 132{\p0}
+Dialogue: 3,0:09:40.98,0:09:46.73,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:40.98,0:09:46.73,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE COMFORT
+Dialogue: 3,0:09:40.98,0:09:46.73,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · OKINAWA INVASION FLEET
+Dialogue: 0,0:10:09.29,0:10:12.27,Sub,,0,0,0,,{\fad(80,80)}The Solace reached San Francisco in July 1945.
+Dialogue: 0,0:10:12.29,0:10:15.52,Sub,,0,0,0,,{\fad(80,80)}After an overhaul, she carried homecoming veterans
+Dialogue: 0,0:10:15.54,0:10:18.65,Sub,,0,0,0,,{\fad(80,80)}from Pearl Harbor to San Francisco, in Operation
+Dialogue: 0,0:10:18.67,0:10:19.50,Sub,,0,0,0,,{\fad(80,80)}Magic Carpet.
+Dialogue: 0,0:10:19.52,0:10:22.69,Sub,,0,0,0,,{\fad(80,80)}She was decommissioned in March 1946, and sold to
+Dialogue: 0,0:10:22.71,0:10:25.75,Sub,,0,0,0,,{\fad(80,80)}Turkey, where she sailed as the passenger liner
+Dialogue: 0,0:10:25.77,0:10:28.29,Sub,,0,0,0,,{\fad(80,80)}Ankara until she was withdrawn in 1977.
+Dialogue: 2,0:10:09.54,0:10:15.29,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 910 0 l 910 132 l 0 132{\p0}
+Dialogue: 3,0:10:09.54,0:10:15.29,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:09.54,0:10:15.29,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE SOLACE
+Dialogue: 3,0:10:09.54,0:10:15.29,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · OKINAWA INVASION FLEET
+Dialogue: 0,0:10:30.21,0:10:33.21,Sub,,0,0,0,,{\fad(80,80)}But the best record of her is the first one.
+Dialogue: 0,0:10:33.23,0:10:34.86,Sub,,0,0,0,,{\fad(80,80)}A report with the names.
+Dialogue: 0,0:10:34.88,0:10:37.74,Sub,,0,0,0,,{\fad(80,80)}Coxswain Gallos, Coxswain Saccavino, Chief
+Dialogue: 0,0:10:37.76,0:10:40.89,Sub,,0,0,0,,{\fad(80,80)}Pharmacist's Mate Cunningham, Acting Pay Clerk
+Dialogue: 0,0:10:40.91,0:10:44.60,Sub,,0,0,0,,{\fad(80,80)}Keefer, Fireman Ley, and a list of pharmacist's mates.
+Dialogue: 0,0:10:44.62,0:10:47.89,Sub,,0,0,0,,{\fad(80,80)}They were sent to a burning ship, and they went.
+Dialogue: 2,0:10:30.46,0:10:36.21,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 910 0 l 910 132 l 0 132{\p0}
+Dialogue: 3,0:10:30.46,0:10:36.21,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:30.46,0:10:36.21,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT PEARL HARBOR
+Dialogue: 3,0:10:30.46,0:10:36.21,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · OKINAWA INVASION FLEET
+Dialogue: 0,0:10:49.81,0:10:51.14,Sub,,0,0,0,,{\fad(80,80)}Next time on KEPT ALIVE:
+Dialogue: 0,0:10:51.16,0:10:53.85,Sub,,0,0,0,,{\fad(80,80)}another story of how medicine keeps people alive
+Dialogue: 0,0:10:53.87,0:10:54.69,Sub,,0,0,0,,{\fad(80,80)}under pressure.
+Dialogue: 2,0:10:50.06,0:10:55.11,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 910 0 l 910 132 l 0 132{\p0}
+Dialogue: 3,0:10:50.06,0:10:55.11,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:50.06,0:10:55.11,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:10:50.06,0:10:55.11,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · OKINAWA INVASION FLEET
+Dialogue: 0,0:10:56.61,0:10:58.24,Sub,,0,0,0,,{\fad(80,80)}This has been KEPT ALIVE:
+Dialogue: 0,0:10:58.26,0:11:01.09,Sub,,0,0,0,,{\fad(80,80)}more stories from American medical history.
+Dialogue: 2,0:10:56.86,0:11:01.51,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 910 0 l 910 132 l 0 132{\p0}
+Dialogue: 3,0:10:56.86,0:11:01.51,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:56.86,0:11:01.51,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:10:56.86,0:11:01.51,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}1945 NAVY FILM · OKINAWA INVASION FLEET
+Dialogue: 5,0:11:05.44,0:11:09.64,Credit,,0,0,0,,{\fad(400,0)}Archival film (public domain, U.S. National Archives / U.S. Naval Photographic Center via the Internet Archive): see description. Footage is illustrative and marked on screen; no film of the Solace's boats or wards on December 7, 1941 is shown. Sources of facts: USS Solace action report (NHHC); NHHC Dictionary of American Naval Fighting Ships; U.S. Navy, Pearl Harbor: Navy Medical Activities; Navy Bureau of Medicine and Surgery and Defense Health Agency articles (DVIDS, 2023).\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel

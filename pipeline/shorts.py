@@ -17,7 +17,7 @@ W, H, FPS, SR = 1080, 1920, 30, 48000
 K = None  # Kokoro is retired (owner 2026-11-29): narration = Chatterbox Turbo relay wavs in <ep>/vo/<short id>/l_NN.wav (tools/cinema/tts_client.py)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import vfx
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools", "cinema")); import vertical
-CARD_MAX = 2.0  # s on screen per card/page insert; the rest of the line is footage (BROLL)
+CARD_MAX = float(os.environ.get("CARD_MAX", "2.0"))  # s on screen per card/page insert; the rest of the line is footage (BROLL)
 def is_card(cid): return bool(META.get(str(cid), {}).get("card")) or str(cid).startswith(("card_", "pg_", "bars_", "map_"))
 VOICE = os.environ.get("VOICE", vfx.VOICE); BASE = float(os.environ.get("TTS_SPEED", "1.0"))  # Shorts run a touch faster than long-form
 SPEED = {"calm": 1.0, "punch": 0.93, "tense": 1.04, "slow": 0.92, "drive": 1.08, "question": 0.96}

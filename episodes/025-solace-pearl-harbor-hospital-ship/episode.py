@@ -30,19 +30,19 @@ LINES = [
  ("The Solace was built as a passenger liner, the Iroquois, for the coastal run between New York and Miami. The Navy took her over in July nineteen forty. She was commissioned as a hospital ship on August ninth, nineteen forty-one, Captain Benjamin Perlman in command, and reached Pearl Harbor on October twenty-seventh. By December she serves as a floating dispensary for the Pacific Fleet, anchored just north of Battleship Row.",
   [C("k25_yard", 0.0)], dict(kind="normal")),
  ("Saturday, December sixth, is quiet. The ship discharges three patients and takes in six. Sunday morning, a group of her doctors is eating breakfast in the wardroom when explosions shake the ship. Their first thought is an earthquake, then Navy planes at target practice. Then they hear gunfire, and go out on deck.",
-  [C("k25_dec7", 31.3)], dict(kind="normal")),
+  [C("k25_yard", 200.0)], dict(kind="normal")),
  ("On deck that morning, with a movie camera, is Captain Erik Hakkanson, the ship's chief of medical services. Shortly after eight, the Navy's history of the ship says, he films the Arizona, and the spray from near-misses of bombs falling around her. Then the battleship's forward magazines explode. Whoever survived that blast, and was burned, was about to need the Solace.",
-  [C("k25_dec7", 56.0)], dict(kind="tense")),
+  [C("k25_dec7", 46.8)], dict(kind="tense")),
 
  # ---------------- II. THE BOATS ----------------
  ("Now, the boats.",
   [G("chapter", case="DECEMBER 7, ABOUT 8:00 A.M.", n="II", t="INTO THE FIRE")], dict(gap=1.0, kind="calm")),
  ("The officer of the deck, Lieutenant junior grade Raynham Townshend, calls the ship to general quarters. He sends her two motor launches to the burning Arizona at once. Coxswains Gallos and Saccavino have the boats. Stretcher parties go with them, led by Chief Pharmacist's Mate Joseph Cunningham and Acting Pay Clerk John Keefer. The Navy's history says they climb aboard as the battleship's crew abandons her, move close to the flames, and bring off every survivor they can find.",
-  [C("k25_yard", 29.3)], dict(kind="normal", tag=("U.S. NAVY FILM · PEARL HARBOR, 1942", "ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7"))),
+  [C("k25_yard", 25.3)], dict(kind="normal", tag=("U.S. NAVY FILM · PEARL HARBOR, 1942", "ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7"))),
  ("The boats do not stop. After unloading at the Solace, one makes two trips to the battleship West Virginia. The other goes back to the stern of the Arizona, and rescues more men, then goes to the West Virginia too. On its fourth trip, the ship's report says, there is an explosion on the West Virginia, and many men jump into the water. The surface is covered with flames. The boat picks up over three dozen.",
-  [C("k25_yard", 61.3)], dict(kind="drive", tag=("U.S. NAVY FILM · PEARL HARBOR, 1942", "ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7"))),
+  [C("k25_yard", 54.2)], dict(kind="drive", tag=("U.S. NAVY FILM · PEARL HARBOR, 1942", "ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7"))),
  ("The boat's engineer, Fireman Second Class Ley, jumps in to rescue an ensign. The coxswain has to go into the water himself, to put out his own smoldering jumper. After a quick change of clothes, the boat takes a salvage party to the battleship Oklahoma, and stays there until about midnight.",
-  [C("k25_yard", 93.0)], dict(kind="normal", tag=("U.S. NAVY FILM · PEARL HARBOR, 1942", "ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7"))),
+  [C("k25_yard", 79.5)], dict(kind="normal", tag=("U.S. NAVY FILM · PEARL HARBOR, 1942", "ILLUSTRATIVE · NOT THE SOLACE'S BOATS, NOT DEC. 7"))),
  ("The report is signed five days later, on December twelfth, by Captain Perlman. It lists the boat crews and stretcher parties by name, and says of the ship's medical staff: too much praise cannot be given to the doctors, nurses, and corpsmen of the ship.",
   [G("doc", header="USS SOLACE · REPORT OF ACTION DURING AIR RAID, DEC. 7, 1941 · SIGNED DEC. 12", title="TOO MUCH PRAISE CANNOT BE GIVEN", tsize=60, body="Too much praise cannot be given to the doctors, nurses, and corpsmen of the ship. Special mention is made of the heroic action in the face of grave danger in the case of the first two boat crews, ... and their stretcher parties.", source=SRC_AR)], dict(kind="slow")),
 
@@ -52,13 +52,13 @@ LINES = [
  ("At eight-twenty, the first boatloads of casualties reach the ship. The Navy's history says each man is tagged on the quarterdeck, given morphine, and sent to a ward. Sailors from the deck divisions help the medical staff. The crew had already moved bed patients into the upper beds to free the lower ones, and put together an emergency ward of fifty beds. By the Navy history's count, twenty-three patients were cared for in that emergency ward.",
   [C("k25_ship", 0.0)], dict(kind="normal", tag=("1945 NAVY FILM · A HOSPITAL SHIP AT ANCHOR OFF IWO JIMA", "ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941"))),
  ("Most of the wounded are burned. Fuel oil is burning on the harbor, and the bombs gave off flash heat. The Navy's medical history says some men across Pearl Harbor had burns over as much as eighty percent of the body, and that doctors noted clothing protected: men in undershirts had no burns on the chest, while men fully dressed were usually burned only on the face and hands.",
-  [C("k25_ship", 31.7)], dict(kind="slow", tag=("1945 NAVY FILM · IWO JIMA AREA", "ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941"))),
+  [C("k25_ship", 25.9)], dict(kind="slow", tag=("1945 NAVY FILM · IWO JIMA AREA", "ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941"))),
  ("On the Solace, the history says, dressings soaked in a tannic acid solution were placed on the burns, a common burn treatment then. Sterile precautions were generally not attempted that day. Around nine o'clock the ship slips her moorings and shifts across the harbor to a clearer berth, away from the burning ships. The captain, the executive officer and the senior medical officer are ashore. Lieutenant junior grade Richard Bates takes command until they return, about a quarter to eleven.",
-  [C("k25_ship", 60.6)], dict(kind="normal", tag=("1945 NAVY FILM · IWO JIMA AREA", "ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941"))),
+  [C("k25_ship", 49.0)], dict(kind="normal", tag=("1945 NAVY FILM · IWO JIMA AREA", "ILLUSTRATIVE · SHIP NOT CONFIRMED · NOT PEARL HARBOR, NOT 1941"))),
  ("Help comes aboard. About six medical officers from other ships, a Public Health Service doctor, volunteer nurses, five on the first day and eleven on the second, and two Catholic chaplains. Ann Danyo Willgrube, an operating room nurse on the Solace, later wrote in a nineteen eighty-one letter: we never had disaster drills, yet when we realized that we were actually at war, every person on board that ship seemed to know instinctively what to do.",
-  [C("k25_yard", 115.0)], dict(kind="normal")),
+  [C("k25_yard", 97.7)], dict(kind="normal")),
  ("Jim Underwood, then a nineteen-year-old hospital corpsman, remembered that his battle station was at the gangway. Casualties came up by stretcher or on their own feet, many from the boats of other ships. His job was to attach an identification tag and tell each man which ward to go to. About seventy percent of the casualties, he recalled, were burns. And the crew did not get to bed for three days.",
-  [C("k25_yard", 146.7)], dict(kind="normal")),
+  [C("k25_yard", 124.4)], dict(kind="normal")),
  ("How many patients? Counts differ. The ship's sanitary report says one hundred thirty-two admitted. Two Navy doctors wrote in a Navy journal in July nineteen forty-two that about one hundred forty-one were received, and that this was probably too low, because slightly wounded men were treated and sent back. A corpsman on the ship recalled, decades later, about seven hundred casualties over three days. Records and memories do not agree. In the days after the attack, the Navy's historian writes, many of the same corpsmen had the grim task of searching the harbor for the remains of service members.",
   [G("stat", a="132 · 141 · 700", b="COUNTS FOR THE SOLACE: DEC. 7 (132 · ABOUT 141) AND OVER THREE DAYS (ABOUT 700) · SHIP'S SANITARY REPORT (132) · TWO NAVY DOCTORS, ECKERT AND MADER, 1942 (ABOUT 141, PROBABLY TOO LOW) · A CORPSMAN'S RECOLLECTION YEARS LATER (ABOUT 700)", c=SRC_NMA + " · DHA")], dict(kind="drive")),
 
@@ -66,7 +66,7 @@ LINES = [
  ("And what it earned.",
   [G("chapter", case="1941 – 1942", n="IV", t="ONLY SHIP OF HER TYPE")], dict(gap=1.0, kind="calm")),
  ("The Navy's historian writes that it was the first time a U.S. Navy hospital ship operated in the midst of a battle. The Solace was not damaged, and none of her crew were killed or injured, though one of her boats was scorched near the Arizona. She received the Navy Unit Commendation, the only ship of her type so honored, her Navy ship history says, and, the Navy medicine historian writes, twenty-six of her people were later cited for their actions that day.",
-  [C("k25_yard", 176.0)], dict(kind="normal")),
+  [C("k25_yard", 148.8)], dict(kind="normal")),
  ("The numbers around her are enormous. The Navy alone lost two thousand eight men that day. The Arizona lost one thousand one hundred seventy-seven of her officers and crew. The Solace's part was smaller, and it was exactly what a hospital ship is for: to be near the fire, and to be a place where the survivors could be taken in. On December eleventh, the fleet medical officer wrote of the Navy's medical departments that all the casualties were properly, expeditiously, and thoroughly treated and housed, without the least confusion. Two civilian doctors sent out from the mainland to study the care of the casualties, I. S. Ravdin and Perrin Long, also commended the care of the wounded.",
   [G("stat", a="2,008", b="U.S. NAVY PERSONNEL LOST AT PEARL HARBOR, DEC. 7, 1941 · THE ARIZONA ALONE LOST 1,177 OFFICERS AND CREW, PER THE DEFENSE HEALTH AGENCY", c="SOURCE: U.S. NAVY BUMED · DEFENSE HEALTH AGENCY")], dict(kind="slow")),
 
@@ -76,11 +76,11 @@ LINES = [
  ("In March nineteen forty-two, the Solace is sent to the South Pacific. On April twenty-fifth, the heavy cruiser Portland loses her commanding officer to an injury, and Captain Perlman is ordered to relieve him. In the Battle of the Coral Sea that follows, the Navy's history says, Perlman handles the warship with exceptional skill. On May sixteenth he returns to the hospital ship.",
   [C("k25_navy", 0.0)], dict(kind="normal")),
  ("Through much of nineteen forty-two, she shuttles between New Zealand, Australia, New Caledonia, Espiritu Santo, Efate and Fiji, caring for fleet casualties and for men wounded in the island campaigns. Patients who cannot return to duty soon are sent on to hospitals for longer care. It is not glamorous work. It is the work of a hospital that happens to float.",
-  [C("k25_navy", 26.6)], dict(kind="normal")),
+  [C("k25_navy", 22.3)], dict(kind="normal")),
  ("November nineteen forty-three, she picks up casualties from Tarawa. February nineteen forty-four, at Eniwetok, she takes on three hundred ninety-one casualties, one hundred twenty-five of them brought by landing craft directly from the beaches. In June, she anchors off Saipan while the shore is still under bombardment. When she leaves two days later, every bed is full, there are patients in the crew's quarters, and the ship is caring for five hundred eighty-four men.",
-  [C("k25_navy", 54.0)], dict(kind="drive")),
+  [C("k25_navy", 46.3)], dict(kind="drive")),
  ("September, off Peleliu. She anchors two thousand yards from the beach, and all the stretcher cases, five hundred forty-two, are put aboard her. Then February nineteen forty-five, Iwo Jima. She anchors within two thousand yards of the shore, but enemy shells land within a hundred yards of her, and she has to move farther out. The first wounded come aboard within forty-five minutes of her arrival.",
-  [C("k25_ship", 94.6)], dict(kind="tense", tag=("1945 NAVY FILM · IWO JIMA AREA", "ILLUSTRATIVE · THE SHIP IN FRAME IS NOT CONFIRMED"))),
+  [C("k25_ship", 77.4)], dict(kind="tense", tag=("1945 NAVY FILM · IWO JIMA AREA", "ILLUSTRATIVE · THE SHIP IN FRAME IS NOT CONFIRMED"))),
  ("Over the next weeks she makes three trips to the hospitals on Guam and Saipan, carrying almost two thousand men by the twelfth of March. Then Okinawa. She arrives at Kerama Retto on March twenty-seventh, and in the next three months evacuates seven loads of casualties to the Marianas. For all of it, she earned seven battle stars.",
   [G("timeline", kicker="USS SOLACE · CASUALTIES CARRIED, 1944–45", title="FIVE BEACHES", events=[dict(y="FEB 1944", t="Eniwetok: 391 casualties"), dict(y="JUN 1944", t="Saipan: 584 men aboard"), dict(y="SEP 1944", t="Peleliu: 542 stretcher cases"), dict(y="FEB–MAR 1945", t="Iwo Jima: almost 2,000 in three trips"), dict(y="MAR–JUN 1945", t="Okinawa: seven loads")], active=3, footer=SRC_DANFS)], dict(kind="drive")),
 
@@ -90,11 +90,11 @@ LINES = [
  ("A hospital ship's protection was a paint scheme. The Navy's photograph caption for another hospital ship, the Comfort, describes it: white hull, a five-foot green band, red crosses as large as practicable. It did not always hold. Off Okinawa, on April twenty-eighth, nineteen forty-five, a Japanese suicide plane crashed the Comfort. The Navy's ship history says twenty-eight persons were killed, six of them nurses, and forty-eight were wounded.",
   [C("k25_oki", 0.0)], dict(kind="slow", tag=("1945 NAVY FILM · OKINAWA INVASION FLEET", "ILLUSTRATIVE · NOT THE COMFORT"))),
  ("The Solace reached San Francisco in July nineteen forty-five. After an overhaul, she carried homecoming veterans from Pearl Harbor to San Francisco, in Operation Magic Carpet. She was decommissioned in March nineteen forty-six, and sold to Turkey, where she sailed as the passenger liner Ankara until she was withdrawn in nineteen seventy-seven.",
-  [C("k25_oki", 28.6)], dict(kind="calm", tag=("1945 NAVY FILM · OKINAWA INVASION FLEET", "ILLUSTRATIVE · NOT THE SOLACE"))),
+  [C("k25_oki", 28.9)], dict(kind="calm", tag=("1945 NAVY FILM · OKINAWA INVASION FLEET", "ILLUSTRATIVE · NOT THE SOLACE"))),
  ("But the best record of her is the first one. A report with the names. Coxswain Gallos, Coxswain Saccavino, Chief Pharmacist's Mate Cunningham, Acting Pay Clerk Keefer, Fireman Ley, and a list of pharmacist's mates. They were sent to a burning ship, and they went.",
-  [C("k25_oki", 51.0)], dict(kind="calm", tag=("1945 NAVY FILM · OKINAWA INVASION FLEET", "ILLUSTRATIVE · NOT PEARL HARBOR"))),
+  [C("k25_oki", 50.1)], dict(kind="calm", tag=("1945 NAVY FILM · OKINAWA INVASION FLEET", "ILLUSTRATIVE · NOT PEARL HARBOR"))),
  ("Next time on KEPT ALIVE: another story of how medicine keeps people alive under pressure.",
-  [C("k25_oki", 70.6)], dict(kind="calm")),
+  [C("k25_oki", 70.0)], dict(kind="calm")),
  ("This has been KEPT ALIVE: more stories from American medical history.",
   [C("k25_oki", 77.1)], dict(kind="calm")),
  ("For education only. This is not medical advice. If you have a health concern, talk to a doctor.",
@@ -147,16 +147,20 @@ for _i, (_t, _s, _o) in enumerate(LINES):
             LINES[_i] = (_t, _s, dict(_o, tag=_o.get('tag') or _TAG[_sh[0][4:]])); break
 
 # ---- moving background under cards (frozen-picture gate): spare tail of each composite, see footage_plan.md
-_BGS = [("k25_dec7", 82.8), ("k25_navy", 85.9), ("k25_ship", 123.4), ("k25_yard", 209.4), ("k25_oki", 84.6)]
-_n = 0
+_BGS = [("k25_dec7", 71.5), ("k25_navy", 73.2), ("k25_ship", 102.7), ("k25_yard", 177.3), ("k25_oki", 84.3)]  # per-card spare offsets: base + 7.5 s * (use number of that composite)
+_n = 0; _use = {}
+def _bg(_c):
+    _k = _use.get(_c, 0); _use[_c] = _k + 1
+    return (_c, round(dict(_BGS)[_c] + 7.5 * _k, 1))   # a different spare offset for every card of one composite (frozen-picture gate)
 for _i, (_t, _s, _o) in enumerate(LINES):
     _new = []
     for _sh in _s:
         if _sh[0].startswith("g:"):
-            _c, _a = _BGS[_n % len(_BGS)]; _n += 1
-            _sh = (_sh[0], _sh[1], dict(_sh[2], bg=(_c, _a)))
+            _c = "k25_navy" if _sh[0] == "g:timeline" else _BGS[_n % len(_BGS)][0]
+            if _sh[0] != "g:timeline": _n += 1
+            _sh = (_sh[0], _sh[1], dict(_sh[2], bg=_bg(_c)))
         _new.append(_sh)
-    LINES[_i] = (_t, [(x[0], x[1], dict(x[2], bg=("k25_navy", 95.0))) if x[0] == "g:timeline" else x for x in _new], _o)
+    LINES[_i] = (_t, _new, _o)
 
 META = dict(
     case=CASE, label="KEPT ALIVE · WAR MEDICINE", title="The Hospital Ship",

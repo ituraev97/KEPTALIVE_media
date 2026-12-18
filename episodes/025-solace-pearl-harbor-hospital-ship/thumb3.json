@@ -1,0 +1,57 @@
+{
+ "A": {
+  "left": {
+   "img": "img/cover_smoke_NPC1730_t112.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "NAVY FILM \u00b7 DEC. 7, 1941 \u00b7 NOT THE SOLACE"
+  },
+  "right": {
+   "number": "2",
+   "label": "BOATS INTO THE FIRE"
+  },
+  "split": 0.5,
+  "tag": "1941",
+  "line1": "HOSPITAL SHIP",
+  "line2": "NOT ATTACKED",
+  "line2color": "red",
+  "size1": 96,
+  "size2": 100
+ },
+ "B": {
+  "left": {
+   "q": [
+    "TWO BOATS.",
+    "BURNING",
+    "ARIZONA."
+   ]
+  },
+  "right": {
+   "img": "img/cover_ship_flag_NPC11588_t105.jpg",
+   "cover": true,
+   "pos": "62% 50%",
+   "chip": "1942 NAVY FILM \u00b7 ILLUSTRATIVE"
+  },
+  "split": 0.5,
+  "tag": "TRUE STORY"
+ },
+ "C": {
+  "left": {
+   "img": "img/cover_ships_NPC11047_t63.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "chip": "1945 NAVY FILM \u00b7 ILLUSTRATIVE"
+  },
+  "right": {
+   "number": "28",
+   "label": "PATIENTS DIED"
+  },
+  "split": 0.5,
+  "tag": "PEARL HARBOR",
+  "line1": "26 NOT IDENTIFIED",
+  "line2": "HOSPITAL SHIP",
+  "line2color": "yellow",
+  "size1": 90,
+  "size2": 100
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "s1": {
+  "run": "keptalive-s036-s1",
+  "videoId": "70QDUGEi5OE",
+  "publishAt": "2026-12-24T15:00:00Z",
+  "title": "143 Medical Men Lost Near Bastogne, Dec 1944 #shorts",
+  "related": "024 malaria long S2qJmsJHSas",
+  "qa": "WARN"
+ },
+ "s2": {
+  "run": "keptalive-s036-s2b",
+  "videoId": "zpaWkj_0Zx4",
+  "publishAt": "2026-12-24T23:00:00Z",
+  "title": "A 5th Ebola Virus Species Found in Uganda, 2007 #shorts",
+  "qa": "WARN",
+  "note": "first run keptalive-s036-s2 REJECTED by the relay variety gate (one picture 14%), rebuilt with chained footage"
+ },
+ "s3": {
+  "run": "keptalive-s036-s3",
+  "videoId": "gQVzG95C_-I",
+  "publishAt": "2026-12-25T15:00:00Z",
+  "title": "1917: 911 Medals of Honor Revoked. She Wore Hers #shorts",
+  "qa": "WARN"
+ },
+ "s4": {
+  "run": "keptalive-s036-s4",
+  "videoId": "VvCeAQ-wyb8",
+  "publishAt": "2026-12-25T23:00:00Z",
+  "title": "Pearl Harbor: 2 Boats Into the Burning Arizona #shorts",
+  "trailer_for": "keptalive-025-long2 (H1KTOaHnT94)",
+  "qa": "WARN"
+ }
+}

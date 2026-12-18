@@ -1,0 +1,15 @@
+{
+ "run": "keptalive-025-long2",
+ "videoId": "H1KTOaHnT94",
+ "url": "https://youtu.be/H1KTOaHnT94",
+ "publishAt": "2026-12-25T18:00:00Z",
+ "title": "Two Boats From a Hospital Ship Went Into the Burning Arizona",
+ "thumbnail": "thumb_A.jpg (smoke + 2 BOATS INTO THE FIRE)",
+ "qa": "finalize PASS (--no-finish; cross 0.090, repeat 0.079, frozen 0); -15.2 LUFS; voice 116.8 Hz; motion_check 121 (archival JUMP/REPEAT + GFX-DRIFT, expected)",
+ "packaging": "REJECT 4/10 (no person, no stake); keptalive-025-long2 sent with packaging_ack via --reuse-video",
+ "titles_alt": [
+  "USS Solace at Pearl Harbor: Boats Into the Burning Arizona",
+  "28 Patients Died on Pearl Harbor's Hospital Ship. 26 Weren't Identified"
+ ],
+ "thumbs": "thumb_B (TWO BOATS. BURNING ARIZONA. question panel), thumb_C (28 PATIENTS DIED) for Test & Compare"
+}

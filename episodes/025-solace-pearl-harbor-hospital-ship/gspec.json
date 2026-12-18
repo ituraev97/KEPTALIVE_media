@@ -1,0 +1,157 @@
+[
+ {
+  "key": "stat_3fd189",
+  "name": "stat",
+  "opts": {
+   "a": "132 PATIENTS",
+   "b": "ADMITTED ABOARD USS SOLACE ON DEC. 7, 1941, PER THE SHIP'S 1941 SANITARY REPORT \u00b7 28 DIED, 26 NOT IDENTIFIED \u00b7 OVER 70% WERE BURN CASES \u00b7 THE SHIP'S SURGEONS PUT IT AT ABOUT 141",
+   "c": "SOURCE: U.S. NAVY, PEARL HARBOR: NAVY MEDICAL ACTIVITIES"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "title_ccea48",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 25",
+   "title": "THE HOSPITAL SHIP",
+   "sub": "PEARL HARBOR, DECEMBER <span style=\"color:#D63A2F\">7</span>, 1941",
+   "size": 150
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_7b5504",
+  "name": "chapter",
+  "opts": {
+   "case": "OCT \u2013 DEC 1941",
+   "n": "I",
+   "t": "THE SHIP"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_d82286",
+  "name": "chapter",
+  "opts": {
+   "case": "DECEMBER 7, ABOUT 8:00 A.M.",
+   "n": "II",
+   "t": "INTO THE FIRE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_2262ab",
+  "name": "doc",
+  "opts": {
+   "header": "USS SOLACE \u00b7 REPORT OF ACTION DURING AIR RAID, DEC. 7, 1941 \u00b7 SIGNED DEC. 12",
+   "title": "TOO MUCH PRAISE CANNOT BE GIVEN",
+   "tsize": 60,
+   "body": "Too much praise cannot be given to the doctors, nurses, and corpsmen of the ship. Special mention is made of the heroic action in the face of grave danger in the case of the first two boat crews, ... and their stretcher parties.",
+   "source": "SOURCE: USS SOLACE ACTION REPORT, 12 DEC. 1941 (NHHC / NARA)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_92b141",
+  "name": "chapter",
+  "opts": {
+   "case": "8:20 A.M.",
+   "n": "III",
+   "t": "THE GANGWAY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_e5072b",
+  "name": "stat",
+  "opts": {
+   "a": "132 \u00b7 141 \u00b7 700",
+   "b": "COUNTS FOR THE SOLACE: DEC. 7 (132 \u00b7 ABOUT 141) AND OVER THREE DAYS (ABOUT 700) \u00b7 SHIP'S SANITARY REPORT (132) \u00b7 TWO NAVY DOCTORS, ECKERT AND MADER, 1942 (ABOUT 141, PROBABLY TOO LOW) \u00b7 A CORPSMAN'S RECOLLECTION YEARS LATER (ABOUT 700)",
+   "c": "SOURCE: U.S. NAVY, PEARL HARBOR: NAVY MEDICAL ACTIVITIES \u00b7 DHA"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_be2c99",
+  "name": "chapter",
+  "opts": {
+   "case": "1941 \u2013 1942",
+   "n": "IV",
+   "t": "ONLY SHIP OF HER TYPE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_bf5e50",
+  "name": "stat",
+  "opts": {
+   "a": "2,008",
+   "b": "U.S. NAVY PERSONNEL LOST AT PEARL HARBOR, DEC. 7, 1941 \u00b7 THE ARIZONA ALONE LOST 1,177 OFFICERS AND CREW, PER THE DEFENSE HEALTH AGENCY",
+   "c": "SOURCE: U.S. NAVY BUMED \u00b7 DEFENSE HEALTH AGENCY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_b59e1d",
+  "name": "chapter",
+  "opts": {
+   "case": "1942 \u2013 1945",
+   "n": "V",
+   "t": "THE SHIP GOES TO WAR"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "timeline_55d1a5",
+  "name": "timeline",
+  "opts": {
+   "kicker": "USS SOLACE \u00b7 CASUALTIES CARRIED, 1944\u201345",
+   "title": "FIVE BEACHES",
+   "events": [
+    {
+     "y": "FEB 1944",
+     "t": "Eniwetok: 391 casualties"
+    },
+    {
+     "y": "JUN 1944",
+     "t": "Saipan: 584 men aboard"
+    },
+    {
+     "y": "SEP 1944",
+     "t": "Peleliu: 542 stretcher cases"
+    },
+    {
+     "y": "FEB\u2013MAR 1945",
+     "t": "Iwo Jima: almost 2,000 in three trips"
+    },
+    {
+     "y": "MAR\u2013JUN 1945",
+     "t": "Okinawa: seven loads"
+    }
+   ],
+   "active": 3,
+   "footer": "SOURCE: NHHC, DICTIONARY OF AMERICAN NAVAL FIGHTING SHIPS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_d4275f",
+  "name": "chapter",
+  "opts": {
+   "case": "APRIL 28, 1945",
+   "n": "VI",
+   "t": "THE LIMIT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]
