@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-18)
+# FIX FIRST — automatic health check of this channel (2026-12-19)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -273,18 +273,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,242,239 | 20 min | True Survival Stories (12,800 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
-- 1,996,159 | 8 min | Alborz Family (8,080 subs, 6 mo) | Winter Survival in Iran's Mountains: Trapped in Harsh Weather With Only Frozen Food | 3NE-Cz96W7E
-- 1,168,094 | 13 min | Wild Survival 4K (1,390 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
-- 805,257 | 35 min | Ruangcerita21 (41,700 subs, 2 mo) | POV: Terjebak di Sekolah Saat Kiamat Zombie | FULL MOVIE Spin-off (Part 1–12 + Ending) | Atx9c-Mx9mc
-- 690,731 | 16 min | Pulso Animal (1,280 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
-- 580,562 | 8 min | Alborz Family (8,080 subs, 6 mo) | Winter Survival in Iran's Mountains: The Coldest Day of the Year Cooking Through a Blizzard | x4m7crca-N0
-- 550,906 | 21 min | Atlas One (11,900 subs, 5 mo) | He Survived 8 Years on an Island With No Fresh Water: True Survival Story | AWFpXWedmhQ
-- 506,554 | 23 min | Filmica  (31,400 subs, 7 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
-- 458,567 | 25 min | Castaway Stories (1,840 subs, 2 mo) | His Whole Crew Was Killed in 1803. He Survived Because He Could Forge Iron | xCR11pxwzDU
-- 325,807 | 12 min | Wild Pulse Films (1,260 subs, 1 mo) | A Wolf Grabbed a Baby Bison — But Its Mother Fought Back | Ify-7wMvYKw
-- 306,022 | 39 min | Pumky (5,130 subs, 2 mo) | Nuclear Apocalypse: Bunker Survival 1 Year (Full Movie) | _STig8hw7Jo
-- 303,564 | 20 min | ZSurvive (7,210 subs, 2 mo) | I Built a Secret Bunker Under a Supermarket to Survive a Zombie Apocalypse (1 Year) | Bzm2XpYwsGM
-- 296,365 | 26 min | MV18 GLOBAL (44,200 subs, 14 mo) | Inside London’s Out of Control E-Bike Epidemic: Tottenham 🇬🇧 | jNkkERc2JH4
-- 289,452 | 24 min | Hiking Mysteries 187 (1,100 subs, 1 mo) | She Vanished Hiking Alone — Until a Ping 75 Miles Away Revealed the Truth | c29VzwUMCXA
-- 1,382,001 | 41 min | ColBeat (18,700 subs, 65 mo) | AIDA VICTORIA MERLANO: De PAGAR por la FUGA de su MAMÁ a lo MÁS ALTO de las Redes (La Historia Real) | iaChLeJqXpc
+- 2,256,514 | 20 min | True Survival Stories (12,900 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
+- 1,168,377 | 13 min | Wild Survival 4K (1,390 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
+- 695,680 | 16 min | Pulso Animal (1,300 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
+- 582,380 | 8 min | Alborz Family (8,110 subs, 6 mo) | Winter Survival in Iran's Mountains: The Coldest Day of the Year Cooking Through a Blizzard | x4m7crca-N0
+- 558,624 | 21 min | Atlas One (12,000 subs, 5 mo) | He Survived 8 Years on an Island With No Fresh Water: True Survival Story | AWFpXWedmhQ
+- 516,444 | 23 min | Filmica  (31,400 subs, 8 mo) | Zombies Kii Duniya Main Insaanon Ka Aakhri Shehar ( Movie Explained in Hindi/Urdu | 1wwRZWEWAA0
+- 479,854 | 25 min | Castaway Stories (1,920 subs, 2 mo) | His Whole Crew Was Killed in 1803. He Survived Because He Could Forge Iron | xCR11pxwzDU
+- 326,907 | 12 min | Wild Pulse Films (1,300 subs, 1 mo) | A Wolf Grabbed a Baby Bison — But Its Mother Fought Back | Ify-7wMvYKw
+- 311,261 | 39 min | Pumky (5,190 subs, 2 mo) | Nuclear Apocalypse: Bunker Survival 1 Year (Full Movie) | _STig8hw7Jo
+- 306,050 | 20 min | ZSurvive (7,270 subs, 2 mo) | I Built a Secret Bunker Under a Supermarket to Survive a Zombie Apocalypse (1 Year) | Bzm2XpYwsGM
+- 303,122 | 26 min | MV18 GLOBAL (44,400 subs, 14 mo) | Inside London’s Out of Control E-Bike Epidemic: Tottenham 🇬🇧 | jNkkERc2JH4
+- 291,811 | 24 min | Hiking Mysteries 187 (1,130 subs, 1 mo) | She Vanished Hiking Alone — Until a Ping 75 Miles Away Revealed the Truth | c29VzwUMCXA
+- 283,188 | 24 min | TERRA UNTOLD (361 subs, 0 mo) | WILD HIMALAYA | Why the Deadliest Cliffs Are the Safest Place for an Ibex | Wildlife Documentary | z3BpforLLI8
+- 279,171 | 9 min | Wild Pulse Films (1,300 subs, 1 mo) | A Wolf Grabbed a Baby Moose — But Its Mother Fought Back | YLILxQ0lcsg
+- 1,486,281 | 41 min | ColBeat (18,800 subs, 66 mo) | AIDA VICTORIA MERLANO: De PAGAR por la FUGA de su MAMÁ a lo MÁS ALTO de las Redes (La Historia Real) | iaChLeJqXpc
