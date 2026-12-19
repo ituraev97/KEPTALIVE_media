@@ -22,10 +22,11 @@
  },
  "s4": {
   "run": "keptalive-s037-s4b",
-  "videoId": "TBD",
+  "videoId": "Hg1_EkOvklQ",
   "publishAt": "2026-12-27T23:00:00Z",
   "trailer_for": "keptalive-026-long (ifEeo_br42U)",
   "note": "first run keptalive-s037-s4 REJECTED by qa_gate picture 0% (soft static naples windows); rebuilt with CARD_MAX=1.2 and moving windows",
-  "title": "Soper's Typhus Teams: 72,622 Dustings in a Day #shorts"
+  "title": "Soper's Typhus Teams: 72,622 Dustings in a Day #shorts",
+  "qa": "WARN"
  }
 }
