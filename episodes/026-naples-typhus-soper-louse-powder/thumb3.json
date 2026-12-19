@@ -1,0 +1,57 @@
+{
+ "A": {
+  "left": {
+   "img": "img/cover_ruins.jpg",
+   "cover": true,
+   "pos": "40% 60%",
+   "chip": "NAVY FILM \u00b7 NAPLES, OCT. 1943 \u00b7 ILLUSTRATIVE"
+  },
+  "right": {
+   "number": "72,622",
+   "label": "DUSTINGS IN ONE DAY"
+  },
+  "split": 0.5,
+  "tag": "TYPHUS",
+  "line1": "NAPLES, JAN. 10, 1944",
+  "line2": "POWDER, NOT PATIENTS",
+  "line2color": "red",
+  "size1": 90,
+  "size2": 92
+ },
+ "B": {
+  "left": {
+   "q": [
+    "TYPHUS",
+    "IN NAPLES.",
+    "NOW WHAT?"
+   ]
+  },
+  "right": {
+   "img": "img/cb_ruins.jpg",
+   "cover": true,
+   "pos": "75% 60%",
+   "chip": "NAVY FILM \u00b7 NAPLES, OCT. 1943 \u00b7 ILLUSTRATIVE"
+  },
+  "split": 0.5,
+  "tag": "TRUE STORY"
+ },
+ "C": {
+  "left": {
+   "img": "img/cover_civ.jpg",
+   "cover": true,
+   "pos": "50% 85%",
+   "chip": "1943 NAVY FILM \u00b7 ILLUSTRATIVE \u00b7 NOT NAPLES"
+  },
+  "right": {
+   "number": "3 MILLION+",
+   "label": "DUSTINGS, DEC.\u2013MAY"
+  },
+  "split": 0.5,
+  "tag": "1944",
+  "line1": "TYPHUS TEAMS, NAPLES",
+  "line2": "WHAT THEY COULD PROVE",
+  "line2color": "yellow",
+  "size1": 92,
+  "size2": 92
+ }
+}

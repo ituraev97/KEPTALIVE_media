@@ -1,0 +1,165 @@
+[
+ {
+  "key": "stat_6289d0",
+  "name": "stat",
+  "opts": {
+   "a": "72,622",
+   "b": "DUSTINGS IN NAPLES ON JAN. 10, 1944 \u00b7 700 ON DEC. 15 \u00b7 435,721 IN THE WEEK ENDING JAN. 16 \u00b7 3,008,457 IN AND AROUND NAPLES, DEC. 1943 TO MAY 1944 \u00b7 APPLICATIONS OF POWDER, NOT NUMBER OF PEOPLE",
+   "c": "SOURCE: SOPER ET AL., AM. J. HYGIENE, 1947 (NLM)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "title_2d2c24",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 26",
+   "title": "TYPHUS IN NAPLES",
+   "sub": "DECEMBER <span style=\"color:#D63A2F\">1943</span> \u2013 JANUARY 1944",
+   "size": 150
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_8805d1",
+  "name": "chapter",
+  "opts": {
+   "case": "SEPTEMBER \u2013 NOVEMBER 1943",
+   "n": "I",
+   "t": "THE SHELTERS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_dfdbac",
+  "name": "chapter",
+  "opts": {
+   "case": "EGYPT AND ALGERIA, 1943",
+   "n": "II",
+   "t": "THE DOCTOR AND THE POWDER"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_a05411",
+  "name": "chapter",
+  "opts": {
+   "case": "DECEMBER 1943",
+   "n": "III",
+   "t": "THE FIRST WEEKS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_183c54",
+  "name": "stat",
+  "opts": {
+   "a": "224 CASES",
+   "b": "NEW CIVILIAN TYPHUS CASES WITH ONSET IN NAPLES, WEEK ENDING DEC. 26, 1943 (THE PEAK) \u00b7 8,864 DUSTINGS THAT WEEK \u00b7 435,721 THE WEEK ENDING JAN. 16",
+   "c": "SOURCE: SOPER ET AL., AM. J. HYGIENE, 1947 (NLM)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_bc2702",
+  "name": "chapter",
+  "opts": {
+   "case": "LATE DECEMBER 1943",
+   "n": "IV",
+   "t": "THE NIGHT TEAMS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_442c03",
+  "name": "chapter",
+  "opts": {
+   "case": "JANUARY 1944",
+   "n": "V",
+   "t": "THE BIG WEEK"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "timeline_359c85",
+  "name": "timeline",
+  "opts": {
+   "kicker": "NAPLES \u00b7 DUSTINGS PER DAY, DEC. 1943 \u2013 JAN. 1944",
+   "title": "THE CLIMB",
+   "events": [
+    {
+     "y": "DEC 15",
+     "t": "First day: 700, a train"
+    },
+    {
+     "y": "JAN 3",
+     "t": "16,214"
+    },
+    {
+     "y": "JAN 5",
+     "t": "28,534"
+    },
+    {
+     "y": "JAN 7",
+     "t": "42,595"
+    },
+    {
+     "y": "JAN 10",
+     "t": "72,622"
+    }
+   ],
+   "active": 4,
+   "footer": "SOURCE: SOPER ET AL., AM. J. HYGIENE, 1947 (NLM)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_50dc30",
+  "name": "chapter",
+  "opts": {
+   "case": "JULY 1943 \u2013 JUNE 1944",
+   "n": "VI",
+   "t": "THE COUNT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_dc347a",
+  "name": "stat",
+  "opts": {
+   "a": "2,020 CASES",
+   "b": "TYPHUS CASES IN NAPLES AND ITS SURROUNDINGS, JULY 1943 TO JUNE 1944 \u00b7 429 DEATHS \u00b7 1,403 CIVILIAN CASES AND 318 DEATHS IN NAPLES ITSELF \u00b7 THE AUTHORS SAY REPORTING WAS INCOMPLETE",
+   "c": "SOURCE: SOPER ET AL., AM. J. HYGIENE, 1947 (NLM)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_426cb3",
+  "name": "stat",
+  "opts": {
+   "a": "53%",
+   "b": "OF CHILDREN SURVEYED IN ONE HEAVILY HIT NAPLES DISTRICT (PALLONETTO SANTA LUCIA) HAD LICE IN JULY 1944 \u00b7 NEARLY HALF OF THE CHILDREN IN THE SHELTERS IN LATE AUGUST, AFTER ROUTINE DUSTING THERE STOPPED IN JUNE \u00b7 THE AUTHORS: THE DUSTING WAS A TYPHUS CONTROL MEASURE, NOT A LOUSE ERADICATION PROJECT",
+   "c": "SOURCE: SOPER ET AL., AM. J. HYGIENE, 1947 (NLM)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_b758a0",
+  "name": "chapter",
+  "opts": {
+   "case": "1944 \u2013 TODAY",
+   "n": "VII",
+   "t": "WHAT CHANGED"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

@@ -7800,5 +7800,81 @@
  },
  "k25_oki": {
   "cuts": []
+ },
+ "k26_civ": {
+  "cuts": []
+ },
+ "k26_port": {
+  "cuts": []
+ },
+ "k26_naples": {
+  "cuts": []
+ },
+ "card_s37_22": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_70": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_257": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_dates": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_719": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_72622": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_700": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_soper": {
+  "cuts": [],
+  "card": 1
+ },
+ "card_s37_3m": {
+  "cuts": [],
+  "card": 1
+ },
+ "pg_s37_rice": {
+  "cuts": [],
+  "card": 1
+ },
+ "pg_s37_bobay": {
+  "cuts": [],
+  "card": 1
+ },
+ "k37_ia": {
+  "cuts": [
+   8.0,
+   16.0,
+   24.0,
+   32.0,
+   40.0
+  ]
+ },
+ "k37_med": {
+  "cuts": [
+   8.0,
+   16.0,
+   24.0,
+   32.0
+  ]
+ },
+ "k37_flu": {
+  "cuts": [
+   14.0,
+   28.0
+  ]
  }
 }

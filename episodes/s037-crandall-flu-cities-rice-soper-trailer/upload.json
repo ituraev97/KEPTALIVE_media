@@ -1,0 +1,31 @@
+{
+ "s1": {
+  "run": "keptalive-s037-s1",
+  "videoId": "5uNRoMqPKKE",
+  "publishAt": "2026-12-26T15:00:00Z",
+  "qa": "WARN",
+  "title": "22 Flights, Most Under Fire, Unarmed: Crandall #shorts"
+ },
+ "s2": {
+  "run": "keptalive-s037-s2",
+  "videoId": "uCUvlvHNeVg",
+  "publishAt": "2026-12-26T23:00:00Z",
+  "qa": "WARN",
+  "title": "1918 Flu: Philadelphia 257, St. Louis 31 per 100,000 #shorts"
+ },
+ "s3": {
+  "run": "keptalive-s037-s3",
+  "videoId": "4Nzgo75Qy-I",
+  "publishAt": "2026-12-27T15:00:00Z",
+  "qa": "WARN",
+  "title": "Medevac, 1965: 9 Helicopters Shot Up in 3 Months #shorts"
+ },
+ "s4": {
+  "run": "keptalive-s037-s4b",
+  "videoId": "TBD",
+  "publishAt": "2026-12-27T23:00:00Z",
+  "trailer_for": "keptalive-026-long (ifEeo_br42U)",
+  "note": "first run keptalive-s037-s4 REJECTED by qa_gate picture 0% (soft static naples windows); rebuilt with CARD_MAX=1.2 and moving windows",
+  "title": "Soper's Typhus Teams: 72,622 Dustings in a Day #shorts"
+ }
+}

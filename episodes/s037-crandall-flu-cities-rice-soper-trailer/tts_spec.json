@@ -1,0 +1,93 @@
+{
+ "s1/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Twenty-two flights in one day, most under intense enemy fire, says his Medal of Honor citation. Major Bruce Crandall, Ia Drang Valley, November fourteenth, nineteen sixty-five, in an unarmed helicopter.",
+   "Medical evacuation was not his mission. He saw the battalion needed ammunition, asked for volunteers, and led two helicopters in.",
+   "Crandall said medevac pilots were not allowed to land until a zone had been quiet for five minutes.",
+   "The Army credits him and Major Ed Freeman with evacuating about seventy wounded that day. Crandall received the Medal of Honor in two thousand seven."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s2/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Autumn nineteen eighteen, two cities. Philadelphia's peak week: two hundred fifty-seven estimated excess flu and pneumonia deaths per hundred thousand people. St. Louis's peak, with measures in place: thirty-one.",
+   "Philadelphia authorities downplayed early cases and allowed a parade on September twenty-eighth. Schools closed October third. St. Louis acted two days after its first cases.",
+   "A seventeen-city study linked early, multiple measures to first peaks about half as high. Over sixteen weeks the two cities' totals were closer: seven hundred nineteen versus three hundred forty-seven.",
+   "St. Louis death rates climbed again once measures were lifted."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s3/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "December eighteenth, nineteen sixty-five. A First Cavalry Medevac helicopter lands for two wounded soldiers, unescorted and unarmed.",
+   "An enemy soldier opens fire. A bullet comes through the open door. The copilot, Warrant Officer George Rice, dies within the hour, the first Medical Service Corps aviation warrant officer killed in action, the Army history says.",
+   "The platoon's commander, Major Carl Bobay, wrote that within three months two pilots had been killed and nine helicopters shot up. We are not proud of these statistics.",
+   "What the next eight months may hold, he wrote, was too much to even consider."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s4/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Naples, January tenth, nineteen forty-four. In one day, typhus teams make seventy-two thousand, six hundred twenty-two dustings: powder meant to kill body lice, pumped up a sleeve and down a collar, clothes on.",
+   "Twenty-six days earlier, the first day's count was seven hundred.",
+   "Fred Soper, whose Rockefeller Foundation team ran the service, had himself spent six weeks in hospital with typhus.",
+   "By the end of May, more than three million dustings in and around Naples. For one district, the authors wrote that one cannot prove dusting was wholly responsible, only an important factor.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm",
+   "calm"
+  ]
+ }
+}

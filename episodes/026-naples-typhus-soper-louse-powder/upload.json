@@ -1,0 +1,12 @@
+{
+ "run": "keptalive-026-long",
+ "videoId": "ifEeo_br42U",
+ "url": "https://youtu.be/ifEeo_br42U",
+ "publishAt": "2026-12-27T18:00:00Z",
+ "title": "The Doctor Who Caught Typhus Was Sent to Stop It in Naples, 1943",
+ "thumbnail": "thumb_A.jpg (72,622 DUSTINGS IN ONE DAY, ruins frame)",
+ "qa": "relay QA PASS; finalize --no-finish (repeat 0.043, cross 0.075 after re-pointing lines 10 and 19 to unused naples footage); audio re-muxed alimiter 0.8 -> -15.3 LUFS, TP -1.6; voice 117 Hz; motion_check 173 (archival JUMP/REPEAT + GFX-DRIFT, expected)",
+ "packaging": "REJECT 4/10 (no known name, no person, grey frames, title 64 ch); packaging_ack sent in the first request. Relay's better titles: 'Fred Soper Had Typhus. Then He Fought It in Naples' / 'He Caught Typhus, Then Was Sent to Stop It in Naples' / '72,622 Dustings in One Day: The Naples Typhus Fight'",
+ "titles_alt": ["Naples, 1944: 72,622 Dustings in One Day Against a Typhus Epidemic", "Naples, December 1943: Typhus in the Air-Raid Shelters"],
+ "thumbs": "thumb_B (TYPHUS IN NAPLES. NOW WHAT? question panel), thumb_C (3 MILLION+ DUSTINGS, DEC.-MAY) for Test & Compare"
+}

@@ -1,0 +1,88 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/026-naples-typhus-soper-louse-powder/long.upload.mp4",
+ "type": "long",
+ "duration": 746.0,
+ "size": "2560x1440",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "thumbnail: no thumbnail for a long video"
+ ],
+ "checks": {
+  "format": {
+   "size": "2560x1440",
+   "duration": 746.0,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 745.98,
+   "lufs": -15.3,
+   "true_peak": -1.6,
+   "lra": 4.1,
+   "rms_db": {
+    "1": -19.225734,
+    "2": -19.225706,
+    "all": -19.22572
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 117.2,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -15.3,
+   "speech": -14.5,
+   "pauses": -31.8,
+   "voice_over_background_db": 15.3,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "keyframes",
+   "frames": 439,
+   "gop_s": 2.0,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 497,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 96.0,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 8.1,
+   "change_0_to_3s": 29.17,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 439,
+   "sample_step_s": 2.0,
+   "repeat_share": 0.033,
+   "repeat_share_sampled": 0.029,
+   "top_visual": 0.048,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": false,
+   "status": "WARN"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/026-naples-typhus-soper-louse-powder/long.upload.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/026-naples-typhus-soper-louse-powder/long.upload.mp4.qa.json",
+ "runtime_s": 24.1,
+ "checked": "2026-12-19T11:27:12+0500",
+ "file_size": 437167819
+}

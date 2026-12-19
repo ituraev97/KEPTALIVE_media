@@ -1,0 +1,318 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:03.48,Sub,,0,0,0,,{\fad(80,80)}Naples, Monday, January 10th, 1944.
+Dialogue: 0,0:00:03.50,0:00:07.19,Sub,,0,0,0,,{\fad(80,80)}In this one day, the city's typhus teams make 72,622
+Dialogue: 0,0:00:07.21,0:00:07.83,Sub,,0,0,0,,{\fad(80,80)}dustings.
+Dialogue: 0,0:00:07.85,0:00:10.19,Sub,,0,0,0,,{\fad(80,80)}The method is simple and strange.
+Dialogue: 0,0:00:10.21,0:00:13.90,Sub,,0,0,0,,{\fad(80,80)}A worker with a hand pump pushes a tube up a sleeve,
+Dialogue: 0,0:00:13.92,0:00:17.61,Sub,,0,0,0,,{\fad(80,80)}down a collar, into the clothes of a person who does
+Dialogue: 0,0:00:17.63,0:00:21.04,Sub,,0,0,0,,{\fad(80,80)}not undress, and blows in a powder meant to kill
+Dialogue: 0,0:00:21.06,0:00:21.75,Sub,,0,0,0,,{\fad(80,80)}body lice.
+Dialogue: 0,0:00:21.77,0:00:24.89,Sub,,0,0,0,,{\fad(80,80)}Twenty-six days earlier, on the first day of
+Dialogue: 0,0:00:24.91,0:00:26.82,Sub,,0,0,0,,{\fad(80,80)}dusting, the count was 700.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:01:08.02,0:01:11.15,Sub,,0,0,0,,{\fad(80,80)}Naples is a city of nearly a million people, and by
+Dialogue: 0,0:01:11.17,0:01:14.17,Sub,,0,0,0,,{\fad(80,80)}the autumn of 1943 it has been bombed for months.
+Dialogue: 0,0:01:14.19,0:01:17.13,Sub,,0,0,0,,{\fad(80,80)}The tenement districts around the port are badly
+Dialogue: 0,0:01:17.15,0:01:20.03,Sub,,0,0,0,,{\fad(80,80)}damaged, and many families live underground, in
+Dialogue: 0,0:01:20.05,0:01:22.81,Sub,,0,0,0,,{\fad(80,80)}air-raid shelters, mostly old stone quarries.
+Dialogue: 0,0:01:22.83,0:01:25.53,Sub,,0,0,0,,{\fad(80,80)}The authors of the 1947 paper estimate their
+Dialogue: 0,0:01:25.55,0:01:28.67,Sub,,0,0,0,,{\fad(80,80)}capacity at 220,000 people, and say it was severely
+Dialogue: 0,0:01:28.69,0:01:29.84,Sub,,0,0,0,,{\fad(80,80)}taxed by the raids.
+Dialogue: 0,0:01:29.86,0:01:32.99,Sub,,0,0,0,,{\fad(80,80)}Then, on September 23rd, the Germans order the port
+Dialogue: 0,0:01:33.01,0:01:33.79,Sub,,0,0,0,,{\fad(80,80)}zone cleared.
+Dialogue: 0,0:01:33.81,0:01:36.94,Sub,,0,0,0,,{\fad(80,80)}About 300,000 people have to leave their homes in a
+Dialogue: 0,0:01:36.96,0:01:37.62,Sub,,0,0,0,,{\fad(80,80)}single day.
+Dialogue: 2,0:01:08.27,0:01:14.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:01:08.27,0:01:14.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:08.27,0:01:14.02,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:01:08.27,0:01:14.02,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:01:39.54,0:01:41.26,Sub,,0,0,0,,{\fad(80,80)}Typhus arrives with the war.
+Dialogue: 0,0:01:41.28,0:01:44.44,Sub,,0,0,0,,{\fad(80,80)}A study by a Naples doctor, the typhus team's first
+Dialogue: 0,0:01:44.46,0:01:47.67,Sub,,0,0,0,,{\fad(80,80)}report says, found no typhus in the city in the five
+Dialogue: 0,0:01:47.69,0:01:48.79,Sub,,0,0,0,,{\fad(80,80)}years before 1943.
+Dialogue: 0,0:01:48.81,0:01:51.66,Sub,,0,0,0,,{\fad(80,80)}The 1947 paper dates the first Naples cases to
+Dialogue: 0,0:01:51.68,0:01:54.89,Sub,,0,0,0,,{\fad(80,80)}military hospitals in March, and follows the disease
+Dialogue: 0,0:01:54.91,0:01:58.01,Sub,,0,0,0,,{\fad(80,80)}into a prison, Poggioreale, in the summer of 1943.
+Dialogue: 0,0:01:58.03,0:02:01.06,Sub,,0,0,0,,{\fad(80,80)}Bombs had hit the prison, it had no shelters, and
+Dialogue: 0,0:02:01.08,0:02:03.98,Sub,,0,0,0,,{\fad(80,80)}its inmates were almost all infested with lice.
+Dialogue: 0,0:02:04.00,0:02:07.10,Sub,,0,0,0,,{\fad(80,80)}On September 30th, before leaving, the paper says,
+Dialogue: 0,0:02:07.12,0:02:09.83,Sub,,0,0,0,,{\fad(80,80)}the Germans opened the prison doors, and the
+Dialogue: 0,0:02:09.85,0:02:12.64,Sub,,0,0,0,,{\fad(80,80)}infested inmates went into shelters that were
+Dialogue: 0,0:02:12.66,0:02:13.88,Sub,,0,0,0,,{\fad(80,80)}already overcrowded.
+Dialogue: 0,0:02:13.90,0:02:17.12,Sub,,0,0,0,,{\fad(80,80)}With the city in chaos, the paper says, this serious
+Dialogue: 0,0:02:17.14,0:02:18.86,Sub,,0,0,0,,{\fad(80,80)}situation went unchallenged.
+Dialogue: 2,0:01:39.79,0:01:45.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1063 0 l 1063 132 l 0 132{\p0}
+Dialogue: 3,0:01:39.79,0:01:45.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:39.79,0:01:45.54,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE DUSTING · PLACE NOT CONFIRMED AS NAPLES
+Dialogue: 3,0:01:39.79,0:01:45.54,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}FILMS OF ITALIAN CIVILIANS, 1943-44
+Dialogue: 0,0:02:20.78,0:02:23.61,Sub,,0,0,0,,{\fad(80,80)}The disease is carried by body lice, which live in
+Dialogue: 0,0:02:23.63,0:02:26.58,Sub,,0,0,0,,{\fad(80,80)}the seams of clothing, and which spread easily where
+Dialogue: 0,0:02:26.60,0:02:29.26,Sub,,0,0,0,,{\fad(80,80)}people are crowded, undernourished, and without
+Dialogue: 0,0:02:29.28,0:02:30.23,Sub,,0,0,0,,{\fad(80,80)}baths or laundry.
+Dialogue: 0,0:02:30.25,0:02:32.40,Sub,,0,0,0,,{\fad(80,80)}The numbers begin to move in November.
+Dialogue: 0,0:02:32.42,0:02:35.48,Sub,,0,0,0,,{\fad(80,80)}Nine cases with onset in the week ending November 7th.
+Dialogue: 0,0:02:35.50,0:02:37.88,Sub,,0,0,0,,{\fad(80,80)}By late November, more than thirty a week.
+Dialogue: 0,0:02:37.90,0:02:40.61,Sub,,0,0,0,,{\fad(80,80)}In the first nine days of December, 41 cases are
+Dialogue: 0,0:02:40.63,0:02:42.78,Sub,,0,0,0,,{\fad(80,80)}reported, after 55 in all of November.
+Dialogue: 0,0:02:42.80,0:02:45.58,Sub,,0,0,0,,{\fad(80,80)}The team's first report says that, although these
+Dialogue: 0,0:02:45.60,0:02:48.26,Sub,,0,0,0,,{\fad(80,80)}figures were later modified, there was no doubt
+Dialogue: 0,0:02:48.28,0:02:51.23,Sub,,0,0,0,,{\fad(80,80)}about the trend, or about the imminence of a serious
+Dialogue: 0,0:02:51.25,0:02:51.74,Sub,,0,0,0,,{\fad(80,80)}epidemic.
+Dialogue: 2,0:02:21.03,0:02:26.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:02:21.03,0:02:26.78,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:21.03,0:02:26.78,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:02:21.03,0:02:26.78,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:02:57.16,0:02:59.72,Sub,,0,0,0,,{\fad(80,80)}The man who comes to Naples is Fred Soper, a
+Dialogue: 0,0:02:59.74,0:03:02.42,Sub,,0,0,0,,{\fad(80,80)}Rockefeller Foundation doctor who, in 1943, is
+Dialogue: 0,0:03:02.44,0:03:05.18,Sub,,0,0,0,,{\fad(80,80)}assigned to the United States of America Typhus
+Dialogue: 0,0:03:05.20,0:03:05.82,Sub,,0,0,0,,{\fad(80,80)}Commission.
+Dialogue: 0,0:03:05.84,0:03:08.58,Sub,,0,0,0,,{\fad(80,80)}Its project begins that February by testing the
+Dialogue: 0,0:03:08.60,0:03:11.39,Sub,,0,0,0,,{\fad(80,80)}Army's standard louse powder, called MYL, in two
+Dialogue: 0,0:03:11.41,0:03:13.86,Sub,,0,0,0,,{\fad(80,80)}Egyptian villages where typhus is present.
+Dialogue: 0,0:03:13.88,0:03:16.73,Sub,,0,0,0,,{\fad(80,80)}Dusting the seams of the villagers' clothes works
+Dialogue: 0,0:03:16.75,0:03:17.55,Sub,,0,0,0,,{\fad(80,80)}well at first.
+Dialogue: 0,0:03:17.57,0:03:20.54,Sub,,0,0,0,,{\fad(80,80)}Soper himself falls ill with typhus, and spends six
+Dialogue: 0,0:03:20.56,0:03:21.83,Sub,,0,0,0,,{\fad(80,80)}weeks in the hospital.
+Dialogue: 0,0:03:21.85,0:03:24.71,Sub,,0,0,0,,{\fad(80,80)}In the National Library of Medicine's account, he
+Dialogue: 0,0:03:24.73,0:03:27.70,Sub,,0,0,0,,{\fad(80,80)}later called the whole project his lousy adventure.
+Dialogue: 2,0:02:57.41,0:03:03.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:02:57.41,0:03:03.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:57.41,0:03:03.16,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:02:57.41,0:03:03.16,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / ARMY FILMS · NAPLES AND OTHER PORTS, 1943-45
+Dialogue: 0,0:03:29.62,0:03:32.22,Sub,,0,0,0,,{\fad(80,80)}While he is ill, later trials do worse, maybe
+Dialogue: 0,0:03:32.24,0:03:35.19,Sub,,0,0,0,,{\fad(80,80)}because the powder was poorly made or had gone bad.
+Dialogue: 0,0:03:35.21,0:03:38.05,Sub,,0,0,0,,{\fad(80,80)}The commission's chief, General Leon Fox, decides
+Dialogue: 0,0:03:38.07,0:03:40.72,Sub,,0,0,0,,{\fad(80,80)}that louse powder is useless for villages, and
+Dialogue: 0,0:03:40.74,0:03:42.24,Sub,,0,0,0,,{\fad(80,80)}concentrates on hospitals.
+Dialogue: 0,0:03:42.26,0:03:43.17,Sub,,0,0,0,,{\fad(80,80)}Soper disagrees.
+Dialogue: 0,0:03:43.19,0:03:46.20,Sub,,0,0,0,,{\fad(80,80)}He goes to Algiers with the Rockefeller Foundation's
+Dialogue: 0,0:03:46.22,0:03:46.90,Sub,,0,0,0,,{\fad(80,80)}typhus team.
+Dialogue: 0,0:03:46.92,0:03:49.81,Sub,,0,0,0,,{\fad(80,80)}There, the Pasteur Institute gives them space, and
+Dialogue: 0,0:03:49.83,0:03:52.78,Sub,,0,0,0,,{\fad(80,80)}access to nearly one thousand prisoners at a prison
+Dialogue: 0,0:03:52.80,0:03:56.10,Sub,,0,0,0,,{\fad(80,80)}for controlled tests of two powders, MYL and the new DDT.
+Dialogue: 2,0:03:29.87,0:03:35.62,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:03:29.87,0:03:35.62,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:29.87,0:03:35.62,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:03:29.87,0:03:35.62,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / ARMY FILMS · NAPLES AND OTHER PORTS, 1943-45
+Dialogue: 0,0:03:58.02,0:03:58.60,Sub,,0,0,0,,{\fad(80,80)}Both work.
+Dialogue: 0,0:03:58.62,0:04:01.50,Sub,,0,0,0,,{\fad(80,80)}MYL kills lice faster, DDT keeps working longer.
+Dialogue: 0,0:04:01.52,0:04:03.91,Sub,,0,0,0,,{\fad(80,80)}And the team solves a practical problem.
+Dialogue: 0,0:04:03.93,0:04:06.98,Sub,,0,0,0,,{\fad(80,80)}To dust a person without undressing them, they pump
+Dialogue: 0,0:04:07.00,0:04:10.12,Sub,,0,0,0,,{\fad(80,80)}powder up sleeves, down necklines and waistbands, so
+Dialogue: 0,0:04:10.14,0:04:12.65,Sub,,0,0,0,,{\fad(80,80)}the air between cloth and skin spreads it.
+Dialogue: 0,0:04:12.67,0:04:14.58,Sub,,0,0,0,,{\fad(80,80)}Soper writes the procedure down.
+Dialogue: 0,0:04:14.60,0:04:17.59,Sub,,0,0,0,,{\fad(80,80)}It becomes the basis of an Army circular on typhus
+Dialogue: 0,0:04:17.61,0:04:19.28,Sub,,0,0,0,,{\fad(80,80)}control issued in late 1943.
+Dialogue: 0,0:04:19.30,0:04:22.24,Sub,,0,0,0,,{\fad(80,80)}Villagers, the National Library of Medicine says,
+Dialogue: 0,0:04:22.26,0:04:23.32,Sub,,0,0,0,,{\fad(80,80)}turned up eagerly.
+Dialogue: 0,0:04:23.34,0:04:26.40,Sub,,0,0,0,,{\fad(80,80)}The powder even gained a reputation among villagers
+Dialogue: 0,0:04:26.42,0:04:29.35,Sub,,0,0,0,,{\fad(80,80)}as a remedy for sleeplessness, because people who
+Dialogue: 0,0:04:29.37,0:04:31.58,Sub,,0,0,0,,{\fad(80,80)}were no longer itching finally slept.
+Dialogue: 2,0:03:58.27,0:04:04.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:03:58.27,0:04:04.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:58.27,0:04:04.02,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:03:58.27,0:04:04.02,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / ARMY FILMS · NAPLES AND OTHER PORTS, 1943-45
+Dialogue: 0,0:04:37.04,0:04:39.94,Sub,,0,0,0,,{\fad(80,80)}By December 9th, Soper is in Naples, in meetings
+Dialogue: 0,0:04:39.96,0:04:43.04,Sub,,0,0,0,,{\fad(80,80)}about the typhus situation with the Allied Military
+Dialogue: 0,0:04:43.06,0:04:46.08,Sub,,0,0,0,,{\fad(80,80)}Government's public health office, under a British
+Dialogue: 0,0:04:46.10,0:04:47.54,Sub,,0,0,0,,{\fad(80,80)}colonel, W. H. Crichton.
+Dialogue: 0,0:04:47.56,0:04:50.94,Sub,,0,0,0,,{\fad(80,80)}At a meeting on December 10th, the ground rules are set.
+Dialogue: 0,0:04:50.96,0:04:53.74,Sub,,0,0,0,,{\fad(80,80)}The team is to limit itself to delousing, with
+Dialogue: 0,0:04:53.76,0:04:56.78,Sub,,0,0,0,,{\fad(80,80)}case-finding and reporting left to the city health
+Dialogue: 0,0:04:56.80,0:04:57.45,Sub,,0,0,0,,{\fad(80,80)}department.
+Dialogue: 0,0:04:57.47,0:05:00.13,Sub,,0,0,0,,{\fad(80,80)}Staff and transport will come from the city.
+Dialogue: 0,0:05:00.15,0:05:02.86,Sub,,0,0,0,,{\fad(80,80)}Beyond two cars for the doctors, the promised
+Dialogue: 0,0:05:02.88,0:05:05.96,Sub,,0,0,0,,{\fad(80,80)}transport is a pool of 19 motorcycle tricycles from
+Dialogue: 0,0:05:05.98,0:05:09.12,Sub,,0,0,0,,{\fad(80,80)}the air-raid defense service, and, the report notes,
+Dialogue: 0,0:05:09.14,0:05:12.29,Sub,,0,0,0,,{\fad(80,80)}very few of them were available, and those that were
+Dialogue: 0,0:05:12.31,0:05:13.38,Sub,,0,0,0,,{\fad(80,80)}proved unreliable.
+Dialogue: 2,0:04:37.29,0:04:43.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:04:37.29,0:04:43.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:37.29,0:04:43.04,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:04:37.29,0:04:43.04,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:05:15.30,0:05:17.01,Sub,,0,0,0,,{\fad(80,80)}Powder is the next problem.
+Dialogue: 0,0:05:17.03,0:05:20.29,Sub,,0,0,0,,{\fad(80,80)}Official information says the Army has only 200,000
+Dialogue: 0,0:05:20.31,0:05:22.73,Sub,,0,0,0,,{\fad(80,80)}tins of MYL in its stores, and no DDT.
+Dialogue: 0,0:05:22.75,0:05:26.01,Sub,,0,0,0,,{\fad(80,80)}The team's report says that a personal visit to the
+Dialogue: 0,0:05:26.03,0:05:29.28,Sub,,0,0,0,,{\fad(80,80)}supply dump found between 500,000 and 600,000 tins.
+Dialogue: 0,0:05:29.30,0:05:32.43,Sub,,0,0,0,,{\fad(80,80)}Fifty tons of DDT have been ordered, but will not
+Dialogue: 0,0:05:32.45,0:05:33.78,Sub,,0,0,0,,{\fad(80,80)}arrive until January.
+Dialogue: 0,0:05:33.80,0:05:36.92,Sub,,0,0,0,,{\fad(80,80)}And there are almost no hand pumps, until someone
+Dialogue: 0,0:05:36.94,0:05:40.07,Sub,,0,0,0,,{\fad(80,80)}finds a small stock of the little Hudson dusters.
+Dialogue: 0,0:05:40.09,0:05:43.35,Sub,,0,0,0,,{\fad(80,80)}On December 17th, the team is allowed to draw up to
+Dialogue: 0,0:05:43.37,0:05:44.18,Sub,,0,0,0,,{\fad(80,80)}200,000 tins.
+Dialogue: 2,0:05:15.55,0:05:21.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:05:15.55,0:05:21.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:15.55,0:05:21.30,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:05:15.55,0:05:21.30,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:05:46.10,0:05:48.78,Sub,,0,0,0,,{\fad(80,80)}The work begins on December 15th, from a borrowed
+Dialogue: 0,0:05:48.80,0:05:51.10,Sub,,0,0,0,,{\fad(80,80)}headquarters at the provincial laboratory.
+Dialogue: 0,0:05:51.12,0:05:52.81,Sub,,0,0,0,,{\fad(80,80)}The first field job is a train.
+Dialogue: 0,0:05:52.83,0:05:55.57,Sub,,0,0,0,,{\fad(80,80)}700 passengers are dusted before they leave on the
+Dialogue: 0,0:05:55.59,0:05:58.44,Sub,,0,0,0,,{\fad(80,80)}first passenger train out of Naples since the Allied
+Dialogue: 0,0:05:58.46,0:06:01.37,Sub,,0,0,0,,{\fad(80,80)}occupation, so that typhus does not travel with them.
+Dialogue: 0,0:06:01.39,0:06:04.19,Sub,,0,0,0,,{\fad(80,80)}The next day the squads start visiting the homes of
+Dialogue: 0,0:06:04.21,0:06:05.01,Sub,,0,0,0,,{\fad(80,80)}reported cases.
+Dialogue: 0,0:06:05.03,0:06:07.88,Sub,,0,0,0,,{\fad(80,80)}They dust the family, the whole building, and anyone
+Dialogue: 0,0:06:07.90,0:06:09.65,Sub,,0,0,0,,{\fad(80,80)}from the courtyard who wants it.
+Dialogue: 0,0:06:09.67,0:06:12.30,Sub,,0,0,0,,{\fad(80,80)}And they keep finding cases nobody had reported.
+Dialogue: 2,0:05:46.35,0:05:52.10,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1063 0 l 1063 132 l 0 132{\p0}
+Dialogue: 3,0:05:46.35,0:05:52.10,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:46.35,0:05:52.10,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE DUSTING · PLACE NOT CONFIRMED AS NAPLES
+Dialogue: 3,0:05:46.35,0:05:52.10,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}FILMS OF ITALIAN CIVILIANS, 1943-44
+Dialogue: 0,0:06:37.84,0:06:40.55,Sub,,0,0,0,,{\fad(80,80)}On December 27th, the teams go into the shelters.
+Dialogue: 0,0:06:40.57,0:06:43.34,Sub,,0,0,0,,{\fad(80,80)}The work has to be done between six in the evening
+Dialogue: 0,0:06:43.36,0:06:46.18,Sub,,0,0,0,,{\fad(80,80)}and midnight, when the shelters are fullest, so the
+Dialogue: 0,0:06:46.20,0:06:48.91,Sub,,0,0,0,,{\fad(80,80)}workers need curfew passes, flashlights and night
+Dialogue: 0,0:06:48.93,0:06:49.46,Sub,,0,0,0,,{\fad(80,80)}transport.
+Dialogue: 0,0:06:49.48,0:06:52.36,Sub,,0,0,0,,{\fad(80,80)}Six teams, each with a physician and twelve dusters,
+Dialogue: 0,0:06:52.38,0:06:55.20,Sub,,0,0,0,,{\fad(80,80)}make the rounds of eighty to ninety shelters, every
+Dialogue: 0,0:06:55.22,0:06:57.48,Sub,,0,0,0,,{\fad(80,80)}week at first, and later every two weeks.
+Dialogue: 0,0:06:57.50,0:07:00.66,Sub,,0,0,0,,{\fad(80,80)}They are meant to cover about ten thousand people a week.
+Dialogue: 2,0:06:38.09,0:06:43.84,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:06:38.09,0:06:43.84,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:38.09,0:06:43.84,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:06:38.09,0:06:43.84,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:07:02.58,0:07:05.78,Sub,,0,0,0,,{\fad(80,80)}The next day, December 28th, the first two public
+Dialogue: 0,0:07:05.80,0:07:09.07,Sub,,0,0,0,,{\fad(80,80)}dusting stations open, in a hospital and a school.
+Dialogue: 0,0:07:09.09,0:07:12.29,Sub,,0,0,0,,{\fad(80,80)}At the hospital, the paper counts 107 dustings on
+Dialogue: 0,0:07:12.31,0:07:14.66,Sub,,0,0,0,,{\fad(80,80)}the first day, and 1,625 on the 7th.
+Dialogue: 0,0:07:14.68,0:07:18.47,Sub,,0,0,0,,{\fad(80,80)}At the school, 837 on the first day, and 3,585 on the 7th.
+Dialogue: 0,0:07:18.49,0:07:21.23,Sub,,0,0,0,,{\fad(80,80)}The paper says the stations became popular
+Dialogue: 0,0:07:21.25,0:07:24.58,Sub,,0,0,0,,{\fad(80,80)}overnight, and that soon the sight of people on the
+Dialogue: 0,0:07:24.60,0:07:28.00,Sub,,0,0,0,,{\fad(80,80)}street with powdered hair and clothes was too common
+Dialogue: 0,0:07:28.02,0:07:29.12,Sub,,0,0,0,,{\fad(80,80)}to cause comment.
+Dialogue: 2,0:07:02.83,0:07:08.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1063 0 l 1063 132 l 0 132{\p0}
+Dialogue: 3,0:07:02.83,0:07:08.58,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:02.83,0:07:08.58,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE DUSTING · PLACE NOT CONFIRMED AS NAPLES
+Dialogue: 3,0:07:02.83,0:07:08.58,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}FILMS OF ITALIAN CIVILIANS, 1943-44
+Dialogue: 0,0:07:31.04,0:07:33.84,Sub,,0,0,0,,{\fad(80,80)}A Northwestern University library exhibit says that
+Dialogue: 0,0:07:33.86,0:07:36.44,Sub,,0,0,0,,{\fad(80,80)}Reno Rosi, an American from the Twelfth General
+Dialogue: 0,0:07:36.46,0:07:38.99,Sub,,0,0,0,,{\fad(80,80)}Hospital, was one of the few American soldiers
+Dialogue: 0,0:07:39.01,0:07:41.65,Sub,,0,0,0,,{\fad(80,80)}assigned to direct Italian civilian staff at the
+Dialogue: 0,0:07:41.67,0:07:44.03,Sub,,0,0,0,,{\fad(80,80)}dusting stations, because he spoke Italian.
+Dialogue: 0,0:07:44.05,0:07:46.90,Sub,,0,0,0,,{\fad(80,80)}It says he later recalled thousands of malnourished,
+Dialogue: 0,0:07:46.92,0:07:49.78,Sub,,0,0,0,,{\fad(80,80)}unclean Italians huddled in bomb shelters, clamoring
+Dialogue: 0,0:07:49.80,0:07:51.72,Sub,,0,0,0,,{\fad(80,80)}for the magic louse-killing powder.
+Dialogue: 2,0:07:31.29,0:07:37.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:07:31.29,0:07:37.04,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:31.29,0:07:37.04,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:07:31.29,0:07:37.04,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / ARMY FILMS · NAPLES AND OTHER PORTS, 1943-45
+Dialogue: 0,0:08:23.18,0:08:26.65,Sub,,0,0,0,,{\fad(80,80)}By January 15th, 33 stations are working, with about
+Dialogue: 0,0:08:26.67,0:08:28.13,Sub,,0,0,0,,{\fad(80,80)}thirteen workers each.
+Dialogue: 0,0:08:28.15,0:08:31.22,Sub,,0,0,0,,{\fad(80,80)}On that day, each one averaged 1,611 dustings.
+Dialogue: 0,0:08:31.24,0:08:34.44,Sub,,0,0,0,,{\fad(80,80)}Together they used about 2,500 pounds of powder.
+Dialogue: 0,0:08:34.46,0:08:37.67,Sub,,0,0,0,,{\fad(80,80)}Each station has a foreman, a daily record and a
+Dialogue: 0,0:08:37.69,0:08:41.16,Sub,,0,0,0,,{\fad(80,80)}supervisor, usually an Italian physician, who visits
+Dialogue: 0,0:08:41.18,0:08:41.96,Sub,,0,0,0,,{\fad(80,80)}twice a day.
+Dialogue: 0,0:08:41.98,0:08:45.25,Sub,,0,0,0,,{\fad(80,80)}A flying squadron starts work outside the city on
+Dialogue: 0,0:08:45.27,0:08:46.06,Sub,,0,0,0,,{\fad(80,80)}January 8th.
+Dialogue: 2,0:08:23.43,0:08:29.18,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:08:23.43,0:08:29.18,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:23.43,0:08:29.18,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:08:23.43,0:08:29.18,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:08:47.98,0:08:51.35,Sub,,0,0,0,,{\fad(80,80)}Then comes a question nobody can answer in the moment.
+Dialogue: 0,0:08:51.37,0:08:52.22,Sub,,0,0,0,,{\fad(80,80)}Is it working?
+Dialogue: 0,0:08:52.24,0:08:54.54,Sub,,0,0,0,,{\fad(80,80)}The paper tells us what the team saw.
+Dialogue: 0,0:08:54.56,0:08:57.62,Sub,,0,0,0,,{\fad(80,80)}New cases fall in January, and by the week ending
+Dialogue: 0,0:08:57.64,0:09:01.19,Sub,,0,0,0,,{\fad(80,80)}March 5th, the weekly number with onset in Naples is ten.
+Dialogue: 0,0:09:01.21,0:09:03.64,Sub,,0,0,0,,{\fad(80,80)}Final cases in the city occur in April.
+Dialogue: 0,0:09:03.66,0:09:04.83,Sub,,0,0,0,,{\fad(80,80)}Outside it, in May.
+Dialogue: 2,0:08:48.23,0:08:53.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:08:48.23,0:08:53.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:48.23,0:08:53.98,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:08:48.23,0:08:53.98,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / ARMY FILMS · NAPLES AND OTHER PORTS, 1943-45
+Dialogue: 0,0:09:38.13,0:09:39.39,Sub,,0,0,0,,{\fad(80,80)}What did the powder do?
+Dialogue: 0,0:09:39.41,0:09:40.72,Sub,,0,0,0,,{\fad(80,80)}The authors are careful.
+Dialogue: 0,0:09:40.74,0:09:43.50,Sub,,0,0,0,,{\fad(80,80)}By the authors' estimate, the number of undeclared
+Dialogue: 0,0:09:43.52,0:09:46.22,Sub,,0,0,0,,{\fad(80,80)}cases in the city peaked about fifteen days after
+Dialogue: 0,0:09:46.24,0:09:48.78,Sub,,0,0,0,,{\fad(80,80)}the home-dusting squads began, before the mass
+Dialogue: 0,0:09:48.80,0:09:50.39,Sub,,0,0,0,,{\fad(80,80)}stations could have mattered.
+Dialogue: 0,0:09:50.41,0:09:52.95,Sub,,0,0,0,,{\fad(80,80)}In one district, Fuorigrotta, the epidemic was
+Dialogue: 0,0:09:52.97,0:09:54.45,Sub,,0,0,0,,{\fad(80,80)}almost over by January 5th.
+Dialogue: 0,0:09:54.47,0:09:56.34,Sub,,0,0,0,,{\fad(80,80)}For Fuorigrotta, their conclusion:
+Dialogue: 0,0:09:56.36,0:09:58.56,Sub,,0,0,0,,{\fad(80,80)}one cannot prove that dusting was wholly
+Dialogue: 0,0:09:58.58,0:10:01.17,Sub,,0,0,0,,{\fad(80,80)}responsible, but it was, they say, an important
+Dialogue: 0,0:10:01.19,0:10:02.28,Sub,,0,0,0,,{\fad(80,80)}contributing factor.
+Dialogue: 0,0:10:02.30,0:10:05.06,Sub,,0,0,0,,{\fad(80,80)}In their reading, dusting the family and neighbors
+Dialogue: 0,0:10:05.08,0:10:07.95,Sub,,0,0,0,,{\fad(80,80)}of each case was an important part, and the stations
+Dialogue: 0,0:10:07.97,0:10:10.06,Sub,,0,0,0,,{\fad(80,80)}and the shelter teams supplemented it.
+Dialogue: 2,0:09:38.38,0:09:44.13,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:09:38.38,0:09:44.13,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:38.38,0:09:44.13,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:09:38.38,0:09:44.13,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:10:45.62,0:10:48.75,Sub,,0,0,0,,{\fad(80,80)}In America, Life magazine ran a two-page picture
+Dialogue: 0,0:10:48.77,0:10:51.76,Sub,,0,0,0,,{\fad(80,80)}feature on the dusting on February 28th, 1944.
+Dialogue: 0,0:10:51.78,0:10:53.53,Sub,,0,0,0,,{\fad(80,80)}In Italy, the work went on.
+Dialogue: 0,0:10:53.55,0:10:56.28,Sub,,0,0,0,,{\fad(80,80)}Between June 1944 and March 1945, the team
+Dialogue: 0,0:10:56.30,0:10:59.69,Sub,,0,0,0,,{\fad(80,80)}investigated 24 typhus cases and two deaths, most of
+Dialogue: 0,0:10:59.71,0:11:02.38,Sub,,0,0,0,,{\fad(80,80)}them probably the flea-borne murine type.
+Dialogue: 0,0:11:02.40,0:11:05.65,Sub,,0,0,0,,{\fad(80,80)}That fall, it held meetings with provincial health
+Dialogue: 0,0:11:05.67,0:11:09.00,Sub,,0,0,0,,{\fad(80,80)}officers across liberated Italy, showed them how to
+Dialogue: 0,0:11:09.02,0:11:12.14,Sub,,0,0,0,,{\fad(80,80)}dust, and left an emergency supply of powder and
+Dialogue: 0,0:11:12.16,0:11:14.50,Sub,,0,0,0,,{\fad(80,80)}dust guns, in case typhus came back.
+Dialogue: 2,0:10:45.87,0:10:51.62,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:10:45.87,0:10:51.62,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:45.87,0:10:51.62,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:10:45.87,0:10:51.62,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / ARMY FILMS · NAPLES AND OTHER PORTS, 1943-45
+Dialogue: 0,0:11:16.42,0:11:19.39,Sub,,0,0,0,,{\fad(80,80)}One of the two powders, DDT, has a long afterlife.
+Dialogue: 0,0:11:19.41,0:11:22.19,Sub,,0,0,0,,{\fad(80,80)}The Environmental Protection Agency says it was
+Dialogue: 0,0:11:22.21,0:11:25.30,Sub,,0,0,0,,{\fad(80,80)}first used with great effect against typhus, malaria
+Dialogue: 0,0:11:25.32,0:11:28.34,Sub,,0,0,0,,{\fad(80,80)}and other insect-borne diseases, among military and
+Dialogue: 0,0:11:28.36,0:11:29.60,Sub,,0,0,0,,{\fad(80,80)}civilian populations.
+Dialogue: 0,0:11:29.62,0:11:32.58,Sub,,0,0,0,,{\fad(80,80)}In 1972, the agency canceled its use in the United
+Dialogue: 0,0:11:32.60,0:11:35.57,Sub,,0,0,0,,{\fad(80,80)}States, citing harm to wildlife and possible risks
+Dialogue: 0,0:11:35.59,0:11:36.52,Sub,,0,0,0,,{\fad(80,80)}to human health.
+Dialogue: 0,0:11:36.54,0:11:39.57,Sub,,0,0,0,,{\fad(80,80)}Today it is classed as a probable human carcinogen,
+Dialogue: 0,0:11:39.59,0:11:42.55,Sub,,0,0,0,,{\fad(80,80)}and a global treaty bans all uses except a limited
+Dialogue: 0,0:11:42.57,0:11:45.24,Sub,,0,0,0,,{\fad(80,80)}exemption for controlling malaria mosquitoes.
+Dialogue: 2,0:11:16.67,0:11:22.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:11:16.67,0:11:22.42,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:16.67,0:11:22.42,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:11:16.67,0:11:22.42,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:11:47.16,0:11:49.93,Sub,,0,0,0,,{\fad(80,80)}The Centers for Disease Control and Prevention says
+Dialogue: 0,0:11:49.95,0:11:52.71,Sub,,0,0,0,,{\fad(80,80)}epidemic typhus today is uncommon, and is spread by
+Dialogue: 0,0:11:52.73,0:11:53.26,Sub,,0,0,0,,{\fad(80,80)}body lice.
+Dialogue: 0,0:11:53.28,0:11:56.21,Sub,,0,0,0,,{\fad(80,80)}The record we have of Naples is not a triumphant film.
+Dialogue: 0,0:11:56.23,0:11:58.95,Sub,,0,0,0,,{\fad(80,80)}It is a typed report and a journal paper, with the
+Dialogue: 0,0:11:58.97,0:12:01.79,Sub,,0,0,0,,{\fad(80,80)}numbers by day, and a team that wrote down both what
+Dialogue: 0,0:12:01.81,0:12:03.70,Sub,,0,0,0,,{\fad(80,80)}it did and what it could not prove.
+Dialogue: 2,0:11:47.41,0:11:53.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:11:47.41,0:11:53.16,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:11:47.41,0:11:53.16,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE EVENT NAMED
+Dialogue: 3,0:11:47.41,0:11:53.16,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY / ARMY FILMS · NAPLES AND OTHER PORTS, 1943-45
+Dialogue: 0,0:12:05.62,0:12:07.13,Sub,,0,0,0,,{\fad(80,80)}Next time on KEPT ALIVE:
+Dialogue: 0,0:12:07.15,0:12:10.18,Sub,,0,0,0,,{\fad(80,80)}another story of how medicine keeps people alive
+Dialogue: 0,0:12:10.20,0:12:11.14,Sub,,0,0,0,,{\fad(80,80)}under pressure.
+Dialogue: 2,0:12:05.87,0:12:11.56,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1208 0 l 1208 132 l 0 132{\p0}
+Dialogue: 3,0:12:05.87,0:12:11.56,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:05.87,0:12:11.56,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}BOMB DAMAGE BEFORE THE EPIDEMIC · ILLUSTRATIVE · NO FILM OF THE DUSTING
+Dialogue: 3,0:12:05.87,0:12:11.56,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. NAVY FILM · NAPLES, OCT. 1943
+Dialogue: 0,0:12:13.06,0:12:14.67,Sub,,0,0,0,,{\fad(80,80)}This has been KEPT ALIVE:
+Dialogue: 0,0:12:14.69,0:12:17.46,Sub,,0,0,0,,{\fad(80,80)}more stories from American medical history.
+Dialogue: 2,0:12:13.31,0:12:17.88,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1063 0 l 1063 132 l 0 132{\p0}
+Dialogue: 3,0:12:13.31,0:12:17.88,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:12:13.31,0:12:17.88,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE DUSTING · PLACE NOT CONFIRMED AS NAPLES
+Dialogue: 3,0:12:13.31,0:12:17.88,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}FILMS OF ITALIAN CIVILIANS, 1943-44
+Dialogue: 5,0:12:21.79,0:12:25.99,Credit,,0,0,0,,{\fad(400,0)}Archival film (public domain, U.S. National Archives / U.S. Naval Photographic Center / U.S. Army via the Internet Archive): see description. Footage is illustrative and marked on screen; no film of the dusting in Naples is shown. Sources of facts: Soper, Davis, Markham and Riehl, American Journal of Hygiene, 1947, and the typhus control team report (National Library of Medicine, Fred L. Soper Papers); NLM Profiles in Science; U.S. EPA; CDC.\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel
