@@ -1,0 +1,322 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Source Sans 3 SemiBold,48,&H00EFF2EE,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.3,0,1,2.2,1.4,2,220,220,56,1
+Style: Kick,Martian Mono,26,&H009AF26C,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,7,0,0,0,1
+Style: Head,Saira Condensed ExtraBold,68,&H00EFF2EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,7,0,0,0,1
+Style: Box,Source Sans 3 SemiBold,10,&H2814120A,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Credit,Martian Mono,22,&H00C8C8C8,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,1,0,2,80,80,40,1
+Style: Badge,Martian Mono,22,&H00EFF2EE,&H00FFFFFF,&H5014120A,&H00000000,1,0,0,0,100,100,2,0,3,9,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:02.10,Sub,,0,0,0,,{\fad(80,80)}Burma, April, 1944.
+Dialogue: 0,0:00:02.12,0:00:05.27,Sub,,0,0,0,,{\fad(80,80)}4 men are hiding in the jungle, behind Japanese lines.
+Dialogue: 0,0:00:05.29,0:00:07.85,Sub,,0,0,0,,{\fad(80,80)}Three are British soldiers, wounded or sick.
+Dialogue: 0,0:00:07.87,0:00:10.85,Sub,,0,0,0,,{\fad(80,80)}The fourth is the American pilot who crashed trying
+Dialogue: 0,0:00:10.87,0:00:11.79,Sub,,0,0,0,,{\fad(80,80)}to fly them out.
+Dialogue: 0,0:00:11.81,0:00:12.79,Sub,,0,0,0,,{\fad(80,80)}There is no road.
+Dialogue: 0,0:00:12.81,0:00:14.43,Sub,,0,0,0,,{\fad(80,80)}No plane can land near them.
+Dialogue: 0,0:00:14.45,0:00:17.37,Sub,,0,0,0,,{\fad(80,80)}The one machine that can reach them can carry only
+Dialogue: 0,0:00:17.39,0:00:20.37,Sub,,0,0,0,,{\fad(80,80)}one passenger at a time, and no helicopter has ever
+Dialogue: 0,0:00:20.39,0:00:21.54,Sub,,0,0,0,,{\fad(80,80)}done this in combat.
+Dialogue: 0,0:00:21.56,0:00:24.54,Sub,,0,0,0,,{\fad(80,80)}Its pilot is a young lieutenant with a music degree
+Dialogue: 0,0:00:24.56,0:00:25.42,Sub,,0,0,0,,{\fad(80,80)}from Princeton.
+Dialogue: 2,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:00:01.25,0:00:07.00,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:00:01.25,0:00:07.00,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:01:02.20,0:01:05.26,Sub,,0,0,0,,{\fad(80,80)}In late 1943, the Army Air Forces builds a new kind
+Dialogue: 0,0:01:05.28,0:01:08.22,Sub,,0,0,0,,{\fad(80,80)}of unit, the First Air Commando Group, led by two
+Dialogue: 0,0:01:08.24,0:01:11.06,Sub,,0,0,0,,{\fad(80,80)}young officers, Philip Cochran and John Alison.
+Dialogue: 0,0:01:11.08,0:01:14.09,Sub,,0,0,0,,{\fad(80,80)}Its job is to fly British irregular troops, called
+Dialogue: 0,0:01:14.11,0:01:16.87,Sub,,0,0,0,,{\fad(80,80)}Chindits, deep into the jungle behind Japanese
+Dialogue: 0,0:01:16.89,0:01:19.65,Sub,,0,0,0,,{\fad(80,80)}lines, to keep them supplied, and to fly their
+Dialogue: 0,0:01:19.67,0:01:20.37,Sub,,0,0,0,,{\fad(80,80)}wounded out.
+Dialogue: 0,0:01:20.39,0:01:23.45,Sub,,0,0,0,,{\fad(80,80)}On March 5, 1944, gliders towed by transport planes
+Dialogue: 0,0:01:23.47,0:01:26.90,Sub,,0,0,0,,{\fad(80,80)}begin landing troops in a jungle clearing named Broadway.
+Dialogue: 2,0:01:02.45,0:01:08.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1514 0 l 1514 132 l 0 132{\p0}
+Dialogue: 3,0:01:02.45,0:01:08.20,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:02.45,0:01:08.20,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT HARMAN'S HELICOPTER · NO FILM OF THE RESCUE IN OUR SET
+Dialogue: 3,0:01:02.45,0:01:08.20,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES, FORD AND NEWSREEL FILMS, ABOUT 1941-45
+Dialogue: 0,0:01:28.82,0:01:30.42,Sub,,0,0,0,,{\fad(80,80)}Alison also wants helicopters.
+Dialogue: 0,0:01:30.44,0:01:33.23,Sub,,0,0,0,,{\fad(80,80)}Years later, he remembered going to Wright Field, in
+Dialogue: 0,0:01:33.25,0:01:36.04,Sub,,0,0,0,,{\fad(80,80)}Ohio, where the Army tested them, and being told no.
+Dialogue: 0,0:01:36.06,0:01:38.64,Sub,,0,0,0,,{\fad(80,80)}The machines, a manager said, were not ready for
+Dialogue: 0,0:01:38.66,0:01:39.83,Sub,,0,0,0,,{\fad(80,80)}real-world conditions.
+Dialogue: 0,0:01:39.85,0:01:42.53,Sub,,0,0,0,,{\fad(80,80)}Their rotor blades were wood, glued in layers, and
+Dialogue: 0,0:01:42.55,0:01:44.64,Sub,,0,0,0,,{\fad(80,80)}in a hot climate they might come apart.
+Dialogue: 0,0:01:44.66,0:01:47.29,Sub,,0,0,0,,{\fad(80,80)}Alison answered that the Air Commandos could test
+Dialogue: 0,0:01:47.31,0:01:49.99,Sub,,0,0,0,,{\fad(80,80)}them in real conditions, and then rescue people in
+Dialogue: 0,0:01:50.01,0:01:50.59,Sub,,0,0,0,,{\fad(80,80)}the jungle.
+Dialogue: 0,0:01:50.61,0:01:53.40,Sub,,0,0,0,,{\fad(80,80)}In the end, the Air Commandos got their helicopters.
+Dialogue: 0,0:01:53.42,0:01:56.21,Sub,,0,0,0,,{\fad(80,80)}Several were shipped to India, though the sources do
+Dialogue: 0,0:01:56.23,0:01:57.40,Sub,,0,0,0,,{\fad(80,80)}not agree on how many.
+Dialogue: 2,0:01:29.07,0:01:34.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:01:29.07,0:01:34.82,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:29.07,0:01:34.82,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:01:29.07,0:01:34.82,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:01:59.32,0:02:01.74,Sub,,0,0,0,,{\fad(80,80)}The Army's medical side had the same idea.
+Dialogue: 0,0:02:01.76,0:02:04.64,Sub,,0,0,0,,{\fad(80,80)}Its own history says that in August 1943, the Army
+Dialogue: 0,0:02:04.66,0:02:07.60,Sub,,0,0,0,,{\fad(80,80)}Surgeon stated that he intended to evacuate wounded
+Dialogue: 0,0:02:07.62,0:02:10.61,Sub,,0,0,0,,{\fad(80,80)}men from the front lines to airfields by helicopter,
+Dialogue: 0,0:02:10.63,0:02:13.28,Sub,,0,0,0,,{\fad(80,80)}and that successful tests of a litter-carrying
+Dialogue: 0,0:02:13.30,0:02:16.07,Sub,,0,0,0,,{\fad(80,80)}helicopter that November supported the decision.
+Dialogue: 0,0:02:16.09,0:02:18.97,Sub,,0,0,0,,{\fad(80,80)}But helicopters were not yet abundant, the history
+Dialogue: 0,0:02:18.99,0:02:21.00,Sub,,0,0,0,,{\fad(80,80)}says, and the plan came to nothing.
+Dialogue: 2,0:01:59.57,0:02:05.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1514 0 l 1514 132 l 0 132{\p0}
+Dialogue: 3,0:01:59.57,0:02:05.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:01:59.57,0:02:05.32,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT HARMAN'S HELICOPTER · NO FILM OF THE RESCUE IN OUR SET
+Dialogue: 3,0:01:59.57,0:02:05.32,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES, FORD AND NEWSREEL FILMS, ABOUT 1941-45
+Dialogue: 0,0:02:22.92,0:02:25.50,Sub,,0,0,0,,{\fad(80,80)}The machine itself is the Sikorsky YR-4B.
+Dialogue: 0,0:02:25.52,0:02:28.62,Sub,,0,0,0,,{\fad(80,80)}It has two seats, a fabric-covered body of welded
+Dialogue: 0,0:02:28.64,0:02:31.99,Sub,,0,0,0,,{\fad(80,80)}steel tubes, and one engine mounted behind the cabin.
+Dialogue: 0,0:02:32.01,0:02:34.53,Sub,,0,0,0,,{\fad(80,80)}Someone calls it a shoebox with windows.
+Dialogue: 0,0:02:34.55,0:02:37.89,Sub,,0,0,0,,{\fad(80,80)}Its cruising speed is about sixty-five miles an hour.
+Dialogue: 0,0:02:37.91,0:02:41.20,Sub,,0,0,0,,{\fad(80,80)}By one magazine's count, when Harman flies it, it is
+Dialogue: 0,0:02:41.22,0:02:44.31,Sub,,0,0,0,,{\fad(80,80)}one of only about thirty helicopters owned by the
+Dialogue: 0,0:02:44.33,0:02:47.49,Sub,,0,0,0,,{\fad(80,80)}whole Army Air Forces, and none has ever been used
+Dialogue: 0,0:02:47.51,0:02:49.14,Sub,,0,0,0,,{\fad(80,80)}to rescue anyone in a war.
+Dialogue: 2,0:02:23.17,0:02:28.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:02:23.17,0:02:28.92,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:23.17,0:02:28.92,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:02:23.17,0:02:28.92,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:02:54.54,0:02:57.68,Sub,,0,0,0,,{\fad(80,80)}The man who will fly one is Carter Harman, born in
+Dialogue: 0,0:02:57.70,0:03:00.90,Sub,,0,0,0,,{\fad(80,80)}Brooklyn in nineteen eighteen, a Princeton graduate
+Dialogue: 0,0:03:00.92,0:03:02.22,Sub,,0,0,0,,{\fad(80,80)}in music composition.
+Dialogue: 0,0:03:02.24,0:03:04.87,Sub,,0,0,0,,{\fad(80,80)}In the Army Air Forces he becomes a flight
+Dialogue: 0,0:03:04.89,0:03:06.33,Sub,,0,0,0,,{\fad(80,80)}instructor on biplanes.
+Dialogue: 0,0:03:06.35,0:03:09.48,Sub,,0,0,0,,{\fad(80,80)}Then an officer asks for volunteers, men under 150
+Dialogue: 0,0:03:09.50,0:03:11.76,Sub,,0,0,0,,{\fad(80,80)}pounds, to learn to fly helicopters.
+Dialogue: 0,0:03:11.78,0:03:14.53,Sub,,0,0,0,,{\fad(80,80)}Harman, who weighed about 125 pounds when he
+Dialogue: 0,0:03:14.55,0:03:15.86,Sub,,0,0,0,,{\fad(80,80)}enlisted, volunteers.
+Dialogue: 0,0:03:15.88,0:03:18.45,Sub,,0,0,0,,{\fad(80,80)}In October 1943, at the Sikorsky plant in
+Dialogue: 0,0:03:18.47,0:03:21.67,Sub,,0,0,0,,{\fad(80,80)}Connecticut, he becomes, he later said, the seventh
+Dialogue: 0,0:03:21.69,0:03:23.94,Sub,,0,0,0,,{\fad(80,80)}Army pilot to fly a helicopter solo.
+Dialogue: 2,0:02:54.79,0:03:00.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:02:54.79,0:03:00.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:02:54.79,0:03:00.54,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:02:54.79,0:03:00.54,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:03:25.86,0:03:27.25,Sub,,0,0,0,,{\fad(80,80)}Then comes the journey.
+Dialogue: 0,0:03:27.27,0:03:30.43,Sub,,0,0,0,,{\fad(80,80)}By Harman's count, 6 dismantled helicopters leave on
+Dialogue: 0,0:03:30.45,0:03:32.87,Sub,,0,0,0,,{\fad(80,80)}cargo planes, and only four reach India.
+Dialogue: 0,0:03:32.89,0:03:34.95,Sub,,0,0,0,,{\fad(80,80)}Other accounts give other numbers.
+Dialogue: 0,0:03:34.97,0:03:36.97,Sub,,0,0,0,,{\fad(80,80)}One transport crashes in a storm.
+Dialogue: 0,0:03:36.99,0:03:40.09,Sub,,0,0,0,,{\fad(80,80)}In India, mechanics assemble the machines outdoors,
+Dialogue: 0,0:03:40.11,0:03:42.11,Sub,,0,0,0,,{\fad(80,80)}in heat and dust, with few tools.
+Dialogue: 0,0:03:42.13,0:03:45.11,Sub,,0,0,0,,{\fad(80,80)}In March, a helicopter crashes on a flight there,
+Dialogue: 0,0:03:45.13,0:03:47.86,Sub,,0,0,0,,{\fad(80,80)}and one of the 4 helicopter pilots is killed.
+Dialogue: 0,0:03:47.88,0:03:50.61,Sub,,0,0,0,,{\fad(80,80)}Another is wounded, flying a different plane.
+Dialogue: 0,0:03:50.63,0:03:53.61,Sub,,0,0,0,,{\fad(80,80)}By April, Harman is the only qualified helicopter
+Dialogue: 0,0:03:53.63,0:03:55.26,Sub,,0,0,0,,{\fad(80,80)}pilot in the whole theater.
+Dialogue: 2,0:03:26.11,0:03:31.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1514 0 l 1514 132 l 0 132{\p0}
+Dialogue: 3,0:03:26.11,0:03:31.86,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:03:26.11,0:03:31.86,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT HARMAN'S HELICOPTER · NO FILM OF THE RESCUE IN OUR SET
+Dialogue: 3,0:03:26.11,0:03:31.86,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES, FORD AND NEWSREEL FILMS, ABOUT 1941-45
+Dialogue: 0,0:04:01.26,0:04:04.12,Sub,,0,0,0,,{\fad(80,80)}On April 21, an L-1 liaison plane, flown by an Air
+Dialogue: 0,0:04:04.14,0:04:06.65,Sub,,0,0,0,,{\fad(80,80)}Commando sergeant, is carrying three British
+Dialogue: 0,0:04:06.67,0:04:09.47,Sub,,0,0,0,,{\fad(80,80)}soldiers away from the fighting, wounded or sick,
+Dialogue: 0,0:04:09.49,0:04:12.52,Sub,,0,0,0,,{\fad(80,80)}when, by most accounts, Japanese ground fire hits it.
+Dialogue: 0,0:04:12.54,0:04:15.17,Sub,,0,0,0,,{\fad(80,80)}The sergeant crash-lands in a rice paddy, deep
+Dialogue: 0,0:04:15.19,0:04:16.50,Sub,,0,0,0,,{\fad(80,80)}inside enemy territory.
+Dialogue: 0,0:04:16.52,0:04:19.49,Sub,,0,0,0,,{\fad(80,80)}The 4 men crawl and climb into the jungle, and hide.
+Dialogue: 0,0:04:19.51,0:04:22.43,Sub,,0,0,0,,{\fad(80,80)}Japanese soldiers search around the wreck, and pass
+Dialogue: 0,0:04:22.45,0:04:25.13,Sub,,0,0,0,,{\fad(80,80)}so close, the sergeant said later, that the men
+Dialogue: 0,0:04:25.15,0:04:27.44,Sub,,0,0,0,,{\fad(80,80)}could have reached out and touched them.
+Dialogue: 0,0:04:27.46,0:04:30.37,Sub,,0,0,0,,{\fad(80,80)}Another American plane flies over and drops a note:
+Dialogue: 0,0:04:30.39,0:04:32.56,Sub,,0,0,0,,{\fad(80,80)}move up the mountain, Japanese nearby.
+Dialogue: 2,0:04:01.51,0:04:07.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:04:01.51,0:04:07.26,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:01.51,0:04:07.26,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:04:01.51,0:04:07.26,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:04:34.48,0:04:37.24,Sub,,0,0,0,,{\fad(80,80)}A light plane spots them, and finds the only place
+Dialogue: 0,0:04:37.26,0:04:40.13,Sub,,0,0,0,,{\fad(80,80)}nearby where a plane can land, a sandbar on a river.
+Dialogue: 0,0:04:40.15,0:04:42.86,Sub,,0,0,0,,{\fad(80,80)}But the wounded men cannot reach it, and a ground
+Dialogue: 0,0:04:42.88,0:04:43.97,Sub,,0,0,0,,{\fad(80,80)}rescue is days away.
+Dialogue: 0,0:04:43.99,0:04:46.86,Sub,,0,0,0,,{\fad(80,80)}Planes drop supplies and messages, aiming at a white
+Dialogue: 0,0:04:46.88,0:04:49.64,Sub,,0,0,0,,{\fad(80,80)}parachute the sergeant has spread out as a marker.
+Dialogue: 0,0:04:49.66,0:04:52.31,Sub,,0,0,0,,{\fad(80,80)}By one account, the wounded men grow much worse.
+Dialogue: 0,0:04:52.33,0:04:55.48,Sub,,0,0,0,,{\fad(80,80)}From the Air Commando strip, Aberdeen, the call goes out:
+Dialogue: 0,0:04:55.50,0:04:58.10,Sub,,0,0,0,,{\fad(80,80)}send the eggbeater, the crews' nickname for the
+Dialogue: 0,0:04:58.12,0:04:58.71,Sub,,0,0,0,,{\fad(80,80)}helicopter.
+Dialogue: 0,0:04:58.73,0:05:01.10,Sub,,0,0,0,,{\fad(80,80)}Harman is hundreds of miles away, in India.
+Dialogue: 2,0:04:34.73,0:04:40.48,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:04:34.73,0:04:40.48,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:04:34.73,0:04:40.48,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:04:34.73,0:04:40.48,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:05:03.02,0:05:06.02,Sub,,0,0,0,,{\fad(80,80)}The helicopter can fly about 100 miles on its fuel.
+Dialogue: 0,0:05:06.04,0:05:08.93,Sub,,0,0,0,,{\fad(80,80)}The Air Force history office counts more than 700
+Dialogue: 0,0:05:08.95,0:05:12.01,Sub,,0,0,0,,{\fad(80,80)}miles from his base to the rescue site, though other
+Dialogue: 0,0:05:12.03,0:05:13.38,Sub,,0,0,0,,{\fad(80,80)}accounts say about 500.
+Dialogue: 0,0:05:13.39,0:05:16.40,Sub,,0,0,0,,{\fad(80,80)}The route crosses mountains up to 5,000 feet, right
+Dialogue: 0,0:05:16.42,0:05:17.76,Sub,,0,0,0,,{\fad(80,80)}at the machine's limit.
+Dialogue: 0,0:05:17.78,0:05:20.79,Sub,,0,0,0,,{\fad(80,80)}Harman strips it down, puts 4 cans of extra fuel in
+Dialogue: 0,0:05:20.81,0:05:23.81,Sub,,0,0,0,,{\fad(80,80)}the passenger seat, and sets out, landing again and
+Dialogue: 0,0:05:23.83,0:05:24.76,Sub,,0,0,0,,{\fad(80,80)}again to refill.
+Dialogue: 0,0:05:24.78,0:05:27.84,Sub,,0,0,0,,{\fad(80,80)}By his own account, it takes about 24 hours to reach
+Dialogue: 0,0:05:27.86,0:05:30.63,Sub,,0,0,0,,{\fad(80,80)}Taro, in northern Burma, where mechanics fit an
+Dialogue: 0,0:05:30.65,0:05:31.28,Sub,,0,0,0,,{\fad(80,80)}extra tank.
+Dialogue: 0,0:05:31.30,0:05:33.35,Sub,,0,0,0,,{\fad(80,80)}Then he flies on another 125 miles.
+Dialogue: 0,0:05:33.37,0:05:36.20,Sub,,0,0,0,,{\fad(80,80)}He lands at Aberdeen on the morning of April 25.
+Dialogue: 2,0:05:03.27,0:05:09.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:05:03.27,0:05:09.02,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:03.27,0:05:09.02,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:05:03.27,0:05:09.02,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:05:45.64,0:05:47.82,Sub,,0,0,0,,{\fad(80,80)}At Aberdeen, Harman learns the plan.
+Dialogue: 0,0:05:47.84,0:05:51.29,Sub,,0,0,0,,{\fad(80,80)}A river nearby has a sandbar big enough for light planes.
+Dialogue: 0,0:05:51.31,0:05:54.03,Sub,,0,0,0,,{\fad(80,80)}The helicopter cannot lift all 4 men at once.
+Dialogue: 0,0:05:54.05,0:05:57.21,Sub,,0,0,0,,{\fad(80,80)}It can carry one passenger at a time from a clearing
+Dialogue: 0,0:05:57.23,0:06:00.38,Sub,,0,0,0,,{\fad(80,80)}near their hiding place to the sandbar, where an L-5
+Dialogue: 0,0:06:00.40,0:06:02.45,Sub,,0,0,0,,{\fad(80,80)}will take each man on to Aberdeen.
+Dialogue: 0,0:06:02.47,0:06:03.67,Sub,,0,0,0,,{\fad(80,80)}4 men means 4 trips.
+Dialogue: 0,0:06:03.69,0:06:05.25,Sub,,0,0,0,,{\fad(80,80)}And the heat is the enemy.
+Dialogue: 0,0:06:05.27,0:06:08.42,Sub,,0,0,0,,{\fad(80,80)}By one account, the temperature is over 100 degrees,
+Dialogue: 0,0:06:08.44,0:06:11.72,Sub,,0,0,0,,{\fad(80,80)}and the thin, hot, humid air robs the engine of power.
+Dialogue: 0,0:06:11.74,0:06:14.28,Sub,,0,0,0,,{\fad(80,80)}Harman said the helicopter was exceedingly
+Dialogue: 0,0:06:14.30,0:06:15.62,Sub,,0,0,0,,{\fad(80,80)}vulnerable to gunfire.
+Dialogue: 2,0:05:45.89,0:05:51.64,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:05:45.89,0:05:51.64,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:05:45.89,0:05:51.64,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THE PLACE NAMED
+Dialogue: 3,0:05:45.89,0:05:51.64,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY FILMS · STILWELL ROAD AND BURMA ROAD, 1944-45
+Dialogue: 0,0:06:17.54,0:06:19.30,Sub,,0,0,0,,{\fad(80,80)}An L-5 leads him to the clearing.
+Dialogue: 0,0:06:19.32,0:06:22.10,Sub,,0,0,0,,{\fad(80,80)}The sergeant, who has never seen a helicopter, comes
+Dialogue: 0,0:06:22.12,0:06:23.01,Sub,,0,0,0,,{\fad(80,80)}out of the trees.
+Dialogue: 0,0:06:23.03,0:06:25.54,Sub,,0,0,0,,{\fad(80,80)}Harman later reported that he went crazy at the
+Dialogue: 0,0:06:25.56,0:06:26.19,Sub,,0,0,0,,{\fad(80,80)}sight of it.
+Dialogue: 0,0:06:26.21,0:06:28.72,Sub,,0,0,0,,{\fad(80,80)}The helicopter lifts the most seriously injured
+Dialogue: 0,0:06:28.74,0:06:31.47,Sub,,0,0,0,,{\fad(80,80)}British soldier, straining and shaking in the heat,
+Dialogue: 0,0:06:31.49,0:06:33.14,Sub,,0,0,0,,{\fad(80,80)}and carries him to the sandbar.
+Dialogue: 0,0:06:33.16,0:06:35.40,Sub,,0,0,0,,{\fad(80,80)}Harman goes back, and brings out a second.
+Dialogue: 2,0:06:17.79,0:06:23.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:06:17.79,0:06:23.54,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:17.79,0:06:23.54,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:06:17.79,0:06:23.54,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:06:37.32,0:06:39.94,Sub,,0,0,0,,{\fad(80,80)}Then, as he lands on the sandbar with the second
+Dialogue: 0,0:06:39.96,0:06:41.21,Sub,,0,0,0,,{\fad(80,80)}man, the engine seizes.
+Dialogue: 0,0:06:41.23,0:06:43.47,Sub,,0,0,0,,{\fad(80,80)}It has overheated, and it will not start.
+Dialogue: 0,0:06:43.49,0:06:45.45,Sub,,0,0,0,,{\fad(80,80)}Harman has to spend the night there.
+Dialogue: 0,0:06:45.47,0:06:48.21,Sub,,0,0,0,,{\fad(80,80)}In the jungle, the sergeant said later, he and one
+Dialogue: 0,0:06:48.23,0:06:50.80,Sub,,0,0,0,,{\fad(80,80)}British soldier heard patrols moving all around
+Dialogue: 0,0:06:50.82,0:06:52.12,Sub,,0,0,0,,{\fad(80,80)}them, and did not sleep.
+Dialogue: 0,0:06:52.14,0:06:54.88,Sub,,0,0,0,,{\fad(80,80)}Harman wonders, as he recalled it, whether this is
+Dialogue: 0,0:06:54.90,0:06:56.86,Sub,,0,0,0,,{\fad(80,80)}the night the Japanese overrun them.
+Dialogue: 2,0:06:37.57,0:06:43.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:06:37.57,0:06:43.32,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:06:37.57,0:06:43.32,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THE PLACE NAMED
+Dialogue: 3,0:06:37.57,0:06:43.32,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY FILMS · STILWELL ROAD AND BURMA ROAD, 1944-45
+Dialogue: 0,0:07:01.94,0:07:04.08,Sub,,0,0,0,,{\fad(80,80)}The next morning, the engine starts.
+Dialogue: 0,0:07:04.10,0:07:07.07,Sub,,0,0,0,,{\fad(80,80)}Harman flies back to the clearing, and carries out
+Dialogue: 0,0:07:07.09,0:07:08.63,Sub,,0,0,0,,{\fad(80,80)}the third British soldier.
+Dialogue: 0,0:07:08.65,0:07:10.61,Sub,,0,0,0,,{\fad(80,80)}Then he goes in for the sergeant.
+Dialogue: 0,0:07:10.63,0:07:13.54,Sub,,0,0,0,,{\fad(80,80)}As he comes down, soldiers burst out of the trees
+Dialogue: 0,0:07:13.56,0:07:15.40,Sub,,0,0,0,,{\fad(80,80)}1,000 feet away, waving rifles.
+Dialogue: 0,0:07:15.42,0:07:17.19,Sub,,0,0,0,,{\fad(80,80)}It is too late, Harman thinks.
+Dialogue: 0,0:07:17.21,0:07:18.81,Sub,,0,0,0,,{\fad(80,80)}The sergeant climbs aboard.
+Dialogue: 0,0:07:18.83,0:07:21.75,Sub,,0,0,0,,{\fad(80,80)}The helicopter, threatening to seize again, sinks
+Dialogue: 0,0:07:21.77,0:07:23.12,Sub,,0,0,0,,{\fad(80,80)}back toward the jungle.
+Dialogue: 0,0:07:23.14,0:07:25.88,Sub,,0,0,0,,{\fad(80,80)}Then Harman finds full power, and climbs away.
+Dialogue: 2,0:07:02.19,0:07:07.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1514 0 l 1514 132 l 0 132{\p0}
+Dialogue: 3,0:07:02.19,0:07:07.94,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:07:02.19,0:07:07.94,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT HARMAN'S HELICOPTER · NO FILM OF THE RESCUE IN OUR SET
+Dialogue: 3,0:07:02.19,0:07:07.94,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AIR FORCES, FORD AND NEWSREEL FILMS, ABOUT 1941-45
+Dialogue: 0,0:08:10.34,0:08:11.67,Sub,,0,0,0,,{\fad(80,80)}The details differ, too.
+Dialogue: 0,0:08:11.69,0:08:14.48,Sub,,0,0,0,,{\fad(80,80)}Some accounts say all three soldiers were wounded.
+Dialogue: 0,0:08:14.50,0:08:17.40,Sub,,0,0,0,,{\fad(80,80)}One says two were wounded and the third had malaria.
+Dialogue: 0,0:08:17.42,0:08:20.10,Sub,,0,0,0,,{\fad(80,80)}One account puts the stretcher inside the cabin,
+Dialogue: 0,0:08:20.12,0:08:21.50,Sub,,0,0,0,,{\fad(80,80)}another strapped outside.
+Dialogue: 0,0:08:21.52,0:08:23.81,Sub,,0,0,0,,{\fad(80,80)}Several accounts name the American pilot.
+Dialogue: 0,0:08:23.83,0:08:26.73,Sub,,0,0,0,,{\fad(80,80)}None of the sources we found names the three British
+Dialogue: 0,0:08:26.75,0:08:29.59,Sub,,0,0,0,,{\fad(80,80)}soldiers, and one historian writes that nobody ever
+Dialogue: 0,0:08:29.61,0:08:30.89,Sub,,0,0,0,,{\fad(80,80)}wrote their names down.
+Dialogue: 0,0:08:30.91,0:08:33.86,Sub,,0,0,0,,{\fad(80,80)}How many more rescues followed depends on the source.
+Dialogue: 0,0:08:33.88,0:08:36.17,Sub,,0,0,0,,{\fad(80,80)}One says Harman flew 15 more evacuations.
+Dialogue: 0,0:08:36.19,0:08:39.26,Sub,,0,0,0,,{\fad(80,80)}Alison recalled twenty by the Air Commando helicopters.
+Dialogue: 0,0:08:39.28,0:08:42.07,Sub,,0,0,0,,{\fad(80,80)}Harman himself, in one account, recalled a handful
+Dialogue: 0,0:08:42.09,0:08:44.37,Sub,,0,0,0,,{\fad(80,80)}of later flights and called them routine.
+Dialogue: 0,0:08:44.39,0:08:47.07,Sub,,0,0,0,,{\fad(80,80)}And almost every detail of those days comes from
+Dialogue: 0,0:08:47.09,0:08:49.99,Sub,,0,0,0,,{\fad(80,80)}recollections, given decades later, by a few men who
+Dialogue: 0,0:08:50.01,0:08:50.61,Sub,,0,0,0,,{\fad(80,80)}were there.
+Dialogue: 0,0:08:50.63,0:08:53.36,Sub,,0,0,0,,{\fad(80,80)}Several accounts draw on one author's interviews,
+Dialogue: 0,0:08:53.38,0:08:56.23,Sub,,0,0,0,,{\fad(80,80)}and that author calls the record of the final phase
+Dialogue: 0,0:08:56.25,0:08:58.98,Sub,,0,0,0,,{\fad(80,80)}vague, both Harman's memory and the official one.
+Dialogue: 2,0:08:10.59,0:08:16.34,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:08:10.59,0:08:16.34,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:08:10.59,0:08:16.34,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THE PLACE NAMED
+Dialogue: 3,0:08:10.59,0:08:16.34,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY FILMS · STILWELL ROAD AND BURMA ROAD, 1944-45
+Dialogue: 0,0:09:00.90,0:09:01.99,Sub,,0,0,0,,{\fad(80,80)}A word about first.
+Dialogue: 0,0:09:02.01,0:09:05.02,Sub,,0,0,0,,{\fad(80,80)}The Air Force calls this the first helicopter combat
+Dialogue: 0,0:09:05.04,0:09:05.43,Sub,,0,0,0,,{\fad(80,80)}rescue.
+Dialogue: 0,0:09:05.45,0:09:08.35,Sub,,0,0,0,,{\fad(80,80)}The Army's medical history calls it the first Army
+Dialogue: 0,0:09:08.37,0:09:10.56,Sub,,0,0,0,,{\fad(80,80)}helicopter medical evacuation mission.
+Dialogue: 0,0:09:10.58,0:09:13.30,Sub,,0,0,0,,{\fad(80,80)}A rescue in the Naga Hills, in January 1945, is
+Dialogue: 0,0:09:13.32,0:09:15.46,Sub,,0,0,0,,{\fad(80,80)}sometimes wrongly cited as the first.
+Dialogue: 0,0:09:15.48,0:09:18.26,Sub,,0,0,0,,{\fad(80,80)}And a hoist rescue from a grounded barge in Long
+Dialogue: 0,0:09:18.28,0:09:21.18,Sub,,0,0,0,,{\fad(80,80)}Island Sound, often called a first, came after the
+Dialogue: 0,0:09:21.20,0:09:22.46,Sub,,0,0,0,,{\fad(80,80)}war, in November 1945.
+Dialogue: 2,0:09:01.15,0:09:06.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1789 0 l 1789 132 l 0 132{\p0}
+Dialogue: 3,0:09:01.15,0:09:06.90,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:01.15,0:09:06.90,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT LONG ISLAND SOUND
+Dialogue: 3,0:09:01.15,0:09:06.90,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}FORD FILM, SIKORSKY HELICOPTER DEMONSTRATION, ABOUT 1943 · UNITED NEWS, MAY 1944
+Dialogue: 0,0:09:28.38,0:09:29.05,Sub,,0,0,0,,{\fad(80,80)}Word spread.
+Dialogue: 0,0:09:29.07,0:09:32.02,Sub,,0,0,0,,{\fad(80,80)}The commander of the Eastern Air Command asked for 6
+Dialogue: 0,0:09:32.04,0:09:34.65,Sub,,0,0,0,,{\fad(80,80)}helicopters, to rescue 5 of his pilots who had
+Dialogue: 0,0:09:34.67,0:09:37.28,Sub,,0,0,0,,{\fad(80,80)}crashed where no one could reach them, and for
+Dialogue: 0,0:09:37.30,0:09:38.25,Sub,,0,0,0,,{\fad(80,80)}similar missions.
+Dialogue: 0,0:09:38.27,0:09:41.05,Sub,,0,0,0,,{\fad(80,80)}In the spring of 1945, helicopters evacuated sick
+Dialogue: 0,0:09:41.07,0:09:43.79,Sub,,0,0,0,,{\fad(80,80)}and wounded men of an infantry combat team and a
+Dialogue: 0,0:09:43.81,0:09:46.77,Sub,,0,0,0,,{\fad(80,80)}division from remote mountain sites on Luzon, in the
+Dialogue: 0,0:09:46.79,0:09:47.45,Sub,,0,0,0,,{\fad(80,80)}Philippines.
+Dialogue: 0,0:09:47.47,0:09:49.85,Sub,,0,0,0,,{\fad(80,80)}But the helicopters in Burma did not last.
+Dialogue: 0,0:09:49.87,0:09:51.17,Sub,,0,0,0,,{\fad(80,80)}Accounts differ on why:
+Dialogue: 0,0:09:51.19,0:09:54.14,Sub,,0,0,0,,{\fad(80,80)}one says the last was damaged beyond repair, another
+Dialogue: 0,0:09:54.16,0:09:57.06,Sub,,0,0,0,,{\fad(80,80)}that they were stored for the monsoon, a third that
+Dialogue: 0,0:09:57.08,0:09:58.20,Sub,,0,0,0,,{\fad(80,80)}spare parts ran out.
+Dialogue: 2,0:09:28.63,0:09:34.38,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1103 0 l 1103 132 l 0 132{\p0}
+Dialogue: 3,0:09:28.63,0:09:34.38,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:09:28.63,0:09:34.38,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT LUZON · NOT THE HELICOPTERS
+Dialogue: 3,0:09:28.63,0:09:34.38,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY FILM · INFANTRY IN BURMA, JANUARY 1945
+Dialogue: 0,0:10:00.12,0:10:03.06,Sub,,0,0,0,,{\fad(80,80)}The Army's medical history says that when the Korean
+Dialogue: 0,0:10:03.08,0:10:05.91,Sub,,0,0,0,,{\fad(80,80)}War began, in 1950, the Army Medical Service still
+Dialogue: 0,0:10:05.93,0:10:08.70,Sub,,0,0,0,,{\fad(80,80)}had no helicopter ambulance units, and that Korea
+Dialogue: 0,0:10:08.72,0:10:11.54,Sub,,0,0,0,,{\fad(80,80)}brought the first systematic use of helicopters to
+Dialogue: 0,0:10:11.56,0:10:13.93,Sub,,0,0,0,,{\fad(80,80)}evacuate wounded men from the battlefield.
+Dialogue: 0,0:10:13.95,0:10:16.38,Sub,,0,0,0,,{\fad(80,80)}In Vietnam, they became the Dust Off crews.
+Dialogue: 2,0:10:00.37,0:10:06.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1274 0 l 1274 132 l 0 132{\p0}
+Dialogue: 3,0:10:00.37,0:10:06.12,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:00.37,0:10:06.12,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT KOREA · NOT VIETNAM · NOT AN AMBULANCE HELICOPTER
+Dialogue: 3,0:10:00.37,0:10:06.12,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}FORD FILM, SIKORSKY HELICOPTER DEMONSTRATION, ABOUT 1943
+Dialogue: 0,0:10:18.30,0:10:21.04,Sub,,0,0,0,,{\fad(80,80)}As for Harman, he was awarded the Distinguished
+Dialogue: 0,0:10:21.06,0:10:21.80,Sub,,0,0,0,,{\fad(80,80)}Flying Cross.
+Dialogue: 0,0:10:21.82,0:10:24.73,Sub,,0,0,0,,{\fad(80,80)}He left the service as a captain in 1945, and went
+Dialogue: 0,0:10:24.75,0:10:27.60,Sub,,0,0,0,,{\fad(80,80)}back to music, as a writer and critic for The New
+Dialogue: 0,0:10:27.62,0:10:30.82,Sub,,0,0,0,,{\fad(80,80)}York Times and Time magazine, and as a record producer.
+Dialogue: 0,0:10:30.84,0:10:33.29,Sub,,0,0,0,,{\fad(80,80)}He died in Vermont in January 2007, at 88.
+Dialogue: 0,0:10:33.31,0:10:36.28,Sub,,0,0,0,,{\fad(80,80)}The question he asked himself that day, as he later
+Dialogue: 0,0:10:36.30,0:10:39.21,Sub,,0,0,0,,{\fad(80,80)}told it, was whether the engine and the helicopter
+Dialogue: 0,0:10:39.23,0:10:42.20,Sub,,0,0,0,,{\fad(80,80)}would hold together, for a job harder than anything
+Dialogue: 0,0:10:42.22,0:10:43.78,Sub,,0,0,0,,{\fad(80,80)}they had been designed for.
+Dialogue: 2,0:10:18.55,0:10:24.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1810 0 l 1810 132 l 0 132{\p0}
+Dialogue: 3,0:10:18.55,0:10:24.30,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:18.55,0:10:24.30,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT BURMA · NOT HARMAN
+Dialogue: 3,0:10:18.55,0:10:24.30,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}FORD FILM, ABOUT 1943 · COAST GUARD HELICOPTER DEMONSTRATION, NEWSREEL, JAN. 1945
+Dialogue: 0,0:10:45.70,0:10:47.21,Sub,,0,0,0,,{\fad(80,80)}Next time on KEPT ALIVE:
+Dialogue: 0,0:10:47.23,0:10:50.28,Sub,,0,0,0,,{\fad(80,80)}another story of how medicine keeps people alive
+Dialogue: 0,0:10:50.30,0:10:51.24,Sub,,0,0,0,,{\fad(80,80)}under pressure.
+Dialogue: 2,0:10:45.95,0:10:51.66,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1038 0 l 1038 132 l 0 132{\p0}
+Dialogue: 3,0:10:45.95,0:10:51.66,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:45.95,0:10:51.66,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THESE MEN
+Dialogue: 3,0:10:45.95,0:10:51.66,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY AND NEWSREEL FILMS · BURMA, 1944-45
+Dialogue: 0,0:10:53.16,0:10:54.76,Sub,,0,0,0,,{\fad(80,80)}This has been KEPT ALIVE:
+Dialogue: 0,0:10:54.78,0:10:57.56,Sub,,0,0,0,,{\fad(80,80)}more stories from American medical history.
+Dialogue: 2,0:10:53.41,0:10:57.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H0014120A\1a&H30&\p1}m 0 0 l 1253 0 l 1253 132 l 0 132{\p0}
+Dialogue: 3,0:10:53.41,0:10:57.98,Box,,0,0,0,,{\an7\move(76,828,96,828,0,350)\fad(250,300)\bord0\shad0\1c&H00A3B32B\1a&H00&\p1}m 0 0 l 10 0 l 10 132 l 0 132{\p0}
+Dialogue: 3,0:10:53.41,0:10:57.98,Kick,,0,0,0,,{\an7\move(106,846,126,846,0,350)\fad(250,300)}ILLUSTRATIVE · NOT THE RESCUE · NOT THE PLACE NAMED
+Dialogue: 3,0:10:53.41,0:10:57.98,Head,,0,0,0,,{\an7\move(106,878,126,878,0,350)\fad(250,300)}U.S. ARMY FILMS · STILWELL ROAD AND BURMA ROAD, 1944-45
+Dialogue: 5,0:11:01.71,0:11:05.91,Credit,,0,0,0,,{\fad(400,0)}Archival film (public domain, U.S. National Archives / U.S. Army / U.S. Army Air Forces / Ford Motor Company / United News via the Internet Archive): see description. Footage is illustrative and marked on screen; no film of the 1944 rescue is shown. Sources of facts: Dorland and Nanney, Dust Off (U.S. Army Center of Military History, 1982); U.S. Air Force history office (AFLCMC); Air & Space Magazine; Defense Media Network; HistoryNet.\NAppearance of U.S. government visual information does not imply endorsement. KEPT ALIVE is an independent channel, not affiliated with any government agency.\NFor education only. This is not medical advice.
+Dialogue: 5,0:00:00.60,0:00:07.00,Credit,,0,0,0,,{\fad(400,400)\an9\pos(1880,40)\fs20}Archival footage is illustrative and labeled on screen · Independent channel

@@ -1,0 +1,96 @@
+{
+ "s1/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Twenty-two years old, Ensign Jane Kendeigh lands on Iwo Jima, March sixth, nineteen forty-five: the first Navy flight nurse sent to a Pacific battlefield.",
+   "The wounded Marines she tends are the first of some two thousand, three hundred ninety-three evacuated by Navy aircraft in fifteen days.",
+   "Asked how the men reacted to a woman there, she said: the same as other places. They whistled.",
+   "She is also the first Navy nurse to land at Okinawa. In that campaign, Navy, Marine and Army aircraft evacuate sixteen thousand, five hundred ninety-nine casualties."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s2/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "March nineteen sixty-seven. General Westmoreland tells the Army's Pacific command Vietnam needs one hundred twenty air ambulances. It has sixty-four.",
+   "Even if the forty-nine more he is entitled to arrive, he will still be seven short.",
+   "So the Army improvises: more non-medical helicopters for the air ambulance companies, basic medical training for assault crews, and a corpsman aboard some assault aircraft.",
+   "In nineteen sixty-seven, one new air ambulance company, the Forty-fifth, deploys without the pilots for an entire flight platoon."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s3/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Louis Rocco, an Army medical adviser, rides a Medevac helicopter near the Cambodian border, May twenty-fourth, nineteen seventy. It crash-lands under fire. His wrist and hip are broken.",
+   "He goes back for the crew, carrying each unconscious man about twenty meters to friendly lines, his citation says.",
+   "It credits him with saving three comrades.",
+   "Three more Medevac helicopters are hit trying to reach them. The rescue comes the next morning.",
+   "Nine pilots and crewmen of the rescue received Silver Stars. Rocco received the Medal of Honor."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ },
+ "s4/vo": {
+  "tempo": 1.08,
+  "speed": 1.0,
+  "lines": [
+   "Burma, April, nineteen forty-four. Three British soldiers and an American pilot hide behind Japanese lines. One machine can reach them, carrying one passenger at a time.",
+   "No helicopter has done this in combat. Its pilot, Lieutenant Carter Harman, has a Princeton music degree.",
+   "That means four trips. By Harman's account, on the second, the engine overheats on a sandbar and won't restart. He spends the night there.",
+   "Sources disagree on the dates, but the Air Force history office calls it the first helicopter combat rescue.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav",
+   "raw_05.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ]
+ }
+}

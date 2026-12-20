@@ -29,30 +29,30 @@ LINES = [
  ("In late nineteen forty-three, the Army Air Forces builds a new kind of unit, the First Air Commando Group, led by two young officers, Philip Cochran and John Alison. Its job is to fly British irregular troops, called Chindits, deep into the jungle behind Japanese lines, to keep them supplied, and to fly their wounded out. On March fifth, nineteen forty-four, gliders towed by transport planes begin landing troops in a jungle clearing named Broadway.",
   [C("k27_air", 0.0)], dict(kind="normal")),
  ("Alison also wants helicopters. Years later, he remembered going to Wright Field, in Ohio, where the Army tested them, and being told no. The machines, a manager said, were not ready for real-world conditions. Their rotor blades were wood, glued in layers, and in a hot climate they might come apart. Alison answered that the Air Commandos could test them in real conditions, and then rescue people in the jungle. In the end, the Air Commandos got their helicopters. Several were shipped to India, though the sources do not agree on how many.",
-  [C("k27_air", 39.8)], dict(kind="normal")),
+  [C("k27_jungle", 271.5)], dict(kind="normal")),
 
  ("The Army's medical side had the same idea. Its own history says that in August nineteen forty-three, the Army Surgeon stated that he intended to evacuate wounded men from the front lines to airfields by helicopter, and that successful tests of a litter-carrying helicopter that November supported the decision. But helicopters were not yet abundant, the history says, and the plan came to nothing.",
-  [C("k27_air", 74.6)], dict(kind="normal")),
+  [C("k27_air", 57.7)], dict(kind="normal")),
  ("The machine itself is the Sikorsky YR-4B. It has two seats, a fabric-covered body of welded steel tubes, and one engine mounted behind the cabin. Someone calls it a shoebox with windows. Its cruising speed is about sixty-five miles an hour. By one magazine's count, when Harman flies it, it is one of only about thirty helicopters owned by the whole Army Air Forces, and none has ever been used to rescue anyone in a war.",
-  [C("k27_air", 101.6)], dict(kind="normal")),
+  [C("k27_jungle", 301.8)], dict(kind="normal")),
 
  # ---------------- II. THE LIEUTENANT ----------------
  ("Now, the lieutenant.",
   [G("chapter", case="1943 – MARCH 1944", n="II", t="THE LIEUTENANT")], dict(gap=1.0, kind="calm")),
  ("The man who will fly one is Carter Harman, born in Brooklyn in nineteen eighteen, a Princeton graduate in music composition. In the Army Air Forces he becomes a flight instructor on biplanes. Then an officer asks for volunteers, men under a hundred fifty pounds, to learn to fly helicopters. Harman, who weighed about a hundred twenty-five pounds when he enlisted, volunteers. In October nineteen forty-three, at the Sikorsky plant in Connecticut, he becomes, he later said, the seventh Army pilot to fly a helicopter solo.",
-  [C("k27_air", 131.3)], dict(kind="normal")),
+  [C("k27_jungle", 330.3)], dict(kind="normal")),
  ("Then comes the journey. By Harman's count, six dismantled helicopters leave on cargo planes, and only four reach India. Other accounts give other numbers. One transport crashes in a storm. In India, mechanics assemble the machines outdoors, in heat and dust, with few tools. In March, a helicopter crashes on a flight there, and one of the four helicopter pilots is killed. Another is wounded, flying a different plane. By April, Harman is the only qualified helicopter pilot in the whole theater.",
-  [C("k27_air", 173.0)], dict(kind="tense")),
+  [C("k27_air", 141.7)], dict(kind="tense")),
 
  # ---------------- III. APRIL 21 ----------------
  ("Then, April twenty-first.",
   [G("chapter", case="APRIL 21–25, 1944", n="III", t="SEND THE EGGBEATER")], dict(gap=1.0, kind="calm")),
  ("On April twenty-first, an L-one liaison plane, flown by an Air Commando sergeant, is carrying three British soldiers away from the fighting, wounded or sick, when, by most accounts, Japanese ground fire hits it. The sergeant crash-lands in a rice paddy, deep inside enemy territory. The four men crawl and climb into the jungle, and hide. Japanese soldiers search around the wreck, and pass so close, the sergeant said later, that the men could have reached out and touched them. Another American plane flies over and drops a note: move up the mountain, Japanese nearby.",
-  [C("k27_jungle", 32.8)], dict(kind="tense")),
+  [C("k27_jungle", 26.6)], dict(kind="tense")),
  ("A light plane spots them, and finds the only place nearby where a plane can land, a sandbar on a river. But the wounded men cannot reach it, and a ground rescue is days away. Planes drop supplies and messages, aiming at a white parachute the sergeant has spread out as a marker. By one account, the wounded men grow much worse. From the Air Commando strip, Aberdeen, the call goes out: send the eggbeater, the crews' nickname for the helicopter. Harman is hundreds of miles away, in India.",
-  [C("k27_jungle", 70.7)], dict(kind="normal")),
+  [C("k27_jungle", 60.2)], dict(kind="normal")),
  ("The helicopter can fly about a hundred miles on its fuel. The Air Force history office counts more than seven hundred miles from his base to the rescue site, though other accounts say about five hundred. The route crosses mountains up to five thousand feet, right at the machine's limit. Harman strips it down, puts four cans of extra fuel in the passenger seat, and sets out, landing again and again to refill. By his own account, it takes about twenty-four hours to reach Taro, in northern Burma, where mechanics fit an extra tank. Then he flies on another hundred twenty-five miles. He lands at Aberdeen on the morning of April twenty-fifth.",
-  [C("k27_air", 207.8)], dict(kind="drive")),
+  [C("k27_jungle", 414.5)], dict(kind="drive")),
  ("Here is that distance, in numbers.",
   [G("stat", a="700+ MILES", b="AIR FORCE COUNT, BASE IN INDIA TO THE RESCUE SITE IN BURMA · OTHER ACCOUNTS SAY ABOUT 500 · A YR-4B WITH ABOUT 100 MILES OF RANGE · 600 MILES TO TARO · ABERDEEN ON THE MORNING OF APRIL 25", c=SRC_AF)], dict(kind="slow")),
 
@@ -62,15 +62,15 @@ LINES = [
  ("At Aberdeen, Harman learns the plan. A river nearby has a sandbar big enough for light planes. The helicopter cannot lift all four men at once. It can carry one passenger at a time from a clearing near their hiding place to the sandbar, where an L-five will take each man on to Aberdeen. Four men means four trips. And the heat is the enemy. By one account, the temperature is over a hundred degrees, and the thin, hot, humid air robs the engine of power. Harman said the helicopter was exceedingly vulnerable to gunfire.",
   [C("k27_supply", 0.0)], dict(kind="normal")),
  ("An L-five leads him to the clearing. The sergeant, who has never seen a helicopter, comes out of the trees. Harman later reported that he went crazy at the sight of it. The helicopter lifts the most seriously injured British soldier, straining and shaking in the heat, and carries him to the sandbar. Harman goes back, and brings out a second.",
-  [C("k27_jungle", 109.3)], dict(kind="drive")),
+  [C("k27_jungle", 89.0)], dict(kind="drive")),
  ("Then, as he lands on the sandbar with the second man, the engine seizes. It has overheated, and it will not start. Harman has to spend the night there. In the jungle, the sergeant said later, he and one British soldier heard patrols moving all around them, and did not sleep. Harman wonders, as he recalled it, whether this is the night the Japanese overrun them.",
-  [C("k27_supply", 40.6)], dict(kind="tense")),
+  [C("k27_supply", 32.2)], dict(kind="tense")),
 
  # ---------------- V. THE LAST TRIPS ----------------
  ("The last trips.",
   [G("chapter", case="APRIL 26, 1944", n="V", t="THE LAST TRIPS")], dict(gap=1.0, kind="calm")),
  ("The next morning, the engine starts. Harman flies back to the clearing, and carries out the third British soldier. Then he goes in for the sergeant. As he comes down, soldiers burst out of the trees a thousand feet away, waving rifles. It is too late, Harman thinks. The sergeant climbs aboard. The helicopter, threatening to seize again, sinks back toward the jungle. Then Harman finds full power, and climbs away.",
-  [C("k27_air", 247.6)], dict(kind="punch")),
+  [C("k27_air", 208.7)], dict(kind="punch")),
  ("Back at Aberdeen, they learn who the soldiers were. They were Chindits, British troops who had broken through the jungle to rescue their own. Harman never saw a Japanese soldier. Four men, four trips, one passenger at a time, over about two days.",
   [G("doc", header="CARTER HARMAN, AS QUOTED BY DEFENSE MEDIA NETWORK, 2022", title="WE WERE ESCAPING FROM OUR OWN GUYS", tsize=62, body="When I bounded off the ground with [the sergeant] on board, we were escaping from our own guys.", source=SRC_DMN)], dict(kind="normal")),
 
@@ -80,23 +80,23 @@ LINES = [
  ("For a famous first, the record is thinner than you might expect. The dates differ. The Air Force history office says Harman completed the rescue on April twenty-fifth. Several accounts put the flights on the twenty-fifth and twenty-sixth. The Sikorsky archives say the twenty-sixth and twenty-seventh. And the Army's medical history says that on April twenty-third, Harman took the helicopter to pick up the stranded party.",
   [G("timeline", kicker="BURMA, APRIL 1944 · THE SOURCES DISAGREE ON THE DATES", title="WHO SAYS WHEN", events=[dict(y="APR 21", t="L-1 crashes; four men hide"), dict(y="APR 23", t="Army medical history: Harman's mission"), dict(y="APR 25", t="Harman reaches Aberdeen; Air Force: done"), dict(y="APR 26", t="Several accounts: the last trips"), dict(y="APR 27", t="Sikorsky archives: the last day")], active=2, footer="DATES DIFFER BETWEEN SOURCES")], dict(kind="slow")),
  ("The details differ, too. Some accounts say all three soldiers were wounded. One says two were wounded and the third had malaria. One account puts the stretcher inside the cabin, another strapped outside. Several accounts name the American pilot. None of the sources we found names the three British soldiers, and one historian writes that nobody ever wrote their names down. How many more rescues followed depends on the source. One says Harman flew fifteen more evacuations. Alison recalled twenty by the Air Commando helicopters. Harman himself, in one account, recalled a handful of later flights and called them routine. And almost every detail of those days comes from recollections, given decades later, by a few men who were there. Several accounts draw on one author's interviews, and that author calls the record of the final phase vague, both Harman's memory and the official one.",
-  [C("k27_supply", 68.4)], dict(kind="normal")),
+  [C("k27_supply", 172.0)], dict(kind="normal")),
  ("A word about first. The Air Force calls this the first helicopter combat rescue. The Army's medical history calls it the first Army helicopter medical evacuation mission. A rescue in the Naga Hills, in January nineteen forty-five, is sometimes wrongly cited as the first. And a hoist rescue from a grounded barge in Long Island Sound, often called a first, came after the war, in November nineteen forty-five.",
-  [C("k27_air", 277.3)], dict(kind="normal", tag=("FORD FILM, SIKORSKY HELICOPTER DEMONSTRATION, ABOUT 1943 · UNITED NEWS, MAY 1944", "ILLUSTRATIVE · NOT THE RESCUE · NOT LONG ISLAND SOUND"))),
+  [C("k27_air", 234.9)], dict(kind="normal", tag=("FORD FILM, SIKORSKY HELICOPTER DEMONSTRATION, ABOUT 1943 · UNITED NEWS, MAY 1944", "ILLUSTRATIVE · NOT THE RESCUE · NOT LONG ISLAND SOUND"))),
 
  # ---------------- VII. WHAT CHANGED ----------------
  ("Last, what changed.",
   [G("chapter", case="1944 – TODAY", n="VII", t="WHAT CHANGED")], dict(gap=1.0, kind="calm")),
  ("Word spread. The commander of the Eastern Air Command asked for six helicopters, to rescue five of his pilots who had crashed where no one could reach them, and for similar missions. In the spring of nineteen forty-five, helicopters evacuated sick and wounded men of an infantry combat team and a division from remote mountain sites on Luzon, in the Philippines. But the helicopters in Burma did not last. Accounts differ on why: one says the last was damaged beyond repair, another that they were stored for the monsoon, a third that spare parts ran out.",
-  [C("k27_jungle", 135.1)], dict(kind="normal", tag=("U.S. ARMY FILM · INFANTRY IN BURMA, JANUARY 1945", "ILLUSTRATIVE · NOT LUZON · NOT THE HELICOPTERS"))),
+  [C("k27_jungle", 109.1)], dict(kind="normal", tag=("U.S. ARMY FILM · INFANTRY IN BURMA, JANUARY 1945", "ILLUSTRATIVE · NOT LUZON · NOT THE HELICOPTERS"))),
  ("The Army's medical history says that when the Korean War began, in nineteen fifty, the Army Medical Service still had no helicopter ambulance units, and that Korea brought the first systematic use of helicopters to evacuate wounded men from the battlefield. In Vietnam, they became the Dust Off crews.",
-  [C("k27_air", 304.7)], dict(kind="normal", tag=("FORD FILM, SIKORSKY HELICOPTER DEMONSTRATION, ABOUT 1943", "ILLUSTRATIVE · NOT KOREA · NOT VIETNAM · NOT AN AMBULANCE HELICOPTER"))),
+  [C("k27_air", 258.6)], dict(kind="normal", tag=("FORD FILM, SIKORSKY HELICOPTER DEMONSTRATION, ABOUT 1943", "ILLUSTRATIVE · NOT KOREA · NOT VIETNAM · NOT AN AMBULANCE HELICOPTER"))),
  ("As for Harman, he was awarded the Distinguished Flying Cross. He left the service as a captain in nineteen forty-five, and went back to music, as a writer and critic for The New York Times and Time magazine, and as a record producer. He died in Vermont in January two thousand seven, at eighty-eight. The question he asked himself that day, as he later told it, was whether the engine and the helicopter would hold together, for a job harder than anything they had been designed for.",
-  [C("k27_air", 325.9)], dict(kind="calm", tag=("FORD FILM, ABOUT 1943 · COAST GUARD HELICOPTER DEMONSTRATION, NEWSREEL, JAN. 1945", "ILLUSTRATIVE · NOT BURMA · NOT HARMAN"))),
+  [C("k27_air", 277.1)], dict(kind="calm", tag=("FORD FILM, ABOUT 1943 · COAST GUARD HELICOPTER DEMONSTRATION, NEWSREEL, JAN. 1945", "ILLUSTRATIVE · NOT BURMA · NOT HARMAN"))),
  ("Next time on KEPT ALIVE: another story of how medicine keeps people alive under pressure.",
-  [C("k27_jungle", 170.6)], dict(kind="calm")),
+  [C("k27_jungle", 141.1)], dict(kind="calm")),
  ("This has been KEPT ALIVE: more stories from American medical history.",
-  [C("k27_supply", 114.4)], dict(kind="calm")),
+  [C("k27_supply", 104.8)], dict(kind="calm")),
  ("For education only. This is not medical advice. If you have a health concern, talk to a doctor.",
   [G("end", title="KEPT ALIVE", sub="FOR EDUCATION ONLY · NOT MEDICAL ADVICE")], dict(kind="calm")),
 ]
@@ -143,7 +143,7 @@ for _i, (_t, _s, _o) in enumerate(LINES):
             LINES[_i] = (_t, _s, dict(_o, tag=_o.get('tag') or _TAG[_sh[0][4:]])); break
 
 # ---- moving background under cards (frozen-picture gate): spare tail of each composite, see footage_plan.md (offsets patched by plan_offsets.py apply)
-_BGS = [("k27_air", 362.0), ("k27_jungle", 179.6), ("k27_supply", 121.9)]  # per-card spare offsets: base + 7.5 s * (use number of that composite)
+_BGS = [("k27_air", 305.3), ("k27_jungle", 149.4), ("k27_supply", 111.9)]  # per-card spare offsets: base + 7.5 s * (use number of that composite)
 _n = 0; _use = {}
 def _bg(_c):
     _k = _use.get(_c, 0); _use[_c] = _k + 1

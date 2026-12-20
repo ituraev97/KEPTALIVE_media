@@ -1,0 +1,19 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/027-first-helicopter-rescue-burma-harman/long.final.upload.mp4",
+ "fail": [
+  "пик -0.1 dBTP (должен быть ≤ −1)"
+ ],
+ "warn": [
+  "громкость -16.1 LUFS (цель −14)"
+ ],
+ "frame0_mean": 136.30989583333334,
+ "frame0_std": 53.800939744118416,
+ "black_stretches": [],
+ "frozen_stretches": [],
+ "size": "2560x1440",
+ "frozen_share": 0.0,
+ "lufs": -16.1,
+ "true_peak": -0.1,
+ "lra": 4.3,
+ "low_energy_share": 0.261
+}

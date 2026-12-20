@@ -1,0 +1,15 @@
+{
+ "run": "keptalive-027-long",
+ "videoId": "H6nScAMSj4k",
+ "url": "https://youtu.be/H6nScAMSj4k",
+ "publishAt": "2026-12-29T18:00:00Z",
+ "title": "Carter Harman Flew 600+ Miles to Rescue 4 Men in Burma, 1944",
+ "thumbnail": "thumb_A.jpg (4 MEN / 1 AT A TIME)",
+ "qa": "relay QA WARN (loudness -16.2 LUFS only); finalize --no-finish: repeat 0.041, cross 0.081 after re-pointing lines 5,7,9,14,25; true peak fixed by alimiter 0.8 (-2.4 dBFS); voice 119 Hz",
+ "packaging": "REJECT 4/10 (unknown name, 'NOT BURMA' chip contradicts banner, grey low-contrast, no person); packaging_ack sent. Relay's better titles: 'Carter Harman: 600 Miles, 4 Men, 1 Passenger at a Time' / 'One Seat at a Time: Carter Harman's 600-Mile Burma Rescue' / '4 Men Behind Japanese Lines, 1 Helicopter Seat at a Time'",
+ "titles_alt": [
+  "Burma, April 1944: 4 Men, 4 Trips, 1 Helicopter That Overheated",
+  "Behind Japanese Lines, a Helicopter Could Carry One Man at a Time"
+ ],
+ "thumbs": "thumb_B (NO WAY IN / BEHIND ENEMY LINES), thumb_C (IT OVERHEATED / ONE HELICOPTER) for Test & Compare"
+}

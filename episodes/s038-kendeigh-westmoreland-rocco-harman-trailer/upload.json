@@ -1,0 +1,32 @@
+{
+ "s1": {
+  "run": "keptalive-s038-s1",
+  "videoId": "st2I_rLWgA4",
+  "publishAt": "2026-12-28T15:00:00Z",
+  "title": "Navy Nurse Jane Kendeigh, 22, Landed on Iwo Jima #shorts",
+  "qa": "WARN"
+ },
+ "s2": {
+  "run": "keptalive-s038-s2",
+  "videoId": "5a8-kKWm524",
+  "publishAt": "2026-12-28T23:00:00Z",
+  "title": "Westmoreland Needed 120 Air Ambulances. Had 64 #shorts",
+  "qa": "WARN"
+ },
+ "s3": {
+  "run": "keptalive-s038-s3",
+  "videoId": "48K0vWpWM2g",
+  "publishAt": "2026-12-29T15:00:00Z",
+  "title": "Broken Hip, He Saved 3 Medevac Crewmen: Rocco #shorts",
+  "qa": "WARN"
+ },
+ "s4": {
+  "run": "keptalive-s038-s4",
+  "videoId": "l4wsvi-uXjU",
+  "publishAt": "2026-12-29T23:00:00Z",
+  "title": "4 Men, 4 Trips: A 'First' Helicopter Rescue, Burma #shorts",
+  "qa": "WARN",
+  "long_run": "keptalive-027-long",
+  "long_video": "H6nScAMSj4k"
+ }
+}

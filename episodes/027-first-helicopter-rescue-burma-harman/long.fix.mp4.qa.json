@@ -1,0 +1,89 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/027-first-helicopter-rescue-burma-harman/long.fix.mp4",
+ "type": "long",
+ "duration": 665.9,
+ "size": "2560x1440",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "audio: loudness -16.2 LUFS (target -14)",
+  "thumbnail: no thumbnail for a long video"
+ ],
+ "checks": {
+  "format": {
+   "size": "2560x1440",
+   "duration": 665.9,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 665.83,
+   "lufs": -16.2,
+   "true_peak": -2.4,
+   "lra": 4.3,
+   "rms_db": {
+    "1": -19.955838,
+    "2": -19.955606,
+    "all": -19.955722
+   },
+   "silences": [],
+   "status": "WARN"
+  },
+  "voice": {
+   "narrator_median_hz": 117.6,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -16.2,
+   "speech": -15.2,
+   "pauses": -32.2,
+   "voice_over_background_db": 14.9,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "keyframes",
+   "frames": 399,
+   "gop_s": 2.0,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 561,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 143.9,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 23.7,
+   "change_0_to_3s": 32.32,
+   "status": "PASS"
+  },
+  "variety": {
+   "samples": 399,
+   "sample_step_s": 2.0,
+   "repeat_share": 0.068,
+   "repeat_share_sampled": 0.059,
+   "top_visual": 0.056,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": false,
+   "status": "WARN"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/027-first-helicopter-rescue-burma-harman/long.fix.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/027-first-helicopter-rescue-burma-harman/long.fix.mp4.qa.json",
+ "runtime_s": 19.9,
+ "checked": "2026-12-20T12:50:42+0500",
+ "file_size": 438287844
+}

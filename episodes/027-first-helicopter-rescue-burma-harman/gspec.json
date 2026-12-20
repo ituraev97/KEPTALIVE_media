@@ -1,0 +1,157 @@
+[
+ {
+  "key": "stat_d157a4",
+  "name": "stat",
+  "opts": {
+   "a": "4 TRIPS",
+   "b": "FOUR MEN RESCUED ONE AT A TIME \u00b7 BURMA, APRIL 1944 \u00b7 A YR-4B HELICOPTER, ONE PASSENGER PER TRIP \u00b7 THE SOURCES DISAGREE ON SEVERAL DATES AND DETAILS",
+   "c": "SOURCE: U.S. AIR FORCE HISTORY OFFICE (AFLCMC), 2024"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "title_ba38ed",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 27",
+   "title": "THE EGGBEATER",
+   "sub": "BURMA \u00b7 APRIL <span style=\"color:#D63A2F\">1944</span>",
+   "size": 150
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_981d53",
+  "name": "chapter",
+  "opts": {
+   "case": "1943 \u2013 MARCH 1944",
+   "n": "I",
+   "t": "THE AIR COMMANDOS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_1e6823",
+  "name": "chapter",
+  "opts": {
+   "case": "1943 \u2013 MARCH 1944",
+   "n": "II",
+   "t": "THE LIEUTENANT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_f4d0ae",
+  "name": "chapter",
+  "opts": {
+   "case": "APRIL 21\u201325, 1944",
+   "n": "III",
+   "t": "SEND THE EGGBEATER"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_41ef5a",
+  "name": "stat",
+  "opts": {
+   "a": "700+ MILES",
+   "b": "AIR FORCE COUNT, BASE IN INDIA TO THE RESCUE SITE IN BURMA \u00b7 OTHER ACCOUNTS SAY ABOUT 500 \u00b7 A YR-4B WITH ABOUT 100 MILES OF RANGE \u00b7 600 MILES TO TARO \u00b7 ABERDEEN ON THE MORNING OF APRIL 25",
+   "c": "SOURCE: U.S. AIR FORCE HISTORY OFFICE (AFLCMC), 2024"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_082af8",
+  "name": "chapter",
+  "opts": {
+   "case": "APRIL 25, 1944",
+   "n": "IV",
+   "t": "THE SANDBAR"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_9e7498",
+  "name": "chapter",
+  "opts": {
+   "case": "APRIL 26, 1944",
+   "n": "V",
+   "t": "THE LAST TRIPS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_7e2432",
+  "name": "doc",
+  "opts": {
+   "header": "CARTER HARMAN, AS QUOTED BY DEFENSE MEDIA NETWORK, 2022",
+   "title": "WE WERE ESCAPING FROM OUR OWN GUYS",
+   "tsize": 62,
+   "body": "When I bounded off the ground with [the sergeant] on board, we were escaping from our own guys.",
+   "source": "SOURCE: DEFENSE MEDIA NETWORK, R. F. DORR, 2022"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_13b2b1",
+  "name": "chapter",
+  "opts": {
+   "case": "THE SOURCES",
+   "n": "VI",
+   "t": "WHAT THE RECORDS SAY"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "timeline_289471",
+  "name": "timeline",
+  "opts": {
+   "kicker": "BURMA, APRIL 1944 \u00b7 THE SOURCES DISAGREE ON THE DATES",
+   "title": "WHO SAYS WHEN",
+   "events": [
+    {
+     "y": "APR 21",
+     "t": "L-1 crashes; four men hide"
+    },
+    {
+     "y": "APR 23",
+     "t": "Army medical history: Harman's mission"
+    },
+    {
+     "y": "APR 25",
+     "t": "Harman reaches Aberdeen; Air Force: done"
+    },
+    {
+     "y": "APR 26",
+     "t": "Several accounts: the last trips"
+    },
+    {
+     "y": "APR 27",
+     "t": "Sikorsky archives: the last day"
+    }
+   ],
+   "active": 2,
+   "footer": "DATES DIFFER BETWEEN SOURCES"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_b758a0",
+  "name": "chapter",
+  "opts": {
+   "case": "1944 \u2013 TODAY",
+   "n": "VII",
+   "t": "WHAT CHANGED"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

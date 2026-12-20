@@ -1,0 +1,59 @@
+{
+ "A": {
+  "left": {
+   "img": "img/a_heli.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false,
+   "chip": "1945 NEWSREEL \u00b7 COAST GUARD DEMO \u00b7 NOT BURMA",
+   "chipStyle": "top:122px;bottom:auto"
+  },
+  "split": 1,
+  "tag": "BURMA \u00b7 APRIL 1944",
+  "line1": "4 MEN",
+  "line2": "1 AT A TIME",
+  "line2color": "yellow",
+  "size1": 170,
+  "size2": 120,
+  "capBottom": 96,
+  "shade": false
+ },
+ "B": {
+  "left": {
+   "img": "img/b_154.jpg",
+   "cover": true,
+   "pos": "50% 30%",
+   "vignette": false,
+   "chip": "1944 ARMY FILM \u00b7 UNIDENTIFIED AIRMAN \u00b7 ILLUSTRATIVE",
+   "chipStyle": "top:122px;bottom:auto"
+  },
+  "split": 1,
+  "tag": "BURMA \u00b7 APRIL 1944",
+  "line1": "NO WAY IN",
+  "line2": "BEHIND ENEMY LINES",
+  "line2color": "yellow",
+  "size1": 170,
+  "size2": 84,
+  "capBottom": 96,
+  "shade": false
+ },
+ "C": {
+  "left": {
+   "img": "img/c_365.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false,
+   "chip": "FORD FILM, ABOUT 1943 \u00b7 DEMO FLIGHT \u00b7 NOT BURMA",
+   "chipStyle": "top:122px;bottom:auto"
+  },
+  "split": 1,
+  "tag": "1944",
+  "line1": "IT OVERHEATED",
+  "line2": "ONE HELICOPTER",
+  "line2color": "red",
+  "size1": 150,
+  "size2": 100,
+  "capBottom": 96,
+  "shade": false
+ }
+}

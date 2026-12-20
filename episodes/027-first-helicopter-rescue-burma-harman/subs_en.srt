@@ -1,0 +1,1027 @@
+1
+00:00:01,000 --> 00:00:02,116
+Burma, April, 1944.
+
+2
+00:00:02,116 --> 00:00:05,289
+4 men are hiding in the jungle, behind Japanese lines.
+
+3
+00:00:05,289 --> 00:00:07,874
+Three are British soldiers, wounded or sick.
+
+4
+00:00:07,874 --> 00:00:10,870
+The fourth is the American pilot who crashed trying
+
+5
+00:00:10,870 --> 00:00:11,810
+to fly them out.
+
+6
+00:00:11,810 --> 00:00:12,809
+There is no road.
+
+7
+00:00:12,809 --> 00:00:14,454
+No plane can land near them.
+
+8
+00:00:14,454 --> 00:00:17,391
+The one machine that can reach them can carry only
+
+9
+00:00:17,391 --> 00:00:20,387
+one passenger at a time, and no helicopter has ever
+
+10
+00:00:20,387 --> 00:00:21,562
+done this in combat.
+
+11
+00:00:21,562 --> 00:00:24,559
+Its pilot is a young lieutenant with a music degree
+
+12
+00:00:24,559 --> 00:00:25,440
+from Princeton.
+
+13
+00:00:27,340 --> 00:00:28,518
+He will need 4 trips.
+
+14
+00:00:28,518 --> 00:00:31,378
+Somewhere in the next two days, in the jungle heat,
+
+15
+00:00:31,378 --> 00:00:34,238
+his engine will overheat and refuse to restart, and
+
+16
+00:00:34,238 --> 00:00:36,874
+he will spend a night on a sandbar, not knowing
+
+17
+00:00:36,874 --> 00:00:39,622
+whether the Japanese are closing in on the men he
+
+18
+00:00:39,622 --> 00:00:40,519
+has left behind.
+
+19
+00:00:40,519 --> 00:00:43,379
+This is the story of the first helicopter rescue in
+
+20
+00:00:43,379 --> 00:00:46,015
+combat, told from an Army history, an Air Force
+
+21
+00:00:46,015 --> 00:00:49,267
+history office, and accounts that quote the pilot himself.
+
+22
+00:00:49,267 --> 00:00:52,015
+It is also the story of what those sources do not
+
+23
+00:00:52,015 --> 00:00:52,520
+agree on.
+
+24
+00:00:54,420 --> 00:00:56,180
+The first helicopter rescue.
+
+25
+00:00:58,180 --> 00:01:00,300
+First, a secret weapon.
+
+26
+00:01:02,200 --> 00:01:05,282
+In late 1943, the Army Air Forces builds a new kind
+
+27
+00:01:05,282 --> 00:01:08,244
+of unit, the First Air Commando Group, led by two
+
+28
+00:01:08,244 --> 00:01:11,085
+young officers, Philip Cochran and John Alison.
+
+29
+00:01:11,085 --> 00:01:14,107
+Its job is to fly British irregular troops, called
+
+30
+00:01:14,107 --> 00:01:16,887
+Chindits, deep into the jungle behind Japanese
+
+31
+00:01:16,887 --> 00:01:19,667
+lines, to keep them supplied, and to fly their
+
+32
+00:01:19,667 --> 00:01:20,392
+wounded out.
+
+33
+00:01:20,392 --> 00:01:23,475
+On March 5, 1944, gliders towed by transport planes
+
+34
+00:01:23,475 --> 00:01:26,920
+begin landing troops in a jungle clearing named Broadway.
+
+35
+00:01:28,820 --> 00:01:30,442
+Alison also wants helicopters.
+
+36
+00:01:30,442 --> 00:01:33,253
+Years later, he remembered going to Wright Field, in
+
+37
+00:01:33,253 --> 00:01:36,065
+Ohio, where the Army tested them, and being told no.
+
+38
+00:01:36,065 --> 00:01:38,660
+The machines, a manager said, were not ready for
+
+39
+00:01:38,660 --> 00:01:39,849
+real-world conditions.
+
+40
+00:01:39,849 --> 00:01:42,552
+Their rotor blades were wood, glued in layers, and
+
+41
+00:01:42,552 --> 00:01:44,661
+in a hot climate they might come apart.
+
+42
+00:01:44,661 --> 00:01:47,310
+Alison answered that the Air Commandos could test
+
+43
+00:01:47,310 --> 00:01:50,013
+them in real conditions, and then rescue people in
+
+44
+00:01:50,013 --> 00:01:50,608
+the jungle.
+
+45
+00:01:50,608 --> 00:01:53,419
+In the end, the Air Commandos got their helicopters.
+
+46
+00:01:53,419 --> 00:01:56,231
+Several were shipped to India, though the sources do
+
+47
+00:01:56,231 --> 00:01:57,420
+not agree on how many.
+
+48
+00:01:59,320 --> 00:02:01,757
+The Army's medical side had the same idea.
+
+49
+00:02:01,757 --> 00:02:04,658
+Its own history says that in August 1943, the Army
+
+50
+00:02:04,658 --> 00:02:07,617
+Surgeon stated that he intended to evacuate wounded
+
+51
+00:02:07,617 --> 00:02:10,634
+men from the front lines to airfields by helicopter,
+
+52
+00:02:10,634 --> 00:02:13,303
+and that successful tests of a litter-carrying
+
+53
+00:02:13,303 --> 00:02:16,088
+helicopter that November supported the decision.
+
+54
+00:02:16,088 --> 00:02:18,989
+But helicopters were not yet abundant, the history
+
+55
+00:02:18,989 --> 00:02:21,020
+says, and the plan came to nothing.
+
+56
+00:02:22,920 --> 00:02:25,525
+The machine itself is the Sikorsky YR-4B.
+
+57
+00:02:25,525 --> 00:02:28,638
+It has two seats, a fabric-covered body of welded
+
+58
+00:02:28,638 --> 00:02:32,006
+steel tubes, and one engine mounted behind the cabin.
+
+59
+00:02:32,006 --> 00:02:34,547
+Someone calls it a shoebox with windows.
+
+60
+00:02:34,547 --> 00:02:37,914
+Its cruising speed is about sixty-five miles an hour.
+
+61
+00:02:37,914 --> 00:02:41,218
+By one magazine's count, when Harman flies it, it is
+
+62
+00:02:41,218 --> 00:02:44,331
+one of only about thirty helicopters owned by the
+
+63
+00:02:44,331 --> 00:02:47,508
+whole Army Air Forces, and none has ever been used
+
+64
+00:02:47,508 --> 00:02:49,160
+to rescue anyone in a war.
+
+65
+00:02:51,060 --> 00:02:52,640
+Now, the lieutenant.
+
+66
+00:02:54,540 --> 00:02:57,697
+The man who will fly one is Carter Harman, born in
+
+67
+00:02:57,697 --> 00:03:00,916
+Brooklyn in nineteen eighteen, a Princeton graduate
+
+68
+00:03:00,916 --> 00:03:02,242
+in music composition.
+
+69
+00:03:02,242 --> 00:03:04,894
+In the Army Air Forces he becomes a flight
+
+70
+00:03:04,894 --> 00:03:06,346
+instructor on biplanes.
+
+71
+00:03:06,346 --> 00:03:09,503
+Then an officer asks for volunteers, men under 150
+
+72
+00:03:09,503 --> 00:03:11,775
+pounds, to learn to fly helicopters.
+
+73
+00:03:11,775 --> 00:03:14,553
+Harman, who weighed about 125 pounds when he
+
+74
+00:03:14,553 --> 00:03:15,879
+enlisted, volunteers.
+
+75
+00:03:15,879 --> 00:03:18,467
+In October 1943, at the Sikorsky plant in
+
+76
+00:03:18,467 --> 00:03:21,687
+Connecticut, he becomes, he later said, the seventh
+
+77
+00:03:21,687 --> 00:03:23,960
+Army pilot to fly a helicopter solo.
+
+78
+00:03:25,860 --> 00:03:27,267
+Then comes the journey.
+
+79
+00:03:27,267 --> 00:03:30,447
+By Harman's count, 6 dismantled helicopters leave on
+
+80
+00:03:30,447 --> 00:03:32,894
+cargo planes, and only four reach India.
+
+81
+00:03:32,894 --> 00:03:34,973
+Other accounts give other numbers.
+
+82
+00:03:34,973 --> 00:03:36,992
+One transport crashes in a storm.
+
+83
+00:03:36,992 --> 00:03:40,111
+In India, mechanics assemble the machines outdoors,
+
+84
+00:03:40,111 --> 00:03:42,130
+in heat and dust, with few tools.
+
+85
+00:03:42,130 --> 00:03:45,127
+In March, a helicopter crashes on a flight there,
+
+86
+00:03:45,127 --> 00:03:47,879
+and one of the 4 helicopter pilots is killed.
+
+87
+00:03:47,879 --> 00:03:50,632
+Another is wounded, flying a different plane.
+
+88
+00:03:50,632 --> 00:03:53,629
+By April, Harman is the only qualified helicopter
+
+89
+00:03:53,629 --> 00:03:55,280
+pilot in the whole theater.
+
+90
+00:03:57,180 --> 00:03:59,360
+Then, April 21.
+
+91
+00:04:01,260 --> 00:04:04,139
+On April 21, an L-1 liaison plane, flown by an Air
+
+92
+00:04:04,139 --> 00:04:06,672
+Commando sergeant, is carrying three British
+
+93
+00:04:06,672 --> 00:04:09,493
+soldiers away from the fighting, wounded or sick,
+
+94
+00:04:09,493 --> 00:04:12,544
+when, by most accounts, Japanese ground fire hits it.
+
+95
+00:04:12,544 --> 00:04:15,193
+The sergeant crash-lands in a rice paddy, deep
+
+96
+00:04:15,193 --> 00:04:16,517
+inside enemy territory.
+
+97
+00:04:16,517 --> 00:04:19,511
+The 4 men crawl and climb into the jungle, and hide.
+
+98
+00:04:19,511 --> 00:04:22,447
+Japanese soldiers search around the wreck, and pass
+
+99
+00:04:22,447 --> 00:04:25,153
+so close, the sergeant said later, that the men
+
+100
+00:04:25,153 --> 00:04:27,456
+could have reached out and touched them.
+
+101
+00:04:27,456 --> 00:04:30,392
+Another American plane flies over and drops a note:
+
+102
+00:04:30,392 --> 00:04:32,580
+move up the mountain, Japanese nearby.
+
+103
+00:04:34,480 --> 00:04:37,261
+A light plane spots them, and finds the only place
+
+104
+00:04:37,261 --> 00:04:40,153
+nearby where a plane can land, a sandbar on a river.
+
+105
+00:04:40,153 --> 00:04:42,878
+But the wounded men cannot reach it, and a ground
+
+106
+00:04:42,878 --> 00:04:43,990
+rescue is days away.
+
+107
+00:04:43,990 --> 00:04:46,882
+Planes drop supplies and messages, aiming at a white
+
+108
+00:04:46,882 --> 00:04:49,663
+parachute the sergeant has spread out as a marker.
+
+109
+00:04:49,663 --> 00:04:52,333
+By one account, the wounded men grow much worse.
+
+110
+00:04:52,333 --> 00:04:55,503
+From the Air Commando strip, Aberdeen, the call goes out:
+
+111
+00:04:55,503 --> 00:04:58,117
+send the eggbeater, the crews' nickname for the
+
+112
+00:04:58,117 --> 00:04:58,729
+helicopter.
+
+113
+00:04:58,729 --> 00:05:01,120
+Harman is hundreds of miles away, in India.
+
+114
+00:05:03,020 --> 00:05:06,044
+The helicopter can fly about 100 miles on its fuel.
+
+115
+00:05:06,044 --> 00:05:08,949
+The Air Force history office counts more than 700
+
+116
+00:05:08,949 --> 00:05:12,031
+miles from his base to the rescue site, though other
+
+117
+00:05:12,031 --> 00:05:13,395
+accounts say about 500.
+
+118
+00:05:13,395 --> 00:05:16,419
+The route crosses mountains up to 5,000 feet, right
+
+119
+00:05:16,419 --> 00:05:17,782
+at the machine's limit.
+
+120
+00:05:17,782 --> 00:05:20,806
+Harman strips it down, puts 4 cans of extra fuel in
+
+121
+00:05:20,806 --> 00:05:23,829
+the passenger seat, and sets out, landing again and
+
+122
+00:05:23,829 --> 00:05:24,778
+again to refill.
+
+123
+00:05:24,778 --> 00:05:27,861
+By his own account, it takes about 24 hours to reach
+
+124
+00:05:27,861 --> 00:05:30,647
+Taro, in northern Burma, where mechanics fit an
+
+125
+00:05:30,647 --> 00:05:31,299
+extra tank.
+
+126
+00:05:31,299 --> 00:05:33,374
+Then he flies on another 125 miles.
+
+127
+00:05:33,374 --> 00:05:36,220
+He lands at Aberdeen on the morning of April 25.
+
+128
+00:05:38,120 --> 00:05:40,760
+Here is that distance, in numbers.
+
+129
+00:05:42,660 --> 00:05:43,740
+The sandbar.
+
+130
+00:05:45,640 --> 00:05:47,835
+At Aberdeen, Harman learns the plan.
+
+131
+00:05:47,835 --> 00:05:51,311
+A river nearby has a sandbar big enough for light planes.
+
+132
+00:05:51,311 --> 00:05:54,055
+The helicopter cannot lift all 4 men at once.
+
+133
+00:05:54,055 --> 00:05:57,225
+It can carry one passenger at a time from a clearing
+
+134
+00:05:57,225 --> 00:06:00,396
+near their hiding place to the sandbar, where an L-5
+
+135
+00:06:00,396 --> 00:06:02,469
+will take each man on to Aberdeen.
+
+136
+00:06:02,469 --> 00:06:03,689
+4 men means 4 trips.
+
+137
+00:06:03,689 --> 00:06:05,274
+And the heat is the enemy.
+
+138
+00:06:05,274 --> 00:06:08,445
+By one account, the temperature is over 100 degrees,
+
+139
+00:06:08,445 --> 00:06:11,738
+and the thin, hot, humid air robs the engine of power.
+
+140
+00:06:11,738 --> 00:06:14,299
+Harman said the helicopter was exceedingly
+
+141
+00:06:14,299 --> 00:06:15,640
+vulnerable to gunfire.
+
+142
+00:06:17,540 --> 00:06:19,317
+An L-5 leads him to the clearing.
+
+143
+00:06:19,317 --> 00:06:22,118
+The sergeant, who has never seen a helicopter, comes
+
+144
+00:06:22,118 --> 00:06:23,033
+out of the trees.
+
+145
+00:06:23,033 --> 00:06:25,564
+Harman later reported that he went crazy at the
+
+146
+00:06:25,564 --> 00:06:26,211
+sight of it.
+
+147
+00:06:26,211 --> 00:06:28,742
+The helicopter lifts the most seriously injured
+
+148
+00:06:28,742 --> 00:06:31,489
+British soldier, straining and shaking in the heat,
+
+149
+00:06:31,489 --> 00:06:33,158
+and carries him to the sandbar.
+
+150
+00:06:33,158 --> 00:06:35,420
+Harman goes back, and brings out a second.
+
+151
+00:06:37,320 --> 00:06:39,965
+Then, as he lands on the sandbar with the second
+
+152
+00:06:39,965 --> 00:06:41,232
+man, the engine seizes.
+
+153
+00:06:41,232 --> 00:06:43,491
+It has overheated, and it will not start.
+
+154
+00:06:43,491 --> 00:06:45,475
+Harman has to spend the night there.
+
+155
+00:06:45,475 --> 00:06:48,230
+In the jungle, the sergeant said later, he and one
+
+156
+00:06:48,230 --> 00:06:50,819
+British soldier heard patrols moving all around
+
+157
+00:06:50,819 --> 00:06:52,142
+them, and did not sleep.
+
+158
+00:06:52,142 --> 00:06:54,896
+Harman wonders, as he recalled it, whether this is
+
+159
+00:06:54,896 --> 00:06:56,880
+the night the Japanese overrun them.
+
+160
+00:06:58,780 --> 00:07:00,040
+The last trips.
+
+161
+00:07:01,940 --> 00:07:04,096
+The next morning, the engine starts.
+
+162
+00:07:04,096 --> 00:07:07,091
+Harman flies back to the clearing, and carries out
+
+163
+00:07:07,091 --> 00:07:08,649
+the third British soldier.
+
+164
+00:07:08,649 --> 00:07:10,625
+Then he goes in for the sergeant.
+
+165
+00:07:10,625 --> 00:07:13,561
+As he comes down, soldiers burst out of the trees
+
+166
+00:07:13,561 --> 00:07:15,417
+1,000 feet away, waving rifles.
+
+167
+00:07:15,417 --> 00:07:17,214
+It is too late, Harman thinks.
+
+168
+00:07:17,214 --> 00:07:18,832
+The sergeant climbs aboard.
+
+169
+00:07:18,832 --> 00:07:21,767
+The helicopter, threatening to seize again, sinks
+
+170
+00:07:21,767 --> 00:07:23,145
+back toward the jungle.
+
+171
+00:07:23,145 --> 00:07:25,900
+Then Harman finds full power, and climbs away.
+
+172
+00:07:27,800 --> 00:07:30,929
+Back at Aberdeen, they learn who the soldiers were.
+
+173
+00:07:30,929 --> 00:07:33,936
+They were Chindits, British troops who had broken
+
+174
+00:07:33,936 --> 00:07:36,329
+through the jungle to rescue their own.
+
+175
+00:07:36,329 --> 00:07:38,538
+Harman never saw a Japanese soldier.
+
+176
+00:07:38,538 --> 00:07:41,668
+4 men, 4 trips, one passenger at a time, over about
+
+177
+00:07:41,668 --> 00:07:42,220
+two days.
+
+178
+00:07:44,120 --> 00:07:45,500
+What the records say.
+
+179
+00:07:47,400 --> 00:07:50,322
+For a famous first, the record is thinner than you
+
+180
+00:07:50,322 --> 00:07:51,082
+might expect.
+
+181
+00:07:51,082 --> 00:07:52,076
+The dates differ.
+
+182
+00:07:52,076 --> 00:07:54,998
+The Air Force history office says Harman completed
+
+183
+00:07:54,998 --> 00:07:56,342
+the rescue on April 25.
+
+184
+00:07:56,342 --> 00:07:59,498
+Several accounts put the flights on the 25th and 26th.
+
+185
+00:07:59,498 --> 00:08:02,070
+The Sikorsky archives say the 26th and 27th.
+
+186
+00:08:02,070 --> 00:08:04,933
+And the Army's medical history says that on April
+
+187
+00:08:04,933 --> 00:08:07,563
+23, Harman took the helicopter to pick up the
+
+188
+00:08:07,563 --> 00:08:08,440
+stranded party.
+
+189
+00:08:10,340 --> 00:08:11,689
+The details differ, too.
+
+190
+00:08:11,689 --> 00:08:14,498
+Some accounts say all three soldiers were wounded.
+
+191
+00:08:14,498 --> 00:08:17,420
+One says two were wounded and the third had malaria.
+
+192
+00:08:17,420 --> 00:08:20,117
+One account puts the stretcher inside the cabin,
+
+193
+00:08:20,117 --> 00:08:21,522
+another strapped outside.
+
+194
+00:08:21,522 --> 00:08:23,825
+Several accounts name the American pilot.
+
+195
+00:08:23,825 --> 00:08:26,747
+None of the sources we found names the three British
+
+196
+00:08:26,747 --> 00:08:29,613
+soldiers, and one historian writes that nobody ever
+
+197
+00:08:29,613 --> 00:08:30,905
+wrote their names down.
+
+198
+00:08:30,905 --> 00:08:33,883
+How many more rescues followed depends on the source.
+
+199
+00:08:33,883 --> 00:08:36,187
+One says Harman flew 15 more evacuations.
+
+200
+00:08:36,187 --> 00:08:39,278
+Alison recalled twenty by the Air Commando helicopters.
+
+201
+00:08:39,278 --> 00:08:42,087
+Harman himself, in one account, recalled a handful
+
+202
+00:08:42,087 --> 00:08:44,391
+of later flights and called them routine.
+
+203
+00:08:44,391 --> 00:08:47,088
+And almost every detail of those days comes from
+
+204
+00:08:47,088 --> 00:08:50,010
+recollections, given decades later, by a few men who
+
+205
+00:08:50,010 --> 00:08:50,628
+were there.
+
+206
+00:08:50,628 --> 00:08:53,381
+Several accounts draw on one author's interviews,
+
+207
+00:08:53,381 --> 00:08:56,247
+and that author calls the record of the final phase
+
+208
+00:08:56,247 --> 00:08:58,999
+vague, both Harman's memory and the official one.
+
+209
+00:09:00,900 --> 00:09:02,008
+A word about first.
+
+210
+00:09:02,008 --> 00:09:05,041
+The Air Force calls this the first helicopter combat
+
+211
+00:09:05,041 --> 00:09:05,449
+rescue.
+
+212
+00:09:05,449 --> 00:09:08,366
+The Army's medical history calls it the first Army
+
+213
+00:09:08,366 --> 00:09:10,582
+helicopter medical evacuation mission.
+
+214
+00:09:10,582 --> 00:09:13,323
+A rescue in the Naga Hills, in January 1945, is
+
+215
+00:09:13,323 --> 00:09:15,481
+sometimes wrongly cited as the first.
+
+216
+00:09:15,481 --> 00:09:18,281
+And a hoist rescue from a grounded barge in Long
+
+217
+00:09:18,281 --> 00:09:21,197
+Island Sound, often called a first, came after the
+
+218
+00:09:21,197 --> 00:09:22,480
+war, in November 1945.
+
+219
+00:09:24,380 --> 00:09:26,480
+Last, what changed.
+
+220
+00:09:28,380 --> 00:09:29,066
+Word spread.
+
+221
+00:09:29,066 --> 00:09:32,039
+The commander of the Eastern Air Command asked for 6
+
+222
+00:09:32,039 --> 00:09:34,668
+helicopters, to rescue 5 of his pilots who had
+
+223
+00:09:34,668 --> 00:09:37,298
+crashed where no one could reach them, and for
+
+224
+00:09:37,298 --> 00:09:38,270
+similar missions.
+
+225
+00:09:38,270 --> 00:09:41,071
+In the spring of 1945, helicopters evacuated sick
+
+226
+00:09:41,071 --> 00:09:43,814
+and wounded men of an infantry combat team and a
+
+227
+00:09:43,814 --> 00:09:46,787
+division from remote mountain sites on Luzon, in the
+
+228
+00:09:46,787 --> 00:09:47,473
+Philippines.
+
+229
+00:09:47,473 --> 00:09:49,874
+But the helicopters in Burma did not last.
+
+230
+00:09:49,874 --> 00:09:51,189
+Accounts differ on why:
+
+231
+00:09:51,189 --> 00:09:54,161
+one says the last was damaged beyond repair, another
+
+232
+00:09:54,161 --> 00:09:57,077
+that they were stored for the monsoon, a third that
+
+233
+00:09:57,077 --> 00:09:58,220
+spare parts ran out.
+
+234
+00:10:00,120 --> 00:10:03,080
+The Army's medical history says that when the Korean
+
+235
+00:10:03,080 --> 00:10:05,926
+War began, in 1950, the Army Medical Service still
+
+236
+00:10:05,926 --> 00:10:08,715
+had no helicopter ambulance units, and that Korea
+
+237
+00:10:08,715 --> 00:10:11,562
+brought the first systematic use of helicopters to
+
+238
+00:10:11,562 --> 00:10:13,952
+evacuate wounded men from the battlefield.
+
+239
+00:10:13,952 --> 00:10:16,400
+In Vietnam, they became the Dust Off crews.
+
+240
+00:10:18,300 --> 00:10:21,055
+As for Harman, he was awarded the Distinguished
+
+241
+00:10:21,055 --> 00:10:21,817
+Flying Cross.
+
+242
+00:10:21,817 --> 00:10:24,748
+He left the service as a captain in 1945, and went
+
+243
+00:10:24,748 --> 00:10:27,621
+back to music, as a writer and critic for The New
+
+244
+00:10:27,621 --> 00:10:30,845
+York Times and Time magazine, and as a record producer.
+
+245
+00:10:30,845 --> 00:10:33,307
+He died in Vermont in January 2007, at 88.
+
+246
+00:10:33,307 --> 00:10:36,297
+The question he asked himself that day, as he later
+
+247
+00:10:36,297 --> 00:10:39,228
+told it, was whether the engine and the helicopter
+
+248
+00:10:39,228 --> 00:10:42,217
+would hold together, for a job harder than anything
+
+249
+00:10:42,217 --> 00:10:43,800
+they had been designed for.
+
+250
+00:10:45,700 --> 00:10:47,234
+Next time on KEPT ALIVE:
+
+251
+00:10:47,234 --> 00:10:50,301
+another story of how medicine keeps people alive
+
+252
+00:10:50,301 --> 00:10:51,260
+under pressure.
+
+253
+00:10:53,160 --> 00:10:54,785
+This has been KEPT ALIVE:
+
+254
+00:10:54,785 --> 00:10:57,580
+more stories from American medical history.
+
+255
+00:10:59,480 --> 00:11:00,702
+For education only.
+
+256
+00:11:00,702 --> 00:11:02,438
+This is not medical advice.
+
+257
+00:11:02,438 --> 00:11:05,460
+If you have a health concern, talk to a doctor.

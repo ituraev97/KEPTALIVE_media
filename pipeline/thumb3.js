@@ -26,7 +26,7 @@ function panel(p, x, w) {
     return `<div class="qp" style="left:${x}px;width:${w}px">${p.q.map((t, i) => `<div style="font-size:${fs}px;color:${i === p.q.length - 1 ? '#FFE81A' : '#fff'}">${t}</div>`).join('')}</div>`;
   }
   const st = p.stamp ? `<div class="pst" style="${p.stampPos || 'left:50%;top:44%'}">${p.stamp}</div>` : '';
-  const ch = p.chip ? `<div class="chip">${p.chip}</div>` : '';
+  const ch = p.chip ? `<div class="chip"${p.chipStyle ? ` style="${p.chipStyle}"` : ''}>${p.chip}</div>` : '';
   return `<div class="ph" style="left:${x}px;width:${w}px;background-image:url('${src(p.img)}');background-position:${p.pos || '50% 30%'};background-color:#0a0a0a;background-size:${p.cover ? 'cover' : p.fitH ? 'auto ' + ((p.zoom || 1) * 100) + '%' : ((p.zoom || 1) * 100) + '% auto'}">${p.vignette === false ? '' : '<div class="vig"></div>'}${st}${ch}</div>`;
 }
 const html = v => {
@@ -58,7 +58,7 @@ const html = v => {
 .seal{position:absolute;right:22px;top:20px;width:78px;border-radius:17px;filter:drop-shadow(0 0 6px #000)}
 </style></head><body>
 ${(v.split ?? 0.5) >= 1 ? panel(v.left || v.right, 0, 1280) : panel(v.left, 0, sw) + panel(v.right, sw, 1280 - sw) + '<div class="div"></div>'}
-${v.line1 || v.line2 ? '<div class="shade"></div>' : ''}
+${(v.line1 || v.line2) && v.shade !== false ? '<div class="shade"></div>' : ''}
 ${v.circle ? `<div class="circ" style="left:${v.circle.x - v.circle.r}px;top:${v.circle.y - v.circle.r}px;width:${v.circle.r * 2}px;height:${v.circle.r * 2}px"></div>` : ''}
 ${v.arrow ? `<svg class="arr" style="left:${v.arrow.x - 190}px;top:${v.arrow.y - 35}px;transform:rotate(${v.arrow.rot || 0}deg)" viewBox="0 0 190 70"><path d="M4 26 H130 V6 L186 35 L130 64 V44 H4 Z" fill="#FF1E1E" stroke="#000" stroke-width="6" stroke-linejoin="round"/></svg>` : ''}
 ${v.stamp ? `<div class="stamp">${v.stamp}</div>` : ''}
