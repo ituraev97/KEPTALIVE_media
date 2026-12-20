@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Long по регламенту Format v3: 40–50 мин. Подтверждение у конкурентов: 55VMFsQhnm4 2067 s (2 666 608), 7ScHEFcPOfc 3028 s (703 742), Qpy0c2yltm8 (2 421 просм.). У нас long 601–770 s (5 шт., 3–9 просм.) и два длинных 2556 / 2429 s без заметных просмотров (вне топ-3, топ = 9) — доказательств, что длина сама приносит просмотры, нет: упаковка и тема решают. Shorts: 33–36 s (rpRJw2e_aTk 33 s — 1 358, s0YQQsHRLh4 36 s — 1 145, q-KwSTheIxk 34 s — 1 021); медиана 66, досмотр 43.6% (28 шт.). Рекомендация: Short 33–36 s; long — следовать регламенту 40–50 мин, но тестировать 13–15 мин пока нет просмотров.
+Long: данных мало. Реестр ставит 40–50 мин, но фактически опубликованные лонги в analytics — 670–767 с (bxVkHR0INHY, ifEeo_br42U, H1KTOaHnT94) без данных просмотров; конкуренты: Frontline Tvwv-JQnir8 3204 с (365 тыс.), GetsetflySCIENCE 55VMFsQhnm4 2067 с (3,24 млн; про группу крови, вне нашей рамки). Shorts 33–36 с: rpRJw2e_aTk (33 с, 1 365 просм., средний просмотр 24 с, 75% досмотра), q-KwSTheIxk (34 с, 1 021; 48%), s0YQQsHRLh4 (36 с, 1 145; 31%) при медиане канала 88.
 
 ## Pacing
-Short: дата → риск → одно действие/число → итог за 33–36 s; long-победитель 7ScHEFcPOfc: дата и компания → открытие → применение → последствия по главам; наши 8–12 глав и сезон «WAR MEDICINE · EP N».
+Short: дата и локация в первых 3 с → одна радио-реплика/цифра → вердикт; long: главы по ~2 мин, в каждой одна жизнь на кону (правило), payoff «что спасло» к 65%; тренировочные кадры помечать TRAINING.
 
 ## Hooks (first 10 s)
-- ДАТА + МЕСТО + ОПАСНОСТЬ (наш топ rpRJw2e_aTk): «July 1st, 1964. Enemy fire is hitting a helicopter over the Mekong Delta.» Пример: «May 17th, 1966, Nha Trang. A hoist is tested for the first time.»
-- ПРОЦЕНТ/ЧИСЛО КАК ШОК (s0YQQsHRLh4): «On average, about 29% of the whole blood in Vietnam outdated unused.» Пример: «One in three units of whole blood never reached a patient.»
-- ДАТА + ИСТОРИЯ ОТКРЫТИЯ (7ScHEFcPOfc): «Berlin, October 1937. The German pharmaceutical company Temmler Werke had just patented a new molecule after 10 years of research.» Пример: «Yambuku, 1976. A nurse notices the first patient has no malaria.» Без советов, дозировок и «cure».
+- ДАТА + ЛОКАЦИЯ + ВОЛНУЮЩАЯ РАДИОСВЯЗЬ (наш rpRJw2e_aTk: «July 1st, 1964. Enemy fire is hitting a helicopter over the Mekong Delta. The advisor radios the pilot to get out of there»). Пример: «May 1943, Naples. The doctor sent to stop the typhus caught it first.»
+- РЕДКИЙ ИСХОД, КОТОРЫЙ ПРОТИВОРЕЧИТ ОЖИДАНИЮ (History of Infections ryx7QekLY_M: «Rabies kills almost everyone it reaches. Almost. One girl survived…»). Пример: «Gangrene killed [N]% of the wounded. One hospital cut it to [N]%.»
+- ЦИФРА-ПОТЕРЯ (наш s0YQQsHRLh4: «On average, about 29% of the whole blood outdated unused. Extremes, nine and 50%»). Пример: «[N]% of the blood flown in never reached a patient. The reason was a shelf-life clock.»
 
 ## Title formulas
-- ЧИСЛО + РЕАЛЬНЫЙ ПРЕДМЕТ: «The $1.40 Box That Carried Blood to Vietnam: Maj. William Collins» (9T0_JW5BxOc); Short: «The Rescue Hoist That Proved Unreliable in a Week #shorts». Пример: «The 12-Pound Box That Kept Plasma Cold for 9 Days»
-- ПАРАДОКС НАУКИ: «Which Blood Group Is Scientifically The Best (And Worst)» (55VMFsQhnm4, 2.67M) — вопрос «лучшее/худшее». Пример: «Which War Hospital Saved More Soldiers — and Why Only One Is Remembered»
-- ПРЕПАРАТ/ТЕХНИКА С ИСТОРИЕЙ: «Pervitin: The Drug Behind the Blitzkrieg» (7ScHEFcPOfc, 703 742). Пример: «Penicillin: The Mold That Changed the Battlefield» — только позиция CDC/NIH/FDA/WHO.
+- ДАТА + ЦИТАТА (наш rpRJw2e_aTk): «'When I Have Your Wounded': Dust Off, July 1, 1964». Пример: «'We Have Four Minutes': The Evacuation of Anzio, January 1944».
+- ЧИСЛО-ПАРАДОКС + ПЕРВОЕ В ИСТОРИИ (наши q-KwSTheIxk, s0YQQsHRLh4): «The Rescue Hoist That Proved Unreliable in a Week», «Vietnam: Average 29% of Whole Blood Outdated». Пример: «The First Helicopter Ambulance: 3 Missions Before It Failed».
+- ИМЯ ИНСТИТУТА/ФОРМАТА + СОБЫТИЕ (наши long: «62 Days Lost in Albania: The Nurses Who Flew the Wounded», «Two Boats From a Hospital Ship Went Into the Burning Arizona»). Пример: «Seven Nurses, One Hospital Ship, Pearl Harbor».
 
 ## Thumbnails
-- Лицо ведущего слева с удивлённым взглядом вбок + 4 чётко подписанные пробирки A / O / B / AB с иконками органов над ними, у «O» — свечение (молния), снизу белое + золотое «HIDDEN SUPERPOWER» (55VMFsQhnm4, 2.67M). Нам: без реальных пациентов и без крови; пробирки заменить схемами/иконками.
-- Для Shorts: тёмный фон, дата сверху белым («JULY 1, 1964»), бирюзовая подпись строкой ниже (rpRJw2e_aTk), реальный архивный кадр по центру, метка «KEPT ALIVE · REAL MEDICINE» и источник мелко.
-- Одна идея в 2 словах + иконки/схемы вместо кадров повреждений; Vietnam Untold-стиль «HAUNT you» (18 262 просм.) — не копировать: у нас запрет крови, ран и тел.
+- Крупный живой объект или животное, а не раны: «SHE PICKED IT UP» (рука с летучей мышью на тёмно-синем фоне) — 2–3 слова капсом, жёлтое слово акцент; тема лёгкая, без крови (владелец запрещает кровь и раны). Для военной медицины: техника/вертолёт/носилки без людей в кадре.
+- Лицо ведущего/эксперта или портрет + пробирки/ключевая цифра («HIDDEN SUPERPOWER», 3,24 млн; «OUTBREAK IN PENNSYLVANIA» с жёлтым/красным словом) — 1 лицо ≤40% кадра, слова 2–3 штуки. Не копировать «torture»-обложки Vietnam Untold — запрещено правилами.
+- Наши Shorts-обложки (тёмные, вертикальная панель, мелкая строка «JULY 1, 1964 · A DUST OFF PILOT'S REPLY») нечитаемы в ленте: дата и ключевое слово ≥1/4 высоты, цвет акцента — тал/жёлтый.
 
 ## Avoid
-- Long с коротким Q&A-заголовком без темы-крючка («Yambuku 1976: How the First Ebola Outbreak…» — 9 просм.): у победителей заголовок = парадокс/вопрос (Which Blood Group…, Pervitin: The Drug Behind…).
-- Тратить long-часы на 40+ мин при нулевом отклике: 2556 / 2429 s не вошли в топ-3 (топ = 9 просм.), а за 28 дн. Shorts дали 12 098 просмотров против 875 из поиска — аудиторию сначала строят Shorts.
+- Статистика без человека: s0YQQsHRLh4 (цифра 29%) держит 31%, а rpRJw2e_aTk с радио-репликой — 75%; Shorts должны начинаться с человека и звука.
+- Расхождение формата: в реестре 40–50 мин, а выходят 11–13 мин ролики — выбрать одно, иначе удержание не измерить; обложки с мучениями/кровью как у Vietnam Untold нарушают правила канала.

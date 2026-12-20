@@ -252,8 +252,8 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 - MIX CHECK FIXED (2026-12-06): `tools/cinema/mixcheck.py` used to read 10-13 dB even on a voice-only track (dense narration has no gaps long enough for its old 400 ms window), so many "music too loud: voice only 10-12 dB" rejections were false. It now measures 50 ms frames. If a video was rejected ONLY for mix at 9-12 dB, do not lengthen pauses or rebuild the mix: run the new `qa_gate.py` on the same master and, on PASS, re-request it with a new run id. Music that is really loud (voice less than ~12 dB over it) still fails.
 
-## Last video — measured automatically (2026-12-06)
-"Who Gets Saved First? Napoleon's Surgeon vs. DARPA Robots": PASSED every check (frozen picture, repeats, sound range, first frame, resolution).
+## Last video — measured automatically (2026-12-20)
+"62 Days Lost in Albania: The Nurses Who Flew the Wounded": PASSED every check (frozen picture, repeats, sound range, first frame, resolution).
 
 ## This channel
 - 2026-12-04: the same Shorts were requested under 3 run ids (014-s1 / s1b / s1c) -> 3 identical videos, the channel hit YouTube's daily upload limit and long 015 failed with "exceeded the number of videos". NEVER re-request the same file under a new run id unless done_<RUN>.json says rejected or failed; wait for it. The relay now answers duplicate:true for a repeated file. Re-request long 015 ONCE in the next run (new run id).
