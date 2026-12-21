@@ -1,45 +1,44 @@
-# Ideas for today — 2026-12-20
+# Ideas for today — 2026-12-21
 
-Written automatically by the analytics dashboard. Verdict: Shorts держатся (13 549 просм. за 28 дн., медиана 88; Korea 1951 O6P4ndt2y4Q 693, hot 7.88), а лонги 0–4 при медиане 2 (bxVkHR0INHY, -sbNl18RrvA, w0zi8ssaG2M по 0).
+Written automatically by the analytics dashboard. Verdict: Shorts про эпидемии и медицинские «первые» растут (dYt_gqY2hJs «Penicillin, 1941» 374 просм., score 4.25, hot 4.26; v88bhQ5xVXI «5 Syringes, 280 Deaths» 413, 4.69; Dust Off rpRJw2e_aTk 1 365), а лонги — 0–12 просм. (медиана 2.0).
 
-## 20261219-keptalive-2 · P1 · short
-**«When I Have Your Wounded»: The Last Radio Call of Dust Off's First Commander #shorts**
+## 20261221-keptalive-1 · P1 · short
+**Kikwit, 1995: When Ebola Reached a Congo City — and How It Was Stopped**
 
-Why: Свой выброс Korea 1951 O6P4ndt2y4Q 693 (7.88) и Laos XDmFIIHvYKQ 258 — драма санавиации.
-Evidence: https://youtu.be/O6P4ndt2y4Q, https://youtu.be/XDmFIIHvYKQ
+Why: Новости ≤72 ч: Contagion Live (13.8 ч) — вспышка Эболы в ДР Конго >13 400 случаев; PBS — вспышка приближается к городу в 17 млн; наш v88bhQ5xVXI (Ebola 1976) 413 просм. (4.69).
+Evidence: https://youtu.be/v88bhQ5xVXI, https://youtu.be/5PAVRGTYvmw, https://youtu.be/3ZGd6oXbe00
 
-## 20261220-keptalive-2 · P1 · short
+## 20261221-keptalive-2 · P1 · short
+**Penicillin, 1943: The Best Mold Came From a Cantaloupe in a Peoria Market**
+
+Why: Наш dYt_gqY2hJs «Penicillin, 1941: Oxford Recycled It From Urine» — 374 просм., score 4.25, hot 4.26 (89 просм./час); продолжение той же военно-медицинской темы.
+Evidence: https://youtu.be/dYt_gqY2hJs
+
+## 20261221-keptalive-3 · P2 · long
+**Enough Penicillin for D-Day: The Mold, the Cantaloupe, and the Race to Scale It**
+
+Why: Единственная лонг-идея: тема «война + жизни на кону» с хитом dYt_gqY2hJs (4.25×); прошлый Ebola-лонг (20261220-keptalive-5) дублировал бы 5PAVRGTYvmw.
+Evidence: https://youtu.be/dYt_gqY2hJs, https://youtu.be/5PAVRGTYvmw
+
+## 20261220-keptalive-2 · P2 · short
 **Nipah, 1998: Malaysia Culled a Million Pigs to Stop a Virus Nobody Could Name #shorts**
 
-Why: Новость ≤72 ч: WHO «Nipah virus infection — India» (13 ч); эпидемия + жизнь на кону. Только история, без советов.
-Evidence: https://youtu.be/O6P4ndt2y4Q
+Why: Эпидемия + цифра в заголовке (как v88bhQ5xVXI 413 просм.); идея сохранена со вчера, новости об Эболе повышают интерес к теме вспышек.
+Evidence: https://youtu.be/v88bhQ5xVXI
 
-## 20261219-keptalive-3 · P2 · short
+## 20261219-keptalive-3 · P3 · short
 **A Colonel Gave Up His Rank to Fly Dust Off. Mike Novosel Rescued Hundreds Under Fire #shorts**
 
-Why: Тема Dust Off: p33JFfWMAYM лонг 3 (1.5), Short Korea 693.
-Evidence: https://youtu.be/p33JFfWMAYM, https://youtu.be/O6P4ndt2y4Q
-
-## 20261219-keptalive-4 · P2 · short
-**Larrey, 1792: The Surgeon Who Put Ambulances on the Battlefield #shorts**
-
-Why: Военная медицина; поисковые термины YouTube: «triage», «military hospital».
-Evidence: https://youtu.be/wmWLJqIpYmM
-
-## 20261220-keptalive-5 · P3 · long
-**Ebola, 1976: How an Outbreak at a Congo Mission Hospital Was Traced**
-
-Why: Новость ≤72 ч: PBS/Reuters/ABC — Ebola в Конго у города с 17 млн жителей (26 ч), IMF $755M; один лонг (последние три по 0).
-Evidence: https://youtu.be/3ZGd6oXbe00
+Why: Dust Off — самый стабильный сюжет канала: rpRJw2e_aTk 1 365 просм.; идея сохранена; лонг p33JFfWMAYM по теме 3 просм., Short-версия нужна.
+Evidence: https://youtu.be/rpRJw2e_aTk, https://youtu.be/p33JFfWMAYM
 
 ## What works on this channel now
-- O6P4ndt2y4Q «Korea 1951: Pilots Landed in a Besieged Schoolyard» 693 (hot 7.88), XDmFIIHvYKQ Laos 1971 258 (hot 2.93).
-- yO42elgqP_0 Blood Donations 168 (hot 1.91) — история Dust Off/санэвакуации.
-- Паттерн: эвакуация раненых под огнём (Korea/Laos/Vietnam) — поиск «dust off», «blood bank».
+- Эпидемии/первые: dYt_gqY2hJs Penicillin 374 (hot 4.26, 89 просм./час сейчас), v88bhQ5xVXI Ebola 413 (4.69), 5PAVRGTYvmw Yambuku-лонг 12 просм. (6.0).
+- Цифры из армейских архивов: s0YQQsHRLh4 «29% of Whole Blood Outdated» 1 145 (13.0×), bU_g7kGr0z0 Vietnam Blood 1 020 (11.6×), rpRJw2e_aTk «When I Have Your Wounded» 1 365.
 
 ## What does not work
-- Последние Shorts ниже медианы 88: X_GMa8lKasU 47, TO43kG-MsSk 48, 3ZGd6oXbe00 46 — тип «цифры эвакуации» не рычаг.
-- Лонги 0–4 просм.: bxVkHR0INHY, -sbNl18RrvA, w0zi8ssaG2M; длительность 11–13 мин при правиле 40–50 мин.
+- Лонги: bxVkHR0INHY 0, -sbNl18RrvA 0, w0zi8ssaG2M 1, TxmCZ98dtXY 3 — все последние три ниже/у медианы 2; wmWLJqIpYmM «Napoleon's Surgeon vs. DARPA Robots» 1 (абстрактное сравнение, правило DEMAND FIRST).
+- Дубли тем: Short uVm7VKng4Nk (201 105 pints) 1 просм., 0_tbIncW6jw 32; вчерашний лонг по Ebola 1976 повторял бы 5PAVRGTYvmw (уже опубликован).
 
 ## Fix
-Пересмотреть лонги (0 просм. ×3): формат 40–50 мин по правилу vs реальные 11–13 мин.
+Заменить вчерашний Ebola-лонг (дублирует 5PAVRGTYvmw, опубликован 01.12) на лонг про пенициллин; прекратить лонги-сравнения вроде «Napoleon's Surgeon vs. DARPA Robots».
