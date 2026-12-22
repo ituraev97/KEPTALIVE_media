@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-21
+# Ideas for today — 2026-12-22
 
 Written automatically by the analytics dashboard. Verdict: Shorts про эпидемии и медицинские «первые» растут (dYt_gqY2hJs «Penicillin, 1941» 374 просм., score 4.25, hot 4.26; v88bhQ5xVXI «5 Syringes, 280 Deaths» 413, 4.69; Dust Off rpRJw2e_aTk 1 365), а лонги — 0–12 просм. (медиана 2.0).
 
