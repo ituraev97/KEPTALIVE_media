@@ -1,0 +1,89 @@
+{
+ "file": "/home/claude/keptalive_media/episodes/028-panama-gorgas-yellow-fever-1905/long.final.upload.mp4",
+ "type": "long",
+ "duration": 723.77,
+ "size": "2560x1440",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "audio: loudness -16.1 LUFS (target -14)"
+ ],
+ "checks": {
+  "format": {
+   "size": "2560x1440",
+   "duration": 723.77,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 723.74,
+   "lufs": -16.1,
+   "true_peak": -3.2,
+   "lra": 4.4,
+   "rms_db": {
+    "1": -19.960681,
+    "2": -19.960685,
+    "all": -19.960683
+   },
+   "silences": [],
+   "status": "WARN"
+  },
+  "voice": {
+   "narrator_median_hz": 118.5,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -16.1,
+   "speech": -15.3,
+   "pauses": -31.6,
+   "voice_over_background_db": 14.3,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "keyframes",
+   "frames": 457,
+   "gop_s": 2.0,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 522,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 79.0,
+   "black_frames": 0,
+   "frames": 12,
+   "max_step": 12.89,
+   "change_0_to_3s": 16.18,
+   "status": "PASS"
+  },
+  "variety": {
+   "source": "variety_check.py (1 fps, full video)",
+   "repeat_share": 0.022,
+   "top_visual": 0.017,
+   "cross_share": 0.011,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": true,
+   "size": "1280x720",
+   "bytes": 129592,
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/keptalive_media/episodes/028-panama-gorgas-yellow-fever-1905/long.final.upload.mp4.qa.sheet.jpg",
+ "json": "/home/claude/keptalive_media/episodes/028-panama-gorgas-yellow-fever-1905/long.final.upload.mp4.qa.json",
+ "runtime_s": 22.8,
+ "checked": "2026-12-22T12:46:50+0500",
+ "file_size": 438106597
+}

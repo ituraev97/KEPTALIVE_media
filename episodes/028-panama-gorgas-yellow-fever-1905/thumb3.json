@@ -1,0 +1,59 @@
+{
+ "A": {
+  "left": {
+   "img": "img/a.jpg",
+   "cover": true,
+   "pos": "50% 0%",
+   "vignette": false,
+   "chip": "LOC FILM TITLED 'DR. WILLIAM GORGAS' (190?)",
+   "chipStyle": "top:122px;bottom:auto"
+  },
+  "split": 1,
+  "tag": "PANAMA \u00b7 1905",
+  "line1": "ONE MOSQUITO",
+  "line2": "ONE COLONEL",
+  "line2color": "yellow",
+  "size1": 150,
+  "size2": 120,
+  "capBottom": 96,
+  "shade": false
+ },
+ "B": {
+  "left": {
+   "img": "img/b.jpg",
+   "cover": true,
+   "pos": "50% 0%",
+   "vignette": false,
+   "chip": "1927 LOC FILM \u00b7 MOSQUITO CONTROL AS SHOWN \u00b7 ILLUSTRATIVE",
+   "chipStyle": "top:122px;bottom:auto"
+  },
+  "split": 1,
+  "tag": "PANAMA \u00b7 1905",
+  "line1": "OIL ON",
+  "line2": "THE WATER",
+  "line2color": "yellow",
+  "size1": 170,
+  "size2": 130,
+  "capBottom": 96,
+  "shade": false
+ },
+ "C": {
+  "left": {
+   "img": "img/c.jpg",
+   "cover": true,
+   "pos": "50% 40%",
+   "vignette": false,
+   "chip": "LOC FILM, NOV 1906 \u00b7 NOT THE 1905 DECISION \u00b7 ILLUSTRATIVE",
+   "chipStyle": "top:122px;bottom:auto"
+  },
+  "split": 1,
+  "tag": "PANAMA \u00b7 1905",
+  "line1": "ROOSEVELT'S",
+  "line2": "CHOICE",
+  "line2color": "red",
+  "size1": 150,
+  "size2": 150,
+  "capBottom": 96,
+  "shade": false
+ }
+}

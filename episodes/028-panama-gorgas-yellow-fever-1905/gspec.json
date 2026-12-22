@@ -1,0 +1,205 @@
+[
+ {
+  "key": "stat_c52a1e",
+  "name": "stat",
+  "opts": {
+   "a": "62 CASES",
+   "b": "IN ONE MONTH \u00b7 PANAMA, JUNE 1905 \u00b7 ONE PHYSICIAN'S COUNT, QUOTED IN 1947 \u00b7 13 CASES IN ALL OF JULY-DECEMBER 1904",
+   "c": "SOURCE: NEWCOMEN SOCIETY ADDRESS, 1947 (NLM COLLECTION)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "title_94d51d",
+  "name": "title",
+  "opts": {
+   "kicker": "WAR MEDICINE \u00b7 EP 28",
+   "title": "PANAMA 1905",
+   "sub": "YELLOW FEVER \u00b7 THE CANAL \u00b7 <span style=\"color:#D63A2F\">ONE COLONEL</span>",
+   "size": 150
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_783947",
+  "name": "chapter",
+  "opts": {
+   "case": "1881 \u2013 1889",
+   "n": "I",
+   "t": "THE FRENCH"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_e971cf",
+  "name": "chapter",
+  "opts": {
+   "case": "1854 \u2013 1901",
+   "n": "II",
+   "t": "THE COLONEL"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_60ad73",
+  "name": "chapter",
+  "opts": {
+   "case": "1904",
+   "n": "III",
+   "t": "THE ISTHMUS"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_c49935",
+  "name": "chapter",
+  "opts": {
+   "case": "JUNE \u2013 SEPTEMBER 1905",
+   "n": "IV",
+   "t": "THE FLIGHT"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_933e9d",
+  "name": "chapter",
+  "opts": {
+   "case": "SPRING \u2013 SUMMER 1905",
+   "n": "V",
+   "t": "THE DECISION"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_037f57",
+  "name": "doc",
+  "opts": {
+   "header": "THREE ACCOUNTS OF THE ATTEMPT TO REMOVE GORGAS, 1905",
+   "title": "WHO WANTED HIM GONE?",
+   "tsize": 62,
+   "body": "Newcomen address, 1947: the commission recommended removal; Taft forwarded it. Encyclopedia of Alabama: Roosevelt planned to replace him. EBSCO: the new chairman tried to get rid of him. All three: Roosevelt backed him.",
+   "source": "SOURCE: NEWCOMEN SOCIETY ADDRESS, 1947 (NLM COLLECTION)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_ee377c",
+  "name": "chapter",
+  "opts": {
+   "case": "1905",
+   "n": "VI",
+   "t": "THE CAMPAIGN"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_cbaeda",
+  "name": "chapter",
+  "opts": {
+   "case": "THE RECORDS",
+   "n": "VII",
+   "t": "THE LAST CASE"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "timeline_8e9d88",
+  "name": "timeline",
+  "opts": {
+   "kicker": "PANAMA \u00b7 WHEN WAS THE LAST YELLOW FEVER CASE? THE SOURCES DISAGREE",
+   "title": "FOUR ANSWERS",
+   "events": [
+    {
+     "y": "SEP 1905",
+     "t": "Anecdote in a 1947 address: 'the last case'"
+    },
+    {
+     "y": "DEC 1905",
+     "t": "Gorgas, 1907: disease on the Isthmus until then"
+    },
+    {
+     "y": "MAY 1906",
+     "t": "Gorgas, 1907: one case, not an employee"
+    },
+    {
+     "y": "DEC 7 1906",
+     "t": "Hektoen, 2021: last case recorded"
+    }
+   ],
+   "active": 2,
+   "footer": "DATES DIFFER BETWEEN SOURCES"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_ed8a4c",
+  "name": "chapter",
+  "opts": {
+   "case": "THE LIMITS",
+   "n": "VIII",
+   "t": "WHO IT PROTECTED"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_7279d1",
+  "name": "stat",
+  "opts": {
+   "a": "59 vs 17",
+   "b": "DEATHS PER 1,000 EMPLOYEES, FIRST HALF OF 1906: NON-WHITE VS WHITE \u00b7 5,609 DEATHS IN THE AMERICAN PERIOD (ONE MEDICAL HISTORY) \u00b7 GOLD ROLL AND SILVER ROLL PAY",
+   "c": "SOURCE: HEKTOEN INTERNATIONAL, 2021"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_1d2398",
+  "name": "chapter",
+  "opts": {
+   "case": "1906 \u2013 1913",
+   "n": "IX",
+   "t": "MALARIA"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "stat_8ddfda",
+  "name": "stat",
+  "opts": {
+   "a": "821 \u2192 76",
+   "b": "MALARIA CASES PER 1,000 EMPLOYEES, 1906 \u2192 1913 \u00b7 TABLE IN A 1947 ADDRESS \u00b7 1906 = ABOUT 82% OF THE WORKFORCE PER HEKTOEN \u00b7 MALARIA WAS CONTROLLED, NOT ELIMINATED",
+   "c": "SOURCE: NEWCOMEN SOCIETY ADDRESS, 1947 (NLM COLLECTION)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "chapter_1ebf57",
+  "name": "chapter",
+  "opts": {
+   "case": "1906 \u2013 1920",
+   "n": "X",
+   "t": "WHAT CAME AFTER"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "doc_ed3391",
+  "name": "doc",
+  "opts": {
+   "header": "W. C. GORGAS, MEDICAL RECORD, MAY 18, 1907",
+   "title": "CAUSE AND EFFECT",
+   "tsize": 72,
+   "body": "\"I think that there can be no reasonable doubt that there is a direct relation of cause and effect between the sanitary measures taken by our Government and the present health conditions on the Isthmus.\"",
+   "source": "SOURCE: W. C. GORGAS, MEDICAL RECORD, 1907 (NLM)"
+  },
+  "intro": 2.4
+ },
+ {
+  "key": "end_2f4535",
+  "name": "end",
+  "opts": {
+   "title": "KEPT ALIVE",
+   "sub": "FOR EDUCATION ONLY \u00b7 NOT MEDICAL ADVICE"
+  },
+  "intro": 2.4
+ }
+]

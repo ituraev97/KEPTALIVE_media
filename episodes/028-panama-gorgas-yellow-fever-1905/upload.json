@@ -1,0 +1,12 @@
+{
+ "run": "keptalive-028-long",
+ "videoId": "n-FnTiUjFqI",
+ "url": "https://youtu.be/n-FnTiUjFqI",
+ "publishAt": "2026-12-31T18:00:00Z",
+ "title": "Panama, 1905: They Tried to Fire the Doctor Fighting Yellow Fever",
+ "thumbnail": "thumb_A.jpg (ONE MOSQUITO / ONE COLONEL)",
+ "qa": "relay QA WARN (loudness -16.1 LUFS only); finalize PASS (repeat 0.022, cross 0.011, frozen 0); voice 118.5 Hz",
+ "packaging": "WEAK 5/10 (thumb dark: brightness 71, 68% near-black); packaging_ack sent",
+ "titles_alt": ["Workers Fled Panama in 1905. One Colonel Blamed a Mosquito", "Panama, 1905: Yellow Fever Flared. Roosevelt Had to Pick a Side"],
+ "thumbs": "thumb_B (OIL ON / THE WATER), thumb_C (ROOSEVELT'S / CHOICE) for Test & Compare"
+}

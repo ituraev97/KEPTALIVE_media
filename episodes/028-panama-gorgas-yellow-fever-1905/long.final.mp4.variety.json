@@ -1,0 +1,10 @@
+{
+ "video": "long.final.mp4",
+ "seconds": 724,
+ "checked": 722,
+ "repeat_share": 0.035,
+ "top_visual": 0.021,
+ "cross_share": 0.01,
+ "verdict": "PASS",
+ "fails": []
+}

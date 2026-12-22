@@ -1,0 +1,1071 @@
+1
+00:00:01,000 --> 00:00:02,077
+Panama, June, 1905.
+
+2
+00:00:02,077 --> 00:00:04,740
+Yellow fever is surging on the Isthmus, with 62
+
+3
+00:00:04,740 --> 00:00:07,573
+cases in a single month, by one physician's count.
+
+4
+00:00:07,573 --> 00:00:10,407
+By one account, frightened men crowd the steamship
+
+5
+00:00:10,407 --> 00:00:11,993
+offices to buy tickets home.
+
+6
+00:00:11,993 --> 00:00:14,827
+By one account, before the month is out, the chief
+
+7
+00:00:14,827 --> 00:00:17,037
+engineer of the American canal resigns.
+
+8
+00:00:17,037 --> 00:00:19,927
+And in the months that follow, by several accounts,
+
+9
+00:00:19,927 --> 00:00:22,873
+the men who run the project try to remove the doctor
+
+10
+00:00:22,873 --> 00:00:25,593
+in charge of fighting the disease, a colonel who
+
+11
+00:00:25,593 --> 00:00:28,370
+insists that yellow fever comes down to one small
+
+12
+00:00:28,370 --> 00:00:28,880
+mosquito.
+
+13
+00:00:30,780 --> 00:00:32,887
+His name is William Crawford Gorgas.
+
+14
+00:00:32,887 --> 00:00:35,522
+If the commission is right, he is wasting the
+
+15
+00:00:35,522 --> 00:00:36,634
+government's money.
+
+16
+00:00:36,634 --> 00:00:39,561
+If he is right, the American canal may end the way
+
+17
+00:00:39,561 --> 00:00:40,673
+the French one did.
+
+18
+00:00:40,673 --> 00:00:43,483
+This is the story of the summer the Panama Canal
+
+19
+00:00:43,483 --> 00:00:46,351
+nearly failed a second time, told from a National
+
+20
+00:00:46,351 --> 00:00:48,986
+Library of Medicine collection, a Smithsonian
+
+21
+00:00:48,986 --> 00:00:51,912
+exhibit, the CDC's own history pages, and Gorgas's
+
+22
+00:00:51,912 --> 00:00:52,498
+own words.
+
+23
+00:00:52,498 --> 00:00:55,425
+It is also a story about who the mosquito campaign
+
+24
+00:00:55,425 --> 00:00:58,293
+was really for, and about what the sources do not
+
+25
+00:00:58,293 --> 00:00:58,820
+agree on.
+
+26
+00:01:00,720 --> 00:01:02,880
+Panama, 1905.
+
+27
+00:01:04,880 --> 00:01:06,360
+First, the French.
+
+28
+00:01:08,260 --> 00:01:11,260
+In 1881, a French company begins digging a canal
+
+29
+00:01:11,260 --> 00:01:12,135
+across Panama.
+
+30
+00:01:12,135 --> 00:01:14,885
+Gorgas later wrote that it kept about 19,000
+
+31
+00:01:14,885 --> 00:01:17,947
+laborers on the Isthmus, 2,200 of them white, and
+
+32
+00:01:17,947 --> 00:01:20,322
+that it failed after some seven years.
+
+33
+00:01:20,322 --> 00:01:23,322
+By his count, about 1,200 of its white employees
+
+34
+00:01:23,322 --> 00:01:26,572
+died of yellow fever in a single hospital, Ancon, in
+
+35
+00:01:26,572 --> 00:01:30,072
+those years, out of a force that never passed 3,000 men.
+
+36
+00:01:30,072 --> 00:01:32,260
+Estimates of all the deaths differ.
+
+37
+00:01:32,260 --> 00:01:35,697
+One medical history gives 22,000 for the French effort.
+
+38
+00:01:35,697 --> 00:01:38,947
+A Smithsonian exhibit says as many as 20,000 workers
+
+39
+00:01:38,947 --> 00:01:42,260
+died across the French and American periods together.
+
+40
+00:01:44,160 --> 00:01:45,660
+Now, the colonel.
+
+41
+00:01:47,560 --> 00:01:50,508
+William Crawford Gorgas is born in 1854, near
+
+42
+00:01:50,508 --> 00:01:53,653
+Mobile, Alabama, the son of an Army officer, and
+
+43
+00:01:53,653 --> 00:01:55,159
+becomes an Army doctor.
+
+44
+00:01:55,159 --> 00:01:58,566
+In 1882 he is posted to Fort Brown, Texas, where, by
+
+45
+00:01:58,566 --> 00:02:01,842
+one account, he finds 2,300 cases of yellow fever.
+
+46
+00:02:01,842 --> 00:02:03,283
+He catches it himself.
+
+47
+00:02:03,283 --> 00:02:06,034
+So does a young woman he treats there, the
+
+48
+00:02:06,034 --> 00:02:08,393
+sister-in-law of the post commander.
+
+49
+00:02:08,393 --> 00:02:10,817
+Both recover, and in 1885 they marry.
+
+50
+00:02:10,817 --> 00:02:14,092
+Survivors of yellow fever are immune for life, and
+
+51
+00:02:14,092 --> 00:02:17,368
+years later Gorgas writes that being immune is why
+
+52
+00:02:17,368 --> 00:02:18,940
+he asks to go to Havana.
+
+53
+00:02:20,840 --> 00:02:23,481
+But in Havana, he is wrong, and he says so.
+
+54
+00:02:23,481 --> 00:02:26,368
+Like most doctors of his day, he first believes
+
+55
+00:02:26,368 --> 00:02:29,563
+yellow fever is a filth disease, so the troops scrub
+
+56
+00:02:29,563 --> 00:02:30,115
+the city.
+
+57
+00:02:30,115 --> 00:02:33,248
+By his own account, Havana is cleaner than any city
+
+58
+00:02:33,248 --> 00:02:36,442
+had ever been, and in 1900 there are more cases than
+
+59
+00:02:36,442 --> 00:02:37,486
+in several years.
+
+60
+00:02:37,486 --> 00:02:40,619
+Then the Army's Reed Board, whose volunteers we met
+
+61
+00:02:40,619 --> 00:02:43,813
+in an earlier episode, shows that a mosquito carries
+
+62
+00:02:43,813 --> 00:02:44,550
+the disease.
+
+63
+00:02:44,550 --> 00:02:47,622
+In February 1901, Gorgas's department turns on the
+
+64
+00:02:47,622 --> 00:02:48,175
+mosquito:
+
+65
+00:02:48,175 --> 00:02:51,123
+it screens the sick, fumigates houses, covers or
+
+66
+00:02:51,123 --> 00:02:51,922
+drains water.
+
+67
+00:02:51,922 --> 00:02:54,809
+By his account, the last Havana case comes that
+
+68
+00:02:54,809 --> 00:02:57,020
+September, with one exception since.
+
+69
+00:02:58,920 --> 00:03:00,880
+Panama, 1904.
+
+70
+00:03:02,780 --> 00:03:05,797
+In 1904, the United States takes over the canal, and
+
+71
+00:03:05,797 --> 00:03:08,523
+Gorgas, a colonel since 1903, becomes its chief
+
+72
+00:03:08,523 --> 00:03:09,510
+sanitary officer.
+
+73
+00:03:09,510 --> 00:03:12,468
+He finds about 40,000 people in the canal strip, in
+
+74
+00:03:12,468 --> 00:03:14,499
+two cities and twenty-two villages.
+
+75
+00:03:14,499 --> 00:03:17,516
+Colon has no water supply and Panama City depends on
+
+76
+00:03:17,516 --> 00:03:20,126
+stored rainwater, so nearly every house keeps
+
+77
+00:03:20,126 --> 00:03:22,853
+barrels and tanks, and in that heat, he writes,
+
+78
+00:03:22,853 --> 00:03:24,361
+mosquitoes breed all year.
+
+79
+00:03:24,361 --> 00:03:27,146
+Thousands of newcomers who have never had yellow
+
+80
+00:03:27,146 --> 00:03:28,655
+fever are about to arrive.
+
+81
+00:03:28,655 --> 00:03:31,439
+He concludes that the canal will probably not be
+
+82
+00:03:31,439 --> 00:03:34,340
+finished unless its workers are protected from it.
+
+83
+00:03:36,240 --> 00:03:39,072
+But the commission that runs the project is mostly
+
+84
+00:03:39,072 --> 00:03:42,017
+in Washington, and by several accounts its chairman,
+
+85
+00:03:42,017 --> 00:03:44,849
+Rear Admiral John Walker, cares most about economy
+
+86
+00:03:44,849 --> 00:03:46,945
+and about avoiding any hint of graft.
+
+87
+00:03:46,945 --> 00:03:50,117
+One history says Walker flatly tells Gorgas he is wrong:
+
+88
+00:03:50,117 --> 00:03:53,062
+yellow fever, the admiral insists, comes from filth.
+
+89
+00:03:53,062 --> 00:03:55,894
+Gorgas is allotted $50,000 for his first supplies.
+
+90
+00:03:55,894 --> 00:03:58,782
+Years later he is quoted as saying that the admiral
+
+91
+00:03:58,782 --> 00:04:01,501
+would take a requisition and put it in a drawer,
+
+92
+00:04:01,501 --> 00:04:03,880
+where it could sit for an indefinite time.
+
+93
+00:04:05,780 --> 00:04:07,680
+The summer of 1905.
+
+94
+00:04:09,580 --> 00:04:13,013
+From July through December of 1904, only 13 yellow
+
+95
+00:04:13,013 --> 00:04:14,318
+fever cases appear.
+
+96
+00:04:14,318 --> 00:04:17,888
+Then thousands of new workers who have never had the
+
+97
+00:04:17,888 --> 00:04:19,948
+disease arrive, and it flares.
+
+98
+00:04:19,948 --> 00:04:23,244
+By one physician's count, June of 1905 brings 62
+
+99
+00:04:23,244 --> 00:04:24,412
+cases in a month.
+
+100
+00:04:24,412 --> 00:04:27,639
+At Ancon Hospital, where yellow fever cases are
+
+101
+00:04:27,639 --> 00:04:31,141
+admitted, 246 are recorded between mid-1904 and the
+
+102
+00:04:31,141 --> 00:04:34,780
+end of 1906, and about a third of those patients die.
+
+103
+00:04:36,680 --> 00:04:39,745
+One older account says that frightened men flock to
+
+104
+00:04:39,745 --> 00:04:42,750
+the steamship offices, and that the exodus is more
+
+105
+00:04:42,750 --> 00:04:45,033
+than 90 percent of the American force.
+
+106
+00:04:45,033 --> 00:04:48,098
+We could not trace that figure to a count, so treat
+
+107
+00:04:48,098 --> 00:04:49,781
+it as one writer's estimate.
+
+108
+00:04:49,781 --> 00:04:52,486
+By the same account, the chief engineer, John
+
+109
+00:04:52,486 --> 00:04:54,168
+Wallace, resigns on June 25.
+
+110
+00:04:54,168 --> 00:04:56,933
+And on July 7, by another history, crews begin
+
+111
+00:04:56,933 --> 00:05:00,058
+fumigating Panama City house by house, in a campaign
+
+112
+00:05:00,058 --> 00:05:01,440
+that will last 6 weeks.
+
+113
+00:05:03,340 --> 00:05:04,300
+The decision.
+
+114
+00:05:06,200 --> 00:05:08,787
+In March, the Journal of the American Medical
+
+115
+00:05:08,787 --> 00:05:11,029
+Association publishes the report of Dr.
+
+116
+00:05:11,029 --> 00:05:13,846
+Charles Reed of Cincinnati, a former president of
+
+117
+00:05:13,846 --> 00:05:16,548
+the association, who had inspected the Isthmus.
+
+118
+00:05:16,548 --> 00:05:19,768
+It blames the commission for delays, and praises Gorgas.
+
+119
+00:05:19,768 --> 00:05:22,125
+In April, President Roosevelt names a new
+
+120
+00:05:22,125 --> 00:05:24,367
+commission, chaired by Theodore Shonts.
+
+121
+00:05:24,367 --> 00:05:26,724
+But the pressure on Gorgas does not ease.
+
+122
+00:05:26,724 --> 00:05:29,714
+By one account, Shonts and the governor of the Canal
+
+123
+00:05:29,714 --> 00:05:32,991
+Zone ridicule the mosquito theory and say Gorgas must go.
+
+124
+00:05:32,991 --> 00:05:35,866
+The new chief engineer, John Stevens, replies that
+
+125
+00:05:35,866 --> 00:05:38,740
+if Gorgas is removed, he will not come back to the
+
+126
+00:05:38,740 --> 00:05:39,200
+Isthmus.
+
+127
+00:05:41,100 --> 00:05:43,847
+A recommendation to remove Gorgas, one source says,
+
+128
+00:05:43,847 --> 00:05:46,486
+reaches Secretary of War William Howard Taft, who
+
+129
+00:05:46,486 --> 00:05:49,071
+agrees and sends it on to the president with the
+
+130
+00:05:49,071 --> 00:05:50,633
+name of a possible successor.
+
+131
+00:05:50,633 --> 00:05:53,434
+Roosevelt asks the dean of the Johns Hopkins medical
+
+132
+00:05:53,434 --> 00:05:56,181
+school, William Welch, who answers that no one else
+
+133
+00:05:56,181 --> 00:05:57,312
+is as well qualified.
+
+134
+00:05:57,312 --> 00:05:59,735
+Then, by that account, Roosevelt asks his own
+
+135
+00:05:59,735 --> 00:06:02,482
+physician, Alexander Lambert, who tells him that if
+
+136
+00:06:02,482 --> 00:06:05,121
+he backs Gorgas against the mosquito, he gets his
+
+137
+00:06:05,121 --> 00:06:07,814
+canal, and if he falls back on the old methods, he
+
+138
+00:06:07,814 --> 00:06:09,107
+fails as the French did.
+
+139
+00:06:09,107 --> 00:06:11,800
+Roosevelt orders the commission to support Gorgas.
+
+140
+00:06:13,700 --> 00:06:15,469
+Accounts differ on how it began.
+
+141
+00:06:15,469 --> 00:06:18,619
+Another history says Roosevelt himself, after reading Dr.
+
+142
+00:06:18,619 --> 00:06:21,328
+Reed's report, had decided to replace Gorgas, and
+
+143
+00:06:21,328 --> 00:06:23,649
+changed course on the same kind of advice.
+
+144
+00:06:23,649 --> 00:06:26,358
+A third says it was the new chairman who tried to
+
+145
+00:06:26,358 --> 00:06:26,966
+remove him.
+
+146
+00:06:26,966 --> 00:06:28,292
+All agree on the ending:
+
+147
+00:06:28,292 --> 00:06:29,840
+the president backed Gorgas.
+
+148
+00:06:31,740 --> 00:06:33,320
+What the campaign was.
+
+149
+00:06:35,220 --> 00:06:38,061
+By Gorgas's own description, the towns are split
+
+150
+00:06:38,061 --> 00:06:40,843
+into small districts, so an inspector can reach
+
+151
+00:06:40,843 --> 00:06:42,323
+every house twice a week.
+
+152
+00:06:42,323 --> 00:06:44,513
+Crews make water barrels and cisterns
+
+153
+00:06:44,513 --> 00:06:47,591
+mosquito-proof, at public expense, and oil any water
+
+154
+00:06:47,591 --> 00:06:48,716
+they cannot remove.
+
+155
+00:06:48,716 --> 00:06:52,030
+Doctors must report every case of fever among newcomers.
+
+156
+00:06:52,030 --> 00:06:54,753
+The sick are moved to screened wards, or their
+
+157
+00:06:54,753 --> 00:06:57,535
+houses are screened, and then the house and its
+
+158
+00:06:57,535 --> 00:06:58,956
+neighbors are fumigated.
+
+159
+00:06:58,956 --> 00:07:01,856
+One account says that by November 1905 Gorgas has
+
+160
+00:07:01,856 --> 00:07:04,461
+4,000 men, and has ordered $90,000' worth of
+
+161
+00:07:04,461 --> 00:07:07,243
+window-screen wire, though his whole budget had
+
+162
+00:07:07,243 --> 00:07:08,900
+earlier been $50,000 a year.
+
+163
+00:07:10,800 --> 00:07:12,190
+Not everyone welcomes it.
+
+164
+00:07:12,190 --> 00:07:14,858
+Residents get a few days' notice, must leave for
+
+165
+00:07:14,858 --> 00:07:17,582
+hours, and return to houses that were filled with
+
+166
+00:07:17,582 --> 00:07:19,083
+pyrethrum or sulphur smoke.
+
+167
+00:07:19,083 --> 00:07:20,473
+Some floors are scorched.
+
+168
+00:07:20,473 --> 00:07:23,364
+Some residents pretend to be sick, or hide the water
+
+169
+00:07:23,364 --> 00:07:25,198
+jars the inspectors want emptied.
+
+170
+00:07:25,198 --> 00:07:27,811
+One account says Stevens moves nearly his whole
+
+171
+00:07:27,811 --> 00:07:30,646
+digging force onto municipal and sanitary work, and
+
+172
+00:07:30,646 --> 00:07:33,426
+that by the end of September the epidemic, and the
+
+173
+00:07:33,426 --> 00:07:34,760
+panic with it, are over.
+
+174
+00:07:36,660 --> 00:07:38,170
+So when did it end?
+
+175
+00:07:40,070 --> 00:07:43,893
+A 1947 address tells a story from late September 1905:
+
+176
+00:07:43,893 --> 00:07:47,575
+Gorgas walks into a room at Ancon Hospital and tells
+
+177
+00:07:47,575 --> 00:07:51,044
+the doctors that is the last case of yellow fever
+
+178
+00:07:51,044 --> 00:07:52,389
+they will ever see.
+
+179
+00:07:52,389 --> 00:07:55,362
+We could not trace it to a primary record.
+
+180
+00:07:55,362 --> 00:07:59,044
+Gorgas's own 1907 article says the disease stayed on
+
+181
+00:07:59,044 --> 00:08:02,584
+the Isthmus until December 1905, and that one more
+
+182
+00:08:02,584 --> 00:08:06,195
+case came in May 1906, in a man who was not a canal
+
+183
+00:08:06,195 --> 00:08:06,832
+employee.
+
+184
+00:08:06,832 --> 00:08:10,442
+A physician writing in 2021 gives December 7, 1906.
+
+185
+00:08:10,442 --> 00:08:13,770
+A historian says only that by 1906 it was gone.
+
+186
+00:08:15,670 --> 00:08:18,610
+A critic, Gorgas wrote, called it luck, since Panama
+
+187
+00:08:18,610 --> 00:08:21,042
+had gone years without yellow fever before.
+
+188
+00:08:21,042 --> 00:08:23,756
+He answered that, with 4 times as many people at
+
+189
+00:08:23,756 --> 00:08:26,584
+risk as the French ever had, there had now been 15
+
+190
+00:08:26,584 --> 00:08:29,468
+months without a case among his employees, and that
+
+191
+00:08:29,468 --> 00:08:32,295
+the same measures had ended the disease in Havana.
+
+192
+00:08:32,295 --> 00:08:33,935
+No one can run history twice.
+
+193
+00:08:33,935 --> 00:08:36,819
+This is evidence from timing and from Havana, not a
+
+194
+00:08:36,819 --> 00:08:37,723
+controlled test.
+
+195
+00:08:37,723 --> 00:08:40,607
+But it fits what the Reed Commission had confirmed:
+
+196
+00:08:40,607 --> 00:08:42,530
+that a mosquito carries the virus.
+
+197
+00:08:44,430 --> 00:08:45,590
+Who it protected.
+
+198
+00:08:47,490 --> 00:08:50,167
+It is also fair to ask who the campaign was for.
+
+199
+00:08:50,167 --> 00:08:53,012
+A history published through the National Library of
+
+200
+00:08:53,012 --> 00:08:55,856
+Medicine argues that yellow fever control in Panama
+
+201
+00:08:55,856 --> 00:08:58,478
+protected mainly a nonimmune outside workforce,
+
+202
+00:08:58,478 --> 00:09:01,266
+because many people who grew up in Panama's cities
+
+203
+00:09:01,266 --> 00:09:02,382
+were already immune.
+
+204
+00:09:02,382 --> 00:09:05,115
+It says Gorgas repeatedly made clear the work was
+
+205
+00:09:05,115 --> 00:09:07,736
+about protecting white Americans, keeping wages
+
+206
+00:09:07,736 --> 00:09:10,860
+reasonable, and holding political support for the canal.
+
+207
+00:09:10,860 --> 00:09:12,310
+Many Panamanians resisted.
+
+208
+00:09:12,310 --> 00:09:14,987
+Inspectors emptied the household water jars they
+
+209
+00:09:14,987 --> 00:09:17,887
+relied on in the dry season, and sulphur smoke could
+
+210
+00:09:17,887 --> 00:09:19,170
+stain their belongings.
+
+211
+00:09:21,070 --> 00:09:23,188
+The risks were not shared equally.
+
+212
+00:09:23,188 --> 00:09:26,364
+White skilled workers were paid on a gold roll, and
+
+213
+00:09:26,364 --> 00:09:29,540
+others on a silver roll at about half the wage, and
+
+214
+00:09:29,540 --> 00:09:31,222
+sick wards were segregated.
+
+215
+00:09:31,222 --> 00:09:34,149
+For the first half of 1906, one medical history
+
+216
+00:09:34,149 --> 00:09:37,076
+gives death rates of 59 per 1,000 for non-white
+
+217
+00:09:37,076 --> 00:09:40,315
+employees, against 17 per 1,000 for white employees.
+
+218
+00:09:40,315 --> 00:09:43,491
+It puts the deaths of the American period at 5,609,
+
+219
+00:09:43,491 --> 00:09:46,294
+and its review of autopsies lists respiratory
+
+220
+00:09:46,294 --> 00:09:48,910
+illness first, then malaria and accidents.
+
+221
+00:09:50,810 --> 00:09:52,030
+The longer fight.
+
+222
+00:09:53,930 --> 00:09:57,815
+Malaria is a different mosquito and a harder fight.
+
+223
+00:09:57,815 --> 00:10:01,396
+In 1906, one history says, it affected about 82
+
+224
+00:10:01,396 --> 00:10:03,301
+percent of the workforce.
+
+225
+00:10:03,301 --> 00:10:07,263
+A table in a 1947 address puts the rate at 821 cases
+
+226
+00:10:07,263 --> 00:10:10,919
+per 1,000 employees in 1906, and 76 per 1,000 in
+
+227
+00:10:10,919 --> 00:10:12,291
+nineteen thirteen.
+
+228
+00:10:12,291 --> 00:10:15,948
+The CDC's history says deaths from malaria among
+
+229
+00:10:15,948 --> 00:10:19,909
+employees fell from 11.59 per 1,000 in November 1906
+
+230
+00:10:19,909 --> 00:10:23,795
+to 1.23 in December 1909, and also says malaria was
+
+231
+00:10:23,795 --> 00:10:25,090
+never eliminated.
+
+232
+00:10:26,990 --> 00:10:29,909
+The crews drained pools, cut grass, oiled the water
+
+233
+00:10:29,909 --> 00:10:32,484
+they could not drain, and screened buildings.
+
+234
+00:10:32,484 --> 00:10:35,288
+Gorgas himself wrote that malaria stayed the main
+
+235
+00:10:35,288 --> 00:10:37,863
+cause of sickness, even when the sick rate in
+
+236
+00:10:37,863 --> 00:10:40,610
+hospitals fell below 20 per 1,000 in March 1907.
+
+237
+00:10:42,510 --> 00:10:43,790
+What came after.
+
+238
+00:10:45,690 --> 00:10:48,673
+In November 1906, Roosevelt visits Panama and, by
+
+239
+00:10:48,673 --> 00:10:50,804
+one history, praises Gorgas's work.
+
+240
+00:10:50,804 --> 00:10:53,908
+Soon afterward Gorgas is made a member of the canal
+
+241
+00:10:53,908 --> 00:10:54,578
+commission.
+
+242
+00:10:54,578 --> 00:10:57,500
+In 1907, by most accounts, George Goethals takes
+
+243
+00:10:57,500 --> 00:11:00,544
+over, and Gorgas answers to a chairman who presses
+
+244
+00:11:00,544 --> 00:11:01,274
+him on cost.
+
+245
+00:11:01,274 --> 00:11:04,196
+Goethals is reported to have told him that every
+
+246
+00:11:04,196 --> 00:11:05,718
+mosquito killed cost $10.
+
+247
+00:11:05,718 --> 00:11:07,727
+Gorgas, the story goes, answered:
+
+248
+00:11:07,727 --> 00:11:11,197
+but what if one of those $10 mosquitoes were to bite you?
+
+249
+00:11:11,197 --> 00:11:14,180
+The exchange is told as reported, not documented.
+
+250
+00:11:16,080 --> 00:11:18,009
+The canal opens in August 1914.
+
+251
+00:11:18,009 --> 00:11:20,872
+Gorgas, by then the Army's Surgeon General, is
+
+252
+00:11:20,872 --> 00:11:23,361
+promoted to major general the next year.
+
+253
+00:11:23,361 --> 00:11:25,725
+He dies in London in July 1920, at 65.
+
+254
+00:11:25,725 --> 00:11:28,401
+In his 1907 article he wrote that he saw no
+
+255
+00:11:28,401 --> 00:11:31,512
+reasonable doubt of a direct relation of cause and
+
+256
+00:11:31,512 --> 00:11:34,686
+effect between the sanitary measures and the health
+
+257
+00:11:34,686 --> 00:11:35,620
+of the Isthmus.
+
+258
+00:11:35,620 --> 00:11:38,731
+Historians since have asked a question his article
+
+259
+00:11:38,731 --> 00:11:39,229
+did not:
+
+260
+00:11:39,229 --> 00:11:41,220
+who was protected, and who paid.
+
+261
+00:11:43,120 --> 00:11:44,777
+Next time on KEPT ALIVE:
+
+262
+00:11:44,777 --> 00:11:48,228
+another true story of people holding back a deadly
+
+263
+00:11:48,228 --> 00:11:48,780
+disease.
+
+264
+00:11:50,680 --> 00:11:52,239
+This has been KEPT ALIVE:
+
+265
+00:11:52,239 --> 00:11:54,920
+more stories from American medical history.
+
+266
+00:11:56,820 --> 00:11:58,148
+For education only.
+
+267
+00:11:58,148 --> 00:12:00,035
+This is not medical advice.
+
+268
+00:12:00,035 --> 00:12:03,320
+If you have a health concern, talk to a doctor.

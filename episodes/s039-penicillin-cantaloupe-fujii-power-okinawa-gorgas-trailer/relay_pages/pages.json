@@ -1,0 +1,35 @@
+{
+ "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/": {
+  "file": "/home/claude/src39/01_www-ars-usda-gov-midwest-area-peoria-il-national-center-for.txt",
+  "via": "direct",
+  "fetched_from": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/",
+  "chars": 3536
+ },
+ "https://www.nationalww2museum.org/sites/default/files/2017-07/penicillin-fact-sheet.pdf": {
+  "error": "[Errno 2] No such file or directory: 'pdftotext'"
+ },
+ "https://news.cals.wisc.edu/2017/06/05/d-day-invasion-was-bolstered-by-uw-madison-penicillin-project": {
+  "file": "/home/claude/src39/03_news-cals-wisc-edu-2017-06-05-d-day-invasion-was-bolstered-b.txt",
+  "via": "direct",
+  "fetched_from": "https://news.cals.wisc.edu/2017/06/05/d-day-invasion-was-bolstered-by-uw-madison-penicillin-project",
+  "chars": 8088
+ },
+ "https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary": {
+  "file": "/home/claude/src39/04_scientificdiscoveries-ars-usda-gov-tellus-stories-articles-e.txt",
+  "via": "direct",
+  "fetched_from": "https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary",
+  "chars": 7872
+ },
+ "https://www.history.navy.mil/content/history/museums/nnam/education/articles/victory-year---1945/battlefield-lifeline.html": {
+  "file": "/home/claude/src39/05_www-history-navy-mil-content-history-museums-nnam-education.txt",
+  "via": "wayback",
+  "fetched_from": "https://web.archive.org/web/20251211112252/https://www.history.navy.mil/content/history/museums/nnam/education/articles/victory-year---1945/battlefield-lifeline.html",
+  "chars": 4443
+ },
+ "https://www.cmohs.org/recipients/dennis-m-fujii": {
+  "file": "/home/claude/src39/06_www-cmohs-org-recipients-dennis-m-fujii.txt",
+  "via": "wayback",
+  "fetched_from": "https://web.archive.org/web/20260204072112/https://www.cmohs.org/recipients/dennis-m-fujii",
+  "chars": 4506
+ }
+}

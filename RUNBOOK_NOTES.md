@@ -138,3 +138,9 @@
 - Relay packaging gate 4/10 again (unknown name, chip 'NOT BURMA' contradicting the banner tag, grey frames); packaging_ack sent. Thumbnails with 'NOT <place>' chip + place tag read as contradictory: put the place only in the chip next time.
 - Shorts: qa_gate 'picture 0%' on static soft film -> windows with camera/subject motion, each window inside one shot (ffmpeg select scene>0.08). make_clips.py of a Shorts batch is a plan until run: it needs the s037 helpers.
 - Independent checks: s038 12 MUST-FIX (2,393 vs 2,293 Kendeigh, 'carried 3' -> 'saved 3', '0 PILOTS' -> '12 PILOTS SHORT', 'First' quoted for Harman), 028 17 MUST-FIX (exodus >90% untraced, 'back' -> 'surging', AMA/Taft sender of Reed, last-case dates conflict).
+
+## 2026-12-22 notes
+- Card bg over DARK footage + lighten blend (BG_BRIGHT -0.30) trips the frozen-picture gate on long stat cards: use a bright part of the composite as the card bg base (028: k28_dig 556.0).
+- 1927-era LOC film has intertitle flashes; patch only the affected seg files with freezeframes (split + -filter_complex) instead of re-encoding the composite (shared CPU, times out).
+- finalize.py on a 12-min long takes ~25 min: run with setsid nohup, never in a foreground call.
+- Shorts QA text-blocks WARN (card + caption) is standard; picture/voice/variety PASS.

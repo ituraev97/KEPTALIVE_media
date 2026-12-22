@@ -1,0 +1,90 @@
+{
+ "s1/vo": {
+  "lines": [
+   "Nineteen forty-one. By one scientist's account, the English penicillin mold yields about four units per milliliter. By Christmas, in Peoria, Illinois, American researchers have it near forty.",
+   "Then a moldy cantaloupe from a Peoria market turns out to hold the best strain yet: about a hundred, in its native state.",
+   "By his account, selected, two hundred fifty. An X-ray mutant, five hundred. An ultraviolet mutant at the University of Wisconsin, nine hundred.",
+   "The Wisconsin strains were not patented; they went free to industry. USDA says the price per dose fell from twenty dollars in July nineteen forty-three to fifty-five cents three years later."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "February, nineteen seventy-one, Laos. A Dust Off helicopter crashes at a besieged fire base. Its crew chief, Specialist Dennis Fujii, is wounded.",
+   "A rescue ship lands and his crewmates board. Pinned down by mortar fire, he waves it off and stays, the only American on the base.",
+   "On a radio, call sign Papa Whiskey, he spends seventeen hours directing flareships, gunships and jets, bringing fire within twenty meters of the perimeter.",
+   "By the Army history's count, a hundred hours after he was wounded, he is admitted to a hospital. It says he helped save one hundred twenty-two Rangers. He later received the Medal of Honor."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ },
+ "s3/vo": {
+  "lines": [
+   "The Navy history lists movie actor Tyrone Power among the pilots who flew air evacuation missions in the Okinawa campaign, nineteen forty-five.",
+   "Seven days after the landings, the first evacuation squadron plane touches down at Yontan: forty-five minutes on the ground, thirty-two litters loaded for Guam.",
+   "Guam is over twelve hundred miles away. At the June peak the squadron has thirty-three planes and fifty-four pilots, and one day completes twelve flights.",
+   "By the Navy's count, in the whole campaign, Navy, Marine and Army Air Forces aircraft evacuate sixteen thousand, five hundred ninety-nine casualties, nearly sixty percent on that squadron's planes."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ },
+ "s4/vo": {
+  "lines": [
+   "Panama, June, nineteen oh-five. Yellow fever is surging on the Isthmus, with sixty-two cases in a single month, by one physician's count.",
+   "By several accounts, the men who run the project try to remove the doctor fighting it, a colonel who insists the disease comes down to one small mosquito.",
+   "Accounts differ on who started it. All agree on the ending: President Roosevelt backed him. His name is William Gorgas.",
+   "Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ }
+}
