@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-22)
+# FIX FIRST — automatic health check of this channel (2026-12-23)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -273,18 +273,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 2,323,965 | 20 min | True Survival Stories (13,500 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
-- 1,169,091 | 13 min | Wild Survival 4K (1,390 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
-- 714,242 | 16 min | Pulso Animal (1,330 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
-- 691,954 | 10 min | Untold Habitat (1,250 subs, 9 mo) | Outnumbered but Not Defeated – The Ram's Incredible Survival Story | I3qdSTrZPsE
-- 591,324 | 21 min | Atlas One (12,100 subs, 5 mo) | He Survived 8 Years on an Island With No Fresh Water: True Survival Story | AWFpXWedmhQ
-- 553,221 | 25 min | Castaway Stories (2,170 subs, 2 mo) | His Whole Crew Was Killed in 1803. He Survived Because He Could Forge Iron | xCR11pxwzDU
-- 331,552 | 12 min | Wild Pulse Films (1,480 subs, 2 mo) | A Wolf Grabbed a Baby Bison — But Its Mother Fought Back | Ify-7wMvYKw
-- 323,845 | 26 min | MV18 GLOBAL (45,200 subs, 14 mo) | Inside London’s Out of Control E-Bike Epidemic: Tottenham 🇬🇧 | jNkkERc2JH4
-- 316,261 | 20 min | ZSurvive (7,480 subs, 2 mo) | I Built a Secret Bunker Under a Supermarket to Survive a Zombie Apocalypse (1 Year) | Bzm2XpYwsGM
-- 308,764 | 24 min | TERRA UNTOLD (409 subs, 1 mo) | WILD HIMALAYA | Why the Deadliest Cliffs Are the Safest Place for an Ibex | Wildlife Documentary | z3BpforLLI8
-- 300,571 | 24 min | Hiking Mysteries 187 (1,250 subs, 1 mo) | She Vanished Hiking Alone — Until a Ping 75 Miles Away Revealed the Truth | c29VzwUMCXA
-- 286,005 | 12 min | Moments in Nature (2,170 subs, 1 mo) | The Monkey That Crossed a River Full of Crocodiles | Proboscis Monkey Survival Story | HcuAZIhltNk
-- 285,161 | 29 min | Natural Wildlife (12,500 subs, 7 mo) | Survival SECRETS of the Amazon’s Most EXTRAORDINARY Creatures | Amazon Wildlife Documentary | gcY3Lx9bB7I
-- 264,659 | 30 min | Unseen Frontiers TV (4,000 subs, 16 mo) | TANZANIA:  How People Survive in One of the World's Wildest Savannas | 4K Travel Documentary | edaZzmagjos
-- 250,399 | 20 min | Atlas One (12,100 subs, 5 mo) | He Survived 12 Years on an Island Where Ships Kept Crashing | RPhP-PxLUr8
+- 3,844,634 | 59 min | Everflame (701 subs, 4 mo) | He Survived The Shipwreck On A Hidden Island… But What Happened Next Was Worse | Ki-cgQGeAvI
+- 2,344,560 | 20 min | True Survival Stories (13,700 subs, 2 mo) | They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her | TM4LteCLS_I
+- 1,169,284 | 13 min | Wild Survival 4K (1,390 subs, 2 mo) | Giant Anteater: How This Unusual Animal Survives in the Wild | uVl4mwgQVdM
+- 748,827 | 10 min | Untold Habitat (1,360 subs, 9 mo) | Outnumbered but Not Defeated – The Ram's Incredible Survival Story | I3qdSTrZPsE
+- 718,931 | 16 min | Pulso Animal (1,340 subs, 2 mo) | An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary | sdGlmob42bE
+- 600,783 | 21 min | Atlas One (12,200 subs, 5 mo) | He Survived 8 Years on an Island With No Fresh Water: True Survival Story | AWFpXWedmhQ
+- 573,586 | 25 min | Castaway Stories (2,240 subs, 2 mo) | His Whole Crew Was Killed in 1803. He Survived Because He Could Forge Iron | xCR11pxwzDU
+- 332,425 | 12 min | Wild Pulse Films (1,530 subs, 2 mo) | A Wolf Grabbed a Baby Bison — But Its Mother Fought Back | Ify-7wMvYKw
+- 328,973 | 26 min | MV18 GLOBAL (45,600 subs, 14 mo) | Inside London’s Out of Control E-Bike Epidemic: Tottenham 🇬🇧 | jNkkERc2JH4
+- 319,284 | 20 min | ZSurvive (7,550 subs, 2 mo) | I Built a Secret Bunker Under a Supermarket to Survive a Zombie Apocalypse (1 Year) | Bzm2XpYwsGM
+- 302,048 | 24 min | Hiking Mysteries 187 (1,260 subs, 1 mo) | She Vanished Hiking Alone — Until a Ping 75 Miles Away Revealed the Truth | c29VzwUMCXA
+- 299,359 | 12 min | Moments in Nature (2,270 subs, 1 mo) | The Monkey That Crossed a River Full of Crocodiles | Proboscis Monkey Survival Story | HcuAZIhltNk
+- 290,151 | 29 min | Natural Wildlife (12,600 subs, 7 mo) | Survival SECRETS of the Amazon’s Most EXTRAORDINARY Creatures | Amazon Wildlife Documentary | gcY3Lx9bB7I
+- 253,358 | 20 min | Atlas One (12,200 subs, 5 mo) | He Survived 12 Years on an Island Where Ships Kept Crashing | RPhP-PxLUr8
+- 231,396 | 23 min | True Survival Stories (13,700 subs, 2 mo) | The Most HEARTBREAKING Plane Crash Survival Story Ever Told (4 Kids Alone 40 Days in the Amazon) | 5YKSxfD39Vo
