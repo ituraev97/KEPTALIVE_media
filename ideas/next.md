@@ -1,44 +1,45 @@
-# Ideas for today — 2026-12-23
+# Ideas for today — 2026-12-24
 
-Written automatically by the analytics dashboard. Verdict: Shorts про эпидемии и медицинские «первые» растут (dYt_gqY2hJs «Penicillin, 1941» 374 просм., score 4.25, hot 4.26; v88bhQ5xVXI «5 Syringes, 280 Deaths» 413, 4.69; Dust Off rpRJw2e_aTk 1 365), а лонги — 0–12 просм. (медиана 2.0).
+Written automatically by the analytics dashboard. Verdict: Shorts с годом и точным числом дают ~1 000 просм. (медиана 69.5; dYt_gqY2hJs 1 009, score 14.5), а лонги по 12 мин — 0–4 просм. при медиане 1.
 
-## 20261221-keptalive-1 · P1 · short
-**Kikwit, 1995: When Ebola Reached a Congo City — and How It Was Stopped**
+## 20261224-keptalive-1 · P1 · short
+**Before the 1963 Vaccine, Measles Infected 3–4 Million Americans a Year #shorts**
 
-Why: Новости ≤72 ч: Contagion Live (13.8 ч) — вспышка Эболы в ДР Конго >13 400 случаев; PBS — вспышка приближается к городу в 17 млн; наш v88bhQ5xVXI (Ebola 1976) 413 просм. (4.69).
-Evidence: https://youtu.be/v88bhQ5xVXI, https://youtu.be/5PAVRGTYvmw, https://youtu.be/3ZGd6oXbe00
+Why: Новости ≤16 ч: CDC plan «worst measles outbreak in 35 years» (WBUR), Pennsylvania >2 000 cases (Inquirer.com 6.6 ч), Basel quarantine (Reuters 15.4 ч).
+Evidence: https://youtu.be/dYt_gqY2hJs, https://youtu.be/bU_g7kGr0z0
 
-## 20261221-keptalive-2 · P1 · short
+## 20261224-keptalive-2 · P1 · short
+**42 Days Without a New Case: How an Ebola Outbreak Is Declared Over #shorts**
+
+Why: Новость 14.9 ч: BBC «Kenya declares itself free of Ebola after 42 days with no new cases» (10.2 ч Outbreak News Today).
+Evidence: https://youtu.be/3ZGd6oXbe00, https://youtu.be/dYt_gqY2hJs
+
+## 20261221-keptalive-2 · P2 · short
 **Penicillin, 1943: The Best Mold Came From a Cantaloupe in a Peoria Market**
 
-Why: Наш dYt_gqY2hJs «Penicillin, 1941: Oxford Recycled It From Urine» — 374 просм., score 4.25, hot 4.26 (89 просм./час); продолжение той же военно-медицинской темы.
+Why: Penicillin-Short dYt_gqY2hJs набрал 1 009 (14.52) — у темы подтверждённый спрос; новый угол: дыня на рынке в Пеории.
 Evidence: https://youtu.be/dYt_gqY2hJs
 
-## 20261221-keptalive-3 · P2 · long
+## 20261224-keptalive-4 · P3 · short
+**Walter Reed Paid Volunteers $100 in Gold to Catch Yellow Fever, 1900 #shorts**
+
+Why: ADVaTrIZU6c «15 Mosquitoes, 1 Volunteer» 1 006 (14.47) — тот же сюжет, другой угол.
+Evidence: https://youtu.be/ADVaTrIZU6c, https://youtu.be/UWHGSsPQpvk
+
+## 20261221-keptalive-3 · P3 · long
 **Enough Penicillin for D-Day: The Mold, the Cantaloupe, and the Race to Scale It**
 
-Why: Единственная лонг-идея: тема «война + жизни на кону» с хитом dYt_gqY2hJs (4.25×); прошлый Ebola-лонг (20261220-keptalive-5) дублировал бы 5PAVRGTYvmw.
-Evidence: https://youtu.be/dYt_gqY2hJs, https://youtu.be/5PAVRGTYvmw
-
-## 20261220-keptalive-2 · P2 · short
-**Nipah, 1998: Malaysia Culled a Million Pigs to Stop a Virus Nobody Could Name #shorts**
-
-Why: Эпидемия + цифра в заголовке (как v88bhQ5xVXI 413 просм.); идея сохранена со вчера, новости об Эболе повышают интерес к теме вспышек.
-Evidence: https://youtu.be/v88bhQ5xVXI
-
-## 20261219-keptalive-3 · P3 · short
-**A Colonel Gave Up His Rank to Fly Dust Off. Mike Novosel Rescued Hundreds Under Fire #shorts**
-
-Why: Dust Off — самый стабильный сюжет канала: rpRJw2e_aTk 1 365 просм.; идея сохранена; лонг p33JFfWMAYM по теме 3 просм., Short-версия нужна.
-Evidence: https://youtu.be/rpRJw2e_aTk, https://youtu.be/p33JFfWMAYM
+Why: Единственный лонг в пачке; penicillin-тема подтверждена Short dYt_gqY2hJs 1 009; последние лонги 0–4 просм. — делать только с Short-трейлером заранее.
+Evidence: https://youtu.be/dYt_gqY2hJs
 
 ## What works on this channel now
-- Эпидемии/первые: dYt_gqY2hJs Penicillin 374 (hot 4.26, 89 просм./час сейчас), v88bhQ5xVXI Ebola 413 (4.69), 5PAVRGTYvmw Yambuku-лонг 12 просм. (6.0).
-- Цифры из армейских архивов: s0YQQsHRLh4 «29% of Whole Blood Outdated» 1 145 (13.0×), bU_g7kGr0z0 Vietnam Blood 1 020 (11.6×), rpRJw2e_aTk «When I Have Your Wounded» 1 365.
+- История с необычным фактом и годом: dYt_gqY2hJs «Penicillin, 1941: Oxford Recycled It From Urine» 1 009 (14.52), ADVaTrIZU6c «15 Mosquitoes, 1 Volunteer: Cuba, December 1900» 1 006 (14.47), bU_g7kGr0z0 38 000 единиц крови 1 020 (14.68).
+- Dust Off: rpRJw2e_aTk 1 365 (19.64), D4uT97jXGjM 1 015 (удержание 113%, пересмотры).
+- Паттерн: «год + число + странная деталь» за 30–36 с.
 
 ## What does not work
-- Лонги: bxVkHR0INHY 0, -sbNl18RrvA 0, w0zi8ssaG2M 1, TxmCZ98dtXY 3 — все последние три ниже/у медианы 2; wmWLJqIpYmM «Napoleon's Surgeon vs. DARPA Robots» 1 (абстрактное сравнение, правило DEMAND FIRST).
-- Дубли тем: Short uVm7VKng4Nk (201 105 pints) 1 просм., 0_tbIncW6jw 32; вчерашний лонг по Ebola 1976 повторял бы 5PAVRGTYvmw (уже опубликован).
+- Лонги: S2qJmsJHSas, 6oSaiBEjYYY, bxVkHR0INHY, -sbNl18RrvA — по 0 просм. (≈12 мин вместо формата 40–50 мин из registry).
+- Shorts про Dust Off без нового угла: zx-3AuK1zK0 3, a4qf_kxk6aQ 7, uVm7VKng4Nk 1.
 
 ## Fix
-Заменить вчерашний Ebola-лонг (дублирует 5PAVRGTYvmw, опубликован 01.12) на лонг про пенициллин; прекратить лонги-сравнения вроде «Napoleon's Surgeon vs. DARPA Robots».
+Не заказывать лонги повторно под новыми run id (дубли — предел загрузок YouTube); сначала разобраться, почему лонги получают 0 просм.
