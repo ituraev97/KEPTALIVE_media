@@ -1,0 +1,189 @@
+URL: https://www.darpa.mil/research/challenges/darpa-triage-challenge
+FETCHED_FROM: https://www.darpa.mil/research/challenges/darpa-triage-challenge
+VIA: direct
+TITLE: Triage Challenge | DARPALock
+
+Skip to main content
+
+ Official websites use .mil
+
+A
+ .mil website belongs to an official U.S.
+ Department of War organization.
+
+ Secure .mil websites use HTTPS
+
+A
+ lock (
+
+ ) or https:// means you’ve safely connected to the .mil website. Share sensitive information only on official, secure websites.
+
+ ▶
+
+ ▶
+
+Challenge
+
+Saving lives through innovation.
+
+Triage Challenge
+
+Finals
+
+Meet the Teams
+
+Resources
+
+Multimedia
+
+Breadcrumb
+
+ Home
+
+ Research
+
+ Challenges
+
+ DARPA Triage Challenge
+
+DARPA Triage Challenge
+
+Challenge
+
+Can Robots Help Medics Save Lives after Mass Casualties?
+
+What is Triage?
+
+Winners
+
+Better, Faster Triage
+
+Minutes Matter
+
+What is a Challenge?
+
+2026 Finals
+
+In the final challenge event, teams will face the most complex environments yet.
+
+Learn more
+
+What is Triage?
+
+When disasters such as earthquakes, major accidents, or attacks occur, there are often far more victims than medical responders. 
+
+Triage is the process of quickly assessing patients to determine who needs medical care first. Typically, this involves a handful of medics making rapid decisions in chaotic, dangerous conditions. 
+
+Every casualty's life hinges on the speed and accuracy of these decisions.
+
+The DARPA Triage Challenge aims to drive breakthrough innovations that will help medical responders save lives. | 2:18 | More information on DVIDS
+Source: DARPA | Spencer Bruttig
+
+Winners | Finals
+
+Congratulations to the winners of the DARPA Triage Challenge.
+These teams' innovative technologies will save lives on and off the battlefield.
+
+Systems
+
+Autonomous platforms
+
+AwardTeamPrize
+
+Grand prizeRoboScout$1,500,000
+
+Runner-upDART$500,000
+
+Technical capabilities
+
+AwardTeamPrize
+
+First placeUAS-DTU$300,000*
+
+Runner-upGuardian Angel$150,000*
+
+GateTeamPrize
+
+Find and locateDART$12,500
+
+Rapid triageDART$12,500
+
+Trauma assessmentDART$12,500
+
+Accurate vitalsRoboScout$12,500
+
+Data
+
+Prediction of life-saving interventions and resource allocation
+
+AwardTeamPrize
+
+Grand prizeDisruptors$1,000,000
+
+Runner-upOCA-SENTINEL$300,000
+
+Autonomous platforms: Most lives saved on human-machine teaming lane
+
+Technical capabilities: Overall performance on component testing gates
+
+Prediction of life-saving interventions and resource allocation: Overall performance on first look, continuous triage and resource allocation
+
+*Self-funded
+
+News
+
+Finals Workshop March 2026
+
+Finals preliminary systems competition rules now available
+
+DART and MSAI triumph in Challenge Event 2
+
+Body
+
+Better, Faster Triage
+
+The DARPA Triage Challenge (DTC) seeks to transform how medical responders triage in mass casualty incidents (MCIs) by developing autonomous systems – such as drones and robots – that can assess injuries quickly, accurately, and at scale.
+
+Through a series of scenarios, competitors must demonstrate that their systems can locate casualties, identify signs of injury, and transmit critical data to medical response teams. These breakthroughs aim to help military and civilian responders prioritize care and save lives when medical resources are stretched.
+
+With new technology, autonomous systems can quickly locate and accurately assess victims in a mass casualty incident.
+Source: DARPA | Jahyra Catala, Alissa Eckert MSMI
+
+Because Every Minute Matters
+
+Current triage methods can’t always predict who needs life-saving care first. The DARPA Triage Challenge is driving new solutions to close this critical gap and ensure that limited medical resources reach the right patients at the right time.
+
+Competing teams have developed algorithms, unmanned aerial vehicles (UAVs), and/or unmanned ground vehicles (UGVs) designed to collaborate with the human medics who provide hands-on evaluation and care in the field.
+
+What is a DARPA Challenge?
+
+A DARPA challenge is a prize-funded competition sponsored by the agency to accelerate the development of groundbreaking technologies by having teams compete to solve complex technical problems. DARPA challenges are designed to bridge the gap between fundamental research and practical applications for military and national security needs.
+
+“
+
+By deploying remote technologies, we can better ensure that we get the right patients to the right level of care in the right time. 
+
+– Col. Stacy Shackelford, Trauma Medical Director, Joint Trauma System (JTS)
+
+Testing Scenarios
+
+Smoke, partial and full obstructions
+Source: DARPA | Paul Flacks
+
+Multi-story and indoor spacesSource: DARPA
+
+Extreme lighting conditionsSource: DARPA
+
+Tree line navigationSource: DARPA
+
+Triage Challenge
+
+Finals
+
+Meet the Teams
+
+Resources
+
+Multimedia
+
+Contact

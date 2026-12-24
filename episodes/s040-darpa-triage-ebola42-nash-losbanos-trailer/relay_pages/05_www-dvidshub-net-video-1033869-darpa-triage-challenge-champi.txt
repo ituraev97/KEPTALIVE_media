@@ -1,0 +1,390 @@
+URL: https://www.dvidshub.net/video/1033869/darpa-triage-challenge-championship-b-roll
+FETCHED_FROM: https://www.dvidshub.net/video/1033869/darpa-triage-challenge-championship-b-roll
+VIA: direct
+TITLE: DVIDS - Video - DARPA Triage Challenge Championship B-roll
+
+Home
+
+SECRETARY OF WAR PETE HEGSETH
+
+Combatant Commands
+
+ Features
+
+ Content
+
+Images
+
+Video
+
+News
+
+Audio
+
+Graphics
+
+Publications
+
+Podcasts
+
+Webcasts
+
+Documents
+
+ Stories
+
+Storytellers
+
+Media Awards
+
+ Hometown News
+
+Releases
+
+Hometown Heroes
+
+Holiday Greetings Map
+
+ Units
+
+Agencies
+
+ Newswire
+
+ Press Inquiry
+
+Create Request
+
+Media Press Kit
+
+REGISTER
+
+LOGIN
+
+DVIDS DIRECT
+
+ADMIN
+
+OPTIONS
+
+MY ALBUMS
+
+LOGOUT
+
+Home
+
+SECRETARY OF WAR PETE HEGSETH
+
+Combatant Commands
+
+Features
+
+Content
+
+Images
+
+Video
+
+News
+
+Audio
+
+Graphics
+
+Publications
+
+Podcasts
+
+Webcasts
+
+Documents
+
+Stories
+
+Storytellers
+
+Media Awards
+
+Hometown News
+
+Releases
+
+Hometown Heroes
+
+Holiday Greetings Map
+
+Units
+
+Agencies
+
+Newswire
+
+Press Inquiry
+
+Create Request
+
+Media Press Kit
+
+About DVIDS
+
+Contact Us
+
+Privacy & Security
+
+FAQs
+
+Copyright Information
+
+Accessibility Information
+
+Customer Service
+
+DARPA Triage Challenge Championship B-roll
+
+ video size: 
+
+ 800x450
+ 730x576
+ 1024x576
+ 1280x720
+ 1920x1080
+ custom size
+
+ x 
+
+ Advanced Embed Example 
+
+Add the following CSS to the header block of your HTML document.
+
+Then add the mark-up below to the body block of the same document.
+
+.videoWrapper { 
+ position: relative; 
+ padding-bottom: 56.25%; 
+ padding-top: 25px; 
+ height: 0; 
+} 
+.videoWrapper iframe { 
+ position: absolute; 
+ top: 0; 
+ left: 0; 
+ width: 100%; 
+ height: 100%; 
+} 
+
+ <div class="videoWrapper"><iframe src="https://www.dvidshub.net/video/embed/1033869" width="800" height="450" frameborder="0" allowtransparency allowfullscreen></iframe></div> 
+
+ show more 
+
+TEXAS, UNITED STATES
+
+11.13.2026
+
+Courtesy Video
+
+DARPA 
+
+ ✔ 
+ ✗ 
+ Subscribe 
+
+9
+
+ During DARPA Triage Challenge Events 1 and 2, teams fielded robots and drones in scenarios that mirrored the chaos of real-world disasters and battlefields.
+
+In Challenge Event 3, Systems teams will face new scenarios across two lanes:
+
+Lane 1 consists of four “gates” that systematically test critical triage functions: Locating casualties, conducting swift initial assessments, detailed trauma evaluation, and capturing vital signs. Each gate is scored separately.
+
+Lane 2 is a human-machine teaming exercise in which autonomous systems and medics collaborate to demonstrate the full potential of rapid, life-saving triage. Teams earn composite scores that measure how well the machines work with the medics.
+
+The goal of the human machine teaming lane is to determine how autonomous sensing platforms can help medics perform more accurate and timely triage in complex environments. Technical challenges include indoor, obscured casualties and compromised visibility by low lighting, smoke and fire.
+
+Teams passing Gates 1-4 at full autonomy qualify to compete on the HMT lanes leading to the championship. 
+
+VIDEO INFO
+
+ Date Taken: 
+ 11.13.2026 
+
+ Date Posted: 
+ 12.18.2026 16:00 
+
+ Category: 
+ B-Roll 
+
+ Video ID: 
+ 1033869 
+
+ VIRIN: 
+ 261113-D-D0231-7663 
+
+ Filename: 
+ DOD_112228786 
+
+ Length: 
+ 00:10:17 
+
+ Location: 
+ TEXAS, US 
+
+Video Analytics
+
+ Downloads: 
+ 7 
+
+ High-Res. Downloads: 
+ 7 
+
+ PUBLIC DOMAIN   
+
+This work, DARPA Triage Challenge Championship B-roll, must comply with the restrictions shown on https://www.dvidshub.net/about/copyright.
+
+MORE LIKE THIS
+
+CONTROLLED VOCABULARY KEYWORDS
+
+No keywords found.
+
+ Add Keyword
+
+TAGS
+
+DARPA
+
+OPTIONS
+
+ Register/Login to Download 
+
+ Validate Your Account to Download 
+
+ Download Video 
+
+ Connect My Placements 
+
+ Add to My Albums 
+
+ Connect to Placements 
+
+  Add 
+ to Playlist
+
+ Distribute Video 
+
+ Edit Video 
+
+Media Attribution
+
+ Longform 
+
+ The appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement. Courtesy Video, DARPA, via DVIDS (https://www.dvidshub.site/video/1033869/darpa-triage-challenge-championship-b-roll). 
+
+ Shortform 
+
+ Courtesy Video, DARPA, via DVIDS (https://www.dvidshub.site/video/1033869/darpa-triage-challenge-championship-b-roll). 
+
+ Close 
+
+DVIDS Control Center
+
+404-282-1450
+
+Web Support
+
+dvidsservicedesk@dvidshub.net
+
+Customer Service
+
+1-888-743-4662
+
+dma.enterprise-customer-services@mail.mil
+
+Features
+
+Newswire
+
+About DVIDS
+
+Contact Us
+
+Privacy & Security
+
+FAQs
+
+Copyright Information
+
+Accessibility Information
+
+Customer Service
+
+Press Inquiry
+
+Create Request
+
+Media Press Kit
+
+Units
+
+Agencies
+
+Hometown News
+
+Releases
+
+Hometown Heroes
+
+Holiday Greetings Map
+
+Stories
+
+Storytellers
+
+Media Awards
+
+Content
+
+Images
+
+Video
+
+News
+
+Audio
+
+Graphics
+
+Publications
+
+Podcasts
+
+Webcasts
+
+Documents
+
+Links
+
+Links Disclaimer
+
+No FEAR Act
+
+Open Government
+
+FOIA
+
+USA Gov
+
+Inspector General
+
+Web Policy
+
+EEO
+
+Sexual Assault Prevention
+
+DVI Records Schedule
+
+DVI Executive Summary
+
+Section 3103
+
+ Version: 2aa323a3a686c1d15b01c0ebd63c81d487bc1002_2026-12-23T15:11:39

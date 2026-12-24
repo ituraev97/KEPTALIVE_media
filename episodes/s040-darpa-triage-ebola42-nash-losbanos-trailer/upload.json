@@ -1,0 +1,5 @@
+{"s1":{"run":"keptalive-s040-s1","videoId":"IbXeF1fMlLU","publishAt":"2027-01-01T15:00:00Z"},
+ "s2":{"run":"keptalive-s040-s2","videoId":"-7DJCi8ADWQ","publishAt":"2027-01-01T23:00:00Z"},
+ "s3":{"run":"keptalive-s040-s3","videoId":"79QoAVu3oY4","publishAt":"2027-01-02T15:00:00Z","related":"EP 23 keptalive-023-long"},
+ "s4":{"status":"BUILT, NOT UPLOADED: trailer for EP 29; upload after 029 exists, publishAt 2027-01-02T23:00:00Z"},
+ "qa":"qa_gate WARN text-blocks only; variety PASS (ledger copy); voice 117-127 Hz (run ka040x --voice keptalive); durations 32.9/35.5/35.4/32.0 s; motion_check JUMPs expected on montages"}

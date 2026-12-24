@@ -1,0 +1,87 @@
+{
+ "s1/vo": {
+  "lines": [
+   "November thirteenth, twenty twenty-six, Disaster City, Texas. DARPA's Triage Challenge Finals end after scenarios like a simulated tornado hitting an open-air market, with smoke, darkness and obstacle lanes.",
+   "The Systems teams field robots and drones. Their job: find the simulated casualties, assess them, evaluate trauma, and capture vital signs. DARPA describes four gates, each scored separately.",
+   "The team RoboScout wins the systems competition: one point five million dollars. The goal is faster, more accurate triage when medical resources are limited."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ },
+ "s2/vo": {
+  "lines": [
+   "Forty-two days. After Kenya's last Ebola patient left hospital on November eleventh, the health ministry began counting. Day one was November twelfth.",
+   "Why forty-two? Ebola's incubation period runs from two to twenty-one days. The World Health Organization's benchmark is twice the longest: forty-two days with no new confirmed or probable case.",
+   "Kenya counted nine confirmed infections, two deaths, and one hundred thirty-five contacts, each watched for twenty-one days.",
+   "Day forty-two fell on December twenty-third. Kenya declared the outbreak over, with enhanced surveillance for ninety more days."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ },
+ "s3/vo": {
+  "lines": [
+   "February twenty-third, nineteen forty-five. Los Ba\u00f1os, a prison camp deep behind Japanese lines in the Philippines. American paratroopers drop on the camp around seven in the morning.",
+   "Navy nurse Margaret Nash runs to a paratrooper and asks one question: do you have any food? Her chief nurse tells two nurses, protect the babies with all your life.",
+   "On a beach two miles away, Japanese gunners open fire. Nash lies down on the sand over the baby in her care, a girl just three days old.",
+   "The National WWII Museum counts seventy-seven American military nurses taken prisoner in the Philippines. All seventy-seven survived."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "normal",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ },
+ "s4/vo": {
+  "lines": [
+   "Okinawa, nineteen forty-five. A cliff four hundred feet high. Artillery, mortar and machine-gun fire drives the soldiers back.",
+   "One man stays. A medic who will not carry a weapon. By the Army's account, he spends several hours lowering the wounded down the cliff, one at a time.",
+   "His name is Desmond Doss. Many accounts say he saved seventy-five men. The Virginia state biography says he later estimated fifty, his commander wanted a hundred, and they settled on seventy-five.",
+   "We cannot check the count. Full story on the channel."
+  ],
+  "names": [
+   "raw_01.wav",
+   "raw_02.wav",
+   "raw_03.wav",
+   "raw_04.wav"
+  ],
+  "tones": [
+   "normal",
+   "tense",
+   "normal",
+   "calm"
+  ],
+  "tempo": 1.08,
+  "speed": 1.0
+ }
+}

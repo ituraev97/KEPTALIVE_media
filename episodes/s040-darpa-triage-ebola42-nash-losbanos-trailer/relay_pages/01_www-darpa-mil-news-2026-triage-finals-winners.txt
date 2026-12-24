@@ -1,0 +1,115 @@
+URL: https://www.darpa.mil/news/2026/triage-finals-winners
+FETCHED_FROM: https://www.darpa.mil/news/2026/triage-finals-winners
+VIA: direct
+TITLE: DARPA Triage Challenge completes Finals event | DARPALock
+
+Skip to main content
+
+ Official websites use .mil
+
+A
+ .mil website belongs to an official U.S.
+ Department of War organization.
+
+ Secure .mil websites use HTTPS
+
+A
+ lock (
+
+ ) or https:// means you’ve safely connected to the .mil website. Share sensitive information only on official, secure websites.
+
+Breadcrumb
+
+ Home
+
+ News
+
+ DARPA Triage Challenge Completes Finals Event
+
+DARPA Triage Challenge completes Finals event
+
+RoboScout, Disruptors win systems, data competitions
+
+ RoboScout wins the DARPA Triage Challenge Systems Competition Finals. | Download
+
+ Source: DARPA | Paul Flacks
+
+Nov. 16, 2026
+
+The DARPA Triage Challenge concluded the Finals event on Nov. 13, 2026, at Disaster City in College Station, Texas. RoboScout won the Systems competition and $1.5 million, while Disruptors won the Data competition and $1 million.
+
+Competitors employed autonomous systems and human-machine teams to navigate simulated catastrophic events, including a tornado hitting an open air market, smoke, heavy darkness, and complex obstacle lanes.
+
+"We've decisively proven that human-machine teams outperform every approach to the problem in some of the most rigorous, large scale, complex environments that you've ever seen," said DARPA Director Stephen Winchell. "But that's not enough, right?"
+
+"Some of the teams perform really well on the identification of victims. Some of the teams perform really well on the triage and lifesaving or the evacuation pieces. So there's a lot that we can learn from each other in this community, and I just want to say thank you for coming out here."
+
+"Thank you for delivering. Thank you for surprising us. And keep pushing hard, because this is the most important thing that you're going to be working on."
+
+“
+
+Thank you for delivering. Thank you for surprising us. And keep pushing hard, because this is the most important thing that you're going to be working on.
+
+– Stephen Winchell, DARPA director
+
+Office
+
+ Biological Technologies Office
+
+Systems
+
+Autonomous platforms
+
+AwardTeamPrize
+
+Grand prizeRoboScout$1,500,000
+
+Runner-upDART$500,000
+
+Technical capabilities
+
+AwardTeamPrize
+
+First placeUAS-DTU$300,000*
+
+Runner-upGuardian Angel$150,000*
+
+GateTeamPrize
+
+Find and locateDART$12,500
+
+Rapid triageDART$12,500
+
+Trauma assessmentDART$12,500
+
+Accurate vitalsRoboScout$12,500
+
+Data
+
+Prediction of life-saving interventions and resource allocation
+
+AwardTeamPrize
+
+Grand prizeDisruptors$1,000,000
+
+Runner-upOCA-SENTINEL$300,000
+
+Autonomous platforms: Most lives saved on human-machine teaming lane
+
+Technical capabilities: Overall performance on component testing gates
+
+Prediction of life-saving interventions and resource allocation: Overall performance on first look, continuous triage and resource allocation
+
+*Self-funded
+
+Medical triage delivery systems
+
+If you’d like to get involved, DARPA has an open SBIR topic, TRIAGE-X, which seeks to develop and demonstrate capability with autonomous medical triage systems to recognize chemical toxidromes and physically deliver the corresponding antidote or life-saving intervention.
+
+This topic  is open until Nov. 25, 2026.
+
+Learn more
+
+For full details on the DARPA Triage Challenge, including video content and imagery, visit the media gallery.
+
+Contact

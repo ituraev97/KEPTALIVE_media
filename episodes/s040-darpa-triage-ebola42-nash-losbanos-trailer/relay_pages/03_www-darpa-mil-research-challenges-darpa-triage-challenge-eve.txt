@@ -1,0 +1,314 @@
+URL: https://www.darpa.mil/research/challenges/darpa-triage-challenge/events
+FETCHED_FROM: https://www.darpa.mil/research/challenges/darpa-triage-challenge/events
+VIA: direct
+TITLE: Challenge Events | Triage Challenge | DARPALock
+
+Skip to main content
+
+ Official websites use .mil
+
+A
+ .mil website belongs to an official U.S.
+ Department of War organization.
+
+ Secure .mil websites use HTTPS
+
+A
+ lock (
+
+ ) or https:// means you’ve safely connected to the .mil website. Share sensitive information only on official, secure websites.
+
+Breadcrumb
+
+ Home
+
+ Research
+
+ Challenges
+
+ DARPA Triage Challenge
+
+ Challenge Events
+
+Challenge Events
+
+Triage Challenge
+
+Finals
+
+Meet the Teams
+
+Resources
+
+Multimedia
+
+Challenge
+
+Advancing Battlefield Medicine
+
+Finals
+
+Event 2
+
+Event 1
+
+Three Years, Three Events
+
+The DARPA Triage Challenge is a three-year effort that began in 2022, with separate events for teams in three categories: Systems, Data, and Virtual. 
+
+Each event featured multiple competitions that focused on a specific application of advanced technology to improve medical triage. Competition scenarios increased in complexity each year.
+
+Competition Objectives
+
+Systems – Detect and identify physiological signatures of injury derived from data captured by stand-off sensors onboard autonomous systems. 
+
+Data – Using real-world datasets from trauma centers, predict the need for life-saving interventions.
+
+Virtual – Working within a simulated environment and patient avatars, use data from real-world trauma centers to evaluate casualties. (This competition concluded with Event 1.)
+
+Teams must successfully find, locate, and assess injuries. | 2:25
+
+Finals
+
+The Challenge culminated with the Finals – in Disaster City, Texas (near College Station).
+
+Learn more about the Finals
+
+Accordion item
+
+Event 2
+
+Body
+
+In September 2025, teams returned to Guardian Centers in Perry, Georgia, to face more difficult and complex competition scenarios. Event 2 required teams to collaborate with human medics to identify casualties in real time:
+
+Systems: Presented teams with degraded sensing, dynamic obstacles, darkness, and rugged terrain in on-site courses.
+
+Data: Required teams to parse more complex, noisy datasets to pinpoint critical physiological signatures.
+
+As in the first year, DARPA-funded and self-funded teams competed side by side.
+
+DARPA concluded the second year of the DARPA Triage Challenge on Oct. 4, 2025, awarding top marks to DART and MSAI in Systems and Data competitions, respectively. The three-year prize competition aims to revolutionize medical triage in mass casualty incidents where medical resources are limited. Source: DARPA | Tom Shortridge
+
+Results
+
+As with Event 1, prize money was available only to self-funded teams in Event 2. Teams had to achieve a minimum benchmark to receive a score for a given scenario (Systems teams) or algorithm run (Data teams).
+
+Read the announcement of winners
+
+Watch the awards ceremony
+
+Systems
+
+First
+Coordinated Robotics
+$300,000
+
+Second
+UAS-DTU
+$150,000
+
+TeamC130NightScore
+
+DART*536192728
+
+RoboScout*383247630
+
+Coordinated Robotics267279546
+
+PRONTO*321162483
+
+UAS-DTU109278387
+
+Chiron*176181357
+
+AIR TAGS*33110143
+
+Robotika36036
+
+TTT000
+
+*DARPA-funded team
+
+No other self-funded teams achieved the minimum benchmark.
+
+Data
+
+First
+Coordinated Robotics
+$300,000
+
+TeamR1R2R3Score
+
+MSAI*25.8725.9925.5377.39
+
+Coordinated Robotics26.4025.0524.4075.86
+
+AI-TEMPO*24.2424.5023.8672.60
+
+CRITIC*22.5621.3922.2666.22
+
+LENS*18.5319.7621.8860.17
+
+AID3D16.6716.6716.6750.00
+
+Deep Breathe16.6716.6716.6750.00
+
+CAMA16.9316.7315.8649.53
+
+AUSTERE9.4515.179.5934.21
+
+*DARPA-funded team
+
+Run (R): Calculated as the sum of Mean Squared Correct (𝑀𝑆𝐶𝑟) for each case.
+
+R1: Expanded EHR
+R2: Basic EHR
+R3: Vitals only
+EHR: Electronic Health Records
+
+*DARPA-funded team
+
+No other self-funded teams achieved the minimum benchmark.
+
+Event 1
+
+Body
+
+The first DARPA Triage Challenge event took place in September 2024 at Guardian Centers in Perry, Georgia. After demonstrating qualifications and participating in preparatory workshops, qualifying teams competed across three parallel competitions:
+
+Systems: Focused on autonomous detection of casualties, with three courses representing military and civilian mass casualty scenarios. Teams used stand-off sensors on UAVs and UGVs to locate and assess casualties under realistic field conditions.
+
+Data: Tasked teams with developing algorithms to predict which casualties would need life-saving interventions.
+
+Virtual: Concluded with Event 1 and centered on simulated scenarios with obstacles and injuries that cannot be reproduced in a physical testing environment. Teams navigated the virtual environment and assessed the health status of avatars.
+
+The diverse strategies demonstrated during Event 1 – from refining data pipelines to creating specialized analysis tools – yielded insights that will drive stronger, more adaptable triage technologies.
+
+Results
+
+Only self-funded teams who scored within the top five were eligible for prize money in Event 1.
+
+Read the announcement of winners
+
+Watch the awards ceremony
+
+Systems
+
+TeamR1R2R3Score
+
+DART796110692.5
+
+Coordinated Robotics*77529184.0
+
+RoboScout71377573.0
+
+Chiron71532862.0
+
+UAS-DTU*13542740.5
+
+Engineering Dynamics*062031.0
+
+PRONTO056030.5
+
+AIR TAGS290014.5
+
+POINTER01909.5
+
+RAPID00189.0
+
+TTT0000.0
+
+*Self-funded team
+
+Data
+
+TeamR1R2Score
+
+Coordinated Robotics*434191625
+
+MSAI*364191555
+
+CAMA*368164532
+
+LENS129181310
+
+AI TEMPO91177268
+
+CRITIC21168189
+
+TrueFit.AI*37142179
+
+Robotika*27116143
+
+ALICE1891109
+
+AUSTERE491261
+
+MGB-Harvard*133144
+
+CNA*82735
+
+*Self-funded team
+
+Virtual
+
+TeamR1R2R3R4R5R6Score
+
+Coordinated Robotics374359377370363372369.167
+
+Robotika360328332354339359345.333
+
+Engineering Dynamics337338340329316345334.167
+
+Second Sight274301311273302328298.167
+
+Flying Fitches290286287269265288280.833
+
+UAS-DTU9111010311789109103.167
+
+TTT0000000.000
+
+Timeline
+
+Data and systems teams competed in separate finals events in 2026.
+
+ Date
+
+Systems competitionNov. 5-13
+
+Awards ceremonyNov. 13
+
+Follow the finals
+
+The Systems competition was held at Disaster City in College Station, Texas.
+
+See our multimedia
+
+Meet the Teams
+
+Competitors include self-funded teams and teams funded by DARPA.
+
+See all the teams 
+
+“
+
+In a mass casualty event, every minute makes a difference — but today’s triage methods are time consuming and fragile.
+
+– Col. Jeremy C. Pamplin M.D., U.S. Army (Ret.), program manager, DARPA Triage Challenge
+
+Voices from DARPA
+
+Revolutionizing triage (DARPA Triage Challenge) | Ep 81
+
+Triage Challenge
+
+Finals
+
+Meet the Teams
+
+Resources
+
+Multimedia
+
+Contact

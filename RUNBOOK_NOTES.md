@@ -144,3 +144,10 @@
 - 1927-era LOC film has intertitle flashes; patch only the affected seg files with freezeframes (split + -filter_complex) instead of re-encoding the composite (shared CPU, times out).
 - finalize.py on a 12-min long takes ~25 min: run with setsid nohup, never in a foreground call.
 - Shorts QA text-blocks WARN (card + caption) is standard; picture/voice/variety PASS.
+
+## 2026-12-24 (KEPT ALIVE run, s040 Shorts + 029 START; scheduled prompt still says Metricool/Drive/3 Shorts - RUNBOOK 'LATEST OWNER DECISIONS' wins)
+- Schedule truth = episodes/*/upload.json (Metricool getScheduledPosts empty). s040 Shorts 2027-01-01 15:00Z/23:00Z, 01-02 15:00Z (s4 = EP 29 trailer 01-02 23:00Z, built, upload AFTER 029 exists). 029 Doss long prepared (voice ka029v), publish Sat 2027-01-02 18:00Z.
+- tts_client request-spec WITHOUT --voice keptalive returned a 216-228 Hz female voice (qa_gate voice FAIL): always pass --voice keptalive (cost ~35 min re-order, run ka040x).
+- shorts.py: footage after a card line comes from the top-level broll=[...] list in order, NOT the inline tuple ss; TTS_SPEED has no effect on relay wavs (tempo is baked at order time); a 42 s Short was fixed by dropping a line. variety top_visual: composites with 10-12 s windows of one static shot fail; build composites of 3-4 s windows. Rendered v*.mp4 are cached per Short folder: delete shorts/sN/v*.mp4 after changing a composite.
+- Independent checks: s040 8 MUST-FIX (event date vs 'Finals end', 'four gates' attribution, Kenya declared over 23 Dec, 6-month WHO claim only secondary, 'tells two nurses'), 029 16 MUST-FIX (Gornto role, 50 vs 'would not swear', date disagreement, Bronze Star, title B 'Army credits 75' was false).
+- Dashboard: long videos get 0-4 views at ~12 min; owner rule 2026-12-01 (always one long) kept.
