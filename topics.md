@@ -90,3 +90,4 @@ Every topic = war or outbreak/disaster + a life on a clock + a protagonist. Foot
 
 - [x] 2026-12-24 029 THE SAVE — PREPARED (START run; independent fact-check 16 MUST-FIX applied; voice ka029v ordered; FINISH next run: publish Sat 2027-01-02 18:00Z; trailer s040 s4 uploaded after) — Desmond Doss, Okinawa 1945, the disputed '75' (episodes/029-doss-escarpment-aidman)
 - [x] 2026-12-24 s040 Shorts s1-s3 UPLOADED (2027-01-01 15:00Z/23:00Z, 01-02 15:00Z): DARPA triage finals, Ebola 42 days, Nash Los Baños; s4 Doss trailer built, upload after 029 (2027-01-02 23:00Z)
+- 2026-12-26 CANCELLED: long EP 29 Doss (029-doss-escarpment-aidman, prepared 2026-12-24) not produced - owner decision 2026-12-24 (growth.md): no long videos. Its fact-checked Doss lines became Short s041 s1.

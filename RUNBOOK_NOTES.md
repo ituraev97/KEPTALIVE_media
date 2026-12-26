@@ -151,3 +151,9 @@
 - shorts.py: footage after a card line comes from the top-level broll=[...] list in order, NOT the inline tuple ss; TTS_SPEED has no effect on relay wavs (tempo is baked at order time); a 42 s Short was fixed by dropping a line. variety top_visual: composites with 10-12 s windows of one static shot fail; build composites of 3-4 s windows. Rendered v*.mp4 are cached per Short folder: delete shorts/sN/v*.mp4 after changing a composite.
 - Independent checks: s040 8 MUST-FIX (event date vs 'Finals end', 'four gates' attribution, Kenya declared over 23 Dec, 6-month WHO claim only secondary, 'tells two nurses'), 029 16 MUST-FIX (Gornto role, 50 vs 'would not swear', date disagreement, Bronze Star, title B 'Army credits 75' was false).
 - Dashboard: long videos get 0-4 views at ~12 min; owner rule 2026-12-01 (always one long) kept.
+
+## 2026-12-26 (KEPT ALIVE run, s041 Shorts-only; scheduled prompt still says Metricool/3 Shorts/long - growth.md owner 2026-12-24 NO LONGS + RUNBOOK win)
+- Schedule truth = upload_client.py schedule keptalive; covered to 2027-01-02 15:00Z before this run. s041 s1 (Doss) uploaded V9ux_NspEAU for 2027-01-02T23:00Z. 029 Doss long cancelled (files stay in episodes/029-*, unused).
+- Rebuilt s040 s4 from the relay run ka040x (fetch still works after 2 days): copy raw_01..03 -> vo/s1/l_00..02, trim raw_04 with ffmpeg -t to drop the CTA sentence (shorts.py reads only l_NN.wav, the spec text drives subtitles, no cache check).
+- shorts.py: the top-level broll list is consumed ONLY by card lines (one entry per card line, in order); a first entry of ss 0.0 re-showed the opening shot at 18 s -> set broll[0] to an unused window and chain inline ss values.
+- Competitor check via compact YouTube API script (3 searches ~ 320 units) works without yt_research.py. Metricool getScheduledPosts needs brandId/fromDate/toDate and is empty for this channel.
